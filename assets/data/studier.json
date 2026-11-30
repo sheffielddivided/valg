@@ -59,6 +59,18 @@
         "d'Hondt",
         "52 provinser"
       ]
+    },
+    {
+      "id": "276",
+      "navn": "Tyskland",
+      "url": "land/tyskland/",
+      "periode": "1949–2025",
+      "ingress": "Bundestagsvalg med to stemmer: kandidat i 299 kretser, parti på landsbasis. Hvor mye koster sperregrensen, og hva skjedde da Bundestag vokste til 736 seter?",
+      "tags": [
+        "Personlig forholdsvalg",
+        "5 % sperregrense",
+        "Overhengsmandater"
+      ]
     }
   ]
 }

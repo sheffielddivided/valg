@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tyskland · Bundestagsvalg</title>
+  <meta name="description" content="Bundestagsvalg 1949–2025: første- og annenstemmer, sperregrensen, overhengsmandater og et Bundestag som vokste, valgkretskart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#lander" class="hide-sm">Delstater</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Tyskland · Bundestagsvalg 1949–2025</div>
+        <h1>Personlig forholdsvalg: proporsjonalt bak en høy terskel</h1>
+        <p class="lead muted">Tyske velgere har to stemmer. Med førstestemmen (Erststimme) velger de en kandidat i en av 299 valgkretser. Annenstemmen (Zweitstimme) går til et partis liste og avgjør hvor mange seter hvert parti får. Studien dekker alle 21 bundestagsvalg fra 1949 til 2025, med resultater for alle delstater og, for 2021 og 2025, for hver valgkrets.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Proporsjonalt – for dem som kommer over 5 prosent</h3>
+            <p>Setene fordeles etter annenstemmene på landsbasis, så partiene i Bundestag får omtrent sin andel. Sperregrensen på 5 prosent er likevel blant de høyeste i Europa. I 2013 gikk 15,7 prosent av stemmene til partier som ikke kom inn, blant dem FDP (4,8 %) og AfD (4,7 %). Det ga Gallagher-indeks 8,1, den høyeste i perioden. I 2025 var andelen 13,7 prosent.</p>
+          </div>
+          <div>
+            <h3>Et Bundestag som vokste ut av kontroll</h3>
+            <p>Kretsvinnere fikk tidligere alltid sitt sete, også når partiet hadde vunnet flere kretser enn annenstemmene ga rett til (overhengsmandater). Fra 2013 ble overhenget utjevnet med ekstra seter til de andre partiene. Bundestag vokste fra en normstørrelse på 598 til 709 medlemmer i 2017 og 736 i 2021. Reformen fra 2023 låste størrelsen til 630.</p>
+          </div>
+          <div>
+            <h3>23 kretsvinnere fikk ikke sete i 2025</h3>
+            <p>Etter reformen får en kretsvinner bare sete hvis partiets annenstemmer dekker det. I 2025 vant 23 kandidater sin krets uten å komme inn: 15 fra CDU, 4 fra AfD, 3 fra CSU og 1 fra SPD. Til gjengjeld ble Bundestag eksakt proporsjonalt blant partiene over grensen.</p>
+          </div>
+          <div>
+            <h3>Grundmandatsklausel og knappe marginer</h3>
+            <p>Et parti som vinner minst tre kretser, slipper sperregrensen. PDS kom inn med 4,4 prosent i 1994 (fire kretser), og Die Linke med 4,9 prosent i 2021 (tre kretser, 39 seter). BSW fikk 4,98 prosent i 2025, 9 529 stemmer for lite, og ingen kretser. Partiet fikk derfor ingen seter.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2025</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Bundestag</h3><p class="small muted">Til venstre: det faktiske Bundestag. Til høyre: like mange seter fordelt etter annenstemmene uten sperregrense (Sainte-Laguë).</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Annenstemmer og seter</h3><p class="small muted">Lys stolpe viser andelen av annenstemmene, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til ren proporsjonalitet.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Annenstemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis tabell for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1949–2025</div>
+        <h2 id="tid-tittel">Sperregrensen og overhenget</h2>
+        <p class="narrow muted">De to store kildene til avvik i det tyske systemet er stemmer som faller under sperregrensen og kretsmandater som overstiger partiets andel. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="wasted" aria-pressed="false">Stemmer uten uttelling</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Bundestags størrelse</h3><p class="small muted">Antall medlemmer (uten Vest-Berlins representanter før 1990) sammenlignet med normstørrelsen i valgloven. Stolpen over normen er overhengsmandater og, fra 2013, utjevningsmandater.</p></figcaption>
+          <div id="size-chart" class="chart"></div>
+          <div class="legend-row small" id="size-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av annenstemmene eller setene. Die Linke inkluderer PDS. Bündnis 90/Die Grünen inkluderer østtyske Bündnis 90 i 1990.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Annenstemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="lander" aria-labelledby="land-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Delstatene</div>
+        <h2 id="land-tittel">Første- og annenstemmer i de 16 delstatene</h2>
+        <p class="narrow muted">Hvert panel viser andelen annenstemmer (lys) og antall seter (mørk stolpe, tall til høyre) for partiene i delstaten. Kretsseter vises i parentes. Delstater som ikke var med før 1990, vises bare fra 1990.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="land"></div>
+        <div class="region-grid" id="land-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 2021 og 2025</div>
+        <h2 id="krets-tittel">299 kretser, førstestemmen og annenstemmen</h2>
+        <p class="narrow muted">Kartet viser valgkretsene slik de ble trukket for 2025. Bundeswahlleiterin har regnet om resultatet fra 2021 til de samme grensene. I 2025 er kretser der vinneren ikke fikk sete, markert. Dra og scroll for å zoome.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="wk"><button type="button" data-y="2021">2021</button><button type="button" data-y="2025">2025</button></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="wkmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Kretsvinner</button>
+            <button type="button" data-v="second" aria-pressed="false">Største parti (annenstemme)</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="orphan" aria-pressed="false">Vinner uten sete</button>
+          </div>
+          <label class="kom-search">Finn valgkrets
+            <input type="search" id="wk-search" list="wk-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="wk-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="wk-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="wk-map" style="aspect-ratio: 4 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div class="kom-zoom">
+              <button type="button" class="btn" data-zoom="in" aria-label="Zoom inn">+</button>
+              <button type="button" class="btn" data-zoom="out" aria-label="Zoom ut">−</button>
+              <button type="button" class="btn" data-zoom="reset">Hele landet</button>
+              <button type="button" class="btn" data-zoom="ruhr">Rhein-Ruhr</button>
+              <button type="button" class="btn" data-zoom="berlin">Berlin</button>
+            </div>
+            <div id="wk-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="wk-name">Velg en valgkrets</h3><p class="small muted" id="wk-sub">Klikk i kartet eller søk etter et navn.</p></figcaption>
+            <div id="wk-bars"></div>
+            <p class="small muted" id="wk-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">2025-reglene, og andre regler, brukt på alle valg</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på landsbasis etter annenstemmene, slik reglene fra 2025 gjør. Med de faktiske 2025-reglene gjenskapes resultatet i 2025 eksakt. For tidligere valg viser den hvordan Bundestag ville sett ut uten overhengsmandater. Stemmene er de faktiske, så simuleringen viser effekten av reglene, ikke hvordan velgerne ville stemt.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Antall seter
+              <select id="sim-seats">
+                <option value="630">630 (reglene fra 2025)</option>
+                <option value="598">598 (normstørrelse 2002–2021)</option>
+                <option value="nominal">Normstørrelsen ved valget</option>
+                <option value="actual">Faktisk størrelse ved valget</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="sainte-lague">Sainte-Laguë/Schepers (fra 2009)</option>
+                <option value="dhondt">d'Hondt (1949–1983)</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">5,0 %</output>
+              <input type="range" id="sim-thr" min="0" max="7" step="0.5" value="5">
+            </label>
+            <label>Grundmandatsklausel
+              <select id="sim-basic">
+                <option value="3">Tre kretsseire erstatter sperregrensen</option>
+                <option value="0">Ingen unntak</option>
+              </select>
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til 2025-reglene</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) sammenlignet med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>1949–2025:</strong> Første- og annenstemmer og seter (totalt, kretsseter og listeseter) per parti for hele landet og hver delstat, fra Bundeswahlleiterins database over alle bundestagsvalg siden 1949. Før 1990 er Vest-Berlins representanter, som ikke ble valgt direkte, holdt utenfor.</li>
+          <li><strong>Valgkretser:</strong> Resultater for 2025 og 2021 (omregnet til 2025-grensene) og kretsgrenser (© GeoBasis-DE / BKG) fra Bundeswahlleiterin. Alle data er under Datenlizenz Deutschland – Namensnennung – 2.0.</li>
+          <li><strong>1949</strong> hadde velgerne bare én stemme, og sperregrensen gjaldt per delstat. Tallene for annenstemmer er da den eneste stemmen.</li>
+        </ul>
+        <h3>Valgordningen i perioden</h3>
+        <ul>
+          <li><strong>Fordelingsmetode:</strong> d'Hondt til og med 1983, største brøk (Hare/Niemeyer) 1987–2005 og Sainte-Laguë/Schepers fra 2009.</li>
+          <li><strong>Overheng:</strong> Til og med 2009 beholdt partiene overhengsmandater uten utjevning. 2013–2021 ble overhenget utjevnet med ekstra seter til de andre partiene, og Bundestag vokste. 2025 er det første valget etter reformen: 630 seter, ingen overheng, og kretsvinnere uten dekning i annenstemmene får ikke sete.</li>
+          <li><strong>Grundmandatsklausel:</strong> Partier med minst tre kretsseire deltar i fordelingen selv om de er under 5 prosent. Unntaket gjaldt også i 2025 etter Forbundsforfatningsdomstolens dom i 2024. SSW er som mindretallsparti unntatt sperregrensen.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/tyskland.test.mjs</code> kontrollerer at Bundestags størrelse stemmer med de offisielle tallene, at 2025-reglene gjenskaper 2025-resultatet eksakt, og at datasettet har 23 kretsvinnere uten sete i 2025. Simulatoren bruker 2025-reglene. De eldre reglene med overheng og utjevning i delstatene er ikke implementert.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Die Bundeswahlleiterin og © GeoBasis-DE / BKG (kretsgrenser), Datenlizenz Deutschland – Namensnennung – 2.0.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="tyskland.js"></script>
+</body>
+</html>

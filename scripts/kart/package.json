@@ -8,12 +8,14 @@
     "sverige": "node bygg_sverige_kommunekart.mjs",
     "norge": "node bygg_kommunekart.mjs",
     "danmark": "node bygg_danmark_kommunekart.mjs",
-    "spania": "node bygg_spania_kart.mjs"
+    "spania": "node bygg_spania_kart.mjs",
+    "tyskland": "node bygg_tyskland_kart.mjs"
   },
   "dependencies": {
+    "d3-geo": "3.1.1",
+    "shapefile": "0.6.6",
     "topojson-client": "3.1.0",
     "topojson-server": "3.0.1",
-    "topojson-simplify": "3.0.3",
-    "d3-geo": "3.1.1"
+    "topojson-simplify": "3.0.3"
   }
 }

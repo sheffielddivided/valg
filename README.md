@@ -9,6 +9,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | Side | Beskrivelse |
 |---|---|
 | `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
+| `land/tyskland/` | Bundestagsvalg 1949–2025: første- og annenstemmer, sperregrensen, overheng og utjevning (Bundestags størrelse), alle delstater, kart over 299 valgkretser 2021 og 2025 og simulator for 2025-reglene. |
 | `land/spania/` | Kongressvalg 1977–2026: d'Hondt i 52 provinser, vinnerbonus, stemmer per sete, ulik stemmevekt mellom provinsene, provinskart og simulator (bl.a. regioner eller én landskrets). |
 | `land/danmark/` | Folketingsvalg 1953–2026: proporsjonalitet, sperregrensen, rød og blå blokk med de nordatlantiske mandatene, kommunekart 2007–2026 og simulator. |
 | `land/sverige/` | Riksdagsvalg 1973–2026: stemmer og mandater per valgkrets og kommune, sperregrensens betydning, blokkene, kommunekart og simulator for andre regler. |
@@ -70,6 +71,19 @@ node tests/kommuner.test.mjs
 ```
 
 Modellen treffer alle valg fra 1989 eksakt på nasjonalt nivå, og fra 2005 også i hvert distrikt, inkludert plasseringen av utjevningsmandatene. Før 1989 gir felleslister og egne bydistrikter (1945–49) små avvik. Kommunetesten sjekker at kommunetallene summerer seg til landstallene for alle valg, og til hvert valgdistrikt i 2025.
+
+## Data for Tyskland
+
+Alle tall er fra Bundeswahlleiterin (Datenlizenz Deutschland – Namensnennung – 2.0): databasen over alle bundestagsvalg siden 1949, kretsresultatene for 2025, 2021-resultatene omregnet til 2025-grensene og kretsgrensene (© GeoBasis-DE / BKG).
+
+```bash
+python3 scripts/tyskland/hent_data.py
+python3 scripts/tyskland/bygg_data.py
+cd scripts/kart && npm run tyskland
+node tests/tyskland.test.mjs
+```
+
+Testen sjekker Bundestags størrelse mot de offisielle tallene, at 2025-reglene (`land/tyskland/valgsystem.js`) gjenskaper 2025-resultatet eksakt, og at 23 kretsvinnere stod uten sete i 2025.
 
 ## Kartet
 

@@ -1,0 +1,22 @@
+{
+ "btw_ab49_datenbank_ergebnisse.csv": {
+  "url": "https://www.bundeswahlleiterin.de/dam/jcr/24d8e745-920d-431a-893a-12805bc7ef40/btw_ab49_datenbank_ergebnisse.csv",
+  "sha256": "9efffc24b559679ade291d8da63462e5523b43ac62064e759737c3ae01418484"
+ },
+ "btw25_kerg2.csv": {
+  "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata/btw25/csv/kerg2.csv",
+  "sha256": "c68b097e37da16b13a21c0b21871a7e06b1fd8d6c32e01a415d434becf761288"
+ },
+ "btwkr25_umrechnung_btw21.csv": {
+  "url": "https://www.bundeswahlleiterin.de/dam/jcr/201df610-802b-4121-9e6b-5d04504df5c8/btwkr25_umrechnung_btw21.csv",
+  "sha256": "8464c9e630960428ff5bdd1525d6b02cebef8cfed427b6a9614d148299007ce8"
+ },
+ "btw25_wahlkreisnamen_utf8.csv": {
+  "url": "https://www.bundeswahlleiterin.de/dam/jcr/17e066f6-a0af-42df-a5d2-365dc87769ab/btw25_wahlkreisnamen_utf8.csv",
+  "sha256": "b3657e663c2807ee8b91c7a8d1b0b3f1a48eadce32895b94ae04c708a15d0b36"
+ },
+ "btw25_geometrie_wahlkreise_vg250_shp_geo.zip": {
+  "url": "https://www.bundeswahlleiterin.de/dam/jcr/a3b60aa9-8fa5-4223-9fb4-0a3a3cebd7d1/btw25_geometrie_wahlkreise_vg250_shp_geo.zip",
+  "sha256": "c228a7d57a0135446831834b09d89e8a24c825ae5c35830df5978daa9b659fc9"
+ }
+}

@@ -1,2 +1,4 @@
 node_modules/
 __pycache__/
+data/tyskland/raw/*.zip
+scripts/kart/package-lock.json
