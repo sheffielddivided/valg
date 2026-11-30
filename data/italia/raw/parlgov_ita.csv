@@ -1,0 +1,276 @@
+country_name_short,country_name,election_type,election_date,vote_share,seats,seats_total,party_name_short,party_name,party_name_english,left_right,country_id,election_id,previous_parliament_election_id,previous_cabinet_id,party_id
+ITA,Italy,parliament,1946-06-02,35.21,207,556,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,503,,,1633
+ITA,Italy,parliament,1946-06-02,20.68,115,556,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,503,,,1475
+ITA,Italy,parliament,1946-06-02,18.93,104,556,PCI,Partito Comunista Italiano,Communist Party,1.6,26,503,,,1088
+ITA,Italy,parliament,1946-06-02,6.78,42,556,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,503,,,487
+ITA,Italy,parliament,1946-06-02,5.27,30,556,FUQ,Fronte dell'Uomo Qualunque,Front of the Ordinary Man,7.4,26,503,,,409
+ITA,Italy,parliament,1946-06-02,4.36,23,556,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,503,,,93
+ITA,Italy,parliament,1946-06-02,2.77,16,556,PNM,Partito Nazionale Monarchico,Monarchist National Party,8.8,26,503,,,1050
+ITA,Italy,parliament,1946-06-02,1.45,7,556,PAz,Partito d'Azione,Action Party,1.3,26,503,,,1330
+ITA,Italy,parliament,1946-06-02,0.74,4,556,MIS,Movimento Indipendentista Siciliano,Movement for the Independence of Sicily,,26,503,,,1028
+ITA,Italy,parliament,1946-06-02,0.62,3,556,one-seat,one seat,one seat,,26,503,,,2302
+ITA,Italy,parliament,1946-06-02,0.34,2,556,PSA,Partito Sardo d'Azione,Sardinian Action Party,4.2,26,503,,,335
+ITA,Italy,parliament,1946-06-02,0.42,2,556,CDR,Concentrazione Democratica Repubblicana,Republican Democratic Concentration,6.0,26,503,,,2044
+ITA,Italy,parliament,1946-06-02,0.44,1,556,PaCoI,Partito dei Contadini d'Italia,Agrarian Party,5.3,26,503,,,618
+ITA,Italy,parliament,1948-04-18,48.5,305,574,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,467,503,501,1633
+ITA,Italy,parliament,1948-04-18,31.0,131,574,PCI,Partito Comunista Italiano,Communist Party,1.6,26,467,503,501,1088
+ITA,Italy,parliament,1948-04-18,,52,574,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,467,503,501,1475
+ITA,Italy,parliament,1948-04-18,7.07,33,574,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,467,503,501,242
+ITA,Italy,parliament,1948-04-18,3.8,19,574,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,467,503,501,487
+ITA,Italy,parliament,1948-04-18,2.8,14,574,PNM,Partito Nazionale Monarchico,Monarchist National Party,8.8,26,467,503,501,1050
+ITA,Italy,parliament,1948-04-18,2.5,9,574,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,467,503,501,93
+ITA,Italy,parliament,1948-04-18,2.01,6,574,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,467,503,501,831
+ITA,Italy,parliament,1948-04-18,0.47,3,574,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,467,503,501,1030
+ITA,Italy,parliament,1948-04-18,0.24,1,574,PSA,Partito Sardo d'Azione,Sardinian Action Party,4.2,26,467,503,501,335
+ITA,Italy,parliament,1948-04-18,0.37,1,574,PaCoI,Partito dei Contadini d'Italia,Agrarian Party,5.3,26,467,503,501,618
+ITA,Italy,parliament,1948-04-18,0.2,0,574,MIS,Movimento Indipendentista Siciliano,Movement for the Independence of Sicily,,26,467,503,501,1028
+ITA,Italy,parliament,1953-06-07,40.1,263,590,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,642,467,597,1633
+ITA,Italy,parliament,1953-06-07,22.6,143,590,PCI,Partito Comunista Italiano,Communist Party,1.6,26,642,467,597,1088
+ITA,Italy,parliament,1953-06-07,12.7,75,590,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,642,467,597,1475
+ITA,Italy,parliament,1953-06-07,6.9,40,590,PNM,Partito Nazionale Monarchico,Monarchist National Party,8.8,26,642,467,597,1050
+ITA,Italy,parliament,1953-06-07,5.8,29,590,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,642,467,597,831
+ITA,Italy,parliament,1953-06-07,4.5,19,590,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,642,467,597,242
+ITA,Italy,parliament,1953-06-07,3.01,13,590,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,642,467,597,487
+ITA,Italy,parliament,1953-06-07,1.6,5,590,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,642,467,597,93
+ITA,Italy,parliament,1953-06-07,0.45,3,590,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,642,467,597,1030
+ITA,Italy,parliament,1953-06-07,0.83,0,590,no-seat,no seat,no seat,,26,642,467,597,2059
+ITA,Italy,parliament,1958-05-25,42.4,273,596,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,507,642,280,1633
+ITA,Italy,parliament,1958-05-25,22.7,140,596,PCI,Partito Comunista Italiano,Communist Party,1.6,26,507,642,280,1088
+ITA,Italy,parliament,1958-05-25,14.2,84,596,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,507,642,280,1475
+ITA,Italy,parliament,1958-05-25,4.8,24,596,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,507,642,280,831
+ITA,Italy,parliament,1958-05-25,4.6,22,596,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,507,642,280,242
+ITA,Italy,parliament,1958-05-25,3.5,17,596,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,507,642,280,487
+ITA,Italy,parliament,1958-05-25,2.6,14,596,PMP,Partito Monarchico Popolare,Popular Monarchist Party,7.4,26,507,642,280,421
+ITA,Italy,parliament,1958-05-25,2.2,11,596,PNM,Partito Nazionale Monarchico,Monarchist National Party,8.8,26,507,642,280,1050
+ITA,Italy,parliament,1958-05-25,1.4,6,596,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,507,642,280,93
+ITA,Italy,parliament,1958-05-25,0.46,3,596,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,507,642,280,1030
+ITA,Italy,parliament,1958-05-25,0.59,1,596,one-seat,one seat,one seat,,26,507,642,280,2302
+ITA,Italy,parliament,1958-05-25,0.1,1,596,UV,Union Valdôtaine,Valdotanian Union,,26,507,642,280,974
+ITA,Italy,parliament,1958-05-25,0.2,0,596,no-seat,no seat,no seat,,26,507,642,280,2059
+ITA,Italy,parliament,1963-04-28,38.3,260,630,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,380,507,347,1633
+ITA,Italy,parliament,1963-04-28,25.3,166,630,PCI,Partito Comunista Italiano,Communist Party,1.6,26,380,507,347,1088
+ITA,Italy,parliament,1963-04-28,13.8,87,630,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,380,507,347,1475
+ITA,Italy,parliament,1963-04-28,7.0,39,630,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,380,507,347,487
+ITA,Italy,parliament,1963-04-28,6.1,33,630,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,380,507,347,242
+ITA,Italy,parliament,1963-04-28,5.1,27,630,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,380,507,347,831
+ITA,Italy,parliament,1963-04-28,1.8,8,630,PDIUM,Partito Democratico Italiano di Unità Monarchica,Italian Democratic Party of Monarchist Unity,7.4,26,380,507,347,1702
+ITA,Italy,parliament,1963-04-28,1.4,6,630,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,380,507,347,93
+ITA,Italy,parliament,1963-04-28,0.44,3,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,380,507,347,1030
+ITA,Italy,parliament,1963-04-28,0.1,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,380,507,347,974
+ITA,Italy,parliament,1963-04-28,0.3,0,630,no-seat,no seat,no seat,,26,380,507,347,2059
+ITA,Italy,parliament,1968-05-19,39.1,266,630,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,261,380,433,1633
+ITA,Italy,parliament,1968-05-19,26.9,177,630,PCI,Partito Comunista Italiano,Communist Party,1.6,26,261,380,433,1088
+ITA,Italy,parliament,1968-05-19,14.5,91,630,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,261,380,433,1475
+ITA,Italy,parliament,1968-05-19,5.8,31,630,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,261,380,433,487
+ITA,Italy,parliament,1968-05-19,4.5,24,630,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,261,380,433,831
+ITA,Italy,parliament,1968-05-19,4.5,23,630,PSIUP,Partito Socialista di Unità Proletaria,Socialist Party of Proletarian Unity,1.3,26,261,380,433,1593
+ITA,Italy,parliament,1968-05-19,2.0,9,630,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,261,380,433,93
+ITA,Italy,parliament,1968-05-19,1.3,6,630,PDIUM,Partito Democratico Italiano di Unità Monarchica,Italian Democratic Party of Monarchist Unity,7.4,26,261,380,433,1702
+ITA,Italy,parliament,1968-05-19,0.48,3,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,261,380,433,1030
+ITA,Italy,parliament,1968-05-19,0.32,0,630,no-seat,no seat,no seat,,26,261,380,433,2059
+ITA,Italy,parliament,1972-05-07,38.7,266,630,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,65,261,398,1633
+ITA,Italy,parliament,1972-05-07,27.2,179,630,PCI,Partito Comunista Italiano,Communist Party,1.6,26,65,261,398,1088
+ITA,Italy,parliament,1972-05-07,9.6,61,630,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,65,261,398,1475
+ITA,Italy,parliament,1972-05-07,8.7,56,630,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,65,261,398,831
+ITA,Italy,parliament,1972-05-07,5.1,29,630,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,65,261,398,242
+ITA,Italy,parliament,1972-05-07,3.9,20,630,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,65,261,398,487
+ITA,Italy,parliament,1972-05-07,2.9,15,630,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,65,261,398,93
+ITA,Italy,parliament,1972-05-07,0.46,3,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,65,261,398,1030
+ITA,Italy,parliament,1972-05-07,0.1,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,65,261,398,974
+ITA,Italy,parliament,1972-05-07,1.9,0,630,PSIUP,Partito Socialista di Unità Proletaria,Socialist Party of Proletarian Unity,1.3,26,65,261,398,1593
+ITA,Italy,parliament,1976-06-20,38.7,262,630,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,502,65,842,1633
+ITA,Italy,parliament,1976-06-20,34.4,228,630,PCI,Partito Comunista Italiano,Communist Party,1.6,26,502,65,842,1088
+ITA,Italy,parliament,1976-06-20,9.6,57,630,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,502,65,842,1475
+ITA,Italy,parliament,1976-06-20,6.1,35,630,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,502,65,842,831
+ITA,Italy,parliament,1976-06-20,3.4,15,630,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,502,65,842,242
+ITA,Italy,parliament,1976-06-20,3.09,14,630,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,502,65,842,93
+ITA,Italy,parliament,1976-06-20,1.5,6,630,DP,Democrazia Proletaria,Proletarian Democracy,0.5,26,502,65,842,1424
+ITA,Italy,parliament,1976-06-20,1.3,5,630,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,502,65,842,487
+ITA,Italy,parliament,1976-06-20,1.07,4,630,R,Radicali,Radicals,3.9732,26,502,65,842,1296
+ITA,Italy,parliament,1976-06-20,0.5,3,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,502,65,842,1030
+ITA,Italy,parliament,1976-06-20,0.07,1,630,etc,diversi,others,,26,502,65,842,825
+ITA,Italy,parliament,1976-06-20,0.07,0,630,no-seat,no seat,no seat,,26,502,65,842,2059
+ITA,Italy,parliament,1979-06-03,38.3,262,630,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,604,502,638,1633
+ITA,Italy,parliament,1979-06-03,30.4,201,630,PCI,Partito Comunista Italiano,Communist Party,1.6,26,604,502,638,1088
+ITA,Italy,parliament,1979-06-03,9.8,62,630,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,604,502,638,1475
+ITA,Italy,parliament,1979-06-03,5.3,30,630,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,604,502,638,831
+ITA,Italy,parliament,1979-06-03,3.8,20,630,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,604,502,638,242
+ITA,Italy,parliament,1979-06-03,3.5,18,630,R,Radicali,Radicals,3.9732,26,604,502,638,1296
+ITA,Italy,parliament,1979-06-03,3.03,16,630,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,604,502,638,93
+ITA,Italy,parliament,1979-06-03,1.9,9,630,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,604,502,638,487
+ITA,Italy,parliament,1979-06-03,1.4,6,630,PdUP,Partito di Unità Proletaria,Proletarian Unity Party,1.3833,26,604,502,638,968
+ITA,Italy,parliament,1979-06-03,0.56,4,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,604,502,638,1030
+ITA,Italy,parliament,1979-06-03,0.09,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,604,502,638,974
+ITA,Italy,parliament,1979-06-03,0.18,1,630,LT,Lista per Trieste,List for Trieste,3.3,26,604,502,638,55
+ITA,Italy,parliament,1979-06-03,0.8,0,630,no-seat,no seat,no seat,,26,604,502,638,2059
+ITA,Italy,parliament,1983-06-26,32.9,225,630,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,617,604,87,1633
+ITA,Italy,parliament,1983-06-26,29.9,198,630,PCI,Partito Comunista Italiano,Communist Party,1.6,26,617,604,87,1088
+ITA,Italy,parliament,1983-06-26,11.4,73,630,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,617,604,87,1475
+ITA,Italy,parliament,1983-06-26,6.8,42,630,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,617,604,87,831
+ITA,Italy,parliament,1983-06-26,5.08,29,630,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,617,604,87,93
+ITA,Italy,parliament,1983-06-26,4.09,23,630,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,617,604,87,242
+ITA,Italy,parliament,1983-06-26,2.9,16,630,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,617,604,87,487
+ITA,Italy,parliament,1983-06-26,2.2,11,630,R,Radicali,Radicals,3.9732,26,617,604,87,1296
+ITA,Italy,parliament,1983-06-26,1.5,7,630,DP,Democrazia Proletaria,Proletarian Democracy,0.5,26,617,604,87,1424
+ITA,Italy,parliament,1983-06-26,0.5,3,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,617,604,87,1030
+ITA,Italy,parliament,1983-06-26,0.34,1,630,LV,Liga Veneta,Venetian League,,26,617,604,87,1080
+ITA,Italy,parliament,1983-06-26,0.08,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,617,604,87,974
+ITA,Italy,parliament,1983-06-26,0.25,1,630,PSA,Partito Sardo d'Azione,Sardinian Action Party,4.2,26,617,604,87,335
+ITA,Italy,parliament,1983-06-26,1.4,0,630,PNP,Partito Nazionale Pensionati,National Pensioners' Party,,26,617,604,87,613
+ITA,Italy,parliament,1987-06-14,34.3,234,630,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,17,617,737,1633
+ITA,Italy,parliament,1987-06-14,26.6,177,630,PCI,Partito Comunista Italiano,Communist Party,1.6,26,17,617,737,1088
+ITA,Italy,parliament,1987-06-14,14.3,94,630,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,17,617,737,1475
+ITA,Italy,parliament,1987-06-14,5.9,35,630,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,17,617,737,831
+ITA,Italy,parliament,1987-06-14,3.7,21,630,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,17,617,737,93
+ITA,Italy,parliament,1987-06-14,3.0,17,630,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,17,617,737,242
+ITA,Italy,parliament,1987-06-14,2.6,13,630,R,Radicali,Radicals,3.9732,26,17,617,737,1296
+ITA,Italy,parliament,1987-06-14,2.5,13,630,FdLV,Federazione delle Liste Verdi,Green Lists,1.7778,26,17,617,737,1304
+ITA,Italy,parliament,1987-06-14,2.1,11,630,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,17,617,737,487
+ITA,Italy,parliament,1987-06-14,1.7,8,630,DP,Democrazia Proletaria,Proletarian Democracy,0.5,26,17,617,737,1424
+ITA,Italy,parliament,1987-06-14,0.52,3,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,17,617,737,1030
+ITA,Italy,parliament,1987-06-14,0.44,2,630,PSA,Partito Sardo d'Azione,Sardinian Action Party,4.2,26,17,617,737,335
+ITA,Italy,parliament,1987-06-14,0.48,1,630,LL,Liga Lombarda,Lombard League,,26,17,617,737,1560
+ITA,Italy,parliament,1987-06-14,0.11,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,17,617,737,974
+ITA,Italy,parliament,1987-06-14,0.77,0,630,LV,Liga Veneta,Venetian League,,26,17,617,737,1080
+ITA,Italy,parliament,1992-04-05,29.7,206,630,DC,Democrazia Cristiana,Christian Democrats,5.6611,26,605,17,202,1633
+ITA,Italy,parliament,1992-04-05,16.1,107,630,DS,Democratici di Sinistra,Democrats of the Left,2.6277,26,605,17,202,809
+ITA,Italy,parliament,1992-04-05,13.6,92,630,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,605,17,202,1475
+ITA,Italy,parliament,1992-04-05,8.7,55,630,LN,Lega Nord,North League,7.8007,26,605,17,202,1436
+ITA,Italy,parliament,1992-04-05,5.6,35,630,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,0.8849,26,605,17,202,1321
+ITA,Italy,parliament,1992-04-05,5.4,34,630,MSI,Movimento Sociale Italiano,Italian Social Movement,9.1778,26,605,17,202,831
+ITA,Italy,parliament,1992-04-05,4.4,27,630,PRI,Partito Repubblicano Italiano,Republican Party,4.9704,26,605,17,202,93
+ITA,Italy,parliament,1992-04-05,2.9,17,630,PLI,Partito Liberale Italiano,Italian Liberal Party,6.45,26,605,17,202,487
+ITA,Italy,parliament,1992-04-05,2.8,16,630,FdV,Federazione dei Verdi,Federation of the Greens,2.3725,26,605,17,202,910
+ITA,Italy,parliament,1992-04-05,2.7,16,630,PSDI,Partito Socialista Democratico Italiano,Italian Democratic Socialist Party,4.6206,26,605,17,202,242
+ITA,Italy,parliament,1992-04-05,1.9,12,630,Rete,Movimento per la Democrazia – La Rete,Movement for Democracy -- The Net,6.2,26,605,17,202,366
+ITA,Italy,parliament,1992-04-05,1.2,7,630,R,Radicali,Radicals,3.9732,26,605,17,202,1296
+ITA,Italy,parliament,1992-04-05,0.51,3,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,605,17,202,1030
+ITA,Italy,parliament,1992-04-05,0.39,1,630,Fed,Federalismo – Europa dei Popoli,Federalism,,26,605,17,202,473
+ITA,Italy,parliament,1992-04-05,0.39,1,630,LV,Liga Veneta,Venetian League,,26,605,17,202,1080
+ITA,Italy,parliament,1992-04-05,0.11,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,605,17,202,974
+ITA,Italy,parliament,1992-04-05,0.82,0,630,no-seat,no seat,no seat,,26,605,17,202,2059
+ITA,Italy,parliament,1994-03-27,,117,630,LN,Lega Nord,North League,7.8007,26,146,605,801,1436
+ITA,Italy,parliament,1994-03-27,,109,630,AN,Alleanza Nazionale,National Alliance,8.0871,26,146,605,801,373
+ITA,Italy,parliament,1994-03-27,,109,630,DS,Democratici di Sinistra,Democrats of the Left,2.6277,26,146,605,801,809
+ITA,Italy,parliament,1994-03-27,,99,630,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,7.1459,26,146,605,801,596
+ITA,Italy,parliament,1994-03-27,15.7,46,630,PPI,Partito Popolare Italiano,Italian People's Party,4.6267,26,146,605,801,142
+ITA,Italy,parliament,1994-03-27,,39,630,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,0.8849,26,146,605,801,1321
+ITA,Italy,parliament,1994-03-27,,29,630,CCD,Centro Cristiano Democratico,Christian Democratic Centre,5.9067,26,146,605,801,99
+ITA,Italy,parliament,1994-03-27,,18,630,AD,Alleanza Democratica,Democratic Alliance,5.0,26,146,605,801,896
+ITA,Italy,parliament,1994-03-27,,14,630,PSI,Partito Socialista Italiano,Italian Socialist Party,3.7722,26,146,605,801,1475
+ITA,Italy,parliament,1994-03-27,,11,630,FdV,Federazione dei Verdi,Federation of the Greens,2.3725,26,146,605,801,910
+ITA,Italy,parliament,1994-03-27,,10,630,none,senzo partito,no party affiliation,,26,146,605,801,1552
+ITA,Italy,parliament,1994-03-27,,6,630,Rete,Movimento per la Democrazia – La Rete,Movement for Democracy -- The Net,6.2,26,146,605,801,366
+ITA,Italy,parliament,1994-03-27,,6,630,R,Radicali,Radicals,3.9732,26,146,605,801,1296
+ITA,Italy,parliament,1994-03-27,,5,630,CS,Cristiano Sociali,Social Christians,6.2,26,146,605,801,1431
+ITA,Italy,parliament,1994-03-27,,4,630,UdCe,Unione Democratica di Centro,Democratic Union of the Centre,6.0,26,146,605,801,397
+ITA,Italy,parliament,1994-03-27,0.6,3,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,146,605,801,1030
+ITA,Italy,parliament,1994-03-27,,2,630,PLD,Polo Liberal-Democratico,Liberal Democratic Pole,6.0,26,146,605,801,671
+ITA,Italy,parliament,1994-03-27,,1,630,one-seat,one seat,one seat,,26,146,605,801,2302
+ITA,Italy,parliament,1994-03-27,0.2,1,630,LAM,Lega d'Azione Meridionale,Southern Action League,8.8,26,146,605,801,436
+ITA,Italy,parliament,1994-03-27,0.1,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,146,605,801,974
+ITA,Italy,parliament,1994-03-27,34.3,,630,CeS,Centro-sinistra,Centre Left,3.3,26,146,605,801,1048
+ITA,Italy,parliament,1994-03-27,46.4,,630,CeD,Centro-destra,Centre Right,7.4,26,146,605,801,67
+ITA,Italy,parliament,1996-04-21,,171,630,DS,Democratici di Sinistra,Democrats of the Left,2.6277,26,551,146,991,809
+ITA,Italy,parliament,1996-04-21,,123,630,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,7.1459,26,551,146,991,596
+ITA,Italy,parliament,1996-04-21,,93,630,AN,Alleanza Nazionale,National Alliance,8.0871,26,551,146,991,373
+ITA,Italy,parliament,1996-04-21,,75,630,PpP,Popolari per Prodi,Popular Party for Prodi,6.2,26,551,146,991,840
+ITA,Italy,parliament,1996-04-21,10.07,59,630,LN,Lega Nord,North League,7.8007,26,551,146,991,1436
+ITA,Italy,parliament,1996-04-21,8.57,35,630,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,0.8849,26,551,146,991,1321
+ITA,Italy,parliament,1996-04-21,,30,630,CCD+CDU,Centro Cristiano Democratico  / Cristiani Democratici Uniti,Christian Democratic Centre / United Christian Democrats,5.9067,26,551,146,991,627
+ITA,Italy,parliament,1996-04-21,,26,630,DINI-RI,Lista Dini – Rinnovamento Italiano,Dini List -- Italian Renewal,5.0317,26,551,146,991,630
+ITA,Italy,parliament,1996-04-21,,16,630,FdV,Federazione dei Verdi,Federation of the Greens,2.3725,26,551,146,991,910
+ITA,Italy,parliament,1996-04-21,0.22,1,630,LAM,Lega d'Azione Meridionale,Southern Action League,8.8,26,551,146,991,436
+ITA,Italy,parliament,1996-04-21,0.1,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,551,146,991,974
+ITA,Italy,parliament,1996-04-21,1.88,0,630,R,Radicali,Radicals,3.9732,26,551,146,991,1296
+ITA,Italy,parliament,1996-04-21,34.94,,630,CeS,Centro-sinistra,Centre Left,3.3,26,551,146,991,1048
+ITA,Italy,parliament,1996-04-21,42.1,,630,CeD,Centro-destra,Centre Right,7.4,26,551,146,991,67
+ITA,Italy,parliament,2001-05-13,29.43,194,630,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,7.1459,26,498,551,239,596
+ITA,Italy,parliament,2001-05-13,16.57,136,630,DS,Democratici di Sinistra,Democrats of the Left,2.6277,26,498,551,239,809
+ITA,Italy,parliament,2001-05-13,12.02,99,630,AN,Alleanza Nazionale,National Alliance,8.0871,26,498,551,239,373
+ITA,Italy,parliament,2001-05-13,14.52,83,630,DL-M,Democrazia è Libertà – La Margherita,Democracy is Freedom -- The Daisy,3.9893,26,498,551,239,1005
+ITA,Italy,parliament,2001-05-13,3.22,40,630,CCD+CDU,Centro Cristiano Democratico  / Cristiani Democratici Uniti,Christian Democratic Centre / United Christian Democrats,5.9067,26,498,551,239,627
+ITA,Italy,parliament,2001-05-13,3.94,30,630,LN,Lega Nord,North League,7.8007,26,498,551,239,1436
+ITA,Italy,parliament,2001-05-13,2.17,17,630,FdV,Federazione dei Verdi,Federation of the Greens,2.3725,26,498,551,239,910
+ITA,Italy,parliament,2001-05-13,5.03,11,630,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,0.8849,26,498,551,239,1321
+ITA,Italy,parliament,2001-05-13,1.67,10,630,PdCI,Partito dei Comunisti Italiani,Party of the Italian Communists,1.0423,26,498,551,239,1661
+ITA,Italy,parliament,2001-05-13,0.95,3,630,NPSI,Nuovo Partito Socialisti Italiani,New PSI,5.43,26,498,551,239,1287
+ITA,Italy,parliament,2001-05-13,0.54,3,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,498,551,239,1030
+ITA,Italy,parliament,2001-05-13,,3,630,one-seat,one seat,one seat,,26,498,551,239,2302
+ITA,Italy,parliament,2001-05-13,0.07,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,498,551,239,974
+ITA,Italy,parliament,2001-05-13,2.2,0,630,R,Radicali,Radicals,3.9732,26,498,551,239,1296
+ITA,Italy,parliament,2001-05-13,2.4,0,630,DE,Democrazia Europea,European Democracy,6.2,26,498,551,239,488
+ITA,Italy,parliament,2001-05-13,4.01,0,630,IdV,Italia dei Valori,Italy of Values,4.8712,26,498,551,239,693
+ITA,Italy,parliament,2006-04-09,30.43,220,630,CeS,Centro-sinistra,Centre Left,3.3,26,107,498,567,1048
+ITA,Italy,parliament,2006-04-09,23.6,140,630,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,7.1459,26,107,498,567,596
+ITA,Italy,parliament,2006-04-09,12.01,71,630,AN,Alleanza Nazionale,National Alliance,8.0871,26,107,498,567,373
+ITA,Italy,parliament,2006-04-09,5.69,41,630,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,0.8849,26,107,498,567,1321
+ITA,Italy,parliament,2006-04-09,6.75,39,630,UC,Unione / Centro,Union / Centre,6.1092,26,107,498,567,226
+ITA,Italy,parliament,2006-04-09,4.51,26,630,LN,Lega Nord,North League,7.8007,26,107,498,567,1436
+ITA,Italy,parliament,2006-04-09,2.53,18,630,R,Radicali,Radicals,3.9732,26,107,498,567,1296
+ITA,Italy,parliament,2006-04-09,2.31,17,630,IdV,Italia dei Valori,Italy of Values,4.8712,26,107,498,567,693
+ITA,Italy,parliament,2006-04-09,2.25,16,630,PdCI,Partito dei Comunisti Italiani,Party of the Italian Communists,1.0423,26,107,498,567,1661
+ITA,Italy,parliament,2006-04-09,2.0,15,630,FdV,Federazione dei Verdi,Federation of the Greens,2.3725,26,107,498,567,910
+ITA,Italy,parliament,2006-04-09,1.39,10,630,UDEUR,Unione Democratici per l'Europa,Union of Democrats for Europe,5.285,26,107,498,567,399
+ITA,Italy,parliament,2006-04-09,1.08,6,630,LUP,L'Unione-Prodi,The Union-Prodi,2.6216,26,107,498,567,1246
+ITA,Italy,parliament,2006-04-09,0.73,4,630,DCA,Democrazia Cristiana per le Autonomie,Christian Democracy for the Autonomies,6.2,26,107,498,567,52
+ITA,Italy,parliament,2006-04-09,0.47,4,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,107,498,567,1030
+ITA,Italy,parliament,2006-04-09,0.18,1,630,one-seat,one seat,one seat,,26,107,498,567,2302
+ITA,Italy,parliament,2006-04-09,0.09,1,630,ALD,Autonomie Liberté Démocratie,Autonomy Liberty Democracy,6.0,26,107,498,567,1063
+ITA,Italy,parliament,2006-04-09,0.25,1,630,AIE,Associativo Italiani all'Estero,Associative Italians Abroad,,26,107,498,567,927
+ITA,Italy,parliament,2008-04-13,38.23,276,630,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,7.1459,26,111,107,117,596
+ITA,Italy,parliament,2008-04-13,34.04,217,630,PD,Partito Democratico,Democratic Party,2.6216,26,111,107,117,382
+ITA,Italy,parliament,2008-04-13,8.29,60,630,LN,Lega Nord,North League,7.8007,26,111,107,117,1436
+ITA,Italy,parliament,2008-04-13,5.85,36,630,UC,Unione / Centro,Union / Centre,6.1092,26,111,107,117,226
+ITA,Italy,parliament,2008-04-13,4.48,29,630,IdV,Italia dei Valori,Italy of Values,4.8712,26,111,107,117,693
+ITA,Italy,parliament,2008-04-13,1.12,8,630,MpA,Movimento per l'Autonomia,Movement for Autonomy,6.2,26,111,107,117,1040
+ITA,Italy,parliament,2008-04-13,0.4,2,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,111,107,117,1030
+ITA,Italy,parliament,2008-04-13,0.24,1,630,AIE,Associativo Italiani all'Estero,Associative Italians Abroad,,26,111,107,117,927
+ITA,Italy,parliament,2008-04-13,0.08,1,630,ALD,Autonomie Liberté Démocratie,Autonomy Liberty Democracy,6.0,26,111,107,117,1063
+ITA,Italy,parliament,2008-04-13,2.46,0,630,MSFT,Fiamma Tricolore,Fiamma Tricolore,9.5762,26,111,107,117,176
+ITA,Italy,parliament,2008-04-13,3.16,0,630,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,0.8849,26,111,107,117,1321
+ITA,Italy,parliament,2013-02-25,26.27,297,630,PD,Partito Democratico,Democratic Party,2.6216,26,789,111,983,382
+ITA,Italy,parliament,2013-02-25,25.88,109,630,M5S,Movimento 5 Stelle,Five Star Movement,,26,789,111,983,2155
+ITA,Italy,parliament,2013-02-25,21.99,98,630,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,7.1459,26,789,111,983,596
+ITA,Italy,parliament,2013-02-25,8.84,39,630,SC,Scelta Civica,Civic Choice,6.0,26,789,111,983,2156
+ITA,Italy,parliament,2013-02-25,3.25,37,630,S,Sinistra,Left,1.3,26,789,111,983,465
+ITA,Italy,parliament,2013-02-25,4.1,18,630,LN,Lega Nord,North League,7.8007,26,789,111,983,1436
+ITA,Italy,parliament,2013-02-25,1.97,9,630,FdI,Fratelli d'Italia,Brothers of Italy,8.8,26,789,111,983,2154
+ITA,Italy,parliament,2013-02-25,1.79,8,630,UC,Unione / Centro,Union / Centre,6.1092,26,789,111,983,226
+ITA,Italy,parliament,2013-02-25,0.49,6,630,CD,Centro Democratico, Democratic Centre,6.0,26,789,111,983,2153
+ITA,Italy,parliament,2013-02-25,0.43,5,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,789,111,983,1030
+ITA,Italy,parliament,2013-02-25,0.41,2,630,AIE,Associativo Italiani all'Estero,Associative Italians Abroad,,26,789,111,983,927
+ITA,Italy,parliament,2013-02-25,0.13,1,630,USEI,Unione Sudamericana Emigrati Italiani,South American Union Italian Emigrants,7.4,26,789,111,983,2671
+ITA,Italy,parliament,2013-02-25,0.05,1,630,UV,Union Valdôtaine,Valdotanian Union,,26,789,111,983,974
+ITA,Italy,parliament,2013-02-25,2.3,0,630,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,0.8849,26,789,111,983,1321
+ITA,Italy,parliament,2013-02-25,1.15,0,630,FiD,Fermare il Declino,Stop the Decline,6.0,26,789,111,983,2158
+ITA,Italy,parliament,2018-03-04,33.33,227,630,M5S,Movimento 5 Stelle,Five Star Movement,,26,1024,789,1501,2155
+ITA,Italy,parliament,2018-03-04,17.39,124,630,LN,Lega Nord,North League,7.8007,26,1024,789,1501,1436
+ITA,Italy,parliament,2018-03-04,18.76,112,630,PD,Partito Democratico,Democratic Party,2.6216,26,1024,789,1501,382
+ITA,Italy,parliament,2018-03-04,14.0,106,630,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,7.1459,26,1024,789,1501,596
+ITA,Italy,parliament,2018-03-04,4.35,31,630,FdI,Fratelli d'Italia,Brothers of Italy,8.8,26,1024,789,1501,2154
+ITA,Italy,parliament,2018-03-04,3.39,14,630,S,Sinistra,Left,1.3,26,1024,789,1501,465
+ITA,Italy,parliament,2018-03-04,1.34,4,630,UC,Unione / Centro,Union / Centre,6.1092,26,1024,789,1501,226
+ITA,Italy,parliament,2018-03-04,0.41,4,630,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,1024,789,1501,1030
+ITA,Italy,parliament,2018-03-04,0.54,2,630,IdV,Italia dei Valori,Italy of Values,4.8712,26,1024,789,1501,693
+ITA,Italy,parliament,2018-03-04,2.76,2,630,+EU,+Europa,More Europe,6.0,26,1024,789,1501,2737
+ITA,Italy,parliament,2018-03-04,,1,630,CD,Centro Democratico, Democratic Centre,6.0,26,1024,789,1501,2153
+ITA,Italy,parliament,2018-03-04,0.58,1,630,one-seat,one seat,one seat,,26,1024,789,1501,2302
+ITA,Italy,parliament,2018-03-04,0.33,1,630,AIE,Associativo Italiani all'Estero,Associative Italians Abroad,,26,1024,789,1501,927
+ITA,Italy,parliament,2018-03-04,0.21,1,630,USEI,Unione Sudamericana Emigrati Italiani,South American Union Italian Emigrants,7.4,26,1024,789,1501,2671
+ITA,Italy,parliament,2018-03-04,1.13,0,630,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,0.8849,26,1024,789,1501,1321
+ITA,Italy,parliament,2022-09-25,26.0,118,400,FdI,Fratelli d'Italia,Brothers of Italy,8.8,26,1113,1024,1681,2154
+ITA,Italy,parliament,2022-09-25,19.07,69,400,PD,Partito Democratico,Democratic Party,2.6216,26,1113,1024,1681,382
+ITA,Italy,parliament,2022-09-25,8.77,66,400,LN,Lega Nord,North League,7.8007,26,1113,1024,1681,1436
+ITA,Italy,parliament,2022-09-25,15.43,52,400,M5S,Movimento 5 Stelle,Five Star Movement,,26,1113,1024,1681,2155
+ITA,Italy,parliament,2022-09-25,8.11,44,400,FI-PdL,Forza Italia – Il Popolo della Libertà,Go Italy -- The People of Freedom,7.1459,26,1113,1024,1681,596
+ITA,Italy,parliament,2022-09-25,7.79,21,400,IV,Italia Viva,Italy Alive,6.0,26,1113,1024,1681,2794
+ITA,Italy,parliament,2022-09-25,3.63,11,400,P|SDI,Partito | Socialisti Democratici Italiani,Italian Democratic Socialists | Party,3.9895,26,1113,1024,1681,1278
+ITA,Italy,parliament,2022-09-25,0.91,9,400,UC,Unione / Centro,Union / Centre,6.1092,26,1113,1024,1681,226
+ITA,Italy,parliament,2022-09-25,2.83,3,400,+EU,+Europa,More Europe,6.0,26,1113,1024,1681,2737
+ITA,Italy,parliament,2022-09-25,0.42,3,400,SVP,Südtiroler Volkspartei,South Tyrol Peoples Party,5.4,26,1113,1024,1681,1030
+ITA,Italy,parliament,2022-09-25,,3,400,etc,diversi,others,,26,1113,1024,1681,825
+ITA,Italy,parliament,2022-09-25,0.76,1,400,one-seat,one seat,one seat,,26,1113,1024,1681,2302
+ITA,Italy,parliament,2022-09-25,1.9,0,400,Italexit,Italext per l'Italia,Italexit for Italy,7.4,26,1113,1024,1681,2873
+ITA,Italy,parliament,2022-09-25,1.24,0,400,ISP,Italia sovrana e Popolare ,Sovereign and Popular Italy,8.8,26,1113,1024,1681,2874
+ITA,Italy,parliament,2022-09-25,1.43,0,400,PRC,Partito della Rifondazione Comunista,Communist Refoundation Party,0.8849,26,1113,1024,1681,1321

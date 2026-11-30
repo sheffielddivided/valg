@@ -107,6 +107,18 @@
         "Valgmannskollegiet",
         "435 distrikter"
       ]
+    },
+    {
+      "id": "380",
+      "navn": "Italia",
+      "url": "land/italia/",
+      "periode": "1948–2022",
+      "ingress": "Deputertkammeret gjennom fire valgsystemer: rent forholdstall, blandet system, flertallsbonus og Rosatellum. Hva skjedde med proporsjonaliteten da reformene skulle gi klare flertall?",
+      "tags": [
+        "Forholdstall",
+        "Flertallsbonus",
+        "Blandet system"
+      ]
     }
   ]
 }

@@ -7,3 +7,5 @@ data/frankrike/raw/circ_p10.geojson
 data/canada/raw/fed2025_shp.zip
 data/canada/raw/countries-10m.json
 data/usa/raw/fec*.xlsx
+data/italia/raw/*.zip
+data/italia/raw/*.geojson

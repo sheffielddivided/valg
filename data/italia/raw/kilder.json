@@ -1,0 +1,94 @@
+{
+ "camera-19480418.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19480418.zip",
+  "sha256": "8c27052bfb747763514e4188aaab68f78b9443d3ac79527b09a28f6cea4b64c3"
+ },
+ "camera-19530607.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19530607.zip",
+  "sha256": "3652db9f642d1bd0ba79ab452dcaa286d4088c2bfd48ff88ef2972c6cfa28081"
+ },
+ "camera-19580525.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19580525.zip",
+  "sha256": "002dec8b052c70ed6ce8fae82266d508ae459839cabd556e66e05fe386d1240b"
+ },
+ "camera-19630428.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19630428.zip",
+  "sha256": "d962d73cf8044070f8265c0e1f22def4cd14d6cdfaef1251ba43494b3d8ee183"
+ },
+ "camera-19680519.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19680519.zip",
+  "sha256": "ce878d162bd6fde348dbc1941db7748047e35e69f9b6ec5051a5e1bcc9d974e1"
+ },
+ "camera-19720507.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19720507.zip",
+  "sha256": "922c3fe6204bf671f992d6b795de9525576042c863613e02c4cc245066fd2384"
+ },
+ "camera-19760620.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19760620.zip",
+  "sha256": "76cdc318621f692014260e452da8237a90ba22645334a8af07fa483beeff5f1e"
+ },
+ "camera-19790603.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19790603.zip",
+  "sha256": "58f2b3fe3991d56e82dd550208d6c942c652da782c215fb35ba08dfa446bf750"
+ },
+ "camera-19830626.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19830626.zip",
+  "sha256": "f8b7560a147205148bb136bc79616e57979118ef8a72b5af5704c064fb8a3a40"
+ },
+ "camera-19870614.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19870614.zip",
+  "sha256": "e7ef06caed622b6d206f3e1ee1119cffa4a4e2b102aeaa71f6e638595c199da8"
+ },
+ "camera-19920405.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19920405.zip",
+  "sha256": "146ba8cd3f804423723a12ff75cf1fc0621a8915c15509c3ed696674bfd8ed98"
+ },
+ "camera-19940327.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19940327.zip",
+  "sha256": "831d9f08a284c14bcd00208ce31d185c877cbc375e53c514ef29e6293e13008d"
+ },
+ "camera-19960421.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-19960421.zip",
+  "sha256": "802bb94126c242d32e06d43bec6216eacd28fab0588aaf9f0e69485d9083dfd9"
+ },
+ "camera-20010513.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-20010513.zip",
+  "sha256": "86497957a7b6636fbfbee1992e561c67e6190093beb47687ba9344b1b979f474"
+ },
+ "camera-20060409.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-20060409.zip",
+  "sha256": "960f9837b5eb96ec2c08e7b155b48059e043b28db2f2de0ede4372debd75f82d"
+ },
+ "camera-20080413.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-20080413.zip",
+  "sha256": "d9edb7e7d82de98ce025598cead45e75cec3ca1775f0e3c054f41b04e0b4592f"
+ },
+ "camera-20130224.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-20130224.zip",
+  "sha256": "19749e05cead3a8d41ba7829fc0272962835ecd8fb73ced9e3a9eb727106a03a"
+ },
+ "camera-20180304.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-20180304.zip",
+  "sha256": "98b2dc30821f96d640497421f9bfaeb62aba8013b29cb1bbea29352bfe329372"
+ },
+ "camera-20220925.zip": {
+  "url": "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/camera/camera-20220925.zip",
+  "sha256": "dd8ede158ea3f7b0aae65024135a27e34ab9e959728df95f0e977cd56edf88ff"
+ },
+ "istat_comuni.csv": {
+  "url": "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv",
+  "sha256": "57eaf945182fc64fa05f80f1a5fb2a84cff55ebde2af6e3947a731776e7809e0"
+ },
+ "limits_IT_regions.geojson": {
+  "url": "https://cdn.jsdelivr.net/gh/openpolis/geojson-italy@master/geojson/limits_IT_regions.geojson",
+  "sha256": "97e9dc4c8ddb83e1d32c9f75f2007f7410f233e465cb529c6f8cf6f5ac488b0f"
+ },
+ "limits_IT_provinces.geojson": {
+  "url": "https://cdn.jsdelivr.net/gh/openpolis/geojson-italy@master/geojson/limits_IT_provinces.geojson",
+  "sha256": "08db9b436f1cee666a8c789084d2857e1444543b89b2129d3c1d9f1c2efdee66"
+ },
+ "parlgov_ita.csv": {
+  "url": "https://www.parlgov.org/data/parlgov-development_csv-utf-8/view_election.csv",
+  "rows": 275
+ }
+}

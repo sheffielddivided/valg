@@ -9,6 +9,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | Side | Beskrivelse |
 |---|---|
 | `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
+| `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
 | `land/usa/` | Representantenes hus 1976–2024 og presidentvalg 1976–2024: stemmer og seter, effektivitetsgap og distriktsgrenser per delstat, valgmannskollegiet og stemmevekt, distriktskart 2024 og simulator for forholdstall og flermannskretser. |
 | `land/canada/` | Underhusvalg 1867–2025: stemmer og seter per parti og provins for alle 45 valg, falske flertall og valg der partiet med flest stemmer tapte, kretskart 2021 (omregnet) og 2025, og simulator for forholdstall og MMP. |
 | `land/frankrike/` | Valg til Nasjonalforsamlingen 1958–2024: flertallsvalg i to omganger, stemmer og seter per partifamilie og blokk, hvordan kretsene avgjøres i andre runde, kretskart 2012–2024 med begge omganger og simulator for forholdstallsvalg (bl.a. 1986-ordningen). |
@@ -126,6 +127,19 @@ node tests/usa.test.mjs
 ```
 
 Testen sjekker at hvert husvalg har 435 seter, setefordelingen i ti valg og valgmannstallene i alle 13 presidentvalg mot de offisielle tallene.
+
+## Data for Italia
+
+Listestemmene per kommune for alle valg til Deputertkammeret 1948–2022 er fra innenriksdepartementets historiske arkiv (Eligendo). Setene per parti er fra ParlGov (CC BY-SA). Kartet bruker ISTATs region- og provinsgrenser via openpolis/geojson-italy (CC BY 4.0). Zip-filene fra Eligendo og kartfilene er ikke sjekket inn, men hentes med skriptet.
+
+```bash
+python3 scripts/italia/hent_data.py
+python3 scripts/italia/bygg_data.py
+cd scripts/kart && npm run italia
+node tests/italia.test.mjs
+```
+
+Testen sjekker kammerets størrelse, stemmeandeler for flere partier og år, koalisjonene i 2006, 2013 og 2022 og simulatoren.
 
 ## Kartet
 

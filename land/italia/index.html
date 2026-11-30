@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Italia · Valg til Deputertkammeret</title>
+  <meta name="description" content="Valg til Deputertkammeret 1948–2022: fra rent forholdstall til flertallsbonus og blandede systemer, koalisjoner, regioner og provinser, kart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#koalisjoner" class="hide-sm">Koalisjoner</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Italia · Deputertkammeret 1948–2022</div>
+        <h1>Fra rent forholdstall til flertallsbonus</h1>
+        <p class="lead muted">Italia har skiftet valgsystem fire ganger siden 1948. Den første republikken (1948–1992) hadde et av Europas mest proporsjonale systemer. Etter korrupsjonsskandalene på 1990-tallet kom et blandet system med enmannskretser (1994–2001), deretter forholdstall med flertallsbonus til den største koalisjonen (2006–2013), og så et nytt blandet system (fra 2018). Studien dekker alle 19 valg til Deputertkammeret, med listestemmer for hver region og, for 2013–2022, hver provins.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Til 1992: ja, svært nøyaktig</h3>
+            <p>I den første republikken var Gallagher-indeksen i snitt 3,0, og nesten alle stemmer ga uttelling. Prisen var små og ustabile flertall: Kristeligdemokratene (DC) satt i regjering i 45 år gjennom skiftende koalisjoner, og regjeringene byttet ofte. Valgdeltakelsen lå på 87–94 prosent.</p>
+          </div>
+          <div>
+            <h3>Etter 1994: vinneren får mer</h3>
+            <p>De nye systemene skulle gi klare flertall, og gjorde det: Gallagher-indeksen har siden vært 7,8 i snitt. I 2013 fikk sentrum-venstre 29,5 prosent av stemmene, bare 0,4 prosentpoeng foran sentrum-høyre, men 340 av 630 seter takket være flertallsbonusen. Forfatningsdomstolen erklærte bonusen grunnlovsstridig i 2014.</p>
+          </div>
+          <div>
+            <h3>2022: delt opposisjon, stort flertall</h3>
+            <p>Sentrum-høyre fikk 43,8 prosent og 237 av 400 seter (59 prosent). Partiene utenfor koalisjonen fikk til sammen flere stemmer, men konkurrerte mot hverandre i de 147 enmannskretsene. Fratelli d'Italia ble største parti med 26 prosent.</p>
+          </div>
+          <div>
+            <h3>Velgerne har trukket seg unna</h3>
+            <p>Valgdeltakelsen har falt fra 93 prosent i 1950- og 60-årene til 64 prosent i 2022, det laveste noensinne. Partisystemet har også gått i oppløsning: Femstjernersbevegelsen gikk fra null til 33 prosent mellom 2008 og 2018, og falt igjen til 15 prosent i 2022.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2022</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Deputertkammeret</h3><p class="small muted">Til venstre: det faktiske kammeret. Til høyre: like mange seter fordelt proporsjonalt etter listestemmene (Sainte-Laguë, uten sperregrense).</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser andelen av listestemmene, mørk stolpe seteandelen, per partifamilie. Tallet til høyre er seter i forhold til ren proporsjonalitet.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis listene og partiene for valget</summary>
+          <div class="grid-2">
+            <div class="table-wrap" id="list-table"></div>
+            <div class="table-wrap" id="party-table"></div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1948–2022</div>
+        <h2 id="tid-tittel">Fire valgsystemer</h2>
+        <p class="narrow muted">Linjene markerer skiftene til Mattarellum (1994), Porcellum (2006) og Rosatellum (2018). Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av listestemmene eller setene, gruppert i partifamilier.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="koalisjoner" aria-labelledby="koal-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Koalisjonene 1994–2022</div>
+        <h2 id="koal-tittel">Valgene vinnes av blokker</h2>
+        <p class="narrow muted">Siden 1994 har partiene stilt i koalisjoner som deler enmannskretsene mellom seg eller deler en flertallsbonus. Stolpene viser hver koalisjons andel av listestemmene (lys) og av setene (mørk), og vinnerkoalisjonens bonus i prosentpoeng.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="coal"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Koalisjonene i <span id="coal-year">2022</span></h3><p class="small muted" id="coal-sys"></p></figcaption>
+            <div id="coal-bars"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Vinnerkoalisjonen: stemmer og seter</h3><p class="small muted">Andel av listestemmene (stiplet) og av setene (heltrukket) for koalisjonen som fikk flest seter. Over den grå linjen har den flertall alene.</p></figcaption>
+            <div id="coal-chart" class="chart"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Regioner og provinser</div>
+        <h2 id="kart-tittel">Et land med sterke regionale mønstre</h2>
+        <p class="narrow muted">De «røde» regionene i midten (Emilia-Romagna, Toscana, Umbria), det katolske nordøst og et sør som har skiftet mellom DC, Forza Italia og Femstjernersbevegelsen. Velg år og mål; for 2013, 2018 og 2022 kan kartet også vise provinsene.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største familie</button>
+            <button type="button" data-v="share" aria-pressed="false">Familiens andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+          </div>
+          <div class="seg" role="group" aria-label="Nivå" data-seg="maplevel">
+            <button type="button" data-v="regioni" aria-pressed="true">Regioner</button>
+            <button type="button" data-v="province" aria-pressed="false">Provinser</button>
+          </div>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="it-map" style="aspect-ratio: 5 / 6"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en region</h3><p class="small muted" id="map-sub">Klikk i kartet.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Andre regler på de samme stemmene</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på listestemmene, gruppert i partifamilier. «Flertallsbonus» gir den største familien minst 340 av 630 seter, slik Porcellum ga den største koalisjonen. Siden familiene ikke er koalisjoner, gir simuleringen bare en pekepinn; under andre regler ville også partiene og velgerne oppført seg annerledes.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="national">Forholdstall på landsbasis</option>
+                <option value="region">Forholdstall i hver region</option>
+                <option value="bonus">Forholdstall med flertallsbonus</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="hare">Største brøk (Hare), som 1948–1992</option>
+                <option value="dhondt">d'Hondt</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">3,0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="3">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) sammenlignet med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Stemmer:</strong> Innenriksdepartementets historiske valgarkiv (Eligendo, elezionistorico.interno.gov.it): listestemmer per kommune for alle valg til Deputertkammeret 1948–2022. For 1994–2001 er det stemmene i forholdstallsdelen. Valle d'Aosta (et eget enmannsdistrikt) mangler i noen år, og utenlandskretsen (fra 2006) er ikke med.</li>
+          <li><strong>Seter:</strong> ParlGov (parlgov.org, CC BY-SA), per parti og valg for hele kammeret, inkludert utenlandskretsen. ParlGov fordeler setene i de blandede systemene på partiene kandidatene tilhørte.</li>
+          <li><strong>Kart:</strong> Regionene og provinsene fra ISTAT via openpolis/geojson-italy (CC BY 4.0). Provinstallene for 2018 og 2022 er summert fra kommunene med ISTATs kommuneliste. Sardinias provinser ble endret i 2016 og 2025, og der viser kartet regiontallene.</li>
+        </ul>
+        <h3>Partifamilier og koalisjoner</h3>
+        <ul>
+          <li>Listene er gruppert i tolv familier etter navn. Folkefronten i 1948 (PCI og PSI på felles liste) er regnet til venstresiden. Familiene skjuler viktige skiller, for eksempel mellom DC og etterfølgerne, eller mellom Lega Nord og dagens Lega.</li>
+          <li>Koalisjonene 1994–2022 er satt opp for hånd fra listene og partiene. Stemmetallene for koalisjonene avviker litt fra de offisielle fordi enkelte småpartier mangler eller er plassert grovt.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/italia.test.mjs</code> kontrollerer kammerets størrelse, stemmeandeler for sju partier og år, koalisjonene i 2006, 2013 og 2022 og at simulatoren fordeler alle setene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Ministero dell'Interno (Eligendo), ParlGov (CC BY-SA), ISTAT via openpolis (CC BY 4.0).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="italia.js"></script>
+</body>
+</html>
