@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storbritannia · Underhusvalg</title>
+  <meta name="description" content="Britiske parlamentsvalg 1950–2024: stemmer og mandater i alle valgkretser, flertallsvalgets skjevheter og simuleringer med andre valgordninger.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="uk.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#regioner" class="hide-sm">Regioner</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Storbritannia · Underhusvalg 1950–2024</div>
+        <h1>Vinneren tar alt – men hvem er vinneren?</h1>
+        <p class="lead muted">Storbritannia velger Underhuset i enmannskretser med rent flertallsvalg («first past the post»): den som får flest stemmer i kretsen, vinner, og alle andre stemmer gir ingenting. Studien dekker 21 valg og over 13 000 kretsresultater fra 1950 til 2024. Den måler hvor langt Underhuset har ligget fra velgernes stemmer.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Langt fra proporsjonalt, og stadig verre</h3>
+            <p>Gallagher-indeksen har ligget mellom 2,7 og 23,7. Den var lav på 1950-tallet, da to partier tok over 90 prosent av stemmene, og har økt i takt med at velgerne har spredt seg på flere partier. Valget i 2024 var det mest skjeve i hele perioden. Til sammenligning har Norge siden 2005 ligget rundt 3.</p>
+          </div>
+          <div>
+            <h3>Flertall uten flertall</h3>
+            <p>Ingen regjering siden 1950 har hatt flertall av stemmene bak seg. Likevel har vinneren nesten alltid fått rent flertall i salen. Labour fikk 63 prosent av setene i 2024 med 33,7 prosent av stemmene, den laveste vinnerandelen som har gitt flertall i perioden. Tony Blair fikk 55 prosent av setene med 35,2 prosent i 2005.</p>
+          </div>
+          <div>
+            <h3>Tredjepartiene taper</h3>
+            <p>Liberaldemokratene og forløperne deres fikk 25,4 prosent av stemmene i 1983, men bare 3,5 prosent av setene. UKIP fikk 12,6 prosent og ett sete i 2015. Reform UK fikk 14,3 prosent og fem seter i 2024. Partier med jevn støtte over hele landet straffes. Partier med konsentrert støtte, som SNP, belønnes: I 2015 fikk SNP 56 av Skottlands 59 seter med halvparten av stemmene.</p>
+          </div>
+          <div>
+            <h3>To «feil» vinnere</h3>
+            <p>I 1951 fikk Labour flest stemmer, men Conservatives flest seter og regjeringsmakt. I februar 1974 var det motsatt. I 2024 ble bare 15 prosent av parlamentsmedlemmene valgt med over halvparten av stemmene i sin egen krets, og 58 prosent av alle stemmer gikk til tapende kandidater.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Underhuset</h3><p class="small muted">Til venstre: det faktiske Underhuset. Til høyre: hvis setene var fordelt etter stemmene på landsbasis (Sainte-Laguë, ingen sperregrense, uavhengige kandidater holdt utenfor).</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmeandel og seteandel</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til proporsjonal fordeling.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Hvor mange stemmer kostet et sete?</h3><p class="small muted">Stemmer per vunnet sete for hvert parti. Partier som ikke vant noe sete, er vist med samlet stemmetall.</p></figcaption>
+          <div id="vps"></div>
+        </figure>
+        <details class="table-details">
+          <summary>Vis tabell for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1950–2024</div>
+        <h2 id="tid-tittel">Et topartisystem i et flerpartiland</h2>
+        <p class="narrow muted">Flertallsvalg fungerer best når to partier deler stemmene mellom seg. Etter 1970 har stadig flere stemt på andre partier, men systemet har fortsatt å gi seter til de to største. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="enp" aria-pressed="false">Antall partier</button>
+              <button type="button" data-v="majority" aria-pressed="false">Valgt med flertall</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten effekt</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+          <div class="legend-row small" id="dispro-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Vinnerens bonus: stemmeandel og seteandel for Conservatives og Labour</h3><p class="small muted">Åpen sirkel viser stemmeandelen, fylt sirkel seteandelen. Den stiplede linjen er 50 prosent. Markerte valg er valg der partiet med flest stemmer fikk færrest seter.</p></figcaption>
+          <div id="duel-chart" class="chart"></div>
+          <div class="legend-row small" id="duel-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Setebonus per parti</h3><p class="small muted">Seteandel minus stemmeandel, i prosentpoeng.</p></figcaption>
+          </div>
+          <div class="chips" id="bonus-chips"></div>
+          <div id="bonus-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene. Liberalerne inkluderer SDP-alliansen (1983–87). UKIP, Brexit Party og Reform UK er slått sammen.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="regioner" aria-labelledby="reg-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Nasjoner og regioner</div>
+        <h2 id="reg-tittel">Samme stemmeandel, svært ulike utfall</h2>
+        <p class="narrow muted">Flertallsvalg forsterker regionale forskjeller. Et parti kan ha en betydelig andel av stemmene i en region og likevel ikke få et eneste sete der. Hvert panel viser stemmeandel (lys) og seteandel (mørk) i en av de tolv regionene som også ble brukt ved valg til Europaparlamentet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="reg"></div>
+        <div class="region-grid" id="region-grid"></div>
+        <figure class="card fig">
+          <figcaption><h3>Velgere per sete i nasjonene</h3><p class="small muted">Stemmeberettigede per sete i forhold til snittet for hele landet. Over 1 betyr at velgerne er overrepresentert. Skottland og Wales hadde lenge færre velgere per krets. Skottland ble justert i 2005, Wales i 2024.</p></figcaption>
+          <div id="nation-chart" class="chart"></div>
+          <div class="legend-row small" id="nation-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene</div>
+        <h2 id="krets-tittel">650 valgkretser, én vinner i hver</h2>
+        <p class="narrow muted">Hver sekskant er én valgkrets, og alle kretser er like store på kartet uansett areal. Kartet finnes for valgkretsene som gjaldt fra 2010 til 2019 og fra 2024. Grensene for eldre valg er ikke tilgjengelige som kart. Klikk på en krets for resultatet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="hex"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="hexmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Vinner</button>
+            <button type="button" data-v="winshare" aria-pressed="false">Vinnerens andel</button>
+            <button type="button" data-v="margin" aria-pressed="false">Margin</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+          </div>
+          <label class="kom-search">Finn valgkrets
+            <input type="search" id="hex-search" list="hex-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="hex-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="hex-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div id="hexmap" class="hexmap"></div>
+            <div id="hex-legend" class="small"></div>
+          </figure>
+          <figure class="card fig" id="hex-detail">
+            <figcaption><h3 id="hex-name">Velg en valgkrets</h3><p class="small muted" id="hex-sub">Klikk i kartet eller søk etter et navn.</p></figcaption>
+            <div id="hex-bars"></div>
+            <p class="small muted" id="hex-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Fordel stemmene med en annen valgordning</h2>
+        <p class="narrow muted">Simuleringen bruker stemmene slik de faktisk ble avgitt. Under en annen valgordning ville mange stemt annerledes: færre ville stemt taktisk, og flere ville stemt på små partier. Tallene viser derfor hvor stor rolle selve opptellingsregelen spiller, ikke hva valget ville endt med.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" id="sim-form" onsubmit="return false">
+            <label>Valg
+              <select id="sim-year"></select>
+            </label>
+            <label>Valgordning
+              <select id="sim-system">
+                <option value="fptp">Flertallsvalg i enmannskretser (faktisk)</option>
+                <option value="national">Listevalg, hele landet som én krets</option>
+                <option value="regional">Listevalg i 12 regioner</option>
+                <option value="ams">Blandet valg (AMS, som i Skottland og Wales)</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="0">
+            </label>
+            <label id="sim-ams-wrap">Andel listeseter (AMS): <output id="sim-ams-out">33 %</output>
+              <input type="range" id="sim-ams" min="10" max="50" step="1" value="33">
+            </label>
+            <p class="small muted" id="sim-hint"></p>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div class="hemis hemis-1" id="sim-hemi"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme ordning brukt på alle valg</h3><p class="small muted">Gallagher-indeksen med valgt ordning (heltrukket) sammenlignet med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <p>Resultater per valgkrets kommer fra House of Commons Library. For 1950–2005 bruker studien det historiske datasettet «General election results from 1918 to 2019» (CBP-8647), der partiene er samlet i fem grupper: Conservatives, Labour, Liberale/Liberaldemokrater, nasjonalister og andre. Nasjonalistene er her delt i SNP (Skottland) og Plaid Cymru (Wales). «Andre» i Nord-Irland er ført som én gruppe nordirske partier. For 2010–2024 brukes Commons Librarys detaljerte filer med alle store partier. Sekskantkartene er laget av Open Innovations. Data er under Open Parliament Licence.</p>
+        <p>Commons Librarys nettsted blokkerer automatiske nedlastinger. Filene er derfor hentet fra offentlige kopier på GitHub, med SHA-256-sjekksum lagret i <code>data/storbritannia/raw/kilder.json</code>. Testen <code>tests/storbritannia.test.mjs</code> kontrollerer seter for alle valg og stemmetall for 2019 og 2024 mot offisielle tall.</p>
+        <h3>Avgrensninger</h3>
+        <ul>
+          <li><strong>Hvorfor fra 1950:</strong> Fram til 1945 fantes valgkretser med to seter og universitetskretser med preferansevalg (STV). Fra 1950 har alle kretser hatt ett sete.</li>
+          <li><strong>1950–1951:</strong> Commons Librarys fil fører Conservatives allierte (National Liberal and Conservative) og noen Labour-kandidater under «andre». Der Conservatives eller Labour mangler i en krets og «andre» har minst 25 prosent, er stemmene flyttet til partiet som mangler. Setetallene ligger da innenfor to seter av de offisielle.</li>
+          <li><strong>Kretser uten motkandidat:</strong> I 1950 og 1951 ble til sammen seks kretser i Nord-Irland vunnet uten motkandidat. Setene er talt med, men ingen stemmer.</li>
+          <li><strong>Talmannen (the Speaker)</strong> stiller uten parti. Fra 2010 er talmannen ført som «andre». I det historiske datasettet står talmannen ofte under sitt tidligere parti.</li>
+          <li><strong>Før 2010</strong> er UKIP, De grønne og alle småpartier i Storbritannia samlet under «andre». Det gjør Gallagher-indeksen for 1997–2005 noe for lav.</li>
+        </ul>
+        <h3>Mål</h3>
+        <ul>
+          <li><strong>Gallagher-indeksen</strong> = √(½ Σ (stemmeandel − seteandel)²), beregnet på partiene i datasettet.</li>
+          <li><strong>Effektivt antall partier</strong> (Laakso–Taagepera) = 1 ÷ Σ andel². Det beregnes både for stemmer og seter. Avstanden mellom de to viser hvor mye valgordningen konsentrerer makten.</li>
+          <li><strong>Stemmer uten effekt</strong> er stemmer på kandidater som tapte i sin krets.</li>
+          <li><strong>Proporsjonal fordeling</strong> er Sainte-Laguë på landsbasis uten sperregrense. Uavhengige og andre kandidater uten parti er holdt utenfor.</li>
+        </ul>
+        <h3>Simuleringene</h3>
+        <ul>
+          <li><strong>Listevalg i 12 regioner:</strong> Hver region beholder sitt antall seter, og setene fordeles på regionens stemmer.</li>
+          <li><strong>AMS:</strong> Alle valgkretsene beholdes, og hver region får i tillegg listeseter. Listesetene fordeles slik at partiene som vant få kretser, kompenseres (d'Hondt med kretssetene som utgangspunkt, som i det skotske parlamentet). Underhuset blir da større enn i dag.</li>
+          <li><strong>Sperregrensen</strong> er en nasjonal andel og gjelder alle listeseter.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: House of Commons Library (Open Parliament Licence) og Open Innovations (sekskantkart).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script type="module" src="uk.js"></script>
+</body>
+</html>

@@ -6,7 +6,23 @@
       "url": "land/norge/",
       "periode": "1945–2025",
       "ingress": "Stortingsvalg i 19 valgdistrikter. Gjenspeiler mandatfordelingen på Stortinget det velgerne stemte?",
-      "tags": ["Listevalg", "Modifisert Sainte-Laguë", "Utjevningsmandater"]
+      "tags": [
+        "Listevalg",
+        "Modifisert Sainte-Laguë",
+        "Utjevningsmandater"
+      ]
+    },
+    {
+      "id": "826",
+      "navn": "Storbritannia",
+      "url": "land/storbritannia/",
+      "periode": "1950–2024",
+      "ingress": "Underhusvalg i enmannskretser med rent flertallsvalg. Hvor langt fra velgernes stemmer har Underhuset ligget?",
+      "tags": [
+        "Flertallsvalg",
+        "Enmannskretser",
+        "650 valgkretser"
+      ]
     }
   ]
 }

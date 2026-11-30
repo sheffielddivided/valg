@@ -1,0 +1,42 @@
+{
+ "1918-2019election_results.csv": {
+  "url": "https://media.githubusercontent.com/media/kaleyburg/MSc_ASDS_Dissertation_Burg/main/CSVandSHPfiles/1918-2019election_results.csv",
+  "sha256": "c799148398787e7e8ba235cf3e84515ebc51b116a8c3e0f6c1f930f9b32c53e7",
+  "bytes": 2253788
+ },
+ "HoC-GE2010-results-by-constituency.csv": {
+  "url": "https://raw.githubusercontent.com/IsaacKneen/UK_Election_Map/main/data/HoC-GE2010-results-by-constituency.csv",
+  "sha256": "c8bb3eee12a6d5a0309b31f8fa762f73cd1926e564ef16d057ffe216c1fbb74c",
+  "bytes": 117367
+ },
+ "HoC-GE2015-results-by-constituency.csv": {
+  "url": "https://raw.githubusercontent.com/IsaacKneen/UK_Election_Map/main/data/HoC-GE2015-results-by-constituency.csv",
+  "sha256": "44fca7f45ea5ab3cd8560a93e5b72556891e2ab21032c735c710882eec7eac13",
+  "bytes": 118589
+ },
+ "HoC-GE2017-results-by-constituency.csv": {
+  "url": "https://raw.githubusercontent.com/IsaacKneen/UK_Election_Map/main/data/HoC-GE2017-results-by-constituency.csv",
+  "sha256": "429e9c2fa7e546df2ad58fa9c1ae283b20002b0b302058d31c97779df42363d7",
+  "bytes": 117687
+ },
+ "HoC-GE2019-results-by-constituency.csv": {
+  "url": "https://raw.githubusercontent.com/IsaacKneen/UK_Election_Map/main/data/HoC-GE2019-results-by-constituency.csv",
+  "sha256": "d5b5bfd61f2546629057f64df7e01e898f386d2d55189afab60a876f533f30fd",
+  "bytes": 118253
+ },
+ "HoC-GE2024-results-by-constituency.csv": {
+  "url": "https://raw.githubusercontent.com/IsaacKneen/UK_Election_Map/main/data/HoC-GE2024-results-by-constituency.csv",
+  "sha256": "34f96ba1b40dabe6b64173f129165c7057e30691b09ec79b4e34defd24680b35",
+  "bytes": 115416
+ },
+ "hex-2010.hexjson": {
+  "url": "https://raw.githubusercontent.com/odileeds/hexmaps/gh-pages/maps/constituencies.hexjson",
+  "sha256": "118ab313d0c30e8dc394759cfb5297c9ee30f4ba0c48fab7cc87f3764244d422",
+  "bytes": 67515
+ },
+ "hex-2024.hexjson": {
+  "url": "https://raw.githubusercontent.com/open-innovations/constituencies/main/src/_data/hexjson/uk-constituencies-2024.hexjson",
+  "sha256": "7a99cbd2f9574ee7e3fcb55a106189b7342d35c899e96554f51c06b6c73469d0",
+  "bytes": 69992
+ }
+}
