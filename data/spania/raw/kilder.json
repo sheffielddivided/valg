@@ -1,0 +1,14 @@
+{
+ "micongreso_data.json": {
+  "url": "https://raw.githubusercontent.com/josemam/MiCongreso/master/data.json",
+  "sha256": "15ecb3bea1404568af34cca6742b6502e7a882f4ad69c8fe709f21645b52291c"
+ },
+ "spain-provinces.geojson": {
+  "url": "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/spain-provinces.geojson",
+  "sha256": "562f0fe9329dcc575828454e994979732fe5dd5be5b470081e010885345b47de"
+ },
+ "parlgov_esp.csv": {
+  "url": "https://www.parlgov.org/data/parlgov-development_csv-utf-8/view_election.csv",
+  "rows": 278
+ }
+}

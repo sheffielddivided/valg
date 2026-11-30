@@ -9,6 +9,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | Side | Beskrivelse |
 |---|---|
 | `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
+| `land/spania/` | Kongressvalg 1977–2026: d'Hondt i 52 provinser, vinnerbonus, stemmer per sete, ulik stemmevekt mellom provinsene, provinskart og simulator (bl.a. regioner eller én landskrets). |
 | `land/danmark/` | Folketingsvalg 1953–2026: proporsjonalitet, sperregrensen, rød og blå blokk med de nordatlantiske mandatene, kommunekart 2007–2026 og simulator. |
 | `land/sverige/` | Riksdagsvalg 1973–2026: stemmer og mandater per valgkrets og kommune, sperregrensens betydning, blokkene, kommunekart og simulator for andre regler. |
 | `land/norge/` | Stortingsvalg 1945–2025: stemmer og mandater per valgdistrikt, skjevhetsmål over tid, stemmevekt per distrikt, kommunekart for alle valg, blokkanalyse og en simulator for andre valgregler. |

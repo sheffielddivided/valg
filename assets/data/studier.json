@@ -47,6 +47,18 @@
         "Tillægsmandater",
         "2 % sperregrense"
       ]
+    },
+    {
+      "id": "724",
+      "navn": "Spania",
+      "url": "land/spania/",
+      "periode": "1977–2026",
+      "ingress": "Kongressvalg med d'Hondt i 52 små provinskretser og uten utjevning. Hvem tjener på systemet, og hvor mye veier en stemme i Soria mot en i Madrid?",
+      "tags": [
+        "Listevalg",
+        "d'Hondt",
+        "52 provinser"
+      ]
     }
   ]
 }

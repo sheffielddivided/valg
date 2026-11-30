@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spania · Kongressvalg</title>
+  <meta name="description" content="Valg til Congreso de los Diputados 1977–2026: stemmer og mandater i 52 provinser, d'Hondt i små valgkretser, ulik stemmevekt og simuleringer med andre regler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#provinser" class="hide-sm">Provinser</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Spania · Congreso de los Diputados 1977–2026</div>
+        <h1>Forholdsvalg i små kretser: proporsjonalt på papiret, skjevt i praksis</h1>
+        <p class="lead muted">Spania velger 350 representanter til Kongressen i 52 valgkretser, én per provins. Setene fordeles med d'Hondts metode i hver krets, og det finnes ingen utjevningsmandater. Hver provins får minst to seter, og kretsene er derfor små: i snitt 6,7 seter. Studien dekker alle 17 valg siden demokratiet ble gjeninnført, og har resultater per provins fra 1989.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>De store partiene får en solid bonus</h3>
+            <p>Gallagher-indeksen har ligget mellom 4,7 og 9,6. Det er omtrent dobbelt så høyt som i Norge og tre til fem ganger høyere enn i Sverige og Danmark, men langt under Storbritannia. Største parti har fått flere seter enn stemmene tilsier i alle valg. I 2011 fikk PP rent flertall, 186 seter (53 prosent), med 44,6 prosent av stemmene.</p>
+          </div>
+          <div>
+            <h3>Landsdekkende småpartier taper, regionale vinner</h3>
+            <p>Et parti med spredt støtte får sjelden nok stemmer i en enkelt provins til å vinne et sete. I 2011 fikk UPyD 1,14 millioner stemmer og 5 seter, like mange som baskiske PNV fikk med 324 000 stemmer. I 2008 fikk IU 970 000 stemmer og 2 seter, mens PNV fikk 6 seter for 306 000.</p>
+          </div>
+          <div>
+            <h3>En stemme i Soria veier fire ganger så mye som i Madrid</h3>
+            <p>Minimumet på to seter per provins gir de små provinsene langt flere seter per innbygger. I 2023 hadde Soria ett sete per 44 000 innbyggere, Madrid ett per 182 000. Innlandsprovinsene i Castilla y León, Castilla-La Mancha og Aragón er overrepresentert, storbyprovinsene underrepresentert.</p>
+          </div>
+          <div>
+            <h3>Den formelle sperregrensen betyr lite</h3>
+            <p>Sperregrensen er 3 prosent i hver provins. I en krets med to–fem seter trengs i praksis 10–25 prosent for å vinne et sete. Hvert valg går 7–14 prosent av stemmene til lister som ikke vinner noe sete i sin provins. Valget i 2026 er tatt med etter foreløpig opptelling. Der får PP og Vox 184 seter med 48,6 prosent av stemmene.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2026</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Kongressen</h3><p class="small muted">Til venstre: fordelingen etter valgloven. Til høyre: fordelingen hvis hele landet var én valgkrets uten sperregrense (Sainte-Laguë). Partiene er slått sammen til familier, for eksempel PSC med PSOE og En Comú Podem med Podemos.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmeandel og seteandel</h3><p class="small muted">Lys stolpe viser stemmeandelen (av gyldige stemmer, inkludert blanke), mørk stolpe seteandelen. Tallet til høyre er seter i forhold til ren proporsjonalitet.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <figure class="card fig" id="vps-fig">
+          <figcaption><h3>Hvor mange stemmer kostet et sete?</h3><p class="small muted">Stemmer per vunnet sete. Partier med over 1 prosent som ikke fikk noe sete, er vist med samlet stemmetall.</p></figcaption>
+          <div id="vps"></div>
+        </figure>
+        <details class="table-details">
+          <summary>Vis tabell for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1977–2026</div>
+        <h2 id="tid-tittel">Fra topartisystem til fragmentering</h2>
+        <p class="narrow muted">Fra 1982 til 2011 delte PSOE og PP (tidligere AP) mellom 65 og 85 prosent av stemmene. Med Podemos, Ciudadanos og Vox ble partisystemet mer oppsplittet etter 2015, men valgordningen har fortsatt å gi de største partiene en bonus. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete i provinsen</button>
+              <button type="button" data-v="two" aria-pressed="false">PSOE + PP</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+          <div class="legend-row small" id="dispro-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Vinnerens bonus: PSOE og PP</h3><p class="small muted">Åpen sirkel viser stemmeandelen, fylt sirkel seteandelen. Den stiplede linjen er 50 prosent. Rent flertall krever 176 seter.</p></figcaption>
+          <div id="duel-chart" class="chart"></div>
+          <div class="legend-row small" id="duel-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene ved hvert valg.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="provinser" aria-labelledby="prov-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Provinsene 1989–2026</div>
+        <h2 id="prov-tittel">52 valgkretser av svært ulik størrelse</h2>
+        <p class="narrow muted">Kartet viser resultatet og vilkårene i hver provins. «Stemmevekt» er seter per innbygger i forhold til landsgjennomsnittet. «Stemmer uten sete» er andelen av stemmene i provinsen som gikk til lister som ikke vant noe sete der. Kanariøyene er flyttet inn nederst til venstre.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="prov"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="provmetric">
+            <button type="button" data-v="largest" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Oppslutning</button>
+            <button type="button" data-v="weight" aria-pressed="false">Stemmevekt</button>
+            <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete</button>
+          </div>
+          <label class="kom-search">Finn provins
+            <input type="search" id="prov-search" list="prov-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="prov-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="prov-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="prov-map" style="aspect-ratio: 6 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="prov-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="prov-name">Madrid</h3><p class="small muted" id="prov-sub"></p></figcaption>
+            <div id="prov-bars"></div>
+            <h4 class="mini-h">Oppslutning 1989–2026</h4>
+            <div id="prov-chart" class="chart"></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Innbyggere per sete</h3><p class="small muted">Hver prikk er en provins. Vannrett akse: folketall (logaritmisk). Loddrett akse: innbyggere per sete. Den stiplede linjen er landsgjennomsnittet. Minimumet på to seter gir de minste provinsene langt flere seter per innbygger.</p></figcaption>
+          <div id="scatter" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Simuler valget med andre regler</h2>
+        <p class="narrow muted">Grunnloven tillater mellom 300 og 400 representanter og fastslår at provinsen er valgkrets, men valgloven bestemmer resten. Med de faktiske reglene gjenskaper motoren alle valg fra 1989 med kjent fasit eksakt. Stemmene er de faktiske, så simuleringen viser effekten av opptellingsreglene, ikke hvordan velgerne ville stemt under andre regler.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Valgkretser
+              <select id="sim-system">
+                <option value="provinser">52 provinser (faktisk)</option>
+                <option value="regioner">19 autonome regioner</option>
+                <option value="nasjonal">Hele landet som én krets</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt (faktisk)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Antall seter: <output id="sim-total-out">350</output>
+              <input type="range" id="sim-total" min="300" max="400" step="10" value="350">
+            </label>
+            <label id="sim-min-wrap">Minste antall seter per provins: <output id="sim-min-out">2</output>
+              <input type="range" id="sim-min" min="0" max="3" step="1" value="2">
+            </label>
+            <label>Sperregrense i kretsen: <output id="sim-thr-out">3,0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="3">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til faktiske regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1989–2026</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) sammenlignet med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>1989–2026:</strong> Stemmer per liste, blanke og ugyldige stemmer og folketall for hver provins, fra Innenriksdepartementets Infoelectoral via <code>josemam/MiCongreso</code> (GPL-2.0). Infoelectoral blokkerer automatiske nedlastinger. Filen er lagret med sjekksum i <code>data/spania/raw/kilder.json</code>.</li>
+          <li><strong>2026:</strong> Foreløpige tall fra opptellingen på valgnatten 29. november 2026, hentet fra La Opinión A Coruñas valgsider. De endelige tallene kan avvike noe.</li>
+          <li><strong>1977–1986:</strong> Stemmeandeler og seter på landsnivå fra ParlGov (CC BY-SA). Det finnes ikke provinstall for disse valgene i studien.</li>
+          <li><strong>Partifamilier:</strong> Listene har ulike navn i ulike provinser og år, for eksempel PSC-PSOE, PSdeG-PSOE, En Comú Podem og Unidas Podemos. De er gruppert i familier for visning. I selve fordelingen beholdes hver liste for seg. «FA» i 2026 er en ny venstrekoalisjon og er ført sammen med Sumar. Navnet er gjengitt som i kilden.</li>
+          <li><strong>Provinsgrenser:</strong> <code>click_that_hood</code> (Code for Germany/Code for America).</li>
+        </ul>
+        <h3>Valgordningen (LOREG)</h3>
+        <ul>
+          <li><strong>Seter per provins:</strong> Ceuta og Melilla får ett sete hver, alle andre provinser minst to. De resterende 248 setene fordeles etter folketall med største brøk.</li>
+          <li><strong>Fordeling i provinsen:</strong> d'Hondts metode mellom lister med minst 3 prosent av de gyldige stemmene, blanke stemmer inkludert.</li>
+          <li><strong>Ingen utjevning:</strong> Det finnes ingen landsdekkende utjevningsmandater, så skjevheter i provinsene summeres opp nasjonalt.</li>
+        </ul>
+        <h3>Hvor godt treffer motoren?</h3>
+        <p>Setene er beregnet etter reglene over og kontrollert mot de faktiske resultatene: ParlGov for 1989–2019 og det offisielle resultatet for 2023. Alle 12 valg stemmer eksakt. ParlGov grupperer noen små lister annerledes (for eksempel Amaiur i 2011), så kontrollen gjøres på et nivå der kildene grupperer likt: venstre for PSOE samlet, baskisk venstre samlet og små regionale lister samlet. For 2026 finnes ingen fasit ennå.</p>
+        <div class="table-wrap" id="validation-table"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Ministerio del Interior (Infoelectoral) via MiCongreso, ParlGov (CC BY-SA) og click_that_hood (provinsgrenser).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="spania.js"></script>
+</body>
+</html>

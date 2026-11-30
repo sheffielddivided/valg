@@ -1,0 +1,279 @@
+country_name_short,country_name,election_type,election_date,vote_share,seats,seats_total,party_name_short,party_name,party_name_english,left_right,country_id,election_id,previous_parliament_election_id,previous_cabinet_id,party_id
+ESP,Spain,parliament,1977-06-15,34.52,166,350,UCD,Unión de Centro Democrático,Union of the Democratic Centre,7.1,27,42,,,135
+ESP,Spain,parliament,1977-06-15,29.39,118,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,42,,,902
+ESP,Spain,parliament,1977-06-15,9.35,19,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,42,,,118
+ESP,Spain,parliament,1977-06-15,8.23,16,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,42,,,645
+ESP,Spain,parliament,1977-06-15,2.82,11,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,42,,,894
+ESP,Spain,parliament,1977-06-15,1.62,8,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,42,,,1361
+ESP,Spain,parliament,1977-06-15,4.47,6,350,PSP,Partido Socialista Popular,People's Socialist Party,4.2083,27,42,,,1790
+ESP,Spain,parliament,1977-06-15,0.95,2,350,UCDCC,Unió del Centre i la Democràcia Cristiana de Catalunya,Union of Centre and Christian Democracy of Catalonia,6.2,27,42,,,62
+ESP,Spain,parliament,1977-06-15,0.2,1,350,PAR,Partido Aragonés Regionalista,Aragonese Regionalist Party,7.1909,27,42,,,1221
+ESP,Spain,parliament,1977-06-15,0.16,1,350,etc,others,others,,27,42,,,1377
+ESP,Spain,parliament,1977-06-15,0.34,1,350,EE,Euzkadiko Ezkerra,Basque Left,2.4,27,42,,,1026
+ESP,Spain,parliament,1977-06-15,0.79,1,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,42,,,757
+ESP,Spain,parliament,1977-06-15,1.18,0,350,EDC,Coalición Electoral Equipo de la Democracia Cristiana,Electoral Coalition of Christian Democratic Team,6.2,27,42,,,2084
+ESP,Spain,parliament,1979-03-01,34.95,168,350,UCD,Unión de Centro Democrático,Union of the Democratic Centre,7.1,27,493,42,205,135
+ESP,Spain,parliament,1979-03-01,30.5,121,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,493,42,205,902
+ESP,Spain,parliament,1979-03-01,10.81,23,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,493,42,205,118
+ESP,Spain,parliament,1979-03-01,5.91,9,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,493,42,205,645
+ESP,Spain,parliament,1979-03-01,2.7,8,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,493,42,205,894
+ESP,Spain,parliament,1979-03-01,1.65,7,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,493,42,205,1361
+ESP,Spain,parliament,1979-03-01,1.82,5,350,PA,Partidu Andalucista,Andalusian Party,4.85,27,493,42,205,370
+ESP,Spain,parliament,1979-03-01,0.96,3,350,HB,Herri Batasuna,United People,0.5909,27,493,42,205,1317
+ESP,Spain,parliament,1979-03-01,,2,350,one-seat,one seat,one seat,,27,493,42,205,2294
+ESP,Spain,parliament,1979-03-01,0.21,1,350,PAR,Partido Aragonés Regionalista,Aragonese Regionalist Party,7.1909,27,493,42,205,1221
+ESP,Spain,parliament,1979-03-01,0.48,1,350,EE,Euzkadiko Ezkerra,Basque Left,2.4,27,493,42,205,1026
+ESP,Spain,parliament,1979-03-01,2.11,1,350,UN,Unión Nacional,National Union,9.8,27,493,42,205,1407
+ESP,Spain,parliament,1979-03-01,0.69,1,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,493,42,205,757
+ESP,Spain,parliament,1979-03-01,1.08,0,350,PTE,Partido del Trabajo de España,Party of Labour of Spain,1.3,27,493,42,205,2227
+ESP,Spain,parliament,1982-10-28,48.34,202,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,85,493,406,902
+ESP,Spain,parliament,1982-10-28,26.48,107,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,85,493,406,645
+ESP,Spain,parliament,1982-10-28,3.69,12,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,85,493,406,894
+ESP,Spain,parliament,1982-10-28,6.8,11,350,UCD,Unión de Centro Democrático,Union of the Democratic Centre,7.1,27,85,493,406,135
+ESP,Spain,parliament,1982-10-28,1.89,8,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,85,493,406,1361
+ESP,Spain,parliament,1982-10-28,4.04,4,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,85,493,406,118
+ESP,Spain,parliament,1982-10-28,2.88,2,350,CDS,Centró Democrático y Social,Democratic and Social Centre,6.2,27,85,493,406,637
+ESP,Spain,parliament,1982-10-28,1.01,2,350,HB,Herri Batasuna,United People,0.5909,27,85,493,406,1317
+ESP,Spain,parliament,1982-10-28,0.66,1,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,85,493,406,757
+ESP,Spain,parliament,1982-10-28,0.48,1,350,EE,Euzkadiko Ezkerra,Basque Left,2.4,27,85,493,406,1026
+ESP,Spain,parliament,1982-10-28,0.52,0,350,no-seat,no seat,no seat,,27,85,493,406,2056
+ESP,Spain,ep,1986-01-01,,36,60,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,38,85,238,902
+ESP,Spain,ep,1986-01-01,,17,60,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,38,85,238,645
+ESP,Spain,ep,1986-01-01,,7,60,etc,others,others,,27,38,85,238,1377
+ESP,Spain,parliament,1986-06-22,44.33,184,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,254,85,238,902
+ESP,Spain,parliament,1986-06-22,26.13,105,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,254,85,238,645
+ESP,Spain,parliament,1986-06-22,9.27,19,350,CDS,Centró Democrático y Social,Democratic and Social Centre,6.2,27,254,85,238,637
+ESP,Spain,parliament,1986-06-22,5.05,18,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,254,85,238,894
+ESP,Spain,parliament,1986-06-22,4.66,7,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,254,85,238,118
+ESP,Spain,parliament,1986-06-22,1.54,6,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,254,85,238,1361
+ESP,Spain,parliament,1986-06-22,1.15,5,350,HB,Herri Batasuna,United People,0.5909,27,254,85,238,1317
+ESP,Spain,parliament,1986-06-22,0.53,2,350,EE,Euzkadiko Ezkerra,Basque Left,2.4,27,254,85,238,1026
+ESP,Spain,parliament,1986-06-22,0.32,1,350,UV,Union Valenciana,Valencian Union,6.0417,27,254,85,238,443
+ESP,Spain,parliament,1986-06-22,0.36,1,350,PAR,Partido Aragonés Regionalista,Aragonese Regionalist Party,7.1909,27,254,85,238,1221
+ESP,Spain,parliament,1986-06-22,0.4,1,350,one-seat,one seat,one seat,,27,254,85,238,2294
+ESP,Spain,parliament,1986-06-22,0.33,1,350,AIC,Agrupacion Independientes de Canarias,Canary Islands Group,,27,254,85,238,411
+ESP,Spain,parliament,1986-06-22,1.14,0,350,PTE-UC,Partido de los Trabajadores de España-Unidad Comunista,Workers' Party of Spain -- Communist Unity,1.3,27,254,85,238,2028
+ESP,Spain,ep,1987-06-10,39.44,28,60,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,557,254,834,902
+ESP,Spain,ep,1987-06-10,24.89,17,60,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,557,254,834,645
+ESP,Spain,ep,1987-06-10,10.36,7,60,CDS,Centró Democrático y Social,Democratic and Social Centre,6.2,27,557,254,834,637
+ESP,Spain,ep,1987-06-10,4.48,3,60,CiU,Convergència i Unió,Convergence and Union,6.2564,27,557,254,834,894
+ESP,Spain,ep,1987-06-10,5.31,3,60,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,557,254,834,118
+ESP,Spain,ep,1987-06-10,1.71,1,60,CEP,Coalición por la Europa de los Pueblos,For the Europe of the Peoples,,27,557,254,834,771
+ESP,Spain,ep,1987-06-10,1.89,1,60,HB,Herri Batasuna,United People,0.5909,27,557,254,834,1317
+ESP,Spain,ep,1987-06-10,1.37,0,60,IP,Izquierda de los Pueblos,Left of the Peoples,,27,557,254,834,121
+ESP,Spain,ep,1987-06-10,1.19,0,60,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,557,254,834,1361
+ESP,Spain,ep,1987-06-10,1.17,0,60,PTE-UC,Partido de los Trabajadores de España-Unidad Comunista,Workers' Party of Spain -- Communist Unity,1.3,27,557,254,834,2028
+ESP,Spain,ep,1987-06-10,0.97,0,60,PA,Partidu Andalucista,Andalusian Party,4.85,27,557,254,834,370
+ESP,Spain,ep,1989-06-18,40.08,27,60,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,474,254,834,902
+ESP,Spain,ep,1989-06-18,21.68,15,60,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,474,254,834,645
+ESP,Spain,ep,1989-06-18,7.24,5,60,CDS,Centró Democrático y Social,Democratic and Social Centre,6.2,27,474,254,834,637
+ESP,Spain,ep,1989-06-18,6.14,4,60,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,474,254,834,118
+ESP,Spain,ep,1989-06-18,3.89,2,60,ARM,Agrupación Ruiz-Mateos,Ruiz-Mateos List,,27,474,254,834,73
+ESP,Spain,ep,1989-06-18,4.26,2,60,CiU,Convergència i Unió,Convergence and Union,6.2564,27,474,254,834,894
+ESP,Spain,ep,1989-06-18,1.53,1,60,CEP,Coalición por la Europa de los Pueblos,For the Europe of the Peoples,,27,474,254,834,771
+ESP,Spain,ep,1989-06-18,1.88,1,60,PA,Partidu Andalucista,Andalusian Party,4.85,27,474,254,834,370
+ESP,Spain,ep,1989-06-18,1.72,1,60,HB,Herri Batasuna,United People,0.5909,27,474,254,834,1317
+ESP,Spain,ep,1989-06-18,1.94,1,60,C-NE,Coalicion Nacionalista-Europea,European-Nationalist Coalition,,27,474,254,834,2172
+ESP,Spain,ep,1989-06-18,1.85,1,60,IP,Izquierda de los Pueblos,Left of the Peoples,,27,474,254,834,121
+ESP,Spain,ep,1989-06-18,1.26,0,60,PTE-UC,Partido de los Trabajadores de España-Unidad Comunista,Workers' Party of Spain -- Communist Unity,1.3,27,474,254,834,2028
+ESP,Spain,ep,1989-06-18,1.03,0,60,LVE,Los Verdes Ecologistas,Greens Ecologists,2.5,27,474,254,834,2301
+ESP,Spain,ep,1989-06-18,1.05,0,60,CV,Confederación de los Verdes,Confederation of the Greens,2.5,27,474,254,834,2325
+ESP,Spain,parliament,1989-10-29,39.88,175,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,289,254,834,902
+ESP,Spain,parliament,1989-10-29,25.97,107,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,289,254,834,645
+ESP,Spain,parliament,1989-10-29,5.07,18,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,289,254,834,894
+ESP,Spain,parliament,1989-10-29,9.13,17,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,289,254,834,118
+ESP,Spain,parliament,1989-10-29,7.95,14,350,CDS,Centró Democrático y Social,Democratic and Social Centre,6.2,27,289,254,834,637
+ESP,Spain,parliament,1989-10-29,1.25,5,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,289,254,834,1361
+ESP,Spain,parliament,1989-10-29,1.07,4,350,HB,Herri Batasuna,United People,0.5909,27,289,254,834,1317
+ESP,Spain,parliament,1989-10-29,1.05,2,350,PA,Partidu Andalucista,Andalusian Party,4.85,27,289,254,834,370
+ESP,Spain,parliament,1989-10-29,0.71,2,350,UV,Union Valenciana,Valencian Union,6.0417,27,289,254,834,443
+ESP,Spain,parliament,1989-10-29,0.52,2,350,EE,Euzkadiko Ezkerra,Basque Left,2.4,27,289,254,834,1026
+ESP,Spain,parliament,1989-10-29,0.67,2,350,EA,Eusko Alkartasuna,Basque Solidarity,4.3115,27,289,254,834,845
+ESP,Spain,parliament,1989-10-29,0.32,1,350,AIC,Agrupacion Independientes de Canarias,Canary Islands Group,,27,289,254,834,411
+ESP,Spain,parliament,1989-10-29,0.35,1,350,PAR,Partido Aragonés Regionalista,Aragonese Regionalist Party,7.1909,27,289,254,834,1221
+ESP,Spain,parliament,1989-10-29,1.08,0,350,ARM,Agrupación Ruiz-Mateos,Ruiz-Mateos List,,27,289,254,834,73
+ESP,Spain,parliament,1993-06-06,39.1,159,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,252,289,37,902
+ESP,Spain,parliament,1993-06-06,35.04,141,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,252,289,37,645
+ESP,Spain,parliament,1993-06-06,9.63,18,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,252,289,37,118
+ESP,Spain,parliament,1993-06-06,4.98,17,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,252,289,37,894
+ESP,Spain,parliament,1993-06-06,1.25,5,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,252,289,37,1361
+ESP,Spain,parliament,1993-06-06,0.88,4,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,252,289,37,234
+ESP,Spain,parliament,1993-06-06,0.88,2,350,HB,Herri Batasuna,United People,0.5909,27,252,289,37,1317
+ESP,Spain,parliament,1993-06-06,0.81,1,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,252,289,37,757
+ESP,Spain,parliament,1993-06-06,0.62,1,350,PAR,Partido Aragonés Regionalista,Aragonese Regionalist Party,7.1909,27,252,289,37,1221
+ESP,Spain,parliament,1993-06-06,0.55,1,350,EA,Eusko Alkartasuna,Basque Solidarity,4.3115,27,252,289,37,845
+ESP,Spain,parliament,1993-06-06,0.48,1,350,UV,Union Valenciana,Valencian Union,6.0417,27,252,289,37,443
+ESP,Spain,parliament,1993-06-06,1.77,0,350,CDS,Centró Democrático y Social,Democratic and Social Centre,6.2,27,252,289,37,637
+ESP,Spain,ep,1994-06-12,40.59,28,64,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,44,252,654,645
+ESP,Spain,ep,1994-06-12,31.14,22,64,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,44,252,654,902
+ESP,Spain,ep,1994-06-12,13.6,9,64,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,44,252,654,118
+ESP,Spain,ep,1994-06-12,4.72,3,64,CiU,Convergència i Unió,Convergence and Union,6.2564,27,44,252,654,894
+ESP,Spain,ep,1994-06-12,2.82,2,64,C-NE,Coalicion Nacionalista-Europea,European-Nationalist Coalition,,27,44,252,654,2172
+ESP,Spain,ep,1994-06-12,1.0,0,64,CDS,Centró Democrático y Social,Democratic and Social Centre,6.2,27,44,252,654,637
+ESP,Spain,ep,1994-06-12,1.3,0,64,CEP,Coalición por la Europa de los Pueblos,For the Europe of the Peoples,,27,44,252,654,771
+ESP,Spain,parliament,1996-03-03,39.17,156,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,99,252,654,645
+ESP,Spain,parliament,1996-03-03,38.0,141,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,99,252,654,902
+ESP,Spain,parliament,1996-03-03,10.64,21,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,99,252,654,118
+ESP,Spain,parliament,1996-03-03,4.64,16,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,99,252,654,894
+ESP,Spain,parliament,1996-03-03,1.29,5,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,99,252,654,1361
+ESP,Spain,parliament,1996-03-03,0.89,4,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,99,252,654,234
+ESP,Spain,parliament,1996-03-03,0.89,2,350,BNG,Bloque Nacionalista Galego,Galician Nationalist Bloc,2.9117,27,99,252,654,520
+ESP,Spain,parliament,1996-03-03,0.73,2,350,HB,Herri Batasuna,United People,0.5909,27,99,252,654,1317
+ESP,Spain,parliament,1996-03-03,0.47,1,350,EA,Eusko Alkartasuna,Basque Solidarity,4.3115,27,99,252,654,845
+ESP,Spain,parliament,1996-03-03,0.37,1,350,UV,Union Valenciana,Valencian Union,6.0417,27,99,252,654,443
+ESP,Spain,parliament,1996-03-03,0.68,1,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,99,252,654,757
+ESP,Spain,parliament,1996-03-03,0.54,0,350,PA,Partidu Andalucista,Andalusian Party,4.85,27,99,252,654,370
+ESP,Spain,ep,1999-06-13,40.42,27,64,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,585,99,370,645
+ESP,Spain,ep,1999-06-13,35.94,24,64,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,585,99,370,902
+ESP,Spain,ep,1999-06-13,5.87,4,64,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,585,99,370,118
+ESP,Spain,ep,1999-06-13,4.51,3,64,CiU,Convergència i Unió,Convergence and Union,6.2564,27,585,99,370,894
+ESP,Spain,ep,1999-06-13,2.95,2,64,CEP,Coalición por la Europa de los Pueblos,For the Europe of the Peoples,,27,585,99,370,771
+ESP,Spain,ep,1999-06-13,3.25,2,64,C-NE,Coalicion Nacionalista-Europea,European-Nationalist Coalition,,27,585,99,370,2172
+ESP,Spain,ep,1999-06-13,1.47,1,64,HB,Herri Batasuna,United People,0.5909,27,585,99,370,1317
+ESP,Spain,ep,1999-06-13,1.68,1,64,BNG,Bloque Nacionalista Galego,Galician Nationalist Bloc,2.9117,27,585,99,370,520
+ESP,Spain,ep,1999-06-13,1.45,0,64,IP,Izquierda de los Pueblos,Left of the Peoples,,27,585,99,370,121
+ESP,Spain,parliament,2000-03-12,45.24,183,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,687,99,370,645
+ESP,Spain,parliament,2000-03-12,34.71,125,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,687,99,370,902
+ESP,Spain,parliament,2000-03-12,4.25,15,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,687,99,370,894
+ESP,Spain,parliament,2000-03-12,5.54,8,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,687,99,370,118
+ESP,Spain,parliament,2000-03-12,1.55,7,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,687,99,370,1361
+ESP,Spain,parliament,2000-03-12,1.09,4,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,687,99,370,234
+ESP,Spain,parliament,2000-03-12,1.34,3,350,BNG,Bloque Nacionalista Galego,Galician Nationalist Bloc,2.9117,27,687,99,370,520
+ESP,Spain,parliament,2000-03-12,0.33,1,350,CA,Chunta Aragonesista,Aragonese Council,2.75,27,687,99,370,1367
+ESP,Spain,parliament,2000-03-12,0.85,1,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,687,99,370,757
+ESP,Spain,parliament,2000-03-12,0.9,1,350,PA,Partidu Andalucista,Andalusian Party,4.85,27,687,99,370,370
+ESP,Spain,parliament,2000-03-12,0.44,1,350,EA,Eusko Alkartasuna,Basque Solidarity,4.3115,27,687,99,370,845
+ESP,Spain,parliament,2000-03-12,0.52,1,350,ICV,Iniciativa per Catalunya Verds,Initiative for Catalonia Greens,2.5,27,687,99,370,2330
+ESP,Spain,parliament,2000-03-12,0.32,0,350,no-seat,no seat,no seat,,27,687,99,370,2056
+ESP,Spain,parliament,2004-03-14,43.27,164,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,164,687,309,902
+ESP,Spain,parliament,2004-03-14,38.31,148,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,164,687,309,645
+ESP,Spain,parliament,2004-03-14,3.28,10,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,164,687,309,894
+ESP,Spain,parliament,2004-03-14,2.56,8,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,164,687,309,757
+ESP,Spain,parliament,2004-03-14,1.65,7,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,164,687,309,1361
+ESP,Spain,parliament,2004-03-14,5.04,5,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,164,687,309,118
+ESP,Spain,parliament,2004-03-14,0.92,3,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,164,687,309,234
+ESP,Spain,parliament,2004-03-14,0.82,2,350,BNG,Bloque Nacionalista Galego,Galician Nationalist Bloc,2.9117,27,164,687,309,520
+ESP,Spain,parliament,2004-03-14,0.32,1,350,EA,Eusko Alkartasuna,Basque Solidarity,4.3115,27,164,687,309,845
+ESP,Spain,parliament,2004-03-14,0.37,1,350,CA,Chunta Aragonesista,Aragonese Council,2.75,27,164,687,309,1367
+ESP,Spain,parliament,2004-03-14,0.24,1,350,Bai,Bai,Yes,,27,164,687,309,385
+ESP,Spain,parliament,2004-03-14,0.71,0,350,PA,Partidu Andalucista,Andalusian Party,4.85,27,164,687,309,370
+ESP,Spain,ep,2004-06-13,43.46,25,54,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,368,164,806,902
+ESP,Spain,ep,2004-06-13,41.21,24,54,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,368,164,806,645
+ESP,Spain,ep,2004-06-13,4.15,2,54,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,368,164,806,118
+ESP,Spain,ep,2004-06-13,5.15,2,54,CEP,Coalición por la Europa de los Pueblos,For the Europe of the Peoples,,27,368,164,806,771
+ESP,Spain,ep,2004-06-13,2.45,1,54,EP-V,Europa de los Pueblos – Verdes,Europe of the People -- The Greens,2.5,27,368,164,806,1657
+ESP,Spain,ep,2004-06-13,1.27,0,54,C-NE,Coalicion Nacionalista-Europea,European-Nationalist Coalition,,27,368,164,806,2172
+ESP,Spain,parliament,2008-03-09,44.36,169,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,500,164,806,902
+ESP,Spain,parliament,2008-03-09,40.1,154,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,500,164,806,645
+ESP,Spain,parliament,2008-03-09,3.06,10,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,500,164,806,894
+ESP,Spain,parliament,2008-03-09,1.2,6,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,500,164,806,1361
+ESP,Spain,parliament,2008-03-09,1.17,3,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,500,164,806,757
+ESP,Spain,parliament,2008-03-09,0.84,2,350,BNG,Bloque Nacionalista Galego,Galician Nationalist Bloc,2.9117,27,500,164,806,520
+ESP,Spain,parliament,2008-03-09,3.81,2,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,500,164,806,118
+ESP,Spain,parliament,2008-03-09,0.69,2,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,500,164,806,234
+ESP,Spain,parliament,2008-03-09,0.25,1,350,Bai,Bai,Yes,,27,500,164,806,385
+ESP,Spain,parliament,2008-03-09,1.2,1,350,UPyD,Unión Progreso y Democracia,"Union, Progress and Democracy",6.0,27,500,164,806,551
+ESP,Spain,parliament,2008-03-09,0.27,0,350,no-seat,no seat,no seat,,27,500,164,806,2056
+ESP,Spain,ep,2009-06-07,42.12,23,50,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,448,500,497,645
+ESP,Spain,ep,2009-06-07,38.78,21,50,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,448,500,497,902
+ESP,Spain,ep,2009-06-07,5.1,2,50,CEP,Coalición por la Europa de los Pueblos,For the Europe of the Peoples,,27,448,500,497,771
+ESP,Spain,ep,2009-06-07,3.71,2,50,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,448,500,497,118
+ESP,Spain,ep,2009-06-07,2.85,1,50,UPyD,Unión Progreso y Democracia,"Union, Progress and Democracy",6.0,27,448,500,497,551
+ESP,Spain,ep,2009-06-07,2.49,1,50,EP-V,Europa de los Pueblos – Verdes,Europe of the People -- The Greens,2.5,27,448,500,497,1657
+ESP,Spain,ep,2009-06-07,1.12,0,50,II-SP,Iniciativa Internacionalista – La Solidaridad entre los Pueblos,Internationalist Initiative -- Solidarity between Peoples,,27,448,500,497,681
+ESP,Spain,parliament,2011-11-20,41.9,186,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,777,500,497,645
+ESP,Spain,parliament,2011-11-20,29.16,110,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,777,500,497,902
+ESP,Spain,parliament,2011-11-20,4.23,16,350,CiU,Convergència i Unió,Convergence and Union,6.2564,27,777,500,497,894
+ESP,Spain,parliament,2011-11-20,7.02,11,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,777,500,497,118
+ESP,Spain,parliament,2011-11-20,1.39,7,350,EA,Eusko Alkartasuna,Basque Solidarity,4.3115,27,777,500,497,845
+ESP,Spain,parliament,2011-11-20,4.76,5,350,UPyD,Unión Progreso y Democracia,"Union, Progress and Democracy",6.0,27,777,500,497,551
+ESP,Spain,parliament,2011-11-20,1.35,5,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,777,500,497,1361
+ESP,Spain,parliament,2011-11-20,1.07,3,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,777,500,497,757
+ESP,Spain,parliament,2011-11-20,0.77,2,350,BNG,Bloque Nacionalista Galego,Galician Nationalist Bloc,2.9117,27,777,500,497,520
+ESP,Spain,parliament,2011-11-20,0.6,2,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,777,500,497,234
+ESP,Spain,parliament,2011-11-20,,2,350,one-seat,one seat,one seat,,27,777,500,497,2294
+ESP,Spain,parliament,2011-11-20,0.18,1,350,Bai,Bai,Yes,,27,777,500,497,385
+ESP,Spain,parliament,2011-11-20,0.9,0,350,Equo,Equo,Equo,2.5,27,777,500,497,2804
+ESP,Spain,ep,2014-05-25,26.09,16,54,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,839,777,988,645
+ESP,Spain,ep,2014-05-25,23.01,14,54,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,839,777,988,902
+ESP,Spain,ep,2014-05-25,10.03,6,54,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,839,777,988,118
+ESP,Spain,ep,2014-05-25,7.98,5,54,P,Podemos,We Can,1.3,27,839,777,988,2376
+ESP,Spain,ep,2014-05-25,6.51,4,54,UPyD,Unión Progreso y Democracia,"Union, Progress and Democracy",6.0,27,839,777,988,551
+ESP,Spain,ep,2014-05-25,5.42,3,54,CEP,Coalición por la Europa de los Pueblos,For the Europe of the Peoples,,27,839,777,988,771
+ESP,Spain,ep,2014-05-25,4.01,2,54,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,839,777,988,757
+ESP,Spain,ep,2014-05-25,3.16,2,54,Cs,Ciudadanos – Partido de la Ciudadanía,Citizens -- Party of the Citizenry,6.0,27,839,777,988,2375
+ESP,Spain,ep,2014-05-25,1.92,1,54,EP-V,Europa de los Pueblos – Verdes,Europe of the People -- The Greens,2.5,27,839,777,988,1657
+ESP,Spain,ep,2014-05-25,2.08,1,54,BNG,Bloque Nacionalista Galego,Galician Nationalist Bloc,2.9117,27,839,777,988,520
+ESP,Spain,ep,2014-05-25,1.57,0,54,Vox,Vox,Voice,8.8,27,839,777,988,2380
+ESP,Spain,ep,2014-05-25,1.13,0,54,PACMA,Partido Animalista Contra el Maltrato Animal,Animalist Party Against Mistreatment to Animals,,27,839,777,988,2381
+ESP,Spain,parliament,2015-12-20,28.72,123,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,998,777,988,645
+ESP,Spain,parliament,2015-12-20,22.01,90,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,998,777,988,902
+ESP,Spain,parliament,2015-12-20,12.67,42,350,P,Podemos,We Can,1.3,27,998,777,988,2376
+ESP,Spain,parliament,2015-12-20,13.93,40,350,Cs,Ciudadanos – Partido de la Ciudadanía,Citizens -- Party of the Citizenry,6.0,27,998,777,988,2375
+ESP,Spain,parliament,2015-12-20,3.69,12,350,ECP,En Comú Podem,In Common We Can,1.3,27,998,777,988,2606
+ESP,Spain,parliament,2015-12-20,2.39,9,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,998,777,988,757
+ESP,Spain,parliament,2015-12-20,2.67,9,350,C|AV,Compromís | A la valenciana,Compromise | A la valenciana,1.3,27,998,777,988,2607
+ESP,Spain,parliament,2015-12-20,2.25,8,350,CDC|JxCat,Convergència Democràtica | Junts per Catalunya,Democratic Convergence | Together for Catalonia,7.4,27,998,777,988,2605
+ESP,Spain,parliament,2015-12-20,1.2,6,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,998,777,988,1361
+ESP,Spain,parliament,2015-12-20,1.63,6,350,EM|GCE,En Marea | Grupo Común da Esquerda,En Masse | Common Group of the Left,1.3,27,998,777,988,2604
+ESP,Spain,parliament,2015-12-20,3.67,2,350,PCE|IU,Partido Communista | Izquierda Unida,Communist Party | United Left,2.0183,27,998,777,988,118
+ESP,Spain,parliament,2015-12-20,0.87,2,350,EHB,Euskal Herria Bildu,Basque Country Unite,,27,998,777,988,2603
+ESP,Spain,parliament,2015-12-20,0.33,1,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,998,777,988,234
+ESP,Spain,parliament,2015-12-20,0.87,0,350,PACMA,Partido Animalista Contra el Maltrato Animal,Animalist Party Against Mistreatment to Animals,,27,998,777,988,2381
+ESP,Spain,parliament,2016-06-26,33.03,137,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,1005,998,1421,645
+ESP,Spain,parliament,2016-06-26,22.66,85,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,1005,998,1421,902
+ESP,Spain,parliament,2016-06-26,13.37,45,350,P,Podemos,We Can,1.3,27,1005,998,1421,2376
+ESP,Spain,parliament,2016-06-26,13.05,32,350,Cs,Ciudadanos – Partido de la Ciudadanía,Citizens -- Party of the Citizenry,6.0,27,1005,998,1421,2375
+ESP,Spain,parliament,2016-06-26,3.55,12,350,ECP,En Comú Podem,In Common We Can,1.3,27,1005,998,1421,2606
+ESP,Spain,parliament,2016-06-26,2.74,9,350,C|AV,Compromís | A la valenciana,Compromise | A la valenciana,1.3,27,1005,998,1421,2607
+ESP,Spain,parliament,2016-06-26,2.63,9,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,1005,998,1421,757
+ESP,Spain,parliament,2016-06-26,2.01,8,350,CDC|JxCat,Convergència Democràtica | Junts per Catalunya,Democratic Convergence | Together for Catalonia,7.4,27,1005,998,1421,2605
+ESP,Spain,parliament,2016-06-26,1.44,5,350,EM|GCE,En Marea | Grupo Común da Esquerda,En Masse | Common Group of the Left,1.3,27,1005,998,1421,2604
+ESP,Spain,parliament,2016-06-26,1.2,5,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,1005,998,1421,1361
+ESP,Spain,parliament,2016-06-26,0.77,2,350,EHB,Euskal Herria Bildu,Basque Country Unite,,27,1005,998,1421,2603
+ESP,Spain,parliament,2016-06-26,0.33,1,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,1005,998,1421,234
+ESP,Spain,parliament,2016-06-26,1.19,0,350,PACMA,Partido Animalista Contra el Maltrato Animal,Animalist Party Against Mistreatment to Animals,,27,1005,998,1421,2381
+ESP,Spain,parliament,2019-04-28,28.68,123,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,1046,1005,1533,902
+ESP,Spain,parliament,2019-04-28,16.7,66,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,1046,1005,1533,645
+ESP,Spain,parliament,2019-04-28,15.86,57,350,Cs,Ciudadanos – Partido de la Ciudadanía,Citizens -- Party of the Citizenry,6.0,27,1046,1005,1533,2375
+ESP,Spain,parliament,2019-04-28,11.05,33,350,P,Podemos,We Can,1.3,27,1046,1005,1533,2376
+ESP,Spain,parliament,2019-04-28,10.26,24,350,Vox,Vox,Voice,8.8,27,1046,1005,1533,2380
+ESP,Spain,parliament,2019-04-28,3.89,15,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,1046,1005,1533,757
+ESP,Spain,parliament,2019-04-28,1.91,7,350,CDC|JxCat,Convergència Democràtica | Junts per Catalunya,Democratic Convergence | Together for Catalonia,7.4,27,1046,1005,1533,2605
+ESP,Spain,parliament,2019-04-28,2.36,7,350,ECP,En Comú Podem,In Common We Can,1.3,27,1046,1005,1533,2606
+ESP,Spain,parliament,2019-04-28,1.51,6,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,1046,1005,1533,1361
+ESP,Spain,parliament,2019-04-28,0.99,4,350,EHB,Euskal Herria Bildu,Basque Country Unite,,27,1046,1005,1533,2603
+ESP,Spain,parliament,2019-04-28,0.53,2,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,1046,1005,1533,234
+ESP,Spain,parliament,2019-04-28,0.41,2,350,NA+,Navarra Suma,Sum Navarre,7.4,27,1046,1005,1533,2723
+ESP,Spain,parliament,2019-04-28,0.86,2,350,one-seat,one seat,one seat,,27,1046,1005,1533,2294
+ESP,Spain,parliament,2019-04-28,0.91,2,350,EM|GCE,En Marea | Grupo Común da Esquerda,En Masse | Common Group of the Left,1.3,27,1046,1005,1533,2604
+ESP,Spain,parliament,2019-04-28,1.25,0,350,PACMA,Partido Animalista Contra el Maltrato Animal,Animalist Party Against Mistreatment to Animals,,27,1046,1005,1533,2381
+ESP,Spain,ep,2019-05-26,32.86,20,54,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,1072,1046,1601,902
+ESP,Spain,ep,2019-05-26,20.15,12,54,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,1072,1046,1601,645
+ESP,Spain,ep,2019-05-26,12.17,7,54,Cs,Ciudadanos – Partido de la Ciudadanía,Citizens -- Party of the Citizenry,6.0,27,1072,1046,1601,2375
+ESP,Spain,ep,2019-05-26,10.07,6,54,UP,Unidas Podemos,United We Can,1.3,27,1072,1046,1601,2724
+ESP,Spain,ep,2019-05-26,6.21,3,54,Vox,Vox,Voice,8.8,27,1072,1046,1601,2380
+ESP,Spain,ep,2019-05-26,5.58,3,54,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,1072,1046,1601,757
+ESP,Spain,ep,2019-05-26,4.54,2,54,CDC|JxCat,Convergència Democràtica | Junts per Catalunya,Democratic Convergence | Together for Catalonia,7.4,27,1072,1046,1601,2605
+ESP,Spain,ep,2019-05-26,2.82,1,54,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,1072,1046,1601,1361
+ESP,Spain,ep,2019-05-26,1.32,0,54,EP-V,Europa de los Pueblos – Verdes,Europe of the People -- The Greens,2.5,27,1072,1046,1601,1657
+ESP,Spain,ep,2019-05-26,1.32,0,54,PACMA,Partido Animalista Contra el Maltrato Animal,Animalist Party Against Mistreatment to Animals,,27,1072,1046,1601,2381
+ESP,Spain,parliament,2019-11-10,28.0,120,350,PSOE,Partido Socialista Obrero Español,Spanish Socialist Workers Party,3.7377,27,1085,1046,1601,902
+ESP,Spain,parliament,2019-11-10,20.81,89,350,AP-P,Alianza-Partido Popular,People's Alliance-Party,7.5969,27,1085,1046,1601,645
+ESP,Spain,parliament,2019-11-10,15.08,52,350,Vox,Vox,Voice,8.8,27,1085,1046,1601,2380
+ESP,Spain,parliament,2019-11-10,9.82,26,350,P,Podemos,We Can,1.3,27,1085,1046,1601,2376
+ESP,Spain,parliament,2019-11-10,3.61,13,350,ERC,Esquerra Republicana de Catalunya,Republican Left of Catalonia,3.1072,27,1085,1046,1601,757
+ESP,Spain,parliament,2019-11-10,6.8,10,350,Cs,Ciudadanos – Partido de la Ciudadanía,Citizens -- Party of the Citizenry,6.0,27,1085,1046,1601,2375
+ESP,Spain,parliament,2019-11-10,2.19,8,350,CDC|JxCat,Convergència Democràtica | Junts per Catalunya,Democratic Convergence | Together for Catalonia,7.4,27,1085,1046,1601,2605
+ESP,Spain,parliament,2019-11-10,2.26,7,350,ECP,En Comú Podem,In Common We Can,1.3,27,1085,1046,1601,2606
+ESP,Spain,parliament,2019-11-10,1.56,6,350,PNV,Partido Nacionalista Vasco – Euzko Alderdi Jeltzalea,Basque Nationalist Party,6.2144,27,1085,1046,1601,1361
+ESP,Spain,parliament,2019-11-10,1.14,5,350,EHB,Euskal Herria Bildu,Basque Country Unite,,27,1085,1046,1601,2603
+ESP,Spain,parliament,2019-11-10,0.41,2,350,NA+,Navarra Suma,Sum Navarre,7.4,27,1085,1046,1601,2723
+ESP,Spain,parliament,2019-11-10,0.51,2,350,CC,Coalición Canaria,Canary Coalition,5.9789,27,1085,1046,1601,234
+ESP,Spain,parliament,2019-11-10,0.78,2,350,EM|GCE,En Marea | Grupo Común da Esquerda,En Masse | Common Group of the Left,1.3,27,1085,1046,1601,2604
+ESP,Spain,parliament,2019-11-10,1.02,2,350,CUP,Candidatura d'Unitat Popular,Popular Unity Candidacy,1.3,27,1085,1046,1601,2792
+ESP,Spain,parliament,2019-11-10,1.46,2,350,Equo,Equo,Equo,2.5,27,1085,1046,1601,2804
+ESP,Spain,parliament,2019-11-10,0.37,2,350,one-seat,one seat,one seat,,27,1085,1046,1601,2294
+ESP,Spain,parliament,2019-11-10,0.5,1,350,BNG,Bloque Nacionalista Galego,Galician Nationalist Bloc,2.9117,27,1085,1046,1601,520
+ESP,Spain,parliament,2019-11-10,0.73,1,350,C|AV,Compromís | A la valenciana,Compromise | A la valenciana,1.3,27,1085,1046,1601,2607
+ESP,Spain,parliament,2019-11-10,0.94,0,350,PACMA,Partido Animalista Contra el Maltrato Animal,Animalist Party Against Mistreatment to Animals,,27,1085,1046,1601,2381
