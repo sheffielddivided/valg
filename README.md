@@ -9,6 +9,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | Side | Beskrivelse |
 |---|---|
 | `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
+| `land/frankrike/` | Valg til Nasjonalforsamlingen 1958–2024: flertallsvalg i to omganger, stemmer og seter per partifamilie og blokk, hvordan kretsene avgjøres i andre runde, kretskart 2012–2024 med begge omganger og simulator for forholdstallsvalg (bl.a. 1986-ordningen). |
 | `land/tyskland/` | Bundestagsvalg 1949–2025: første- og annenstemmer, sperregrensen, overheng og utjevning (Bundestags størrelse), alle delstater, kart over 299 valgkretser 2021 og 2025 og simulator for 2025-reglene. |
 | `land/spania/` | Kongressvalg 1977–2026: d'Hondt i 52 provinser, vinnerbonus, stemmer per sete, ulik stemmevekt mellom provinsene, provinskart og simulator (bl.a. regioner eller én landskrets). |
 | `land/danmark/` | Folketingsvalg 1953–2026: proporsjonalitet, sperregrensen, rød og blå blokk med de nordatlantiske mandatene, kommunekart 2007–2026 og simulator. |
@@ -84,6 +85,19 @@ node tests/tyskland.test.mjs
 ```
 
 Testen sjekker Bundestags størrelse mot de offisielle tallene, at 2025-reglene (`land/tyskland/valgsystem.js`) gjenskaper 2025-resultatet eksakt, og at 23 kretsvinnere stod uten sete i 2025.
+
+## Data for Frankrike
+
+Kretsresultater for begge omganger 1958–2012 er fra CDSP/Sciences Po (ODbL), 2017–2024 fra innenriksdepartementet, og kretsgrensene fra Etalab, alt via data.gouv.fr. Kretsgrensene (`circ_p10.geojson`) og den utpakkede CDSP-mappen er ikke sjekket inn, men hentes med skriptet.
+
+```bash
+python3 scripts/frankrike/hent_data.py
+python3 scripts/frankrike/bygg_data.py
+cd scripts/kart && npm run frankrike
+node tests/frankrike.test.mjs
+```
+
+Testen sjekker setene for 2017, 2022 og 2024 mot de offisielle tallene, antallet valgt i første omgang og FNs resultater i 1986 og 1993. Verdenskartet (`scripts/kart/bygg_kart.mjs`) beholder bare de europeiske og karibiske delene av Frankrike, ellers faller landet utenfor kartutsnittet.
 
 ## Kartet
 

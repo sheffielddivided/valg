@@ -2,3 +2,5 @@ node_modules/
 __pycache__/
 data/tyskland/raw/*.zip
 scripts/kart/package-lock.json
+data/frankrike/raw/cdsp/
+data/frankrike/raw/circ_p10.geojson

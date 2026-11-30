@@ -9,7 +9,8 @@
     "norge": "node bygg_kommunekart.mjs",
     "danmark": "node bygg_danmark_kommunekart.mjs",
     "spania": "node bygg_spania_kart.mjs",
-    "tyskland": "node bygg_tyskland_kart.mjs"
+    "tyskland": "node bygg_tyskland_kart.mjs",
+    "frankrike": "node bygg_frankrike_kart.mjs"
   },
   "dependencies": {
     "d3-geo": "3.1.1",

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frankrike · Valg til nasjonalforsamlingen</title>
+  <meta name="description" content="Valg til Nasjonalforsamlingen 1958–2024: flertallsvalg i to omganger, stemmer og seter, andre runde og den republikanske fronten, kretskart og simulator for forholdstallsvalg.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <style>
+    .outre { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .outre figure { margin: 0; width: 92px; text-align: center; }
+    .outre svg { width: 92px; height: 72px; display: block; }
+    .outre figcaption { font-size: 11px; color: var(--text-3); line-height: 1.2; }
+    .outre-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+    .outre-chips button { font: inherit; font-size: 11.5px; border: 1px solid var(--border); background: var(--surface); color: var(--text-2); border-radius: 6px; padding: 2px 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+    .outre-chips button[aria-pressed="true"] { outline: 2px solid var(--text); }
+    .r2-cands { margin-top: 14px; }
+    .cand-list { list-style: none; padding: 0; margin: 6px 0 0; font-size: 13px; }
+    .cand-list li { display: flex; justify-content: space-between; gap: 8px; padding: 3px 0; border-bottom: 1px solid var(--border); }
+    .cand-list li span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#andre-runde" class="hide-sm">Andre runde</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Frankrike · Valg til nasjonalforsamlingen 1958–2024</div>
+        <h1>To valgomganger: et system som forsterker vinnerne</h1>
+        <p class="lead muted">Nasjonalforsamlingen velges i enmannskretser, for tiden 577. Får en kandidat over halvparten av stemmene i første omgang, er hen valgt. Ellers går de beste videre til en andre omgang uka etter, der flest stemmer vinner. Studien dekker alle 17 valg i Den femte republikk fra 1958 til 2024, med resultater for hver valgkrets og begge omganger.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Nei – sjelden i nærheten</h3>
+            <p>Målt mot stemmene i første omgang har Gallagher-indeksen i snitt vært 15,4, langt over de proporsjonale systemene i Norden og Tyskland. Vinneren får en stor bonus. Gaullistene og deres allierte fikk 75 prosent av setene med 45 prosent av stemmene i 1968, UMP 61 prosent med 33 prosent i 2002, og Macron-leiren 64 prosent med 35 prosent i 2017.</p>
+          </div>
+          <div>
+            <h3>Andre runde straffer dem ingen vil samarbeide med</h3>
+            <p>I andre omgang trekker partier seg ofte for å stoppe en felles motstander. Front national fikk 12,4 prosent i 1993 og 14,9 prosent i 1997, men 0 og 1 sete. I 2024 var RN og Ciottis utbrytere størst med 33,2 prosent og ledet etter første omgang i 258 av kretsene som gikk til andre runde. De vant bare 104 av dem.</p>
+          </div>
+          <div>
+            <h3>Ett valg med forholdstall</h3>
+            <p>I 1986 ble Nasjonalforsamlingen valgt med forholdstall i hvert departement (d'Hondt, 5 prosent sperregrense). Gallagher-indeksen falt til 7,1, og FN fikk 35 seter med 9,9 prosent av stemmene. Ordningen ble avskaffet allerede før valget i 1988.</p>
+          </div>
+          <div>
+            <h3>2024: mer proporsjonalt, men av tilfeldige grunner</h3>
+            <p>Med tre omtrent like store blokker ble utslaget i 2024 lite: Gallagher-indeksen var 7,3, blant de laveste i perioden. Nouveau Front populaire fikk 30,8 prosent av setene med 28,0 prosent av stemmene, mens RN og allierte fikk 24,6 prosent av setene med 33,2 prosent av stemmene.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Nasjonalforsamlingen</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: like mange seter fordelt proporsjonalt etter stemmene i første omgang (Sainte-Laguë, uten sperregrense).</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser andelen av stemmene i første omgang, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til ren proporsjonalitet.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer, 1. omgang</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis tabell for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1958–2024</div>
+        <h2 id="tid-tittel">Store utslag, i alle retninger</h2>
+        <p class="narrow muted">Avstanden mellom stemmer og seter har variert mye fra valg til valg, men har nesten alltid vært stor. Klikk på et punkt for å se valget i detalj. Til og med 1986 omfatter tallene bare Frankrike metropolitaine.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største parti</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Blokkene: stemmer og seter</h3><p class="small muted">Andel av stemmene i første omgang (lys) og av setene (mørk) for venstresiden, sentrum, høyresiden og ytre høyre.</p></figcaption>
+            <div class="seg" role="group" aria-label="Blokk" data-seg="bloc">
+              <button type="button" data-v="V" aria-pressed="true">Venstre</button>
+              <button type="button" data-v="S" aria-pressed="false">Sentrum</button>
+              <button type="button" data-v="H" aria-pressed="false">Høyre</button>
+              <button type="button" data-v="Y" aria-pressed="false">Ytre høyre</button>
+            </div>
+          </div>
+          <div id="bloc-chart" class="chart"></div>
+          <div class="legend-row small" id="bloc-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene i første omgang eller av setene, gruppert i partifamilier.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="andre-runde" aria-labelledby="r2-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Andre runde</div>
+        <h2 id="r2-tittel">Hvem vinner når det avgjøres i andre omgang?</h2>
+        <p class="narrow muted">Til andre omgang går kandidater med minst 12,5 prosent av de registrerte velgerne (siden 1976; kravet var lavere før), og alltid de to beste. Mange trekker seg likevel før andre runde, særlig for å stoppe ytre høyre. Figurene viser hvordan kretsene ble avgjort, og hvor ofte den som ledet etter første omgang, endte som vinner.</p>
+        <figure class="card fig">
+          <figcaption><h3>Hvordan kretsene ble avgjort</h3><p class="small muted">Antall kretser avgjort i første omgang og antall kandidater i andre omgang.</p></figcaption>
+          <div id="contest-chart" class="chart"></div>
+          <div class="legend-row small" id="contest-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Ledet etter første omgang – og vant? <span class="year-out">2024</span></h3><p class="small muted">For kretsene som gikk til andre omgang: antall kretser der partifamilien ledet etter første omgang (lys), og hvor mange av dem den vant (mørk). Velg år øverst på siden eller her.</p></figcaption>
+          <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="r2"></div>
+          <div id="lead-chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 2012–2024</div>
+        <h2 id="krets-tittel">577 kretser, to omganger</h2>
+        <p class="narrow muted">Kretsinndelingen fra 2010 er brukt ved de fire siste valgene, så resultatene kan sammenlignes direkte. Dra og scroll for å zoome. Kretsene utenfor Europa vises som små kart eller knapper under kartet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="wk"><button type="button" data-y="2012">2012</button><button type="button" data-y="2017">2017</button><button type="button" data-y="2022">2022</button><button type="button" data-y="2024">2024</button></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="wkmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Vinner</button>
+            <button type="button" data-v="lead" aria-pressed="false">Ledet etter 1. omgang</button>
+            <button type="button" data-v="share" aria-pressed="false">Andel 1. omgang</button>
+            <button type="button" data-v="how" aria-pressed="false">Avgjort hvordan</button>
+            <button type="button" data-v="flip" aria-pressed="false">Leder tapte</button>
+          </div>
+          <label class="kom-search">Finn valgkrets
+            <input type="search" id="wk-search" list="wk-list" placeholder="Departement eller nummer" autocomplete="off">
+            <datalist id="wk-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="wk-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="wk-map" style="aspect-ratio: 1 / 1"><div class="map-loading muted small">Laster kart …</div></div>
+            <div class="kom-zoom">
+              <button type="button" class="btn" data-zoom="in" aria-label="Zoom inn">+</button>
+              <button type="button" class="btn" data-zoom="out" aria-label="Zoom ut">−</button>
+              <button type="button" class="btn" data-zoom="reset">Hele landet</button>
+              <button type="button" class="btn" data-zoom="paris">Paris</button>
+              <button type="button" class="btn" data-zoom="lyon">Lyon</button>
+              <button type="button" class="btn" data-zoom="marseille">Marseille</button>
+            </div>
+            <div class="outre" id="wk-outre"></div>
+            <div class="outre-chips" id="wk-outre-chips"></div>
+            <div id="wk-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="wk-name">Velg en valgkrets</h3><p class="small muted" id="wk-sub">Klikk i kartet eller søk etter et departement.</p></figcaption>
+            <div id="wk-bars"></div>
+            <div id="wk-cands"></div>
+            <p class="small muted" id="wk-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Forholdstallsvalg brukt på alle valg</h2>
+        <p class="narrow muted">Simulatoren fordeler setene etter stemmene i første omgang. «Departementsvis» er ordningen fra 1986, og gjenskaper 1986-resultatet. «Parallell» beholder kretsvinnerne og legger til ekstra listeseter på landsbasis, slik flere reformforslag har gått ut på. Stemmene er de faktiske; under et annet system ville velgerne og partiene oppført seg annerledes, særlig i første omgang.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="department">Departementsvis (som i 1986)</option>
+                <option value="national">Landsbasis</option>
+                <option value="parallel">Parallell: kretser + listeseter</option>
+              </select>
+            </label>
+            <label id="sim-extra-wrap" hidden>Listeseter i tillegg: <output id="sim-extra-out">100</output>
+              <input type="range" id="sim-extra" min="25" max="300" step="25" value="100">
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt (1986)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">5,0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="5">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til 1986-reglene</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) sammenlignet med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>1958–2012:</strong> Resultater per valgkrets for begge omganger fra Centre de données socio-politiques (CDSP, Sciences Po), publisert på data.gouv.fr under ODbL. Til og med 1986 er tallene samlet per politisk tendens og dekker bare Frankrike metropolitaine (465–555 kretser). Fra 1988 er de per kandidat og dekker hele landet.</li>
+          <li><strong>2017–2024:</strong> Innenriksdepartementets resultater per valgkrets (data.gouv.fr).</li>
+          <li><strong>Kart:</strong> Kretsgrensene fra 2010 (Etalab, data.gouv.fr, Licence Ouverte). Ny-Caledonia, Fransk Polynesia, Wallis og Futuna, Saint-Barthélemy og Saint-Martin og de elleve kretsene for franskmenn i utlandet finnes ikke i kartfilen.</li>
+          <li><strong>Hull:</strong> Tre kretser i Rhône mangler tall i 1967 og 1968. I 1988 og 1993 mangler én krets i CDSP-filen. I 1988 har filen åpenbart feil stemmetall for Saint-Pierre-et-Miquelon.</li>
+        </ul>
+        <h3>Partifamilier</h3>
+        <ul>
+          <li>Kandidatenes politiske merkelapp (nuance) fra innenriksdepartementet og CDSPs tendenser er samlet i 13 familier og fire blokker. Det skjuler forskjeller: venstreunionene NUPES (2022) og Nouveau Front populaire (2024) stilte felles kandidater for LFI, PS, De grønne og PCF og vises derfor som én familie.</li>
+          <li>RI (Giscard) og UDF er regnet til sentrum. Der høyresiden stilte felles kandidater (UDR–RI 1968, UDF–RPR 1981 og 1986, URC 1988), er de regnet til gaullistene.</li>
+        </ul>
+        <h3>Valgordningen</h3>
+        <ul>
+          <li><strong>Første omgang:</strong> Valgt med over halvparten av de gyldige stemmene og minst en fjerdedel av de registrerte velgerne. Vinneren i hver krets er beregnet med denne regelen og stemmetallene i andre omgang.</li>
+          <li><strong>1986:</strong> Forholdstall i hvert departement med d'Hondt og 5 prosent sperregrense. Datasettet har ikke mandatene, så de er beregnet med disse reglene. Fordelingen treffer FNs 35 seter.</li>
+          <li><strong>Mål:</strong> Gallagher-indeksen er regnet mellom stemmene i første omgang og setene, på nivå med partifamiliene.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/frankrike.test.mjs</code> kontrollerer setefordelingen for 2017, 2022 og 2024 mot innenriksdepartementets tall, antallet valgt i første omgang, FNs resultater i 1986 og 1993, og at kretsfilen summerer seg til setene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: CDSP/Sciences Po (ODbL), Ministère de l'Intérieur og Etalab via data.gouv.fr (Licence Ouverte 2.0).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="frankrike.js"></script>
+</body>
+</html>

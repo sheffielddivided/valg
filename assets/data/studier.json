@@ -71,6 +71,18 @@
         "5 % sperregrense",
         "Overhengsmandater"
       ]
+    },
+    {
+      "id": "250",
+      "navn": "Frankrike",
+      "url": "land/frankrike/",
+      "periode": "1958–2024",
+      "ingress": "Valg til Nasjonalforsamlingen i 577 enmannskretser og to omganger. Hvor mye forsterker systemet vinnerne, og hva skjer med ytre høyre i andre runde?",
+      "tags": [
+        "Flertallsvalg",
+        "To omganger",
+        "577 valgkretser"
+      ]
     }
   ]
 }

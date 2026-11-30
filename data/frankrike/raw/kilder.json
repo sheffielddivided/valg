@@ -1,0 +1,34 @@
+{
+ "csv.zip": {
+  "url": "https://static.data.gouv.fr/resources/elections-legislatives-1958-2012/community/20150206-172137/LEGISLATIVES_1958-2012-csv.zip",
+  "sha256": "6779a366438eb88b02035c2d87723d237dcda2a9287d9a57ea376a8a03a8736c"
+ },
+ "leg2017t1_circ.xlsx": {
+  "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-11-et-18-juin-2017-resultats-du-1er-tour/20170613-095447/Leg_2017_Resultats_T1_c.xlsx",
+  "sha256": "ab5e557728db36358d495980c9f32159aaed273b58f59203961bebeabddb680d"
+ },
+ "leg2017t2_circ.xlsx": {
+  "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-11-et-18-juin-2017-resultats-du-2nd-tour/20170620-101625/Leg_2017_Resultats_T2_c.xlsx",
+  "sha256": "4980a4914b41adb11f342521d6094d7f99a67e82a92ac72bd3de056f8273276d"
+ },
+ "leg2022t1_circ.txt": {
+  "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-12-et-19-juin-2022-resultats-definitifs-du-premier-tour/20220614-192511/resultats-par-niveau-cirlg-t1-france-entiere.txt",
+  "sha256": "cf3827f8d14df369a7821d02323ab0aff6031e3e9bf64d62c3a54a96c1545d93"
+ },
+ "leg2022t2_circ.txt": {
+  "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-12-et-19-juin-2022-resultats-definitifs-du-second-tour/20220621-175613/resultats-par-niveau-cirlg-t2-france-entiere.txt",
+  "sha256": "0878a6943a609cf489c7af1f52e38e9152d788995c76ecbba58eb75926962fc7"
+ },
+ "leg2024t1_circ.csv": {
+  "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour/20240710-171413/resultats-definitifs-par-circonscriptions-legislatives.csv",
+  "sha256": "dbeb0214bc9f54d44d4641400177ea93203b0b90d35485a2b4ed4fc3c300ab3f"
+ },
+ "leg2024t2_circ.csv": {
+  "url": "https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-2nd-tour/20240710-170728/resultats-definitifs-par-circonscription.csv",
+  "sha256": "bcc062b9264dcf3dc1eac5463acf1e8743171b86385923e7f770fd9028271083"
+ },
+ "circ_p10.geojson": {
+  "url": "https://static.data.gouv.fr/resources/contours-geographiques-des-circonscriptions-legislatives/20240613-191520/circonscriptions-legislatives-p10.geojson",
+  "sha256": "971151f0f20c328ce11d22aac0877b1bfb44de5fcadcbd817f70eb0615c44efc"
+ }
+}

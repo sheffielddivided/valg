@@ -11,9 +11,8 @@ const all = feature(world, world.objects.countries).features;
 
 // Grovt vindu rundt Europa og Nord-Amerika. Land utenfor vises ikke.
 // Et land tas med hvis midten av avgrensningsboksen ligger i vinduet (Russland tas alltid med).
-const inWindow = (f) => {
-  if (f.properties.name === "Russia") return true;
-  const pts = f.geometry.coordinates.flat(Infinity);
+const centerIn = (coords) => {
+  const pts = coords.flat(Infinity);
   let [x0, y0, x1, y1] = [180, 90, -180, -90];
   for (let i = 0; i < pts.length; i += 2) {
     x0 = Math.min(x0, pts[i]); x1 = Math.max(x1, pts[i]);
@@ -22,7 +21,18 @@ const inWindow = (f) => {
   const [cx, cy] = [(x0 + x1) / 2, (y0 + y1) / 2];
   return cx < -30 ? cy > 8 && cx > -170 : cy > 27 && cx < 60;
 };
-const kept = all.filter((f) => f.geometry && inWindow(f) && f.properties.name !== "Antarctica")
+const inWindow = (f) => f.properties.name === "Russia" || centerIn(f.geometry.coordinates);
+// Land med fjerne oversjøiske områder (Frankrike med Fransk Guyana, Réunion osv.) har midten av
+// avgrensningsboksen utenfor vinduet. For dem beholdes bare delene som ligger i vinduet.
+const trim = (f) => {
+  if (inWindow(f) || f.geometry.type !== "MultiPolygon") return f;
+  // Største del (målt i grader²) må ligge i vinduet, ellers holdes landet utenfor.
+  const size = (poly) => { const p = poly[0]; let a = 0; for (let i = 0, j = p.length - 1; i < p.length; j = i++) a += (p[j][0] - p[i][0]) * (p[j][1] + p[i][1]); return Math.abs(a); };
+  const main = f.geometry.coordinates.reduce((a, b) => (size(b) > size(a) ? b : a));
+  if (!centerIn(main)) return f;
+  return { ...f, geometry: { type: "MultiPolygon", coordinates: f.geometry.coordinates.filter((poly) => centerIn(poly)) } };
+};
+const kept = all.filter((f) => f.geometry && f.properties.name !== "Antarctica").map(trim).filter(inWindow)
   .map((f) => ({ type: "Feature", id: f.id ?? f.properties.name, properties: { name: f.properties.name }, geometry: f.geometry }));
 
 let topo = topology({ land: { type: "FeatureCollection", features: kept } });
