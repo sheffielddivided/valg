@@ -1,0 +1,47 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37185/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"AWA","Description":"Anti-Woningnood Aktie","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"BP","Description":"Boeren-Partij","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"CPN","Description":"Communistische Partij van Nederland","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"D'66","Description":"Democraten '66","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"DMP","Description":"Democratische Middenpartij, onstaan na scheuring in de Nederlandse\r\nMiddenstands Partij.","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"DS'70","Description":"Democratisch Socialisten '70","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"KVP","Description":"Katholieke Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"Lijst Stam","Description":"Lijst Ir.W.Stam","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"NMP","Description":"Nederlandse Middenstands Partij","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"NRP","Description":"Nieuwe Roomse Partij","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"PPR","Description":"Politieke Partij Radicalen","CategoryGroupID":null
+    },{
+      "Key":"15","Title":"PSP","Description":"Pacifistisch Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"16","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"PvhR","Description":"Partij van het Recht","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"RKPN","Description":"Rooms Katholieke Partij Nederland","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"20","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

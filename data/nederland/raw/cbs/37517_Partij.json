@@ -1,0 +1,31 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37517/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CPN","Description":"Communistische Partij Nederland \"De Waarheid\"","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"KVP","Description":"Katholieke Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"Lijst-Welter","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"06","Title":"Middenstandspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"07","Title":"Onafhankelijke Nationale Groep","Description":"Onafhankelijke Nationale Groep (Feuilletau de Bruyn)","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"PvW/SDAP","Description":"Partij voor Wereldregering / Oude\r\nSociaal-Democratische Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"Revolutionnair Communistische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"11","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie, onstaan uit\r\nPartij van de Vrijheid en deels uit de Vrijzinnige\r\nDemocratische Bond","CategoryGroupID":null
+    }
+  ]
+}

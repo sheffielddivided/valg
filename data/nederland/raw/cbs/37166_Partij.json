@@ -1,0 +1,63 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37166/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"CDA","Description":"Christen Democratisch App\u00e8l","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CP","Description":"Centrumpartij","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CPN","Description":"Communistische Partij van Nederland","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"D'66","Description":"Democraten '66","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"DS'70","Description":"Democratisch Socialisten '70","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"DVP","Description":"DE VREDE PARTIJ","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"EVP","Description":"Evangelische Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"GMO","Description":"GOD MET ONS","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"IKB","Description":"Internationale Kommunistenbond","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"KP","Description":"Kleine Partij","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"LN","Description":"Leefbaar Nederland","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"NEP","Description":"Nederlandse Evolutie Partij","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"NVU","Description":"Nederlandse Volks-Unie","CategoryGroupID":null
+    },{
+      "Key":"15","Title":"PLN","Description":"Partij tot Likwidatie van Nederland","CategoryGroupID":null
+    },{
+      "Key":"16","Title":"PPR","Description":"Politieke Partij Radicalen","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"PSP","Description":"Pacifistisch Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"PVR","Description":"Partij van Rijksgenoten","CategoryGroupID":null
+    },{
+      "Key":"20","Title":"R'81","Description":"Realisten 81","CategoryGroupID":null
+    },{
+      "Key":"21","Title":"RKPN","Description":"Rooms Katholieke Partij Nederland","CategoryGroupID":null
+    },{
+      "Key":"22","Title":"RPF","Description":"Reformatorische Politieke Federatie","CategoryGroupID":null
+    },{
+      "Key":"23","Title":"RVP","Description":"Rechtse-Volkspartij, onstaan uit de Boeren-Partij.","CategoryGroupID":null
+    },{
+      "Key":"24","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"25","Title":"SOS","Description":"SAMEN OVERLEVEN OF STERVEN","CategoryGroupID":null
+    },{
+      "Key":"26","Title":"SP","Description":"Socialistiese Partij","CategoryGroupID":null
+    },{
+      "Key":"27","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    },{
+      "Key":"28","Title":"WE-WE-BEW","Description":"wereld welzijns bewustwording","CategoryGroupID":null
+    }
+  ]
+}

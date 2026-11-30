@@ -1,0 +1,45 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/70148NED/$metadata#Cbs.OData.WebAPI.Partijen","value":[
+    {
+      "Key":"50","Title":"Totaal alle partijen","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"Alliantie Vernieuwing en Democratie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CDA","Description":"Christen Democratisch App\u00e8l","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"ChristenUnie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"04","Title":"D66","Description":"Democraten 66","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"De Conservatieven.nl","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"06","Title":"DUURZAAM NEDERLAND","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"07","Title":"GROENLINKS","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"08","Title":"LEEFBAAR NEDERLAND","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"LPF","Description":"Lijst Pim Fortuyn","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"Lijst Veldhoen","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"11","Title":"NCPN","Description":"Nieuwe Communistische Partij","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"Partij van de Toekomst","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"15","Title":"Partij voor de Dieren","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"16","Title":"Ratelband","Description":"blanco lijst met als eerste kandidaat de heer Ratelband","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"SP","Description":"Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"Vooruitstrevende Integratie Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"20","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

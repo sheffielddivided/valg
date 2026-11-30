@@ -1,0 +1,105 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37733/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"60","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"ANV","Description":"Algemeen Nederlandse Vrouwenorganisatie","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"Bezuinigingsbond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"04","Title":"Christelijk Democratische Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"05","Title":"Christelijke-Sociale Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"06","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"CPN","Description":"Communistische Partij, in 1918 de\r\nSociaal-Democratische Partij","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"Democratische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"Groep Braam","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"10","Title":"Groep Van der Zwaag","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"11","Title":"Grondpartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"12","Title":"Hervormd Gereformeerde Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"13","Title":"Huiseigenarenpartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"14","Title":"Kiesvereniging Algemeen Belang","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"15","Title":"Kleine Middenstandspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"16","Title":"Kunstenaarspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"17","Title":"Liberale groep","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"18","Title":"Liberale Staatspartij","Description":"Liberale Staatspartij \"De Vrijheidsbond\", ontstaan uit de\r\nBond v. Vrije Liberalen, Economische Bond, Liberale Unie,\r\nNeutrale Partij en Middenstandspartij.","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"Lijst Bleeker","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"20","Title":"Lijst Brinkman","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"21","Title":"Lijst Busch","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"22","Title":"Lijst Coppenolle","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"23","Title":"Lijst De Ruiter","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"24","Title":"Lijst Groenendaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"25","Title":"Lijst Schouten","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"26","Title":"Lijst v.d. Werf","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"27","Title":"Lijst Verweij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"28","Title":"Lijsten Arts","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"29","Title":"NBB","Description":"Nederlandse Bond van Belastingbetalers","CategoryGroupID":null
+    },{
+      "Key":"30","Title":"Neutraal blok Middenstanders","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"31","Title":"Nieuwe Katholieke Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"32","Title":"Onafhankelijke Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"33","Title":"Partij voor Pensioenbelangen","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"34","Title":"Patrici\u00ebrsbond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"35","Title":"Plattelandersbond (links)","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"36","Title":"Plattelandersbond (rechts)","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"37","Title":"Plattelandspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"38","Title":"Protestantse Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"39","Title":"Rapaille-partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"40","Title":"Revolutionaire Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"41","Title":"Rooms-Katholieke Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"43","Title":"SDAP","Description":"Sociaal-Democratische Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"42","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"44","Title":"Socialistische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"45","Title":"Vaderlandsche Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"46","Title":"Volkswelvaartspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"47","Title":"Vrijdenkers","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"48","Title":"Vrije Middenstandspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"49","Title":"Vrijzinnig Democratische Bond","Description":null,"CategoryGroupID":null
+    }
+  ]
+}

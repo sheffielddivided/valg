@@ -1,0 +1,31 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37635/$metadata#Cbs.OData.WebAPI.TypedDataSet","value":[
+    {
+      "ID":0,"Partij":"50","GeldigeStemmen_1":5999531.0,"InVanTotaalGeldigeStemmen_2":100.0,"Totaal_3":150.0,"Mannen_4":136.0,"Vrouwen_5":14.0
+    },{
+      "ID":1,"Partij":"01","GeldigeStemmen_1":563091.0,"InVanTotaalGeldigeStemmen_2":9.4,"Totaal_3":14.0,"Mannen_4":14.0,"Vrouwen_5":0.0
+    },{
+      "ID":2,"Partij":"02","GeldigeStemmen_1":39423.0,"InVanTotaalGeldigeStemmen_2":0.7,"Totaal_3":0.0,"Mannen_4":0.0,"Vrouwen_5":0.0
+    },{
+      "ID":3,"Partij":"03","GeldigeStemmen_1":34723.0,"InVanTotaalGeldigeStemmen_2":0.6,"Totaal_3":0.0,"Mannen_4":0.0,"Vrouwen_5":0.0
+    },{
+      "ID":4,"Partij":"04","GeldigeStemmen_1":486429.0,"InVanTotaalGeldigeStemmen_2":8.1,"Totaal_3":12.0,"Mannen_4":11.0,"Vrouwen_5":1.0
+    },{
+      "ID":5,"Partij":"05","GeldigeStemmen_1":144542.0,"InVanTotaalGeldigeStemmen_2":2.4,"Totaal_3":3.0,"Mannen_4":3.0,"Vrouwen_5":0.0
+    },{
+      "ID":6,"Partij":"06","GeldigeStemmen_1":39972.0,"InVanTotaalGeldigeStemmen_2":0.7,"Totaal_3":0.0,"Mannen_4":0.0,"Vrouwen_5":0.0
+    },{
+      "ID":7,"Partij":"07","GeldigeStemmen_1":1895914.0,"InVanTotaalGeldigeStemmen_2":31.6,"Totaal_3":49.0,"Mannen_4":45.0,"Vrouwen_5":4.0
+    },{
+      "ID":8,"Partij":"08","GeldigeStemmen_1":1317.0,"InVanTotaalGeldigeStemmen_2":0.0,"Totaal_3":0.0,"Mannen_4":0.0,"Vrouwen_5":0.0
+    },{
+      "ID":9,"Partij":"09","GeldigeStemmen_1":110499.0,"InVanTotaalGeldigeStemmen_2":1.8,"Totaal_3":2.0,"Mannen_4":2.0,"Vrouwen_5":0.0
+    },{
+      "ID":10,"Partij":"10","GeldigeStemmen_1":1821285.0,"InVanTotaalGeldigeStemmen_2":30.4,"Totaal_3":48.0,"Mannen_4":43.0,"Vrouwen_5":5.0
+    },{
+      "ID":11,"Partij":"11","GeldigeStemmen_1":129678.0,"InVanTotaalGeldigeStemmen_2":2.2,"Totaal_3":3.0,"Mannen_4":3.0,"Vrouwen_5":0.0
+    },{
+      "ID":12,"Partij":"12","GeldigeStemmen_1":732658.0,"InVanTotaalGeldigeStemmen_2":12.2,"Totaal_3":19.0,"Mannen_4":15.0,"Vrouwen_5":4.0
+    }
+  ]
+}

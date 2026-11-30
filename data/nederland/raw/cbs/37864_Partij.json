@@ -1,0 +1,59 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37864/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"ADP","Description":"Algemeen Democratische Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"AOV","Description":"ALGEMEEN OUDEREN VERBOND","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CD","Description":"Centrumdemocraten","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"CDA","Description":"Christen Democratisch App\u00e8l","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"CP86","Description":"Centrumpartij '86","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"D66","Description":"Democraten 66","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"DG","Description":"De Groenen","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"DNP","Description":"De Nieuwe Partij","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"GL","Description":"GROENLINKS","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"LP","Description":"Libertarische Partij","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"NCPN","Description":"Nieuwe Communistische Partij","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"NWP","Description":"Natuurwetpartij","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"PDA","Description":"Patriottisch Democratisch App\u00e8l","CategoryGroupID":null
+    },{
+      "Key":"15","Title":"PMR","Description":"Partij voor Milieu en Recht","CategoryGroupID":null
+    },{
+      "Key":"16","Title":"PSP92","Description":"PSP '92","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"RPF","Description":"Reformatorische Politieke Federatie","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"S93","Description":"Solidair '93","CategoryGroupID":null
+    },{
+      "Key":"20","Title":"SAP","Description":"SAP - Rebel","CategoryGroupID":null
+    },{
+      "Key":"21","Title":"SBP","Description":"Solidariteit Boerenpartij","CategoryGroupID":null
+    },{
+      "Key":"22","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"23","Title":"SP","Description":"Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"24","Title":"U55","Description":"UNIE 55+","CategoryGroupID":null
+    },{
+      "Key":"25","Title":"VIP","Description":"Vrije Indische Partij","CategoryGroupID":null
+    },{
+      "Key":"26","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

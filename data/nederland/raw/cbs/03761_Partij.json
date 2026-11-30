@@ -1,0 +1,41 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/03761/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"Boeren-Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"CNVP","Description":"Christelijk Nationale Volkspartij, onstaan uit Positief Christelijk\r\nNationale Unie (Lijst van Os / Poot).","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"CPN","Description":"Communistische Partij Nederland","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"KVP","Description":"Katholieke Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"Liberale Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"08","Title":"Lijst Grol","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"10","Title":"LU/VV","Description":"Liberale Unie / Veilig Verkeer en 100 000\r\nwoningen per jaar","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"Nieuw-Democratische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"12","Title":"Partij Economisch App\u00e8l","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"13","Title":"PSP","Description":"Pacifistisch Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"15","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"16","Title":"Volksreferendum","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"17","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/71277NED/$metadata#Cbs.OData.WebAPI.DataProperties","value":[
+    {
+      "odata.type":"Cbs.OData.Dimension","ID":0,"Position":0,"ParentID":null,"Type":"Dimension","Key":"Partijen","Title":"Partijen","Description":null
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":1,"Position":1,"ParentID":null,"Type":"Topic","Key":"GeldigeStemmen_1","Title":"Geldige stemmen","Description":"Geldige stemmen: stemmen uitgebracht door kiesgerechtigde personen.\r\n&nbsp;\r\nKiesgerechtigde personen\r\nVoor de verkiezing van de Tweede Kamer der Staten-Generaal zijn in\r\nprincipe alle personen met de Nederlandse nationaliteit kiesgerechtigd, of\r\nzij nu woonachtig zijn in Nederland of in het buitenland. Op de dag van de\r\nstemming moet wel de 18 jarige leeftijd zijn bereikt. Tot 1919 konden\r\nalleen mannen vanaf 25 jaar stemmen. Vanaf 1919 kunnen vrouwen ook\r\nstemmen. De minimale leeftijd voor het actief kiesrecht werd in 1946\r\nverlaagd van 25 naar 23 jaar. Vervolgens in 1963 van 23 naar 21 jaar, en\r\nten slotte in 1972 van 21 naar 18 jaar.\r\nBepalingen betreffende het kiesrecht en de verkiezingen zijn geregeld bij\r\nde Kieswet van 28 september 1989 (Stb. 423).","Datatype":"Double","Unit":"aantal","Decimals":0,"Default":"Zero"
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":2,"Position":2,"ParentID":null,"Type":"Topic","Key":"GeldigeStemmenRelatief_2","Title":"Geldige stemmen, relatief","Description":"Geldige stemmen per partij per 100 van het totaal aantal geldige stemmen.","Datatype":"Double","Unit":"%","Decimals":1,"Default":"Zero"
+    },{
+      "odata.type":"Cbs.OData.TopicGroup","ID":3,"Position":null,"ParentID":null,"Type":"TopicGroup","Key":"","Title":"Zetelverdeling naar geslacht","Description":null
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":4,"Position":3,"ParentID":3,"Type":"Topic","Key":"TotaalMannenEnVrouwen_3","Title":"Totaal mannen en vrouwen","Description":null,"Datatype":"Double","Unit":"aantal","Decimals":0,"Default":"Zero"
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":5,"Position":4,"ParentID":3,"Type":"Topic","Key":"Mannen_4","Title":"Mannen","Description":null,"Datatype":"Double","Unit":"aantal","Decimals":0,"Default":"Zero"
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":6,"Position":5,"ParentID":3,"Type":"Topic","Key":"Vrouwen_5","Title":"Vrouwen","Description":null,"Datatype":"Double","Unit":"aantal","Decimals":0,"Default":"Zero"
+    }
+  ]
+}

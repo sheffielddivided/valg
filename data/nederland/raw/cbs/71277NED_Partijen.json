@@ -1,0 +1,55 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/71277NED/$metadata#Cbs.OData.WebAPI.Partijen","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"Ad Bos Collectief","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"02","Title":"Christen Democratisch App\u00e8l","Description":"Christen Democratisch App\u00e8l (CDA)\r\nPartij die in in 1980 is ontstaan uit Anti-Revolutionaire Partij (ARP),\r\nChristelijk-Historische Unie (CHU) en Katholieke Volkspartij (KVP). In\r\n1973 hadden deze partijen al een federatie opgericht onder dezelfde naam.\r\nDeze federatie deed in 1977 mee aan de Tweede-Kamerverkiezingen.","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"ChristenUnie","Description":"Partij die in 2000 ontstond als samenwerkingsverband tussen Gereformeerd\r\nPolitiek Verbond (GPV) en Reformatorisch Politieke Federatie (RPF). In\r\n2004 is de partij officieel opgericht, maar sinds 2001 werd de naam\r\nChristenUnie al gebruikt.","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"Continue Directe Democratie Partij CDDP","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"05","Title":"Democraten 66 (D66)","Description":"Democraten 66 (tot 1986 afgekort als D'66)\r\nPartij die is opgericht in 1966.","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"E\u00e9nNL","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"07","Title":"Fortuyn","Description":"Lijst Pim Fortuyn\r\n(officieel heet de partij: Politieke Vereniging Lijst Pim Fortuyn)\r\nDeze partij is in 2002 opgericht na de breuk tussen Pim Fortuyn en\r\nLeefbaar Nederland. In 2006 nam de partij deel aan de verkiezingen onder\r\nde naam Lijst vijf Fortuyn.","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"Groen Vrij Internet Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"GROENLINKS","Description":"Partij die in 1990 is ontstaan door samenvoeging van de Pacifistisch-\r\nSocialistische Partij (PSP), de Politieke Partij Radicalen (PPR), de\r\nEvangelische Volkspartij (EVP) en de Communistische Partij van Nederland\r\n(CPN). In 1989 vormden de vier partijen al een gezamenlijke kieslijst\r\nvoor de Tweede Kamerverkiezingen onder de naam GROENLINKS.","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"Groep Wilders / Partij voor de Vrijheid","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"11","Title":"Liberaal Democratische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"12","Title":"Lijst Poortman","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"13","Title":"Lijst Potmis","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"14","Title":"LRVP - het Zeteltje","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"15","Title":"Nederland Transparant","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"16","Title":"Partij van de Arbeid (PvdA)","Description":"Partij van de Arbeid (PvdA)\r\nDe partij is in 1946 ontstaan uit de vooroorlogse Sociaal Democratische\r\nArbeiderspartij (SDAP), Vrijzinnig Democratische Bond (VDB) en\r\nChristelijk Democratische Unie (CDU). In 1948 verlieten een aantal leden\r\nde partij om samen met de Partij van de Vrijheid (PvdV) de Volkspartij\r\nvoor Vrede en Democratie (VVD) op te richten. In 1970 verlieten wederom\r\neen aantal leden de partij, hieruit ontstond Democratisch-Socialisten '70\r\n(DS'70).","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"Partij voor de Dieren","Description":"Partij die in 2002 is opgericht.","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"PVN - Partij voor Nederland","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"19","Title":"SMP","Description":"Solide Multiculturele Partij","CategoryGroupID":null
+    },{
+      "Key":"20","Title":"SP (Socialistische Partij)","Description":"Socialistische Partij\r\nPartij die in 1971 ontstond uit de Kommunistiese Partij Nederland/\r\nMarxisties Leninisties (KPN/ML). Dit was een afsplitsing van de\r\nKommunistiese Eenheidsbeweging Nederland/marxistisch-leninistisch (KEN of\r\nKEN(ml)). De KEN(ml) was op haar beurt ontstaan als een afsplitsing van\r\nde Communistische Partij van Nederland (CPN). KPN/ML heeft in 1972 haar\r\nnaam veranderd in Socialistiese Partij (SP, sinds maart 1993 geschreven\r\nals Socialistische Partij).","CategoryGroupID":null
+    },{
+      "Key":"21","Title":"Staatkundig Gereformeerde Partij (SGP)","Description":"Staatkundig Gereformeerde Partij\r\nPartij die werd opgericht in 1918.","CategoryGroupID":null
+    },{
+      "Key":"22","Title":"Tamara's Open Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"23","Title":"VERENIGDE SENIOREN PARTIJ","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"24","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie\r\nPartij die in 1948 is opgericht door de Partij van de Vrijheid (PvdV) en\r\noud-leden van de Vrijzinnige Democratische Bond (VDB). De VDB was daaraan\r\nvoorafgaand opgegaan in de Partij van de Arbeid (PvdA). Enkele leden van\r\nde VDB waren het hier niet mee eens. Het grootste deel van de partij werd\r\ngevormd door de organisatie van de PvdV. De PvdV is in 1946 opgericht als\r\nnaoorlogse voortzetting van de Liberale Staatspartij (LSP).","CategoryGroupID":null
+    }
+  ]
+}

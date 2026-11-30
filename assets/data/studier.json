@@ -119,6 +119,18 @@
         "Flertallsbonus",
         "Blandet system"
       ]
+    },
+    {
+      "id": "528",
+      "navn": "Nederland",
+      "url": "land/nederland/",
+      "periode": "1918–2025",
+      "ingress": "Tweede Kamer velges med rent forholdstall i én landsdekkende krets. Hvor nøyaktig blir det, og hva koster det i form av oppsplitting og lange regjeringsforhandlinger?",
+      "tags": [
+        "Forholdstall",
+        "Én valgkrets",
+        "d'Hondt"
+      ]
     }
   ]
 }

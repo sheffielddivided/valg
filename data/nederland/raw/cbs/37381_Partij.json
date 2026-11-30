@@ -1,0 +1,27 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37381/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CPN","Description":"Communistische Partij Nederland","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"KVP","Description":"Katholieke Volkspartij, sinds 1953 inclusief\r\nde Katholieke Nationale Partij (Welter).","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"Nationale Oppositie Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"07","Title":"Nationale Unie (Algemeen Christelijk)","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"08","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37388/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"02","Title":"Actie Bouwman","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"Algemeen Belang","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"03","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"Christelijk Democratische Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"04","Title":"Christelijk Nationale Actie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"06","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"CPN","Description":"Communistische Partij Nederland, in 1933\r\nCommunistische Partij Holland","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"Hervormd Gereformeerde Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"Katholiek Democratische Partij","Description":"Katholieke Democratische Partij, in 1933\r\nRoomsch Katholieke Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"Liberale Staatspartij","Description":"Liberale Staatspartij \"De Vrijheidsbond\"","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"NBTMP","Description":"Nationale Boeren-, Tuinders- en Middenstandspartij","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"Nederlandsch Volksfascisme","Description":"Nederlandsch Volksfascisme \",Zwart Front\"","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"NSB","Description":"Nationaal Socialistische Beweging","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"NSNAP","Description":"Nationaal-Socialistische-Nederlandsche-Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"15","Title":"Roomsch-Katholieke Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"16","Title":"RSAP","Description":"Revolutionair-Socialistische Arbeiderspartij, in 1933\r\nRevolutionair-Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"SDAP","Description":"Sociaal-Democratische Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"20","Title":"Verbond voor Nationaal Herstel","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"19","Title":"Vrijzinnig-Democratische Bond","Description":null,"CategoryGroupID":null
+    }
+  ]
+}

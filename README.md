@@ -9,6 +9,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | Side | Beskrivelse |
 |---|---|
 | `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
+| `land/nederland/` | Tweede Kamer 1918–2025: stemmer og seter for alle lister i 31 valg, oppsplitting av partisystemet, valgdeltakelse før og etter stemmeplikten, kommunekart 2010–2025 og simulator for sperregrense og fordelingsmetode. |
 | `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
 | `land/usa/` | Representantenes hus 1976–2024 og presidentvalg 1976–2024: stemmer og seter, effektivitetsgap og distriktsgrenser per delstat, valgmannskollegiet og stemmevekt, distriktskart 2024 og simulator for forholdstall og flermannskretser. |
 | `land/canada/` | Underhusvalg 1867–2025: stemmer og seter per parti og provins for alle 45 valg, falske flertall og valg der partiet med flest stemmer tapte, kretskart 2021 (omregnet) og 2025, og simulator for forholdstall og MMP. |
@@ -140,6 +141,19 @@ node tests/italia.test.mjs
 ```
 
 Testen sjekker kammerets størrelse, stemmeandeler for flere partier og år, koalisjonene i 2006, 2013 og 2022 og simulatoren.
+
+## Data for Nederland
+
+1918–2006 er fra CBS StatLine (én tabell per valg med stemmer og seter per liste), 2010–2025 fra Kiesraad via data.overheid.nl (CC0). Kommunegrensene er CBS' generaliserte grenser via cartomap/nl. Zip-filene fra Kiesraad og kartgrunnlaget er ikke sjekket inn, men hentes med skriptet.
+
+```bash
+python3 scripts/nederland/hent_data.py
+python3 scripts/nederland/bygg_data.py
+cd scripts/kart && npm run nederland
+node tests/nederland.test.mjs
+```
+
+Testen sjekker setetallene for alle valg, at dagens fordelingsregel gjenskaper 2021, 2023 og 2025 eksakt, og kjente tall for seter og valgdeltakelse.
 
 ## Kartet
 

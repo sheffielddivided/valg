@@ -13,7 +13,8 @@
     "frankrike": "node bygg_frankrike_kart.mjs",
     "canada": "node bygg_canada_kart.mjs",
     "usa": "node bygg_usa_kart.mjs",
-    "italia": "node bygg_italia_kart.mjs"
+    "italia": "node bygg_italia_kart.mjs",
+    "nederland": "node bygg_nederland_kart.mjs"
   },
   "dependencies": {
     "d3-geo": "3.1.1",

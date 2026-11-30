@@ -1,0 +1,71 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37682/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"40","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"Algemeen Vrijzinnige Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"02","Title":"Algemeene Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"03","Title":"Amsterdamse Politie en Brandweerpartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"04","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"Bond van Christen-Socialisten","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"06","Title":"Bond van Vrije Liberalen","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"07","Title":"Christelijk Democratische Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"08","Title":"Christelijke-Sociale Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"Economische Bond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"11","Title":"Groep Alberda","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"12","Title":"Groep Braam","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"13","Title":"Groep Kuiper","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"14","Title":"Groep Stoffel","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"15","Title":"Groep Van der Zwaag","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"16","Title":"Liberale Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"17","Title":"Middenstandspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"18","Title":"Nationale Bond Protestantse Kiezers","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"19","Title":"Neutrale en Koloniale Bond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"20","Title":"Neutrale Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"21","Title":"Plattelandersbond (links)","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"22","Title":"Plattelandersbond (rechts)","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"23","Title":"Politie-Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"24","Title":"Rooms-Katholieke Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"25","Title":"SDAP","Description":"Sociaal-Democratische Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"26","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"27","Title":"Sociaal-Democratische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"28","Title":"Socialistische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"29","Title":"Verbond Democratische Weermacht","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"30","Title":"Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"31","Title":"Volkswelvaartspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"32","Title":"Vrijzinnig Democratische Bond","Description":null,"CategoryGroupID":null
+    }
+  ]
+}

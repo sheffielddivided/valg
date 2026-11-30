@@ -1,0 +1,27 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37381/$metadata#Cbs.OData.WebAPI.TypedDataSet","value":[
+    {
+      "ID":0,"Partij":"50","GeldigeStemmen_1":5727742.0,"InVanTotaalGeldigeStemmen_2":100.0,"Totaal_3":100,"Mannen_4":91,"Vrouwen_5":9,"Totaal_6":150,"Mannen_7":137,"Vrouwen_8":13
+    },{
+      "ID":1,"Partij":"01","GeldigeStemmen_1":567535.0,"InVanTotaalGeldigeStemmen_2":9.9,"Totaal_3":10,"Mannen_4":10,"Vrouwen_5":0,"Totaal_6":15,"Mannen_7":15,"Vrouwen_8":0
+    },{
+      "ID":2,"Partij":"02","GeldigeStemmen_1":482918.0,"InVanTotaalGeldigeStemmen_2":8.4,"Totaal_3":8,"Mannen_4":7,"Vrouwen_5":1,"Totaal_6":13,"Mannen_7":12,"Vrouwen_8":1
+    },{
+      "ID":3,"Partij":"03","GeldigeStemmen_1":272054.0,"InVanTotaalGeldigeStemmen_2":4.7,"Totaal_3":4,"Mannen_4":4,"Vrouwen_5":0,"Totaal_6":7,"Mannen_7":6,"Vrouwen_8":1
+    },{
+      "ID":4,"Partij":"04","GeldigeStemmen_1":37206.0,"InVanTotaalGeldigeStemmen_2":0.6,"Totaal_3":0,"Mannen_4":0,"Vrouwen_5":0,"Totaal_6":0,"Mannen_7":0,"Vrouwen_8":0
+    },{
+      "ID":5,"Partij":"05","GeldigeStemmen_1":1815310.0,"InVanTotaalGeldigeStemmen_2":31.7,"Totaal_3":33,"Mannen_4":31,"Vrouwen_5":2,"Totaal_6":49,"Mannen_7":47,"Vrouwen_8":2
+    },{
+      "ID":6,"Partij":"06","GeldigeStemmen_1":19503.0,"InVanTotaalGeldigeStemmen_2":0.3,"Totaal_3":0,"Mannen_4":0,"Vrouwen_5":0,"Totaal_6":0,"Mannen_7":0,"Vrouwen_8":0
+    },{
+      "ID":7,"Partij":"07","GeldigeStemmen_1":28960.0,"InVanTotaalGeldigeStemmen_2":0.5,"Totaal_3":0,"Mannen_4":0,"Vrouwen_5":0,"Totaal_6":0,"Mannen_7":0,"Vrouwen_8":0
+    },{
+      "ID":8,"Partij":"08","GeldigeStemmen_1":1872209.0,"InVanTotaalGeldigeStemmen_2":32.7,"Totaal_3":34,"Mannen_4":30,"Vrouwen_5":4,"Totaal_6":50,"Mannen_7":44,"Vrouwen_8":6
+    },{
+      "ID":9,"Partij":"09","GeldigeStemmen_1":129517.0,"InVanTotaalGeldigeStemmen_2":2.3,"Totaal_3":2,"Mannen_4":2,"Vrouwen_5":0,"Totaal_6":3,"Mannen_7":3,"Vrouwen_8":0
+    },{
+      "ID":10,"Partij":"10","GeldigeStemmen_1":502530.0,"InVanTotaalGeldigeStemmen_2":8.8,"Totaal_3":9,"Mannen_4":7,"Vrouwen_5":2,"Totaal_6":13,"Mannen_7":10,"Vrouwen_8":3
+    }
+  ]
+}

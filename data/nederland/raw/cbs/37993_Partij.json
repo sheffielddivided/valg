@@ -1,0 +1,115 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37993/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"60","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"Algemeene Arbeidersbond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"02","Title":"Algemeene Democratische Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"03","Title":"Algemeene Nederlandse Fascistenbond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"04","Title":"Algemeene Welvaartspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"05","Title":"Algemene Nederlandse Huurdersbond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"06","Title":"Anti-Crisis Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"07","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"Centraal Democratische Arbeiderspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"11","Title":"Christelijk Democratische Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"Christelijke Arbeiderspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"10","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"CPN","Description":"Communistische Partij Holland, in 1929\r\nLijst De Visser + Lijst Wijnkoop","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"Handeldrijvende Middenstand","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"14","Title":"Hervormd Gereformeerde Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"15","Title":"Hoofd- en Handarbeiders","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"16","Title":"Katholieke Democratische Bond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"52","Title":"Liberale Staatspartij","Description":"Liberale Staatspartij \"De Vrijheidsbond\"","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"Lijst Bongers","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"18","Title":"Lijst De Wit","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"19","Title":"Lijst Eijking","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"20","Title":"Lijst Engels","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"21","Title":"Lijst Groothuis","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"22","Title":"Lijst Jacobs","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"23","Title":"Lijst Triesscheijn","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"24","Title":"Lijst Wolswinkel","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"25","Title":"Limburgsche Federatie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"26","Title":"Marktkooplieden","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"27","Title":"Nationaal Socialistische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"28","Title":"Nationaal Verbond Plicht, Orde, Recht","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"29","Title":"Nationaal Verbond v. Arbeidsbelangen","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"30","Title":"Nationale Werkliedenpartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"31","Title":"NBTMP","Description":"Nationale Boeren-, Tuinders- en Middenstandspartij,\r\nin 1929 Plattelandersbond (links)","CategoryGroupID":null
+    },{
+      "Key":"32","Title":"Nederlandse Bond van Belastingbetalers","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"33","Title":"Nederlandse Fascisten Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"34","Title":"Nieuwe Socialistische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"35","Title":"Onafhankelijke Socialistische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"36","Title":"Onafhankelijke Zakenlui","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"37","Title":"Opbouw en Verbroedering","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"38","Title":"Oranjefascisten","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"39","Title":"Proletarische groep","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"41","Title":"Recht en Vrijheid","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"42","Title":"Revolutionair-Socialistische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"40","Title":"R.K. Bouwvakarbeiders","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"43","Title":"Roomsch-Katholieke Arbeiderspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"44","Title":"Roomsch-Katholieke Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"45","Title":"Rooms-Katholieke Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"46","Title":"SDAP","Description":"Sociaal-Democratische Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"47","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"48","Title":"Universeele Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"49","Title":"Verbond voor Nationaal Herstel","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"50","Title":"Verbond van Nationalisten","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"51","Title":"Voor Algemeen Welzijn","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"53","Title":"Vrijzinnig Democratische Bond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"54","Title":"Zuiderzeepartij","Description":null,"CategoryGroupID":null
+    }
+  ]
+}

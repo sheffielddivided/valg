@@ -1,0 +1,27 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37475/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CPN","Description":"Communistische Partij Nederland \"De Waarheid\",\r\nin 1937 Communistische Partij Nederland.","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"Groep Lopes","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"05","Title":"KVP","Description":"Katholieke Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"Nederlandse Bellamy Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"Partij van de Vrijheid","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"07","Title":"Protestantse Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"08","Title":"PvdA","Description":"Partij van de Arbeid, onstaan uit Sociaal Democratische\r\nArbeiderspartij, Vrijzinnig Democratische Bond en\r\nChristelijk Democratische Unie","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    }
+  ]
+}

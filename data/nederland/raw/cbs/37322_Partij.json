@@ -1,0 +1,47 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37322/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"CDA","Description":"Christen Democratisch App\u00e8l","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CP","Description":"Centrumpartij","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CPN","Description":"Communistische Partij van Nederland","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"D66","Description":"Democraten '66","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"DS'70","Description":"Democratisch Socialisten '70","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"EVP","Description":"Evangelische Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"GMO","Description":"GOD MET ONS","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"KP","Description":"Kleine Partij","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"NVU","Description":"Nederlandse Volks-Unie","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"PPBMWM","Description":"Progressieve Partij voor Behoud van Milieu, Werk en Maatschappij","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"PPR","Description":"Politieke Partij Radicalen","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"PSP","Description":"Pacifistisch Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"15","Title":"RKPN","Description":"Rooms Katholieke Partij Nederland","CategoryGroupID":null
+    },{
+      "Key":"16","Title":"RPF","Description":"Reformatorische Politieke Federatie","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"RVP","Description":"Rechtse-Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"SP","Description":"Socialistiese Partij","CategoryGroupID":null
+    },{
+      "Key":"20","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+ "csv2010.zip": {
+  "url": "https://data.overheid.nl/sites/default/files/dataset/fbf2c39e-b3c8-40c1-b52a-ba5c6b26cf1a/resources/Verkiezingsuitslagen%20Tweede%20Kamer%202010%20%28CSV%20formaat%29.zip",
+  "sha256": "039499337e60542a0f12e94bd38bbed5ba14622dcea35dc43cb5e92bd5604e09"
+ },
+ "csv2012.zip": {
+  "url": "https://data.overheid.nl/sites/default/files/dataset/31362154-3866-407d-97fd-96c9dc2639bc/resources/Verkiezingsuitslagen%20Tweede%20Kamer%202012%20%28CSV%20formaat%29.zip",
+  "sha256": "374fba976f61e067f4994f6236fe1d7327e6580c18d93c04d543c743588b4a22"
+ },
+ "csv2017.zip": {
+  "url": "https://data.overheid.nl/sites/default/files/dataset/5f636036-1634-4c7b-8ac9-8c0b4995ff4d/resources/Verkiezingsuitslagen%20Tweede%20Kamer%202017%20%28CSV%20formaat%29.zip",
+  "sha256": "ff45d7495ddf599a49cd84df9f700268ca3d345557a469ee6406b9b4a1cf35cd"
+ },
+ "eml2017.zip": {
+  "url": "https://data.overheid.nl/sites/default/files/dataset/5f636036-1634-4c7b-8ac9-8c0b4995ff4d/resources/Dataset_TK2017.zip",
+  "sha256": "440f1dbf4f206f9ccf8df184a9a5669a4f7ba5242cce2ec65a1b02e90933e098"
+ },
+ "csv2021.zip": {
+  "url": "https://data.overheid.nl/sites/default/files/dataset/39e9bad4-4667-453f-ba6a-4733a956f6f8/resources/Verkiezingsuitslagen%20Tweede%20Kamer%202021%20%28CSV%20formaat%29.zip",
+  "sha256": "fae801646a0dcb2865ba621e038b0cf33155f779482558c7ed1dc9e67d2ddfe4"
+ },
+ "csv2023.zip": {
+  "url": "https://data.overheid.nl/sites/default/files/dataset/e3fe6e42-06ab-4559-a466-a32b04247f68/resources/Verkiezingsuitslag%20Tweede%20Kamer%202023%20%28CSV%20formaat%29.zip",
+  "sha256": "5fc106bf26e22d6b16e071eb509a09f7b4e13a58f9019a16c185064b4b5895cd"
+ },
+ "csv2025.zip": {
+  "url": "https://data.overheid.nl/sites/default/files/dataset/a16f3352-c9ce-4831-a314-f989d442a258/resources/Verkiezingsuitslag%20Tweede%20Kamer%202025%20%28CSV%20Formaat%29.zip",
+  "sha256": "ffd9b0dbb61ff084577d809cffe40e66b4a42aff34723bd19d77794f3d0a83f5"
+ },
+ "kart/gemeente_2010.topojson": {
+  "url": "https://cartomap.github.io/nl/wgs84/gemeente_2010.topojson",
+  "sha256": "ab9c6b63946b27dbe260ab9f04956b2b00207a2d680a35c475ab1688d9895fe6"
+ },
+ "kart/gemeente_2012.topojson": {
+  "url": "https://cartomap.github.io/nl/wgs84/gemeente_2012.topojson",
+  "sha256": "96e2197c84a6ec9d54606f067305fae37c797007beb771f5231cdc3fcf27d37c"
+ },
+ "kart/gemeente_2021.topojson": {
+  "url": "https://cartomap.github.io/nl/wgs84/gemeente_2021.topojson",
+  "sha256": "178f2efbd388f62043d1b21ee7e33b35db49d2552dc2f4261dd78b9b567ebc97"
+ },
+ "kart/gemeente_2023.topojson": {
+  "url": "https://cartomap.github.io/nl/wgs84/gemeente_2023.topojson",
+  "sha256": "c0aa9954cd51c7e4d0b4b861e5202c0d2aa6061037723926b24616ae9f917ab1"
+ },
+ "kart/gemeente_2025.topojson": {
+  "url": "https://cartomap.github.io/nl/wgs84/gemeente_2025.topojson",
+  "sha256": "0afa5fb45a8fa7449c5c77a2b615a4b9e843885761cd2dd3322fc34249097b5b"
+ },
+ "cbs/": {
+  "url": "https://opendata.cbs.nl/ODataApi/odata",
+  "tables": [
+   "37682",
+   "37733",
+   "37972",
+   "37933",
+   "37993",
+   "37388",
+   "37475",
+   "37517",
+   "37147",
+   "37381",
+   "37635",
+   "03761",
+   "37607",
+   "37299",
+   "37185",
+   "37153",
+   "37166",
+   "37322",
+   "37109",
+   "37613",
+   "37864",
+   "37628",
+   "60045",
+   "70148NED",
+   "71277NED",
+   "37278"
+  ]
+ }
+}

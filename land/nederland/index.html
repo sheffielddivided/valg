@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nederland · Valg til Tweede Kamer</title>
+  <meta name="description" content="Valg til Tweede Kamer 1918–2025: rent landsdekkende forholdstall, oppsplitting av partisystemet, kommunekart og simulator for sperregrenser og fordelingsmetoder.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kommuner" class="hide-sm">Kommuner</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Nederland · Tweede Kamer 1918–2025</div>
+        <h1>Hele landet er én valgkrets</h1>
+        <p class="lead muted">Siden 1918 har de 150 (før 1956: 100) setene i Tweede Kamer blitt fordelt på landsbasis etter partienes stemmetall. Den eneste sperregrensen er stemmetallet for ett sete, i dag 0,67 prosent. Studien dekker alle 31 valg fra 1918 til 2025, med stemmer og seter for hver liste og, fra 2010, stemmer i hver kommune.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Ja – nesten perfekt</h3>
+            <p>Gallagher-indeksen har i snitt vært 1,4, det laveste av alle landene i denne samlingen. Partier med så lite som 0,7 prosent av stemmene får et sete, og vanligvis bare 1–3 prosent av stemmene går til lister som ikke kommer inn. Det finnes ingen regionale valgkretser som kan gi et parti mer eller mindre enn sin andel.</p>
+          </div>
+          <div>
+            <h3>Prisen: mange partier og lange forhandlinger</h3>
+            <p>Etter 2021 satt 17 partier i Tweede Kamer, og etter 2023 og 2025 15. I 2025 ble D66 største parti med 16,9 prosent og 26 seter, like mange som PVV. Det trengs nå tre eller fire partier for et flertall, og regjeringsforhandlingene etter 2021 tok 299 dager.</p>
+          </div>
+          <div>
+            <h3>Søylene som falt</h3>
+            <p>I 50 år delte velgerne seg etter religion og klasse. De katolske og protestantiske partiene hadde rundt halvparten av stemmene fram til 1963. Så kom velgerflukten: de slo seg sammen til CDA i 1977–80, men kristendemokratene har siden falt til 10–15 prosent. Nye partier vokser raskt, fra LPF i 2002 til PVV, BBB og NSC.</p>
+          </div>
+          <div>
+            <h3>Stemmeplikt til 1970</h3>
+            <p>Fram til 1967 var det plikt til å møte opp, og valgdeltakelsen lå på 91–96 prosent. Etter at plikten ble opphevet i 1970, falt den til 79 prosent i 1971. Siden har den variert mellom 73 og 88 prosent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2025</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Tweede Kamer</h3><p class="small muted">Til venstre: det faktiske kammeret. Til høyre: de samme stemmene med 5 prosent sperregrense (d'Hondt), slik mange andre land har. Fargene viser partifamilier.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Listene: stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Lister under 0,5 prosent er utelatt.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis tabell for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1918–2025</div>
+        <h2 id="tid-tittel">Proporsjonalt hele veien – men stadig flere partier</h2>
+        <p class="narrow muted">Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="parties" aria-pressed="false">Partier i kammeret</button>
+              <button type="button" data-v="largest" aria-pressed="false">Største parti</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partifamilienes styrke</h3><p class="small muted">Andel av stemmene eller setene.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kommuner" aria-labelledby="kom-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kommunene 2010–2025</div>
+        <h2 id="kom-tittel">Bibelbeltet, byene og periferien</h2>
+        <p class="narrow muted">Kommunegrensene endres nesten hvert år, og kartet bruker grensene fra valgåret. Velg år og mål. For 2017 er Kiesraads kommunetall ufullstendige, og året er derfor utelatt.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+          </div>
+          <label class="kom-search">Finn kommune
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="nl-map" style="aspect-ratio: 5 / 6"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en kommune</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Sperregrense, metode og størrelse</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på de samme listestemmene med andre regler. Dagens regel (d'Hondt blant lister med minst ett seteantall av stemmene) gjenskaper alle valg fra 1937 til 1972 og fra 2017 eksakt. Fra 1977 til 2012 kunne partier inngå listeforbindelser, som er utelatt her, og før 1937 var reglene litt annerledes; der avviker simuleringen med 1–8 seter.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Sperregrense: <output id="sim-thr-out">ett sete</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="0">
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt (dagens)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="hare">Største brøk (Hare)</option>
+              </select>
+            </label>
+            <label>Antall seter
+              <select id="sim-seats">
+                <option value="150">150</option>
+                <option value="100">100</option>
+                <option value="200">200</option>
+              </select>
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg</h3><p class="small muted">Antall partier i kammeret med de valgte reglene (heltrukket) og faktisk (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>1918–2006:</strong> CBS StatLine, «Verkiezingsuitslag en zetelverdeling Tweede Kamer» (én tabell per valg): gyldige stemmer og seter per liste. Valgdeltakelsen er fra CBS-tabellen «Verkiezingen; uitslagen Tweede Kamer, 1918–2006».</li>
+          <li><strong>2010–2025:</strong> Kiesraad via data.overheid.nl (CC0): stemmer per liste per kommune, og for 2023 og 2025 også seter og valgdeltakelse. For 2017 er landstallene fra Kiesraads totaltelling (EML). Setene 2010–2021 og valgdeltakelsen 2010–2021 er Kiesraads offisielle tall; setene 2021 kontrolleres mot fordelingsregelen.</li>
+          <li><strong>Kart:</strong> CBS' generaliserte kommunegrenser for hvert valgår, via cartomap/nl.</li>
+        </ul>
+        <h3>Partifamilier</h3>
+        <ul>
+          <li>Listene er gruppert i ti familier for å vise utviklingen over 100 år. GroenLinks og PvdA stilte felles liste i 2023 og 2025, og regnes da til sosialdemokratene. NSC (2023) regnes til kristendemokratene, BBB til bondepartiene.</li>
+          <li>Gallagher-indeksen er regnet på listenivå.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/nederland.test.mjs</code> kontrollerer at listenes seter summerer seg til kammerets størrelse for alle valg, at dagens fordelingsregel gjenskaper 2021, 2023 og 2025 eksakt, og kjente tall for seter og valgdeltakelse.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: CBS StatLine, Kiesraad (data.overheid.nl, CC0), cartomap/nl (CBS/PDOK).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="nederland.js"></script>
+</body>
+</html>

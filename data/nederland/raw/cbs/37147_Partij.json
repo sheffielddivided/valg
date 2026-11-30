@@ -1,0 +1,33 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37147/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CPN","Description":"Communistische Partij Nederland, in 1948\r\nCommunistische Partij Nederland \"De Waarheid\"","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"Jong Conservatief Verbond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"06","Title":"Katholieke Nationale Partij (Welter)","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"07","Title":"KVP","Description":"Katholieke Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"Middenstandspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"10","Title":"Partij voor Recht, Vrijheid en Welvaart","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"Socialistische Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"13","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

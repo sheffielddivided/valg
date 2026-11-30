@@ -1,0 +1,39 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/60045/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"CDA","Description":"Christen Democratisch App\u00e8l","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CU","Description":"ChristenUnie","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"D66","Description":"Democraten 66","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"DN","Description":"DUURZAAM NEDERLAND","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"GL","Description":"GROENLINKS","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"LN","Description":"LEEFBAAR NEDERLAND","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"LPF","Description":"Lijst Pim Fortuyn","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"NMP","Description":"Nieuwe Midden Partij","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"PvdT","Description":"Partij van de Toekomst","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"RVP","Description":"Republikeinse Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"SP","Description":"Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"VIP/OU","Description":"Vrije Indische Partij & OUDERENUNIE","CategoryGroupID":null
+    },{
+      "Key":"15","Title":"VSP","Description":"VERENIGDE SENIOREN PARTIJ","CategoryGroupID":null
+    },{
+      "Key":"16","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

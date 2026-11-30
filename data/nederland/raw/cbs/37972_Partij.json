@@ -1,0 +1,69 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37972/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"40","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"Actualisten","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"02","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"Bezuinigingsbond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"04","Title":"Christelijk Democratische Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"05","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"CPN","Description":"Communistische Partij","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"Democratische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"08","Title":"Grondpartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"Hervormd Gereformeerde Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"10","Title":"Landbouwpartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"11","Title":"Liberale Staatspartij","Description":"Liberale Staatspartij \"De Vrijheidsbond\"","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"Middenstandspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"14","Title":"Nieuwe Nationale Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"15","Title":"Partij voor Pensioenbelangen","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"16","Title":"Plattelandersbond (links)","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"17","Title":"Premievrij Staatspensioen","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"18","Title":"Protestantse Volkspartij","Description":"Protestantse Volkspartij, sinds 1923 inclusief de\r\nChristelijk Sociale Partij","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"Rapaille-partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"19","Title":"Rentetrekkers","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"20","Title":"Revolutionair Arbeidscomit\u00e9","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"21","Title":"Roomsch-Katholieke Volkspartij","Description":"Roomsch-Katholieke Volkspartij, in 1922 de\r\nLijsten Arts","CategoryGroupID":null
+    },{
+      "Key":"22","Title":"Rooms-Katholieke Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"23","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"24","Title":"SDAP","Description":"Sociaal-Democratische Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"25","Title":"Socialistische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"26","Title":"Sport-partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"27","Title":"Vaderlandse Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"28","Title":"Vrijdenkers","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"29","Title":"Vrijzinnig Democratische Bond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"30","Title":"Vrijzinnige Christenpartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"31","Title":"Wilde partij","Description":null,"CategoryGroupID":null
+    }
+  ]
+}

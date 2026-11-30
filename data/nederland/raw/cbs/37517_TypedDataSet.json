@@ -1,0 +1,31 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37517/$metadata#Cbs.OData.WebAPI.TypedDataSet","value":[
+    {
+      "ID":0,"Partij":"50","GeldigeStemmen_1":4932959.0,"InVanTotaalGeldigeStemmen_2":100.0,"Totaal_3":100.0,"Mannen_4":95.0,"Vrouwen_5":5.0
+    },{
+      "ID":1,"Partij":"01","GeldigeStemmen_1":651612.0,"InVanTotaalGeldigeStemmen_2":13.2,"Totaal_3":13.0,"Mannen_4":13.0,"Vrouwen_5":0.0
+    },{
+      "ID":2,"Partij":"02","GeldigeStemmen_1":453226.0,"InVanTotaalGeldigeStemmen_2":9.2,"Totaal_3":9.0,"Mannen_4":8.0,"Vrouwen_5":1.0
+    },{
+      "ID":3,"Partij":"03","GeldigeStemmen_1":382001.0,"InVanTotaalGeldigeStemmen_2":7.7,"Totaal_3":8.0,"Mannen_4":8.0,"Vrouwen_5":0.0
+    },{
+      "ID":4,"Partij":"04","GeldigeStemmen_1":1531154.0,"InVanTotaalGeldigeStemmen_2":31.0,"Totaal_3":32.0,"Mannen_4":30.0,"Vrouwen_5":2.0
+    },{
+      "ID":5,"Partij":"05","GeldigeStemmen_1":62376.0,"InVanTotaalGeldigeStemmen_2":1.3,"Totaal_3":1.0,"Mannen_4":1.0,"Vrouwen_5":0.0
+    },{
+      "ID":6,"Partij":"06","GeldigeStemmen_1":40949.0,"InVanTotaalGeldigeStemmen_2":0.8,"Totaal_3":0.0,"Mannen_4":0.0,"Vrouwen_5":0.0
+    },{
+      "ID":7,"Partij":"07","GeldigeStemmen_1":22175.0,"InVanTotaalGeldigeStemmen_2":0.4,"Totaal_3":0.0,"Mannen_4":0.0,"Vrouwen_5":0.0
+    },{
+      "ID":8,"Partij":"08","GeldigeStemmen_1":1263058.0,"InVanTotaalGeldigeStemmen_2":25.6,"Totaal_3":27.0,"Mannen_4":26.0,"Vrouwen_5":1.0
+    },{
+      "ID":9,"Partij":"09","GeldigeStemmen_1":15322.0,"InVanTotaalGeldigeStemmen_2":0.3,"Totaal_3":0.0,"Mannen_4":0.0,"Vrouwen_5":0.0
+    },{
+      "ID":10,"Partij":"10","GeldigeStemmen_1":2224.0,"InVanTotaalGeldigeStemmen_2":0.0,"Totaal_3":0.0,"Mannen_4":0.0,"Vrouwen_5":0.0
+    },{
+      "ID":11,"Partij":"11","GeldigeStemmen_1":116937.0,"InVanTotaalGeldigeStemmen_2":2.4,"Totaal_3":2.0,"Mannen_4":2.0,"Vrouwen_5":0.0
+    },{
+      "ID":12,"Partij":"12","GeldigeStemmen_1":391925.0,"InVanTotaalGeldigeStemmen_2":7.9,"Totaal_3":8.0,"Mannen_4":7.0,"Vrouwen_5":1.0
+    }
+  ]
+}

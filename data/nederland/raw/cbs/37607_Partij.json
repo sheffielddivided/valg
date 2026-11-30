@@ -1,0 +1,53 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37607/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"Boeren-Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"03","Title":"Christen-Democraten Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"04","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"CNVP","Description":"Christelijk Nationale Volkspartij v\u00f3\u00f3r monarchale democratie,\r\nonstaan uit Christelijk Nationale Volkspartij.","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"CPN","Description":"Communistische Partij van Nederland","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"De Noodraad","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"07","Title":"D'66","Description":"Democraten '66","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"KVP","Description":"Katholieke Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"Landsbelangen","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"17","Title":"Liberale Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"12","Title":"Lijst v. Breukelen-Grein","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"13","Title":"Lijst-Germeaux","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"14","Title":"Lijst-Machiela","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"15","Title":"Lijst-Rodermond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"16","Title":"Lijst-Voogd","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"20","Title":"Partij van het Recht","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"21","Title":"Partij voor Ongehuwden","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"18","Title":"PSP","Description":"Pacifistisch Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"22","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"23","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

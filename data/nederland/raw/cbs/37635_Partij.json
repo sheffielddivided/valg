@@ -1,0 +1,31 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37635/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"BP/PLM","Description":"Boeren-Partij / Partij voor Landbouw en Middenstand.","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"Bruggroep","Description":"Bruggroep (Dissidente Communisten, lijst Wagenaar)","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"CPN","Description":"Communistische Partij Nederland","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"KVP","Description":"Katholieke Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"PCNU","Description":"Positief Christelijk Nationale Unie (Lijst van Os / Poot).","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"PSP","Description":"Pacifistisch Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

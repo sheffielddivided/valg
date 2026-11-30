@@ -1,0 +1,51 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37628/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AOV/U","Description":"ALGEMEEN OUDEREN VERBOND/UNIE 55+","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CD","Description":"Centrumdemocraten","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CDA","Description":"Christen Democratisch App\u00e8l","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"D66","Description":"Democraten 66","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"DG","Description":"De Groenen","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"GL","Description":"GROENLINKS","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"HKC","Description":"Het Kiezers Collectief","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"ID/J","Description":"IdeALISTEN/JIJ","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"KPP","Description":"Katholiek Politieke Partij","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"NCPN","Description":"Nieuwe Communistische Partij","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"NM","Description":"NEDERLAND-MOBIEL","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"NMP","Description":"Nederlandse Middenstandspartij","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"NSOV","Description":"NIEUW SOLIDAIR OUDEREN VERBOND","CategoryGroupID":null
+    },{
+      "Key":"15","Title":"NWP","Description":"Natuurwetpartij","CategoryGroupID":null
+    },{
+      "Key":"16","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"RPF","Description":"Reformatorische Politieke Federatie","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"S2000","Description":"Senioren 2000","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"20","Title":"SP","Description":"Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"21","Title":"VIP","Description":"Vrije Indische Partij","CategoryGroupID":null
+    },{
+      "Key":"22","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}

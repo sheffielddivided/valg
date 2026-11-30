@@ -1,0 +1,61 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37109/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"15","Title":"AR'85","Description":"Anti Revolutionairen '85","CategoryGroupID":null
+    },{
+      "Key":"20","Title":"BRUM","Description":"Lijst Brummer","CategoryGroupID":null
+    },{
+      "Key":"16","Title":"CD","Description":"Centrumdemocraten","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"CDA","Description":"Christen Democratisch App\u00e8l","CategoryGroupID":null
+    },{
+      "Key":"01","Title":"CP","Description":"Centrumpartij","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CPN","Description":"Communistische Partij van Nederland","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"D66","Description":"Democraten 66","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"EVP","Description":"Evangelische Volkspartij","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"FG","Description":"Federatie Groenen","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"GMO","Description":"GOD MET ONS","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"HP","Description":"Humanistisch Partij","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"Loesje","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"22","Title":"PAB","Description":"Partij Algemeen Belang","CategoryGroupID":null
+    },{
+      "Key":"25","Title":"PAT","Description":"Partij voor Ambtenaren en Trendvolgers","CategoryGroupID":null
+    },{
+      "Key":"23","Title":"VCN","Description":"VCN: partij van communisten in Nederland","CategoryGroupID":null
+    },{
+      "Key":"24","Title":"PGI","Description":"Partij Geluk voor Iedereen","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"PPR","Description":"Politieke Partij Radicalen","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"PSP","Description":"Pacifistisch Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"26","Title":"PvdM","Description":"Partij voor de Middengroepen","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"RPF","Description":"Reformatorische Politieke Federatie","CategoryGroupID":null
+    },{
+      "Key":"27","Title":"SAP","Description":"Socialistiese Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"SP","Description":"Socialistiese Partij","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    },{
+      "Key":"21","Title":"WIS","Description":"Lijst Wissink","CategoryGroupID":null
+    }
+  ]
+}

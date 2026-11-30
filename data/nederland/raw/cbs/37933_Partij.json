@@ -1,0 +1,77 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37933/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"Algemeene Welvaartspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"02","Title":"Anti-Stemdwang-Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"03","Title":"AR","Description":"Anti-Revolutionaire Partij","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"Christelijk Democratische Unie","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"05","Title":"Christelijke Arbeiderspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"06","Title":"CHU","Description":"Christelijk-Historische Unie","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"CPN","Description":"Communistische Partij, bestaand uit\r\nLijst De Visser + Lijst Wijnkoop","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"Democratische Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"09","Title":"Federatief Verband","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"10","Title":"Hervormd Gereformeerde Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"11","Title":"Hoofd- en Handarbeiders","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"12","Title":"Internationale Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"13","Title":"Invalidenpartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"14","Title":"Kiesvereniging Algemeen Belang","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"15","Title":"Kleine Middenstandspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"16","Title":"Liberale Staatspartij","Description":"Liberale Staatspartij \"De Vrijheidsbond\"","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"Lijst Siedenburg","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"18","Title":"Lijst Verweij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"19","Title":"Lijst v. Nunen","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"20","Title":"Middenstandspartij voor Stad en Land","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"21","Title":"Nationale Boerenbond","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"22","Title":"Neutrale Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"23","Title":"Plattelandersbond (links)","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"24","Title":"Revolutionaire Socialistische Partij","Description":"Revolutionaire Socialistische Partij, onstaan uit\r\nRevolutionair Arbeidscomit\u00e9 en Socialistische Partij","CategoryGroupID":null
+    },{
+      "Key":"25","Title":"Roomsch-Katholieke Boerenpartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"26","Title":"Roomsch-Katholieke Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"27","Title":"Rooms-Katholieke Staatspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"28","Title":"SDAP","Description":"Sociaal-Democratische Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"29","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"30","Title":"Sociaal-Democratische Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"31","Title":"Sociaal-Economische Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"32","Title":"Verbond van Nationalisten","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"33","Title":"Volkspartij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"34","Title":"Vrije Christelijke Partij","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"35","Title":"Vrijzinnig Democratische Bond","Description":null,"CategoryGroupID":null
+    }
+  ]
+}

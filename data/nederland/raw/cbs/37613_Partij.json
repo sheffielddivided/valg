@@ -1,0 +1,57 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/37613/$metadata#Cbs.OData.WebAPI.Partij","value":[
+    {
+      "Key":"50","Title":"Totaal","Description":null,"CategoryGroupID":null
+    },{
+      "Key":"01","Title":"AWP","Description":"Anti Werkloosheid Partij","CategoryGroupID":null
+    },{
+      "Key":"02","Title":"BC","Description":"Bejaarden Centraal","CategoryGroupID":null
+    },{
+      "Key":"03","Title":"CD","Description":"Lijst Janmaat / Centrumdemocraten","CategoryGroupID":null
+    },{
+      "Key":"04","Title":"CDA","Description":"Christen Democratisch App\u00e8l","CategoryGroupID":null
+    },{
+      "Key":"05","Title":"D66","Description":"Democraten 66","CategoryGroupID":null
+    },{
+      "Key":"06","Title":"DG","Description":"De Groenen","CategoryGroupID":null
+    },{
+      "Key":"07","Title":"GAP","Description":"Grote Alliance Partij","CategoryGroupID":null
+    },{
+      "Key":"08","Title":"GL","Description":"Groen Links, ontstaan uit Communistische Partij van Nederland,\r\nEvangelische Volkspartij, Politieke Partij Radikalen en Pacifistisch\r\nSocialistische Partij.","CategoryGroupID":null
+    },{
+      "Key":"09","Title":"GPV","Description":"Gereformeerd Politiek Verbond","CategoryGroupID":null
+    },{
+      "Key":"10","Title":"HP","Description":"Humanistische Partij","CategoryGroupID":null
+    },{
+      "Key":"11","Title":"MDP","Description":"Milieu Defensie Partij 2000+","CategoryGroupID":null
+    },{
+      "Key":"12","Title":"PDS","Description":"Partij Democratisch Socialisten","CategoryGroupID":null
+    },{
+      "Key":"13","Title":"PPvO","Description":"Politieke Partij voor Ouderen","CategoryGroupID":null
+    },{
+      "Key":"14","Title":"PvdA","Description":"Partij van de Arbeid","CategoryGroupID":null
+    },{
+      "Key":"15","Title":"RN","Description":"Realisten Nederland","CategoryGroupID":null
+    },{
+      "Key":"16","Title":"RPF","Description":"Reformatorische Politieke Federatie","CategoryGroupID":null
+    },{
+      "Key":"17","Title":"SAP","Description":"Socialistiese Arbeiderspartij","CategoryGroupID":null
+    },{
+      "Key":"18","Title":"SF","Description":"Staatkundige Federatie","CategoryGroupID":null
+    },{
+      "Key":"19","Title":"SGP","Description":"Staatkundig Gereformeerde Partij","CategoryGroupID":null
+    },{
+      "Key":"20","Title":"SMP","Description":"Socialistische Minderheden Partij","CategoryGroupID":null
+    },{
+      "Key":"21","Title":"SP","Description":"Socialistiese Partij","CategoryGroupID":null
+    },{
+      "Key":"22","Title":"VCN","Description":"VCN: partij van communisten in Nederland","CategoryGroupID":null
+    },{
+      "Key":"23","Title":"VMP","Description":"Vooruitstrevende Minderheden Partij","CategoryGroupID":null
+    },{
+      "Key":"24","Title":"VP","Description":"Vrouwenpartij","CategoryGroupID":null
+    },{
+      "Key":"25","Title":"VVD","Description":"Volkspartij voor Vrijheid en Democratie","CategoryGroupID":null
+    }
+  ]
+}
