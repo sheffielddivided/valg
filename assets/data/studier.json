@@ -95,6 +95,18 @@
         "Enmannskretser",
         "343 valgkretser"
       ]
+    },
+    {
+      "id": "840",
+      "navn": "USA",
+      "url": "land/usa/",
+      "periode": "1976–2024",
+      "ingress": "Representantenes hus i 435 enmannsdistrikter og presidentvalg gjennom valgmannskollegiet. Hvor mye betyr distriktsgrensene, og hvor ofte vinner den med færrest stemmer?",
+      "tags": [
+        "Flertallsvalg",
+        "Valgmannskollegiet",
+        "435 distrikter"
+      ]
     }
   ]
 }

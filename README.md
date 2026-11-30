@@ -9,6 +9,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | Side | Beskrivelse |
 |---|---|
 | `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
+| `land/usa/` | Representantenes hus 1976–2024 og presidentvalg 1976–2024: stemmer og seter, effektivitetsgap og distriktsgrenser per delstat, valgmannskollegiet og stemmevekt, distriktskart 2024 og simulator for forholdstall og flermannskretser. |
 | `land/canada/` | Underhusvalg 1867–2025: stemmer og seter per parti og provins for alle 45 valg, falske flertall og valg der partiet med flest stemmer tapte, kretskart 2021 (omregnet) og 2025, og simulator for forholdstall og MMP. |
 | `land/frankrike/` | Valg til Nasjonalforsamlingen 1958–2024: flertallsvalg i to omganger, stemmer og seter per partifamilie og blokk, hvordan kretsene avgjøres i andre runde, kretskart 2012–2024 med begge omganger og simulator for forholdstallsvalg (bl.a. 1986-ordningen). |
 | `land/tyskland/` | Bundestagsvalg 1949–2025: første- og annenstemmer, sperregrensen, overheng og utjevning (Bundestags størrelse), alle delstater, kart over 299 valgkretser 2021 og 2025 og simulator for 2025-reglene. |
@@ -112,6 +113,19 @@ node tests/canada.test.mjs
 ```
 
 Testen sjekker Underhusets størrelse og setefordelingen i ni valg mot de offisielle tallene.
+
+## Data for USA
+
+Representantenes hus 1976–2018 er fra MIT Election Data and Science Lab (constituency-returns, CC0), 2020 og 2022 fra Federal Election Commission og 2024 fra Clerk of the House (PDF, lest med `pdftotext -layout`). Presidentvalgene 1976–2024 er fra MIT Election Data and Science Lab (CC0). Kartet bruker Census Bureaus kartografiske grenser for kongressdistriktene i den 119. kongressen.
+
+```bash
+python3 scripts/usa/hent_data.py
+python3 scripts/usa/bygg_data.py
+cd scripts/kart && npm run usa
+node tests/usa.test.mjs
+```
+
+Testen sjekker at hvert husvalg har 435 seter, setefordelingen i ti valg og valgmannstallene i alle 13 presidentvalg mot de offisielle tallene.
 
 ## Kartet
 

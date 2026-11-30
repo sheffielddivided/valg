@@ -1,0 +1,30 @@
+{
+ "medsl_house_1976_2018.csv": {
+  "url": "https://cdn.jsdelivr.net/gh/MEDSL/constituency-returns@master/1976-2018-house.csv",
+  "sha256": "e7fc0f913c16d1f143f4b425f4722de2fb5f1d8781d2391096d76c9651a6ce2a"
+ },
+ "medsl_house_codebook.md": {
+  "url": "https://cdn.jsdelivr.net/gh/MEDSL/constituency-returns@master/codebook-us-house-1976%E2%80%932018.md",
+  "sha256": "a5cf974df723eea4771f702a045ad9903f65ab48f92c89aff3e2020e2e14af84"
+ },
+ "president_1976_2024.csv": {
+  "url": "https://dataverse.harvard.edu/api/access/datafile/13887042",
+  "sha256": "9936410a6dd4ecc8be7fe202c6dff5b5f8fee59d88f35ab542ed12879941dcb7"
+ },
+ "fec2020.xlsx": {
+  "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2020.xlsx",
+  "sha256": "5073b6d2c76c86c941508dfb1a11cc497e8529b0068c5132aceb0f385c19352e"
+ },
+ "fec2022.xlsx": {
+  "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2022.xlsx",
+  "sha256": "cdb258ea23803e50d752bcea19faa39b3c201eb960094bcb556c3a38c2350897"
+ },
+ "clerk_statistics2024.pdf": {
+  "url": "https://clerk.house.gov/member_info/electionInfo/2024/statistics2024.pdf",
+  "sha256": "d4ba800fc17135b616ae556c92861080ab962d95916ace34b546c5aac824aec4"
+ },
+ "cb_2024_us_cd119_20m.zip": {
+  "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_cd119_20m.zip",
+  "sha256": "b4d141a4395ab411e45af416f5a851cca8fed21af639dabc8d2b642fde0defa5"
+ }
+}
