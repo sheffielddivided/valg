@@ -1,0 +1,12 @@
+{
+  "name": "valg-kart",
+  "private": true,
+  "description": "Bygger assets/geo/verden.json (utsnitt av Natural Earth via world-atlas)",
+  "type": "module",
+  "scripts": { "bygg": "node bygg_kart.mjs" },
+  "dependencies": {
+    "topojson-client": "3.1.0",
+    "topojson-server": "3.0.1",
+    "topojson-simplify": "3.0.3"
+  }
+}

@@ -1,0 +1,1787 @@
+{
+ "0301": {
+  "navn": "Oslo",
+  "distrikt_nr": "03",
+  "distrikt": "Oslo"
+ },
+ "3401": {
+  "navn": "Kongsvinger",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3403": {
+  "navn": "Hamar",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3411": {
+  "navn": "Ringsaker",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3412": {
+  "navn": "Løten",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3413": {
+  "navn": "Stange",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3414": {
+  "navn": "Nord-Odal",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3415": {
+  "navn": "Sør-Odal",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3416": {
+  "navn": "Eidskog",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3417": {
+  "navn": "Grue",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3418": {
+  "navn": "Åsnes",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3419": {
+  "navn": "Våler",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3420": {
+  "navn": "Elverum",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3421": {
+  "navn": "Trysil",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3422": {
+  "navn": "Åmot",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3423": {
+  "navn": "Stor-Elvdal",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3424": {
+  "navn": "Rendalen",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3425": {
+  "navn": "Engerdal",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3426": {
+  "navn": "Tolga",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3427": {
+  "navn": "Tynset",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3428": {
+  "navn": "Alvdal",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3429": {
+  "navn": "Folldal",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3430": {
+  "navn": "Os",
+  "distrikt_nr": "04",
+  "distrikt": "Hedmark"
+ },
+ "3405": {
+  "navn": "Lillehammer",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3407": {
+  "navn": "Gjøvik",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3431": {
+  "navn": "Dovre",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3432": {
+  "navn": "Lesja",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3433": {
+  "navn": "Skjåk",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3434": {
+  "navn": "Lom",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3435": {
+  "navn": "Vågå",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3436": {
+  "navn": "Nord-Fron",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3437": {
+  "navn": "Sel",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3438": {
+  "navn": "Sør-Fron",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3439": {
+  "navn": "Ringebu",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3440": {
+  "navn": "Øyer",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3441": {
+  "navn": "Gausdal",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3442": {
+  "navn": "Østre Toten",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3443": {
+  "navn": "Vestre Toten",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3446": {
+  "navn": "Gran",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3447": {
+  "navn": "Søndre Land",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3448": {
+  "navn": "Nordre Land",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3449": {
+  "navn": "Sør-Aurdal",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3450": {
+  "navn": "Etnedal",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3451": {
+  "navn": "Nord-Aurdal",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3452": {
+  "navn": "Vestre Slidre",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3453": {
+  "navn": "Øystre Slidre",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "3454": {
+  "navn": "Vang",
+  "distrikt_nr": "05",
+  "distrikt": "Oppland"
+ },
+ "4201": {
+  "navn": "Risør",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4202": {
+  "navn": "Grimstad",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4203": {
+  "navn": "Arendal",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4211": {
+  "navn": "Gjerstad",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4212": {
+  "navn": "Vegårshei",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4213": {
+  "navn": "Tvedestrand",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4214": {
+  "navn": "Froland",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4215": {
+  "navn": "Lillesand",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4216": {
+  "navn": "Birkenes",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4217": {
+  "navn": "Åmli",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4218": {
+  "navn": "Iveland",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4219": {
+  "navn": "Evje og Hornnes",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4220": {
+  "navn": "Bygland",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4221": {
+  "navn": "Valle",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4222": {
+  "navn": "Bykle",
+  "distrikt_nr": "09",
+  "distrikt": "Aust-Agder"
+ },
+ "4204": {
+  "navn": "Kristiansand",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "4205": {
+  "navn": "Lindesnes",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "4206": {
+  "navn": "Farsund",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "4207": {
+  "navn": "Flekkefjord",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "4223": {
+  "navn": "Vennesla",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "4224": {
+  "navn": "Åseral",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "4225": {
+  "navn": "Lyngdal",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "4226": {
+  "navn": "Hægebostad",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "4227": {
+  "navn": "Kvinesdal",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "4228": {
+  "navn": "Sirdal",
+  "distrikt_nr": "10",
+  "distrikt": "Vest-Agder"
+ },
+ "1101": {
+  "navn": "Eigersund",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1103": {
+  "navn": "Stavanger",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1106": {
+  "navn": "Haugesund",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1108": {
+  "navn": "Sandnes",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1111": {
+  "navn": "Sokndal",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1112": {
+  "navn": "Lund",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1114": {
+  "navn": "Bjerkreim",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1119": {
+  "navn": "Hå",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1120": {
+  "navn": "Klepp",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1121": {
+  "navn": "Time",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1122": {
+  "navn": "Gjesdal",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1124": {
+  "navn": "Sola",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1127": {
+  "navn": "Randaberg",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1130": {
+  "navn": "Strand",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1133": {
+  "navn": "Hjelmeland",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1134": {
+  "navn": "Suldal",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1135": {
+  "navn": "Sauda",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1144": {
+  "navn": "Kvitsøy",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1145": {
+  "navn": "Bokn",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1146": {
+  "navn": "Tysvær",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1149": {
+  "navn": "Karmøy",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1151": {
+  "navn": "Utsira",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "1160": {
+  "navn": "Vindafjord",
+  "distrikt_nr": "11",
+  "distrikt": "Rogaland"
+ },
+ "4601": {
+  "navn": "Bergen",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4611": {
+  "navn": "Etne",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4612": {
+  "navn": "Sveio",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4613": {
+  "navn": "Bømlo",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4614": {
+  "navn": "Stord",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4615": {
+  "navn": "Fitjar",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4616": {
+  "navn": "Tysnes",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4617": {
+  "navn": "Kvinnherad",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4618": {
+  "navn": "Ullensvang",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4619": {
+  "navn": "Eidfjord",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4620": {
+  "navn": "Ulvik",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4621": {
+  "navn": "Voss",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4622": {
+  "navn": "Kvam",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4623": {
+  "navn": "Samnanger",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4624": {
+  "navn": "Bjørnafjorden",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4625": {
+  "navn": "Austevoll",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4626": {
+  "navn": "Øygarden",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4627": {
+  "navn": "Askøy",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4628": {
+  "navn": "Vaksdal",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4629": {
+  "navn": "Modalen",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4630": {
+  "navn": "Osterøy",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4631": {
+  "navn": "Alver",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4632": {
+  "navn": "Austrheim",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4633": {
+  "navn": "Fedje",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4634": {
+  "navn": "Masfjorden",
+  "distrikt_nr": "12",
+  "distrikt": "Hordaland"
+ },
+ "4602": {
+  "navn": "Kinn",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4635": {
+  "navn": "Gulen",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4636": {
+  "navn": "Solund",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4637": {
+  "navn": "Hyllestad",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4638": {
+  "navn": "Høyanger",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4639": {
+  "navn": "Vik",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4640": {
+  "navn": "Sogndal",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4641": {
+  "navn": "Aurland",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4642": {
+  "navn": "Lærdal",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4643": {
+  "navn": "Årdal",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4644": {
+  "navn": "Luster",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4645": {
+  "navn": "Askvoll",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4646": {
+  "navn": "Fjaler",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4647": {
+  "navn": "Sunnfjord",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4648": {
+  "navn": "Bremanger",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4649": {
+  "navn": "Stad",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4650": {
+  "navn": "Gloppen",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "4651": {
+  "navn": "Stryn",
+  "distrikt_nr": "14",
+  "distrikt": "Sogn og Fjordane"
+ },
+ "1505": {
+  "navn": "Kristiansund",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1506": {
+  "navn": "Molde",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1508": {
+  "navn": "Ålesund",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1511": {
+  "navn": "Vanylven",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1514": {
+  "navn": "Sande",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1515": {
+  "navn": "Herøy",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1516": {
+  "navn": "Ulstein",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1517": {
+  "navn": "Hareid",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1520": {
+  "navn": "Ørsta",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1525": {
+  "navn": "Stranda",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1528": {
+  "navn": "Sykkylven",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1531": {
+  "navn": "Sula",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1532": {
+  "navn": "Giske",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1535": {
+  "navn": "Vestnes",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1539": {
+  "navn": "Rauma",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1547": {
+  "navn": "Aukra",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1554": {
+  "navn": "Averøy",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1557": {
+  "navn": "Gjemnes",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1560": {
+  "navn": "Tingvoll",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1563": {
+  "navn": "Sunndal",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1566": {
+  "navn": "Surnadal",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1573": {
+  "navn": "Smøla",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1576": {
+  "navn": "Aure",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1577": {
+  "navn": "Volda",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1578": {
+  "navn": "Fjord",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1579": {
+  "navn": "Hustadvika",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "1580": {
+  "navn": "Haram",
+  "distrikt_nr": "15",
+  "distrikt": "Møre og Romsdal"
+ },
+ "5001": {
+  "navn": "Trondheim",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5014": {
+  "navn": "Frøya",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5020": {
+  "navn": "Osen",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5021": {
+  "navn": "Oppdal",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5022": {
+  "navn": "Rennebu",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5025": {
+  "navn": "Røros",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5026": {
+  "navn": "Holtålen",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5027": {
+  "navn": "Midtre Gauldal",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5028": {
+  "navn": "Melhus",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5029": {
+  "navn": "Skaun",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5031": {
+  "navn": "Malvik",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5032": {
+  "navn": "Selbu",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5033": {
+  "navn": "Tydal",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5054": {
+  "navn": "Indre Fosen",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5055": {
+  "navn": "Heim",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5056": {
+  "navn": "Hitra",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5057": {
+  "navn": "Ørland",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5058": {
+  "navn": "Åfjord",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5059": {
+  "navn": "Orkland",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5061": {
+  "navn": "Rindal",
+  "distrikt_nr": "16",
+  "distrikt": "Sør-Trøndelag"
+ },
+ "5006": {
+  "navn": "Steinkjer",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5007": {
+  "navn": "Namsos",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5034": {
+  "navn": "Meråker",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5035": {
+  "navn": "Stjørdal",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5036": {
+  "navn": "Frosta",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5037": {
+  "navn": "Levanger",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5038": {
+  "navn": "Verdal",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5041": {
+  "navn": "Snåase - Snåsa",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5042": {
+  "navn": "Lierne",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5043": {
+  "navn": "Raarvihke - Røyrvik",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5044": {
+  "navn": "Namsskogan",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5045": {
+  "navn": "Grong",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5046": {
+  "navn": "Høylandet",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5047": {
+  "navn": "Overhalla",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5049": {
+  "navn": "Flatanger",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5052": {
+  "navn": "Leka",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5053": {
+  "navn": "Inderøy",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "5060": {
+  "navn": "Nærøysund",
+  "distrikt_nr": "17",
+  "distrikt": "Nord-Trøndelag"
+ },
+ "1804": {
+  "navn": "Bodø",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1806": {
+  "navn": "Narvik",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1811": {
+  "navn": "Bindal",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1812": {
+  "navn": "Sømna",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1813": {
+  "navn": "Brønnøy",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1815": {
+  "navn": "Vega",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1816": {
+  "navn": "Vevelstad",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1818": {
+  "navn": "Herøy",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1820": {
+  "navn": "Alstahaug",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1822": {
+  "navn": "Leirfjord",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1824": {
+  "navn": "Vefsn",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1825": {
+  "navn": "Grane",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1826": {
+  "navn": "Hattfjelldal",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1827": {
+  "navn": "Dønna",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1828": {
+  "navn": "Nesna",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1832": {
+  "navn": "Hemnes",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1833": {
+  "navn": "Rana",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1834": {
+  "navn": "Lurøy",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1835": {
+  "navn": "Træna",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1836": {
+  "navn": "Rødøy",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1837": {
+  "navn": "Meløy",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1838": {
+  "navn": "Gildeskål",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1839": {
+  "navn": "Beiarn",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1840": {
+  "navn": "Saltdal",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1841": {
+  "navn": "Fauske",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1845": {
+  "navn": "Sørfold",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1848": {
+  "navn": "Steigen",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1851": {
+  "navn": "Lødingen",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1853": {
+  "navn": "Evenes",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1856": {
+  "navn": "Røst",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1857": {
+  "navn": "Værøy",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1859": {
+  "navn": "Flakstad",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1860": {
+  "navn": "Vestvågøy",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1865": {
+  "navn": "Vågan",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1866": {
+  "navn": "Hadsel",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1867": {
+  "navn": "Bø",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1868": {
+  "navn": "Øksnes",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1870": {
+  "navn": "Sortland",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1871": {
+  "navn": "Andøy",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1874": {
+  "navn": "Moskenes",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "1875": {
+  "navn": "Hamarøy",
+  "distrikt_nr": "18",
+  "distrikt": "Nordland"
+ },
+ "3101": {
+  "navn": "Halden",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3103": {
+  "navn": "Moss",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3105": {
+  "navn": "Sarpsborg",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3107": {
+  "navn": "Fredrikstad",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3110": {
+  "navn": "Hvaler",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3112": {
+  "navn": "Råde",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3114": {
+  "navn": "Våler",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3116": {
+  "navn": "Skiptvet",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3118": {
+  "navn": "Indre Østfold",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3120": {
+  "navn": "Rakkestad",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3122": {
+  "navn": "Marker",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3124": {
+  "navn": "Aremark",
+  "distrikt_nr": "31",
+  "distrikt": "Østfold"
+ },
+ "3201": {
+  "navn": "Bærum",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3203": {
+  "navn": "Asker",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3205": {
+  "navn": "Lillestrøm",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3207": {
+  "navn": "Nordre Follo",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3209": {
+  "navn": "Ullensaker",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3212": {
+  "navn": "Nesodden",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3214": {
+  "navn": "Frogn",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3216": {
+  "navn": "Vestby",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3218": {
+  "navn": "Ås",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3220": {
+  "navn": "Enebakk",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3222": {
+  "navn": "Lørenskog",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3224": {
+  "navn": "Rælingen",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3226": {
+  "navn": "Aurskog-Høland",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3228": {
+  "navn": "Nes",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3230": {
+  "navn": "Gjerdrum",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3232": {
+  "navn": "Nittedal",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3234": {
+  "navn": "Lunner",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3236": {
+  "navn": "Jevnaker",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3238": {
+  "navn": "Nannestad",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3240": {
+  "navn": "Eidsvoll",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3242": {
+  "navn": "Hurdal",
+  "distrikt_nr": "32",
+  "distrikt": "Akershus"
+ },
+ "3301": {
+  "navn": "Drammen",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3303": {
+  "navn": "Kongsberg",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3305": {
+  "navn": "Ringerike",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3310": {
+  "navn": "Hole",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3312": {
+  "navn": "Lier",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3314": {
+  "navn": "Øvre Eiker",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3316": {
+  "navn": "Modum",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3318": {
+  "navn": "Krødsherad",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3320": {
+  "navn": "Flå",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3322": {
+  "navn": "Nesbyen",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3324": {
+  "navn": "Gol",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3326": {
+  "navn": "Hemsedal",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3328": {
+  "navn": "Ål",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3330": {
+  "navn": "Hol",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3332": {
+  "navn": "Sigdal",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3334": {
+  "navn": "Flesberg",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3336": {
+  "navn": "Rollag",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3338": {
+  "navn": "Nore og Uvdal",
+  "distrikt_nr": "33",
+  "distrikt": "Buskerud"
+ },
+ "3901": {
+  "navn": "Horten",
+  "distrikt_nr": "39",
+  "distrikt": "Vestfold"
+ },
+ "3903": {
+  "navn": "Holmestrand",
+  "distrikt_nr": "39",
+  "distrikt": "Vestfold"
+ },
+ "3905": {
+  "navn": "Tønsberg",
+  "distrikt_nr": "39",
+  "distrikt": "Vestfold"
+ },
+ "3907": {
+  "navn": "Sandefjord",
+  "distrikt_nr": "39",
+  "distrikt": "Vestfold"
+ },
+ "3909": {
+  "navn": "Larvik",
+  "distrikt_nr": "39",
+  "distrikt": "Vestfold"
+ },
+ "3911": {
+  "navn": "Færder",
+  "distrikt_nr": "39",
+  "distrikt": "Vestfold"
+ },
+ "4001": {
+  "navn": "Porsgrunn",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4003": {
+  "navn": "Skien",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4005": {
+  "navn": "Notodden",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4010": {
+  "navn": "Siljan",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4012": {
+  "navn": "Bamble",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4014": {
+  "navn": "Kragerø",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4016": {
+  "navn": "Drangedal",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4018": {
+  "navn": "Nome",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4020": {
+  "navn": "Midt-Telemark",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4022": {
+  "navn": "Seljord",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4024": {
+  "navn": "Hjartdal",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4026": {
+  "navn": "Tinn",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4028": {
+  "navn": "Kviteseid",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4030": {
+  "navn": "Nissedal",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4032": {
+  "navn": "Fyresdal",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4034": {
+  "navn": "Tokke",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "4036": {
+  "navn": "Vinje",
+  "distrikt_nr": "40",
+  "distrikt": "Telemark"
+ },
+ "5501": {
+  "navn": "Tromsø",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5503": {
+  "navn": "Harstad",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5510": {
+  "navn": "Kvæfjord",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5512": {
+  "navn": "Tjeldsund",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5514": {
+  "navn": "Ibestad",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5516": {
+  "navn": "Gratangen",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5518": {
+  "navn": "Loabák - Lavangen",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5520": {
+  "navn": "Bardu",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5522": {
+  "navn": "Salangen",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5524": {
+  "navn": "Målselv",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5526": {
+  "navn": "Sørreisa",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5528": {
+  "navn": "Dyrøy",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5530": {
+  "navn": "Senja",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5532": {
+  "navn": "Balsfjord",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5534": {
+  "navn": "Karlsøy",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5536": {
+  "navn": "Lyngen",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5538": {
+  "navn": "Storfjord - Omasvuotna - Omasvuono",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5540": {
+  "navn": "Gáivuotna - Kåfjord - Kaivuono",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5542": {
+  "navn": "Skjervøy",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5544": {
+  "navn": "Nordreisa",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5546": {
+  "navn": "Kvænangen",
+  "distrikt_nr": "55",
+  "distrikt": "Troms Romsa"
+ },
+ "5601": {
+  "navn": "Alta",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5603": {
+  "navn": "Hammerfest",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5605": {
+  "navn": "Sør-Varanger",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5607": {
+  "navn": "Vadsø",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5610": {
+  "navn": "Kárášjohka - Karasjok",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5612": {
+  "navn": "Guovdageaidnu - Kautokeino",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5614": {
+  "navn": "Loppa",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5616": {
+  "navn": "Hasvik",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5618": {
+  "navn": "Måsøy",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5620": {
+  "navn": "Nordkapp",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5622": {
+  "navn": "Porsanger - Porsáŋgu - Porsanki",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5624": {
+  "navn": "Lebesby",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5626": {
+  "navn": "Gamvik",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5628": {
+  "navn": "Deatnu - Tana",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5630": {
+  "navn": "Berlevåg",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5632": {
+  "navn": "Båtsfjord",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5634": {
+  "navn": "Vardø",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ },
+ "5636": {
+  "navn": "Unjárga - Nesseby",
+  "distrikt_nr": "56",
+  "distrikt": "Finnmark Finnmárku"
+ }
+}

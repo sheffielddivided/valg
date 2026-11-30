@@ -1,0 +1,2933 @@
+{
+ "aar": 2017,
+ "land": [
+  {
+   "kode": "A",
+   "navn": "Arbeiderpartiet",
+   "stemmer": 800947,
+   "mandater": 49,
+   "utjevning": 0
+  },
+  {
+   "kode": "SV",
+   "navn": "Sosialistisk Venstreparti",
+   "stemmer": 176222,
+   "mandater": 11,
+   "utjevning": 6
+  },
+  {
+   "kode": "RØDT",
+   "navn": "Rødt",
+   "stemmer": 70522,
+   "mandater": 1,
+   "utjevning": 0
+  },
+  {
+   "kode": "SP",
+   "navn": "Senterpartiet",
+   "stemmer": 302017,
+   "mandater": 19,
+   "utjevning": 1
+  },
+  {
+   "kode": "KRF",
+   "navn": "Kristelig Folkeparti",
+   "stemmer": 122797,
+   "mandater": 8,
+   "utjevning": 5
+  },
+  {
+   "kode": "MDG",
+   "navn": "Miljøpartiet De Grønne",
+   "stemmer": 94788,
+   "mandater": 1,
+   "utjevning": 0
+  },
+  {
+   "kode": "V",
+   "navn": "Venstre",
+   "stemmer": 127910,
+   "mandater": 8,
+   "utjevning": 4
+  },
+  {
+   "kode": "H",
+   "navn": "Høyre",
+   "stemmer": 732895,
+   "mandater": 45,
+   "utjevning": 3
+  },
+  {
+   "kode": "FRP",
+   "navn": "Fremskrittspartiet",
+   "stemmer": 444681,
+   "mandater": 27,
+   "utjevning": 0
+  },
+  {
+   "kode": "ALLI",
+   "navn": "Alliansen",
+   "stemmer": 3311,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "DEMN",
+   "navn": "Demokratene i Norge",
+   "stemmer": 3830,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "HELSE",
+   "navn": "Helsepartiet",
+   "stemmer": 10337,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "KRISTNE",
+   "navn": "Partiet De Kristne",
+   "stemmer": 8700,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "KYST",
+   "navn": "Kystpartiet",
+   "stemmer": 2467,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "LIBS",
+   "navn": "Liberalistene",
+   "stemmer": 5599,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "NKP",
+   "navn": "Norges Kommunistiske Parti",
+   "stemmer": 309,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "PIR",
+   "navn": "Piratpartiet",
+   "stemmer": 3356,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "PP",
+   "navn": "Pensjonistpartiet",
+   "stemmer": 12855,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "SAMFS",
+   "navn": "Samfunnspartiet",
+   "stemmer": 104,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "BLANKE",
+   "navn": "Blanke",
+   "stemmer": 18516,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "FI",
+   "navn": "Feministisk Initiativ",
+   "stemmer": 696,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "NML",
+   "navn": "Nordmørslista",
+   "stemmer": 2135,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "NORDT",
+   "navn": "Nordting",
+   "stemmer": 59,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "NP",
+   "navn": "Norgespartiet",
+   "stemmer": 151,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "VERDI",
+   "navn": "Verdipartiet",
+   "stemmer": 148,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "Andre",
+   "navn": "Andre",
+   "stemmer": 54057,
+   "mandater": 0,
+   "utjevning": 0
+  },
+  {
+   "kode": "Andre2",
+   "navn": "Andre2",
+   "stemmer": 0,
+   "mandater": 0,
+   "utjevning": 0
+  }
+ ],
+ "distrikter": [
+  {
+   "nr": "01",
+   "navn": "Østfold",
+   "mandater": 9,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 51545,
+     "mandater": 3,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 7036,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 3435,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 13943,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 6811,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 4192,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 3878,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 38264,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 28181,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 211,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 190,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 806,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 518,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 98,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 353,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 1359,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 1502,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 3535,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "02",
+   "navn": "Akershus",
+   "mandater": 17,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 88689,
+     "mandater": 5,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 17859,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 6542,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 20219,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 7839,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 12459,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 21853,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 104451,
+     "mandater": 6,
+     "utjevning": 1
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 50741,
+     "mandater": 3,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 383,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 268,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 2052,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 420,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 136,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 598,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 565,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 1954,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 1872,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 6376,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "03",
+   "navn": "Oslo",
+   "mandater": 19,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 104089,
+     "mandater": 5,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 34052,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 23083,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 7778,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 7843,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 21853,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 30933,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 97085,
+     "mandater": 6,
+     "utjevning": 1
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 35037,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 314,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 326,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 1184,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 343,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 667,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "NKP",
+     "navn": "Norges Kommunistiske Parti",
+     "stemmer": 119,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 630,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 1335,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SAMFS",
+     "navn": "Samfunnspartiet",
+     "stemmer": 104,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 1727,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "FI",
+     "navn": "Feministisk Initiativ",
+     "stemmer": 326,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 5348,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "04",
+   "navn": "Hedmark",
+   "mandater": 7,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 40561,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 6528,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 1443,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 25296,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 2051,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 2215,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 2659,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 17454,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 13376,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 120,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 192,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 356,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 165,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 45,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 165,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 1303,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 857,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "NP",
+     "navn": "Norgespartiet",
+     "stemmer": 151,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 2497,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "05",
+   "navn": "Oppland",
+   "mandater": 7,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 38056,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 5028,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 1823,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 22990,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 2281,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 2550,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 2776,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 18163,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 13285,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 138,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 132,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 455,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 184,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 40,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 146,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 453,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 697,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 1548,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "06",
+   "navn": "Buskerud",
+   "mandater": 9,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 43143,
+     "mandater": 3,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 7642,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 2260,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 16446,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 3995,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 4112,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 5604,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 41011,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 26419,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 221,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 201,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 855,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 275,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 91,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 318,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 1045,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 1961,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "07",
+   "navn": "Vestfold",
+   "mandater": 7,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 39118,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 6927,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 2602,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 8777,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 5159,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 4107,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 5373,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 42179,
+     "mandater": 3,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 23628,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 186,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 160,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 672,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 403,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 111,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 309,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 217,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 998,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 2058,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "08",
+   "navn": "Telemark",
+   "mandater": 6,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 30931,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 4800,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 2041,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 12457,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 4825,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 2392,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 2591,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 19445,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 16013,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 138,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 129,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 354,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 537,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 81,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 133,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 625,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 1372,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "09",
+   "navn": "Aust-Agder",
+   "mandater": 4,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 16481,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 2562,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 807,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 5385,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 6352,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 1676,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 2121,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 16614,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 11195,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 61,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 102,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 249,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 470,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 24,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 122,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 102,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 453,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 333,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 1583,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "10",
+   "navn": "Vest-Agder",
+   "mandater": 6,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 21238,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 4333,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 1376,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 6542,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 12747,
+     "mandater": 2,
+     "utjevning": 1
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 2911,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 3654,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 28146,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 17284,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 99,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 748,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 226,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 793,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 66,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 211,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 153,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 428,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 477,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 2724,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "11",
+   "navn": "Rogaland",
+   "mandater": 14,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 56340,
+     "mandater": 4,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 9895,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 2895,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 18897,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 21092,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 6444,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 8851,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 72201,
+     "mandater": 4,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 49451,
+     "mandater": 3,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 231,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 240,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 530,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 1256,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 248,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 644,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "NKP",
+     "navn": "Norges Kommunistiske Parti",
+     "stemmer": 75,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 444,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 1226,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 1440,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "VERDI",
+     "navn": "Verdipartiet",
+     "stemmer": 148,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 5042,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "12",
+   "navn": "Hordaland",
+   "mandater": 16,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 68195,
+     "mandater": 4,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 20958,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 6402,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 22594,
+     "mandater": 2,
+     "utjevning": 1
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 16513,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 10476,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 13027,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 90733,
+     "mandater": 5,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 45060,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 309,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 328,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 745,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 1357,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 443,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 601,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 486,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 2081,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "FI",
+     "navn": "Feministisk Initiativ",
+     "stemmer": 370,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 4639,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "14",
+   "navn": "Sogn og Fjordane",
+   "mandater": 4,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 15258,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 2781,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 790,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 18446,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 2683,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 1410,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 2532,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 11572,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 6153,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 43,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 43,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 110,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 255,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 56,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 319,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 507,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "15",
+   "navn": "Møre og Romsdal",
+   "mandater": 9,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 31353,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 5745,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 1809,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 19046,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 9017,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 3167,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 5088,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 34708,
+     "mandater": 3,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 32750,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 181,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 129,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 741,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 121,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 175,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 798,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 827,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "NML",
+     "navn": "Nordmørslista",
+     "stemmer": 2135,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 4280,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "16",
+   "navn": "Sør-Trøndelag",
+   "mandater": 10,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 59610,
+     "mandater": 4,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 14008,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 5344,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 19409,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 4974,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 7082,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 7385,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 37719,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 21248,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 264,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 168,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 405,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 225,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 143,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 368,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 361,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 3083,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 1171,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 5017,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "17",
+   "navn": "Nord-Trøndelag",
+   "mandater": 5,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 26822,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 3951,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 1282,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 19155,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 2115,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 1386,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 1758,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 11568,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 9014,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 91,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 98,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 295,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 169,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 61,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 78,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 112,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PP",
+     "navn": "Pensjonistpartiet",
+     "stemmer": 463,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 461,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 1367,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "18",
+   "navn": "Nordland",
+   "mandater": 9,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 35196,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 9467,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 3905,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 25207,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 3284,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 2932,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 3509,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 27273,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 22248,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 127,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 186,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 615,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 288,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 420,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 269,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "NKP",
+     "navn": "Norges Kommunistiske Parti",
+     "stemmer": 59,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 210,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 987,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 2174,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "19",
+   "navn": "Troms Romsa",
+   "mandater": 6,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 21882,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 9213,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 2081,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 13640,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 2408,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 2588,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 2674,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 18709,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 16604,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 115,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 119,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 289,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 160,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 173,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 300,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "NKP",
+     "navn": "Norges Kommunistiske Parti",
+     "stemmer": 56,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 720,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "NORDT",
+     "navn": "Nordting",
+     "stemmer": 59,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 1271,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  },
+  {
+   "nr": "20",
+   "navn": "Finnmark Finnmárku",
+   "mandater": 5,
+   "partier": [
+    {
+     "kode": "A",
+     "navn": "Arbeiderpartiet",
+     "stemmer": 12440,
+     "mandater": 2,
+     "utjevning": 0
+    },
+    {
+     "kode": "SV",
+     "navn": "Sosialistisk Venstreparti",
+     "stemmer": 3437,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "RØDT",
+     "navn": "Rødt",
+     "stemmer": 602,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "SP",
+     "navn": "Senterpartiet",
+     "stemmer": 5790,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRF",
+     "navn": "Kristelig Folkeparti",
+     "stemmer": 808,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "MDG",
+     "navn": "Miljøpartiet De Grønne",
+     "stemmer": 836,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "V",
+     "navn": "Venstre",
+     "stemmer": 1644,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "H",
+     "navn": "Høyre",
+     "stemmer": 5600,
+     "mandater": 1,
+     "utjevning": 1
+    },
+    {
+     "kode": "FRP",
+     "navn": "Fremskrittspartiet",
+     "stemmer": 6994,
+     "mandater": 1,
+     "utjevning": 0
+    },
+    {
+     "kode": "ALLI",
+     "navn": "Alliansen",
+     "stemmer": 79,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "DEMN",
+     "navn": "Demokratene i Norge",
+     "stemmer": 71,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "HELSE",
+     "navn": "Helsepartiet",
+     "stemmer": 139,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KRISTNE",
+     "navn": "Partiet De Kristne",
+     "stemmer": 141,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "KYST",
+     "navn": "Kystpartiet",
+     "stemmer": 166,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "LIBS",
+     "navn": "Liberalistene",
+     "stemmer": 86,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "PIR",
+     "navn": "Piratpartiet",
+     "stemmer": 76,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "BLANKE",
+     "navn": "Blanke",
+     "stemmer": 377,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre",
+     "navn": "Andre",
+     "stemmer": 758,
+     "mandater": 0,
+     "utjevning": 0
+    },
+    {
+     "kode": "Andre2",
+     "navn": "Andre2",
+     "stemmer": 0,
+     "mandater": 0,
+     "utjevning": 0
+    }
+   ]
+  }
+ ]
+}

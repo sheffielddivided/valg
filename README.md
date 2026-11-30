@@ -1,0 +1,82 @@
+# Valg og valgsystemer
+
+Studier av valg og valgsystemer i Europa og Nord-Amerika, land for land. Hovedspørsmålet er hvor godt mandatfordelingen i nasjonalforsamlingen speiler det velgerne faktisk stemte.
+
+Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte med GitHub Pages fra rotmappen.
+
+## Innhold
+
+| Side | Beskrivelse |
+|---|---|
+| `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
+| `land/norge/` | Stortingsvalg 1945–2025: stemmer og mandater per valgdistrikt, skjevhetsmål over tid, stemmevekt per distrikt, kommunekart for alle valg, blokkanalyse og en simulator for andre valgregler. |
+
+## Kjøre lokalt
+
+Sidene henter JSON med `fetch` og må derfor serveres over HTTP:
+
+```bash
+python3 -m http.server 8000
+```
+
+Åpne deretter http://localhost:8000/.
+
+## Data for Norge
+
+| Kilde | Innhold |
+|---|---|
+| SSB, tabell 08092 | Godkjente stemmer per parti og valgdistrikt, 1945–2025 |
+| SSB, tabell 08219 | Valgte representanter per parti og valgdistrikt, 1945–2025 |
+| SSB, tabell 08093 / 08243 | Stemmeberettigede og valgdeltakelse |
+| Valgdirektoratet (valgresultat.no) | Distrikts- og utjevningsmandater 2009–2025. Brukes fordi SSBs distriktstabell har feil i 2025. |
+
+Rådata ligger i `data/norge/raw/`. Slik oppdaterer du dataene og bygger dem på nytt:
+
+```bash
+python3 scripts/norge/hent_ssb.py
+python3 scripts/norge/hent_valgresultat.py
+python3 scripts/norge/bygg_data.py
+```
+
+Resultatet havner i `land/norge/data/norge.json`.
+
+### Kommunetall
+
+SSB oppgir kommunetallene slik kommunene var ved hvert valg: 744 kommuner i 1945, 357 i 2025. `bygg_kommuner.py` regner dem om til dagens 357 kommuner (inndelingen fra 2024) ved hjelp av SSBs register over kommuneendringer (Klass 131):
+
+- Ved sammenslåinger legges tallene sammen.
+- Ved delinger der den gamle koden lever videre, blir tallene stående på den gamle koden.
+- Ved delinger der den gamle kommunen opphører, fordeles stemmene etter antall stemmeberettigede i etterfølgerne. Kommunene som får slike bidrag, merkes som tilnærmet.
+
+```bash
+python3 scripts/norge/hent_kommuner.py
+python3 scripts/norge/bygg_kommuner.py
+```
+
+Resultatet havner i `land/norge/data/kommuner.json`. Kommunegrensene (`land/norge/data/kommunekart.json`) er Kartverkets fra 2024, via [robhop/fylker-og-kommuner](https://github.com/robhop/fylker-og-kommuner) (CC BY 4.0). De bygges med `node scripts/kart/bygg_kommunekart.mjs`.
+
+## Simuleringsmotor og tester
+
+`assets/js/valgmetoder.js` inneholder generelle fordelingsmetoder (d'Hondt, Sainte-Laguë, modifisert Sainte-Laguë) og proporsjonalitetsmål (Gallagher, Loosemore–Hanby). `land/norge/valgsystem.js` implementerer den norske ordningen med distrikts- og utjevningsmandater.
+
+Testen kjører de faktiske reglene på de historiske stemmetallene og sammenligner med de faktiske mandatene:
+
+```bash
+node tests/norge.test.mjs
+node tests/kommuner.test.mjs
+```
+
+Modellen treffer alle valg fra 1989 eksakt på nasjonalt nivå, og fra 2005 også i hvert distrikt, inkludert plasseringen av utjevningsmandatene. Før 1989 gir felleslister og egne bydistrikter (1945–49) små avvik. Kommunetesten sjekker at kommunetallene summerer seg til landstallene for alle valg, og til hvert valgdistrikt i 2025.
+
+## Kartet
+
+`assets/geo/verden.json` er et forenklet utsnitt av Natural Earth (world-atlas 50m). Bygg det på nytt med:
+
+```bash
+cd scripts/kart && npm install && npm run bygg
+```
+
+## Legge til et nytt land
+
+1. Lag `land/<land>/` med egen side og data.
+2. Legg landet til i `assets/data/studier.json` med ISO 3166-1 numerisk kode som `id`. Da blir det markert og klikkbart på kartet.

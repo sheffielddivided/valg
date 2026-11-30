@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Norge · Stortingsvalg</title>
+  <meta name="description" content="Stortingsvalg 1945–2025: stemmer og mandater per valgdistrikt, skjevheter i valgsystemet og simuleringer med andre regler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="norge.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valgåret</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#distrikter" class="hide-sm">Distrikter</a>
+        <a href="#kommuner" class="hide-sm">Kommuner</a>
+        <a href="#blokker" class="hide-sm">Blokker</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Norge · Stortingsvalg 1945–2025</div>
+        <h1>Gjenspeiler Stortinget det velgerne stemte?</h1>
+        <p class="lead muted">Studien dekker 21 stortingsvalg, alle stemmer og mandater per valgdistrikt fra 1945 til 2025. Den måler hvor stor avstanden har vært mellom folkets stemmer og fordelingen i salen, og hva som skaper den.</p>
+      </div>
+      <div class="kpis" id="hero-kpis" aria-live="polite"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Nesten proporsjonalt i dag</h3>
+            <p>Siden 2005 har avviket mellom stemmeandel og mandatandel vært blant det laveste i hele perioden. Gallagher-indeksen har ligget på 2,6–4,1, og 19 utjevningsmandater retter opp mye av skjevheten fra distriktene. Det er lavt i internasjonal sammenheng. Land med enmannskretser, som Storbritannia, ligger ofte over 10.</p>
+          </div>
+          <div>
+            <h3>De største partiene får fortsatt bonus</h3>
+            <p>Det største partiet, nesten alltid Arbeiderpartiet, har fått flere mandater enn stemmeandelen tilsier i alle 21 valg. Bonusen var størst under d'Hondt-metoden i 1945 og 1949. Da fikk Ap rent flertall med 41 og 46 prosent av stemmene. I 2025 ga 28,0 prosent av stemmene 31,4 prosent av mandatene.</p>
+          </div>
+          <div>
+            <h3>En stemme i nord teller mer</h3>
+            <p>Arealfaktoren gjør at velgere i Finnmark, Sogn og Fjordane og de nordlige fylkene får flere mandater per velger. I 2021 hadde en velger i Finnmark over dobbelt så stor vekt som en gjennomsnittsvelger. Oslo, Akershus og Vestfold ligger under snittet. Partier med mange velgere i distriktene tjener på dette.</p>
+          </div>
+          <div>
+            <h3>Blokkene: fire «feil» utfall</h3>
+            <p>Med den klassiske inndelingen i sosialistisk og borgerlig side fikk blokken med flest stemmer færrest mandater i fire valg på rad. I 1965 og 1969 fikk den borgerlige siden flertall selv om den sosialistiske siden fikk flest stemmer, fordi mange av stemmene på SF og NKP ikke ga mandater. I 1973 og 1977 gikk det motsatt vei: Den borgerlige siden var splittet på mange lister. Med dagens inndeling, rødgrønn mot borgerlig, skjedde det samme i 2009 (rødgrønt flertall i salen) og 2017 (borgerlig flertall i salen). Begge gangene var marginen bare noen tideler av et prosentpoeng. Du kan lage dine egne blokker lenger ned.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Ett valg i detalj</div>
+            <h2 id="valget-tittel">Stemmer og mandater i <span class="year-out">2025</span></h2>
+          </div>
+        </div>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Stortinget</h3><p class="small muted">Til venstre: den faktiske fordelingen. Til høyre: fordelingen hvis hele landet var én valgkrets uten sperregrense, med ren Sainte-Laguë.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmeandel og mandatandel</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe mandatandelen. Tallet til høyre er mandater i forhold til ren proporsjonalitet.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Mandater</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis tabell for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1945–2025</div>
+        <h2 id="tid-tittel">Hvor skjevt har det vært over tid?</h2>
+        <p class="narrow muted">Gallagher-indeksen sammenfatter avstanden mellom stemmeandeler og mandatandeler i ett tall: 0 betyr perfekt samsvar. Endringer i valgordningen er markert. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="moved" aria-pressed="false">Omfordelte mandater</button>
+              <button type="button" data-v="wasted" aria-pressed="false">Stemmer uten uttelling</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Mandatbonus per parti</h3><p class="small muted">Mandatandel minus stemmeandel, i prosentpoeng. Over null betyr flere mandater enn stemmene tilsier.</p></figcaption>
+          </div>
+          <div class="chips" id="bonus-chips" aria-label="Velg partier"></div>
+          <div id="bonus-chart" class="chart"></div>
+        </figure>
+
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller mandatene ved hvert valg. Partier er slått sammen med forløperne sine, for eksempel Bondepartiet med Sp og RV med Rødt.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Mandater</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="distrikter" aria-labelledby="dist-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgdistriktene</div>
+        <h2 id="dist-tittel">Hvor mye teller en stemme?</h2>
+        <p class="narrow muted">Mandatene fordeles først på 19 valgdistrikter (20 fram til 1969, da Bergen var eget distrikt). Siden 2005 har fordelingen fulgt innbyggertall pluss 1,8 × areal i km². Før det sto den i Grunnloven. Stemmevekt er distriktets mandater per stemmeberettiget delt på landsgjennomsnittet. En vekt på 1,5 betyr at velgerne i distriktet har 50 prosent mer representasjon enn snittet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="dist"></div>
+        <div class="dist-layout">
+          <figure class="card fig">
+            <div class="fig-head">
+              <figcaption><h3>Distriktene i <span class="year-out">2025</span></h3></figcaption>
+              <div class="seg" role="group" aria-label="Farge etter" data-seg="distmetric">
+                <button type="button" data-v="weight" aria-pressed="true">Stemmevekt</button>
+                <button type="button" data-v="largest" aria-pressed="false">Største parti</button>
+                <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+              </div>
+            </div>
+            <div id="tilemap" class="tilemap"></div>
+            <div id="tile-legend" class="small"></div>
+            <p class="small muted">Rutene er plassert omtrent som fylkene på kartet. Klikk på et distrikt for detaljer.</p>
+          </figure>
+          <figure class="card fig" id="dist-detail">
+            <figcaption><h3 id="dist-name">Oslo</h3><p class="small muted" id="dist-sub"></p></figcaption>
+            <div id="dist-bars"></div>
+            <h4 class="mini-h">Stemmevekt over tid</h4>
+            <div id="dist-weight-chart" class="chart"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kommuner" aria-labelledby="kom-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kommunene</div>
+        <h2 id="kom-tittel">Hvordan stemte kommunene?</h2>
+        <p class="narrow muted">Kartet viser resultatet i hver av dagens 357 kommuner ved alle valg siden 1945. Tallene fra eldre valg er regnet om til dagens kommunegrenser: kommuner som senere er slått sammen, er lagt sammen. Kommuner som er delt mellom flere, er fordelt etter antall velgere og merket som tilnærmet. Tykke streker viser valgdistriktene. Dra og scroll for å zoome.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="kom"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="kommetric">
+            <button type="button" data-v="largest" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Oppslutning</button>
+            <button type="button" data-v="change" aria-pressed="false">Endring</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+          </div>
+          <label class="kom-search">Finn kommune
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="kom-party-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig kom-map-fig">
+            <figcaption class="sr-only">Kommunekart</figcaption>
+            <div class="kom-map" id="kom-map"><div class="map-loading muted small">Laster kommunekart …</div></div>
+            <div class="kom-zoom">
+              <button type="button" class="btn" data-zoom="in" aria-label="Zoom inn">+</button>
+              <button type="button" class="btn" data-zoom="out" aria-label="Zoom ut">−</button>
+              <button type="button" class="btn" data-zoom="reset">Hele landet</button>
+              <button type="button" class="btn" data-zoom="oslo">Oslo-området</button>
+            </div>
+            <div id="kom-legend" class="small"></div>
+          </figure>
+          <figure class="card fig" id="kom-detail">
+            <figcaption><h3 id="kom-name">Velg en kommune</h3><p class="small muted" id="kom-sub">Klikk i kartet eller søk etter et navn.</p></figcaption>
+            <div id="kom-bars"></div>
+            <h4 class="mini-h">Oppslutning over tid</h4>
+            <div id="kom-chart" class="chart"></div>
+            <p class="small muted" id="kom-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="blokker" aria-labelledby="blokk-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Regjeringsspørsmålet</div>
+        <h2 id="blokk-tittel">Fikk blokken med flest stemmer også flest mandater?</h2>
+        <p class="narrow muted">Velg en blokkinndeling eller klikk på partiene for å flytte dem mellom blokkene. Diagrammet viser stemmeandel (åpen sirkel) og mandatandel (fylt sirkel) for hver blokk. Valg der blokken med flest stemmer fikk færrest mandater, er markert.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <div class="seg" role="group" aria-label="Blokkinndeling" data-seg="blocpreset">
+              <button type="button" data-v="klassisk" aria-pressed="true">Sosialistisk / borgerlig</button>
+              <button type="button" data-v="moderne" aria-pressed="false">Rødgrønn / borgerlig</button>
+            </div>
+          </div>
+          <div class="bloc-chips" id="bloc-chips"></div>
+          <div id="bloc-chart" class="chart"></div>
+          <p class="small" id="bloc-summary"></p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Simuler valget med andre regler</h2>
+        <p class="narrow muted">Fordel stemmene fra et valg på nytt med en annen metode, sperregrense, et annet antall utjevningsmandater eller andre valgkretser. Simuleringsmotoren treffer de faktiske resultatene eksakt fra 2005, nasjonalt fra 1989, og omtrentlig før det (se metodedelen).</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" id="sim-form" onsubmit="return false">
+            <label>Valgår
+              <select id="sim-year"></select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="msl">Modifisert Sainte-Laguë (1,4 – 3 – 5 …)</option>
+                <option value="sl">Ren Sainte-Laguë (1 – 3 – 5 …)</option>
+                <option value="dhondt">d'Hondt (1 – 2 – 3 …)</option>
+              </select>
+            </label>
+            <label>Valgkretser
+              <select id="sim-districts">
+                <option value="historisk">19 distrikter, historisk fordeling</option>
+                <option value="velgere">19 distrikter, fordelt etter stemmeberettigede</option>
+                <option value="nasjonal">Hele landet som én valgkrets</option>
+              </select>
+            </label>
+            <label>Utjevningsmandater: <output id="sim-lev-out">19</output>
+              <input type="range" id="sim-lev" min="0" max="60" step="1" value="19">
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">4,0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="4">
+            </label>
+            <p class="small muted" id="sim-hint"></p>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til faktiske regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) sammenlignet med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <p>Godkjente stemmer per parti og valgdistrikt (SSB-tabell 08092), valgte representanter (08219), stemmeberettigede (08093) og valgdeltakelse (08243), 1945–2025. For 2009–2025 er distriktsmandatene og utjevningsmandatene hentet fra Valgdirektoratets valgresultat.no. SSBs distriktstabell har feil i 2025: den fører ett MDG-mandat fra Oslo på Nord-Trøndelag. Skriptene som henter og bygger dataene, ligger i <code>scripts/norge/</code>.</p>
+        <p>Kommunetallene kommer fra de samme SSB-tabellene, med kommunene slik de var ved hvert valg: 744 i 1945 og 357 i 2025. De er regnet om til inndelingen fra 2024 ved hjelp av SSBs register over kommuneendringer (Klass 131). Ved sammenslåinger legges tallene sammen. Når en kommune er delt og den gamle koden lever videre, blir hele kommunen stående der. Når den gamle kommunen opphører og fordeles på flere, deles stemmene etter antall stemmeberettigede i etterfølgerne ved neste valg, og kommunene som får slike bidrag, er merket som tilnærmet. Summen av stemmer er den samme før og etter omregningen. Kommunegrensene er Kartverkets fra 2024, via robhop/fylker-og-kommuner (CC BY 4.0).</p>
+        <h3>Valgordningen i perioden</h3>
+        <ul>
+          <li><strong>1945–1949:</strong> d'Hondts metode. Byene var egne valgdistrikter (29 i alt). SSB fører stemmene på fylkene, men de 38 bymandatene mangler i distriktstabellen. Derfor brukes landstallene for mandater, og distriktsanalysene for disse to valgene er omtrentlige.</li>
+          <li><strong>1953–1985:</strong> Modifisert Sainte-Laguë (første delingstall 1,4). Ingen utjevningsmandater. Felleslister mellom partier var vanlige. SSB fører stemmene på hovedpartiet, mens mandatene står på hvert enkelt parti.</li>
+          <li><strong>1989–2001:</strong> 165 mandater, hvorav 8 utjevningsmandater, og 4 prosent sperregrense for utjevning.</li>
+          <li><strong>2005–2025:</strong> 169 mandater: 150 distriktsmandater og 19 utjevningsmandater (ett per distrikt). Distriktsfordelingen følger innbyggere + 1,8 × areal og oppdateres hvert 8. år.</li>
+        </ul>
+        <h3>Mål</h3>
+        <ul>
+          <li><strong>Gallagher-indeksen</strong> = √(½ Σ (stemmeandel − mandatandel)²), i prosentpoeng. Partier slås sammen med forløperne sine. Borgerlige felleslister i 1981 (3,3 prosent av stemmene, mandatene står på partiene) er holdt utenfor.</li>
+          <li><strong>Omfordelte mandater</strong> er antall mandater som havnet hos et annet parti enn ved ren proporsjonal fordeling (Sainte-Laguë på landsbasis uten sperregrense).</li>
+          <li><strong>Stemmer uten uttelling</strong> er andelen stemmer på partier som ikke fikk noe mandat.</li>
+          <li><strong>Stemmevekt</strong> = (distriktets mandater ÷ stemmeberettigede) ÷ (169 ÷ alle stemmeberettigede). Utjevningsmandater regnes med der de ble plassert.</li>
+        </ul>
+        <h3>Hvor godt treffer simuleringen?</h3>
+        <p>Simuleringen bruker reglene som gjaldt hvert år på de registrerte stemmetallene. Avvikene før 1989 skyldes i hovedsak felleslister og listesamarbeid som ikke kan skilles ut i dataene, og at byene var egne valgdistrikter i 1945 og 1949.</p>
+        <div class="table-wrap" id="validation-table"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Statistisk sentralbyrå (tabell 08092, 08219, 08093, 08243, Klass 131), Valgdirektoratet (valgresultat.no) og Kartverket (kommunegrenser, CC BY 4.0). Tallene for 2025 er endelige.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="norge.js"></script>
+</body>
+</html>
