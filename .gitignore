@@ -4,3 +4,5 @@ data/tyskland/raw/*.zip
 scripts/kart/package-lock.json
 data/frankrike/raw/cdsp/
 data/frankrike/raw/circ_p10.geojson
+data/canada/raw/fed2025_shp.zip
+data/canada/raw/countries-10m.json

@@ -9,6 +9,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | Side | Beskrivelse |
 |---|---|
 | `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
+| `land/canada/` | Underhusvalg 1867–2025: stemmer og seter per parti og provins for alle 45 valg, falske flertall og valg der partiet med flest stemmer tapte, kretskart 2021 (omregnet) og 2025, og simulator for forholdstall og MMP. |
 | `land/frankrike/` | Valg til Nasjonalforsamlingen 1958–2024: flertallsvalg i to omganger, stemmer og seter per partifamilie og blokk, hvordan kretsene avgjøres i andre runde, kretskart 2012–2024 med begge omganger og simulator for forholdstallsvalg (bl.a. 1986-ordningen). |
 | `land/tyskland/` | Bundestagsvalg 1949–2025: første- og annenstemmer, sperregrensen, overheng og utjevning (Bundestags størrelse), alle delstater, kart over 299 valgkretser 2021 og 2025 og simulator for 2025-reglene. |
 | `land/spania/` | Kongressvalg 1977–2026: d'Hondt i 52 provinser, vinnerbonus, stemmer per sete, ulik stemmevekt mellom provinsene, provinskart og simulator (bl.a. regioner eller én landskrets). |
@@ -98,6 +99,19 @@ node tests/frankrike.test.mjs
 ```
 
 Testen sjekker setene for 2017, 2022 og 2024 mot de offisielle tallene, antallet valgt i første omgang og FNs resultater i 1986 og 1993. Verdenskartet (`scripts/kart/bygg_kart.mjs`) beholder bare de europeiske og karibiske delene av Frankrike, ellers faller landet utenfor kartutsnittet.
+
+## Data for Canada
+
+1867–2011 er fra Winer og Ferris, *Data Set on Federal Elections, With Superconstituencies, Canada 1867–2015* (Borealis, CC0), som bygger på Library of Parliaments «History of Federal Ridings». 2015–2025 er Elections Canadas offisielle resultater per krets, og kartet bruker Elections Canadas kretsgrenser fra 2023 og omregningen av 2021-resultatene til dem (Open Government Licence – Canada). Kretsgrensene følger ikke kysten, så store kretser klippes mot Natural Earths landkontur (world-atlas 10m).
+
+```bash
+python3 scripts/canada/hent_data.py
+python3 scripts/canada/bygg_data.py
+cd scripts/kart && npm run canada
+node tests/canada.test.mjs
+```
+
+Testen sjekker Underhusets størrelse og setefordelingen i ni valg mot de offisielle tallene.
 
 ## Kartet
 

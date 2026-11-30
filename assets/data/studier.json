@@ -83,6 +83,18 @@
         "To omganger",
         "577 valgkretser"
       ]
+    },
+    {
+      "id": "124",
+      "navn": "Canada",
+      "url": "land/canada/",
+      "periode": "1867–2025",
+      "ingress": "Underhusvalg i enmannskretser med rent flertallsvalg. Hvor ofte gir systemet flertall uten flertall av stemmene, og hvordan straffer det partier uten regional base?",
+      "tags": [
+        "Flertallsvalg",
+        "Enmannskretser",
+        "343 valgkretser"
+      ]
     }
   ]
 }

@@ -1,0 +1,54 @@
+{
+ "winer_1867_2015.xlsx": {
+  "url": "https://borealisdata.ca/api/access/datafile/86556",
+  "sha256": "7f27fcc01580535e1a45f68f9057a9694dc21d2a5ddee54b7e110855f9664a07"
+ },
+ "winer_doc.docx": {
+  "url": "https://borealisdata.ca/api/access/datafile/87039",
+  "sha256": "834ee3598502b024b564ef9267cfc80fea367f2ca56c952b2bd99cee68f6aeea"
+ },
+ "ec2015_t11.csv": {
+  "url": "https://www.elections.ca/res/rep/off/ovr2015app/41/data_donnees/table_tableau11.csv",
+  "sha256": "feefb4795efe0b3499e843cb89131be6b237b9383556f58e9d7317b14a00a865"
+ },
+ "ec2015_t12.csv": {
+  "url": "https://www.elections.ca/res/rep/off/ovr2015app/41/data_donnees/table_tableau12.csv",
+  "sha256": "85ef75567a8d39463fd3fadeb30eda80e7b6243a67f0b632b7977103856d10f9"
+ },
+ "ec2019_t11.csv": {
+  "url": "https://open.canada.ca/data/dataset/199e5070-2fd5-49d3-aa21-aece08964d18/resource/fce53469-baac-4e35-adcb-8cf9883aff0c/download/table_tableau11.csv",
+  "sha256": "eb83adff418673a521af32aaa33b97bff08e563b1f7fb8b92267ccdfbb2ead5b"
+ },
+ "ec2019_t12.csv": {
+  "url": "https://open.canada.ca/data/dataset/199e5070-2fd5-49d3-aa21-aece08964d18/resource/23253a8d-88d7-4710-8945-10ec896e5a11/download/table_tableau12.csv",
+  "sha256": "0f64c583a0657e219eabc0c149eb4c30661c08729c338ed14becff938c3f133c"
+ },
+ "ec2021_t11.csv": {
+  "url": "https://open.canada.ca/data/dataset/065439a9-c194-4259-9c95-245a852be4a1/resource/d9ff2144-4591-4ef5-b313-be5012eca3be/download/table_tableau11.csv",
+  "sha256": "de9e2c378c8ad480825bd5de8a58ba578388e9451402d25c4343119d7b698032"
+ },
+ "ec2021_t12.csv": {
+  "url": "https://open.canada.ca/data/dataset/065439a9-c194-4259-9c95-245a852be4a1/resource/8d6380a6-c1a3-4a19-b2ca-df0228ab4ddd/download/table_tableau12.csv",
+  "sha256": "c4c6649bbaf17637327613cb71c40fd18bd42d3c3b32e0968ace4c08b6e176c1"
+ },
+ "ec2025_t11.csv": {
+  "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/data_donnees/table_tableau11.csv",
+  "sha256": "7a406ddd90b4ef9dfc96c718c04addfca5628ccbc657539626de54f26505cf82"
+ },
+ "ec2025_t12.csv": {
+  "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/data_donnees/table_tableau12.csv",
+  "sha256": "6ec3f8e1d8a555db36366223324bc53d95f4d095914012f27b6d0043cd6f90f9"
+ },
+ "transp2021_343.csv": {
+  "url": "https://open.canada.ca/data/dataset/08c4ffbc-c513-41a4-b741-d35b41b50c22/resource/463aa010-d9c1-470e-b6e3-d18a1c7a6a4a/download/transposition_343_fed_vote_count.csv",
+  "sha256": "1b89e4311315df767d395e138a7f27904457c58f696ab5e1ed22ce0a49e6e52a"
+ },
+ "fed2025_shp.zip": {
+  "url": "https://www.elections.ca/res/cir/mapsCorner/vector/FederalElectoralDistricts_2025_SHP.zip",
+  "sha256": "4004a6bff0303c46bc5d9318a3c0b4a0322599bc707712a3c41acffafbef0b93"
+ },
+ "countries-10m.json": {
+  "url": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-10m.json",
+  "sha256": "3bc6f1d367a9bcec479841bae0e76092f512838411d0cef124e92eec4db45f79"
+ }
+}
