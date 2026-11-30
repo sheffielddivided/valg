@@ -1,0 +1,647 @@
+{
+"id": "FV07TOT",
+"text": "Folketingsvalget 2007",
+"description": "Folketingsvalget 2007 efter valgresultat, område og tid",
+"unit": "Antal",
+"suppressedDataValue": "0",
+"updated": "2011-01-17T09:30:00",
+"active": false,
+"contacts": [
+{
+"name": "Dorthe Larsen",
+"phone": "+4523498326",
+"mail": "dla@dst.dk"
+}
+],
+"documentation": {
+"id": "ad022707-9eea-4ef3-be59-7f76a5200aee",
+"url": "https://www.dst.dk/statistikdokumentation/ad022707-9eea-4ef3-be59-7f76a5200aee"
+},
+"footnote": null,
+"variables": [
+{
+"id": "VALRES",
+"text": "valgresultat",
+"elimination": false,
+"time": false,
+"values": [
+{
+"id": "GYLD_IALT",
+"text": "GYLDIGE STEMMER I ALT"
+},
+{
+"id": "5891",
+"text": "A. Socialdemokratiet"
+},
+{
+"id": "5893",
+"text": "B. Det Radikale Venstre"
+},
+{
+"id": "5895",
+"text": "C. Det Konservative Folkeparti"
+},
+{
+"id": "5897",
+"text": "F. SF - Socialistisk Folkeparti"
+},
+{
+"id": "5901",
+"text": "K. Kristendemokraterne"
+},
+{
+"id": "5899",
+"text": "O. Dansk Folkeparti"
+},
+{
+"id": "5903",
+"text": "V. Venstre, Danmarks Liberale Parti"
+},
+{
+"id": "5907",
+"text": "Y. Ny Alliance"
+},
+{
+"id": "5905",
+"text": "Ø. Enhedslisten - De Rød-Grønne"
+},
+{
+"id": "UDENFOR_IALT",
+"text": "Kandidater uden for partierne i alt"
+},
+{
+"id": "PERS_IALT",
+"text": "PERSONLIGE STEMMER I ALT"
+},
+{
+"id": "BREV_IALT",
+"text": "BREVSTEMMER I BETRAGTNING"
+},
+{
+"id": "UGYLD_IALT",
+"text": "UGYLDIGE STEMMER I ALT (1+2)"
+},
+{
+"id": "UGYLD_AO",
+"text": "1. UGYLDIGE STEMMER AFGIVET PÅ AFSTEMNINGSSTEDET (1a-1n)"
+},
+{
+"id": "1",
+"text": "1a. Blanke"
+},
+{
+"id": "2",
+"text": "1b. Andet mærke end kryds i stedet for kryds"
+},
+{
+"id": "3",
+"text": "1c. Helt eller delvist overstreget"
+},
+{
+"id": "4",
+"text": "1d. Kryds i flere partifelter"
+},
+{
+"id": "5",
+"text": "1e. Kryds rækker ind i flere partifelter"
+},
+{
+"id": "6",
+"text": "1f. Kryds ud for ordene Uden for partierne"
+},
+{
+"id": "7",
+"text": "1g. Overstreget, udvisket eller halvt kryds"
+},
+{
+"id": "8",
+"text": "1h. Kryds uden for partifelterne"
+},
+{
+"id": "9",
+"text": "1i. Andre grunde til tvivl om vælgerens stemmeafgivning"
+},
+{
+"id": "10",
+"text": "1j. Stemmeseddel ikke udleveret på afstemningsstedet"
+},
+{
+"id": "11",
+"text": "1k. Andet mærke end kryds foruden kryds"
+},
+{
+"id": "12",
+"text": "1l. Anført mere end tre kryds"
+},
+{
+"id": "13",
+"text": "1m. Stemmeseddel med tegning, påskrift eller påklæbning"
+},
+{
+"id": "14",
+"text": "1n. Afmærket med forskellige farver, iturevet mv., andet særpræg"
+},
+{
+"id": "UGYLD_BREV",
+"text": "2. UGYLDIGE BREVSTEMMER (2a-2l)"
+},
+{
+"id": "21",
+"text": "2a. Blanke"
+},
+{
+"id": "22",
+"text": "2b. Kun navn på ikke opstillet person eller tillige usikker uofficiel bogstavsbetegnelse"
+},
+{
+"id": "23",
+"text": "2c. Kun anført uofficiel bogstavbetegnelse på ét bogstav"
+},
+{
+"id": "24",
+"text": "2d. Kun anført usikker uofficiel bogstavbetegnelse på flere bogstaver"
+},
+{
+"id": "25",
+"text": "2e. Kun anført kryds"
+},
+{
+"id": "26",
+"text": "2f. Modstrid vedrørende bogstavbetegnelse, kandidatliste, personnavn"
+},
+{
+"id": "27",
+"text": "2g. Andre grunde til tvivl om vælgers stemmeafgivning"
+},
+{
+"id": "28",
+"text": "2h. Andet eller mere end én stemmeseddel i konvolutten"
+},
+{
+"id": "29",
+"text": "2i. Stemmeseddel ikke tilvejebragt af ministeren"
+},
+{
+"id": "30",
+"text": "2j. Konvolut med påskrift eller påklæbning"
+},
+{
+"id": "31",
+"text": "2k. Stemmeseddel med tegning, påskrift eller påklæbning"
+},
+{
+"id": "32",
+"text": "2l. Udfyldt på bagsiden, iturevet mv., andet særpræg"
+},
+{
+"id": "VAELG",
+"text": "ANTAL VÆLGERE"
+}
+]
+},
+{
+"id": "OMRÅDE",
+"text": "område",
+"elimination": false,
+"time": false,
+"values": [
+{
+"id": "0",
+"text": "HELE LANDET"
+},
+{
+"id": "7",
+"text": "LANDSDEL HOVEDSTADEN"
+},
+{
+"id": "10",
+"text": "KØBENHAVNS STORKREDS"
+},
+{
+"id": "20",
+"text": "1. ØSTERBRO OPSTILLINGSKREDS"
+},
+{
+"id": "21",
+"text": "2. SUNDBYVESTER OPSTILLINGSKREDS"
+},
+{
+"id": "22",
+"text": "3. INDRE BY OPSTILLINGSKREDS"
+},
+{
+"id": "23",
+"text": "4. SUNDBYØSTER OPSTILLINGSKREDS"
+},
+{
+"id": "24",
+"text": "5. NØRREBRO OPSTILLINGSKREDS"
+},
+{
+"id": "25",
+"text": "6. UTTERSLEV OPSTILLINGSKREDS"
+},
+{
+"id": "26",
+"text": "7. BRØNSHØJ OPSTILLINGSKREDS"
+},
+{
+"id": "27",
+"text": "8. VALBY OPSTILLINGSKREDS"
+},
+{
+"id": "28",
+"text": "9. VESTERBRO OPSTILLINGSKREDS"
+},
+{
+"id": "29",
+"text": "10. FALKONER OPSTILLINGSKREDS"
+},
+{
+"id": "30",
+"text": "11. SLOTS OPSTILLINGSKREDS"
+},
+{
+"id": "31",
+"text": "12. TÅRNBY OPSTILLINGSKREDS"
+},
+{
+"id": "11",
+"text": "KØBENHAVNS OMEGNS STORKREDS"
+},
+{
+"id": "32",
+"text": "1. GENTOFTE OPSTILLINGSKREDS"
+},
+{
+"id": "33",
+"text": "2. LYNGBY OPSTILLINGSKREDS"
+},
+{
+"id": "34",
+"text": "3. GLADSAXE OPSTILLINGSKREDS"
+},
+{
+"id": "35",
+"text": "4. RØDOVRE OPSTILLINGSKREDS"
+},
+{
+"id": "36",
+"text": "5. HVIDOVRE OPSTILLINGSKREDS"
+},
+{
+"id": "37",
+"text": "6. BRØNDBY OPSTILLINGSKREDS"
+},
+{
+"id": "38",
+"text": "7. TAASTRUP OPSTILLINGSKREDS"
+},
+{
+"id": "39",
+"text": "8. BALLERUP OPSTILLINGSKREDS"
+},
+{
+"id": "12",
+"text": "NORDSJÆLLANDS STORKREDS"
+},
+{
+"id": "40",
+"text": "1. HELSINGØR OPSTILLINGSKREDS"
+},
+{
+"id": "41",
+"text": "2. FREDENSBORG OPSTILLINGSKREDS"
+},
+{
+"id": "42",
+"text": "3. HILLERØD OPSTILLINGSKREDS"
+},
+{
+"id": "43",
+"text": "4. FREDERIKSSUND OPSTILLINGSKREDS"
+},
+{
+"id": "44",
+"text": "5. EGEDAL OPSTILLINGSKREDS"
+},
+{
+"id": "45",
+"text": "6. RUDERSDAL OPSTILLINGSKREDS"
+},
+{
+"id": "13",
+"text": "BORNHOLMS STORKREDS"
+},
+{
+"id": "46",
+"text": "1. RØNNE OPSTILLINGSKREDS"
+},
+{
+"id": "47",
+"text": "2. AAKIRKEBY OPSTILLINGSKREDS"
+},
+{
+"id": "8",
+"text": "LANDSDEL SJÆLLAND-SYDDANMARK"
+},
+{
+"id": "14",
+"text": "SJÆLLANDS STORKREDS"
+},
+{
+"id": "48",
+"text": "1. LOLLAND OPSTILLINGSKREDS"
+},
+{
+"id": "49",
+"text": "2. GULDBORGSUND OPSTILLINGSKREDS"
+},
+{
+"id": "50",
+"text": "3. VORDINGBORG OPSTILLINGSKREDS"
+},
+{
+"id": "51",
+"text": "4. NÆSTVED OPSTILLINGSKREDS"
+},
+{
+"id": "52",
+"text": "5. FAXE OPSTILLINGSKREDS"
+},
+{
+"id": "53",
+"text": "6. KØGE OPSTILLINGSKREDS"
+},
+{
+"id": "54",
+"text": "7. GREVE OPSTILLINGSKREDS"
+},
+{
+"id": "55",
+"text": "8. ROSKILDE OPSTILLINGSKREDS"
+},
+{
+"id": "56",
+"text": "9. HOLBÆK OPSTILLINGSKREDS"
+},
+{
+"id": "57",
+"text": "10. KALUNDBORG OPSTILLINGSKREDS"
+},
+{
+"id": "58",
+"text": "11. RINGSTED OPSTILLINGSKREDS"
+},
+{
+"id": "59",
+"text": "12. SLAGELSE OPSTILLINGSKREDS"
+},
+{
+"id": "15",
+"text": "FYNS STORKREDS"
+},
+{
+"id": "60",
+"text": "1. ODENSE ØST OPSTILLINGSKREDS"
+},
+{
+"id": "61",
+"text": "2. ODENSE VEST OPSTILLINGSKREDS"
+},
+{
+"id": "62",
+"text": "3. ODENSE SYD OPSTILLINGSKREDS"
+},
+{
+"id": "63",
+"text": "4. ASSENS OPSTILLINGSKREDS"
+},
+{
+"id": "64",
+"text": "5. MIDDELFART OPSTILLINGSKREDS"
+},
+{
+"id": "65",
+"text": "6. NYBORG OPSTILLINGSKREDS"
+},
+{
+"id": "66",
+"text": "7. SVENDBORG OPSTILLINGSKREDS"
+},
+{
+"id": "67",
+"text": "8. FAABORG OPSTILLINGSKREDS"
+},
+{
+"id": "16",
+"text": "SYDJYLLANDS STORKREDS"
+},
+{
+"id": "68",
+"text": "1. SØNDERBORG OPSTILLINGSKREDS"
+},
+{
+"id": "69",
+"text": "2. AABENRAA OPSTILLINGSKREDS"
+},
+{
+"id": "70",
+"text": "3. TØNDER OPSTILLINGSKREDS"
+},
+{
+"id": "71",
+"text": "4. ESBJERG BY OPSTILLINGSKREDS"
+},
+{
+"id": "72",
+"text": "5. ESBJERG OMEGN OPSTILLINGSKREDS"
+},
+{
+"id": "73",
+"text": "6. VARDE OPSTILLINGSKREDS"
+},
+{
+"id": "74",
+"text": "7. VEJEN OPSTILLINGSKREDS"
+},
+{
+"id": "75",
+"text": "8. VEJLE NORD OPSTILLINGSKREDS"
+},
+{
+"id": "76",
+"text": "9. VEJLE SYD OPSTILLINGSKREDS"
+},
+{
+"id": "77",
+"text": "10. FREDERICIA OPSTILLINGSKREDS"
+},
+{
+"id": "78",
+"text": "11. KOLDING NORD OPSTILLINGSKREDS"
+},
+{
+"id": "79",
+"text": "12. KOLDING SYD OPSTILLINGSKREDS"
+},
+{
+"id": "80",
+"text": "13. HADERSLEV OPSTILLINGSKREDS"
+},
+{
+"id": "9",
+"text": "LANDSDEL MIDTJYLLAND-NORDJYLLAND"
+},
+{
+"id": "17",
+"text": "ØSTJYLLANDS STORKREDS"
+},
+{
+"id": "81",
+"text": "1. ÅRHUS SYD OPSTILLINGSKREDS"
+},
+{
+"id": "82",
+"text": "2. ÅRHUS VEST OPSTILLINGSKREDS"
+},
+{
+"id": "83",
+"text": "3. ÅRHUS NORD OPSTILLINGSKREDS"
+},
+{
+"id": "84",
+"text": "4. ÅRHUS ØST OPSTILLINGSKREDS"
+},
+{
+"id": "85",
+"text": "5. DJURS OPSTILLINGSKREDS"
+},
+{
+"id": "86",
+"text": "6. RANDERS NORD OPSTILLINGSKREDS"
+},
+{
+"id": "87",
+"text": "7. RANDERS SYD OPSTILLINGSKREDS"
+},
+{
+"id": "88",
+"text": "8. FAVRSKOV OPSTILLINGSKREDS"
+},
+{
+"id": "89",
+"text": "9. SKANDERBORG OPSTILLINGSKREDS"
+},
+{
+"id": "90",
+"text": "10. HORSENS OPSTILLINGSKREDS"
+},
+{
+"id": "91",
+"text": "11. HEDENSTED OPSTILLINGSKREDS"
+},
+{
+"id": "18",
+"text": "VESTJYLLANDS STORKREDS"
+},
+{
+"id": "92",
+"text": "1. STRUER OPSTILLINGSKREDS"
+},
+{
+"id": "93",
+"text": "2. SKIVE OPSTILLINGSKREDS"
+},
+{
+"id": "94",
+"text": "3. VIBORG VEST OPSTILLINGSKREDS"
+},
+{
+"id": "95",
+"text": "4. VIBORG ØST OPSTILLINGSKREDS"
+},
+{
+"id": "96",
+"text": "5. SILKEBORG NORD OPSTILLINGSKREDS"
+},
+{
+"id": "97",
+"text": "6. SILKEBORG SYD OPSTILLINGSKREDS"
+},
+{
+"id": "98",
+"text": "7. IKAST OPSTILLINGSKREDS"
+},
+{
+"id": "99",
+"text": "8. HERNING SYD OPSTILLINGSKREDS"
+},
+{
+"id": "100",
+"text": "9. HERNING NORD OPSTILLINGSKREDS"
+},
+{
+"id": "101",
+"text": "10. HOLSTEBRO OPSTILLINGSKREDS"
+},
+{
+"id": "102",
+"text": "11. RINGKØBING OPSTILLINGSKREDS"
+},
+{
+"id": "19",
+"text": "NORDJYLLANDS STORKREDS"
+},
+{
+"id": "103",
+"text": "1. FREDERIKSHAVN OPSTILLINGSKREDS"
+},
+{
+"id": "104",
+"text": "2. HJØRRING OPSTILLINGSKREDS"
+},
+{
+"id": "105",
+"text": "3. BRØNDERSLEV OPSTILLINGSKREDS"
+},
+{
+"id": "106",
+"text": "4. THISTED OPSTILLINGSKREDS"
+},
+{
+"id": "107",
+"text": "5. HIMMERLAND OPSTILLINGSKREDS"
+},
+{
+"id": "108",
+"text": "6. MARIAGERFJORD OPSTILLINGSKREDS"
+},
+{
+"id": "109",
+"text": "7. AALBORG ØST OPSTILLINGSKREDS"
+},
+{
+"id": "110",
+"text": "8. AALBORG VEST OPSTILLINGSKREDS"
+},
+{
+"id": "111",
+"text": "9. AALBORG NORD OPSTILLINGSKREDS"
+}
+]
+},
+{
+"id": "Tid",
+"text": "tid",
+"elimination": false,
+"time": true,
+"values": [
+{
+"id": "2007",
+"text": "2007"
+}
+]
+}
+]
+}

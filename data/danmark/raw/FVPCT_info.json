@@ -1,0 +1,131 @@
+{
+"id": "FVPCT",
+"text": "Folketingsvalg",
+"description": "Folketingsvalg efter valgresultat og tid",
+"unit": "Pct.",
+"suppressedDataValue": "0",
+"updated": "2026-04-15T08:00:00",
+"active": true,
+"contacts": [
+{
+"name": "Dorthe Larsen",
+"phone": "+4523498326",
+"mail": "dla@dst.dk"
+}
+],
+"documentation": {
+"id": "ad022707-9eea-4ef3-be59-7f76a5200aee",
+"url": "https://www.dst.dk/statistikdokumentation/ad022707-9eea-4ef3-be59-7f76a5200aee"
+},
+"footnote": null,
+"variables": [
+{
+"id": "VALRES",
+"text": "valgresultat",
+"elimination": false,
+"time": false,
+"values": [
+{
+"id": "STEMPCT",
+"text": "Stemmeprocent"
+},
+{
+"id": "UGYLPCT",
+"text": "Ugyldighedsprocent"
+},
+{
+"id": "BREVPCT",
+"text": "Brevstemmeprocent"
+}
+]
+},
+{
+"id": "Tid",
+"text": "tid",
+"elimination": false,
+"time": true,
+"values": [
+{
+"id": "1971",
+"text": "1971"
+},
+{
+"id": "1973",
+"text": "1973"
+},
+{
+"id": "1975",
+"text": "1975"
+},
+{
+"id": "1977",
+"text": "1977"
+},
+{
+"id": "1979",
+"text": "1979"
+},
+{
+"id": "1981",
+"text": "1981"
+},
+{
+"id": "1984",
+"text": "1984"
+},
+{
+"id": "1987",
+"text": "1987"
+},
+{
+"id": "1988",
+"text": "1988"
+},
+{
+"id": "1990",
+"text": "1990"
+},
+{
+"id": "1994",
+"text": "1994"
+},
+{
+"id": "1998",
+"text": "1998"
+},
+{
+"id": "2001",
+"text": "2001"
+},
+{
+"id": "2005",
+"text": "2005"
+},
+{
+"id": "2007",
+"text": "2007"
+},
+{
+"id": "2011",
+"text": "2011"
+},
+{
+"id": "2015",
+"text": "2015"
+},
+{
+"id": "2019",
+"text": "2019"
+},
+{
+"id": "2022",
+"text": "2022"
+},
+{
+"id": "2026",
+"text": "2026"
+}
+]
+}
+]
+}

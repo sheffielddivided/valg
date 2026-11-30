@@ -1,0 +1,551 @@
+country_name_short,country_name,election_type,election_date,vote_share,seats,seats_total,party_name_short,party_name,party_name_english,left_right,country_id,election_id,previous_parliament_election_id,previous_cabinet_id,party_id
+DNK,Denmark,parliament,1901-04-03,42.87,76,114,V,Venstre,Liberal Party,7.292,21,886,,,1605
+DNK,Denmark,parliament,1901-04-03,11.4,16,114,MV,Moderate Venstre,Moderate Liberals ,6.0,21,886,,,2430
+DNK,Denmark,parliament,1901-04-03,17.06,14,114,Sd,Socialdemokraterne,Social Democrats,3.8011,21,886,,,1629
+DNK,Denmark,parliament,1901-04-03,24.04,8,114,KF,Konservative,Conservatives,7.2186,21,886,,,590
+DNK,Denmark,parliament,1903-06-16,47.14,73,114,V,Venstre,Liberal Party,7.292,21,887,886,1365,1605
+DNK,Denmark,parliament,1903-06-16,20.07,16,114,Sd,Socialdemokraterne,Social Democrats,3.8011,21,887,886,1365,1629
+DNK,Denmark,parliament,1903-06-16,20.49,12,114,KF,Konservative,Conservatives,7.2186,21,887,886,1365,590
+DNK,Denmark,parliament,1903-06-16,7.99,12,114,MV,Moderate Venstre,Moderate Liberals ,6.0,21,887,886,1365,2430
+DNK,Denmark,parliament,1903-06-16,,1,114,none,ingen,no party affiliation,,21,887,886,1365,1128
+DNK,Denmark,parliament,1906-05-29,31.2,56,114,V,Venstre,Liberal Party,7.292,21,888,887,1364,1605
+DNK,Denmark,parliament,1906-05-29,25.4,24,114,Sd,Socialdemokraterne,Social Democrats,3.8011,21,888,887,1364,1629
+DNK,Denmark,parliament,1906-05-29,21.0,12,114,KF,Konservative,Conservatives,7.2186,21,888,887,1364,590
+DNK,Denmark,parliament,1906-05-29,12.6,9,114,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,888,887,1364,211
+DNK,Denmark,parliament,1906-05-29,6.8,9,114,MV,Moderate Venstre,Moderate Liberals ,6.0,21,888,887,1364,2430
+DNK,Denmark,parliament,1906-05-29,3.0,4,114,none,ingen,no party affiliation,,21,888,887,1364,1128
+DNK,Denmark,parliament,1909-05-25,24.0,37,114,V,Venstre,Liberal Party,7.292,21,889,888,1363,1605
+DNK,Denmark,parliament,1909-05-25,28.7,24,114,Sd,Socialdemokraterne,Social Democrats,3.8011,21,889,888,1363,1629
+DNK,Denmark,parliament,1909-05-25,19.8,21,114,KF,Konservative,Conservatives,7.2186,21,889,888,1363,590
+DNK,Denmark,parliament,1909-05-25,15.5,15,114,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,889,888,1363,211
+DNK,Denmark,parliament,1909-05-25,5.9,11,114,MV,Moderate Venstre,Moderate Liberals ,6.0,21,889,888,1363,2430
+DNK,Denmark,parliament,1909-05-25,5.7,6,114,none,ingen,no party affiliation,,21,889,888,1363,1128
+DNK,Denmark,parliament,1910-05-20,34.1,57,114,V,Venstre,Liberal Party,7.292,21,890,889,1361,1605
+DNK,Denmark,parliament,1910-05-20,28.3,24,114,Sd,Socialdemokraterne,Social Democrats,3.8011,21,890,889,1361,1629
+DNK,Denmark,parliament,1910-05-20,18.6,20,114,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,890,889,1361,211
+DNK,Denmark,parliament,1910-05-20,18.6,13,114,KF,Konservative,Conservatives,7.2186,21,890,889,1361,590
+DNK,Denmark,parliament,1910-05-20,0.4,0,114,none,ingen,no party affiliation,,21,890,889,1361,1128
+DNK,Denmark,parliament,1913-05-20,28.6,44,114,V,Venstre,Liberal Party,7.292,21,891,890,1360,1605
+DNK,Denmark,parliament,1913-05-20,29.6,32,114,Sd,Socialdemokraterne,Social Democrats,3.8011,21,891,890,1360,1629
+DNK,Denmark,parliament,1913-05-20,18.7,31,114,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,891,890,1360,211
+DNK,Denmark,parliament,1913-05-20,22.4,7,114,KF,Konservative,Conservatives,7.2186,21,891,890,1360,590
+DNK,Denmark,parliament,1913-05-20,0.7,0,114,none,ingen,no party affiliation,,21,891,890,1360,1128
+DNK,Denmark,parliament,1915-05-07,,43,114,V,Venstre,Liberal Party,7.292,21,999,891,1253,1605
+DNK,Denmark,parliament,1915-05-07,,32,114,Sd,Socialdemokraterne,Social Democrats,3.8011,21,999,891,1253,1629
+DNK,Denmark,parliament,1915-05-07,,31,114,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,999,891,1253,211
+DNK,Denmark,parliament,1915-05-07,,7,114,KF,Konservative,Conservatives,7.2186,21,999,891,1253,590
+DNK,Denmark,parliament,1915-05-07,,1,114,none,ingen,no party affiliation,,21,999,891,1253,1128
+DNK,Denmark,parliament,1918-04-22,29.4,45,139,V,Venstre,Liberal Party,7.292,21,892,999,1252,1605
+DNK,Denmark,parliament,1918-04-22,28.7,39,139,Sd,Socialdemokraterne,Social Democrats,3.8011,21,892,999,1252,1629
+DNK,Denmark,parliament,1918-04-22,20.7,32,139,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,892,999,1252,211
+DNK,Denmark,parliament,1918-04-22,18.3,22,139,KF,Konservative,Conservatives,7.2186,21,892,999,1252,590
+DNK,Denmark,parliament,1918-04-22,1.3,1,139,EP,Erhvervspartiet,Industry Party ,6.0,21,892,999,1252,2429
+DNK,Denmark,parliament,1918-04-22,0.5,0,139,no-seat,no seat,no seat,,21,892,999,1252,2058
+DNK,Denmark,parliament,1920-04-26,34.2,48,139,V,Venstre,Liberal Party,7.292,21,893,892,1481,1605
+DNK,Denmark,parliament,1920-04-26,29.3,42,139,Sd,Socialdemokraterne,Social Democrats,3.8011,21,893,892,1481,1629
+DNK,Denmark,parliament,1920-04-26,19.7,28,139,KF,Konservative,Conservatives,7.2186,21,893,892,1481,590
+DNK,Denmark,parliament,1920-04-26,11.9,17,139,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,893,892,1481,211
+DNK,Denmark,parliament,1920-04-26,2.9,4,139,EP,Erhvervspartiet,Industry Party ,6.0,21,893,892,1481,2429
+DNK,Denmark,parliament,1920-04-26,0.9,0,139,no-seat,no seat,no seat,,21,893,892,1481,2058
+DNK,Denmark,parliament,1920-07-06,36.11,51,139,V,Venstre,Liberal Party,7.292,21,1000,893,1248,1605
+DNK,Denmark,parliament,1920-07-06,29.91,42,139,Sd,Socialdemokraterne,Social Democrats,3.8011,21,1000,893,1248,1629
+DNK,Denmark,parliament,1920-07-06,18.91,26,139,KF,Konservative,Conservatives,7.2186,21,1000,893,1248,590
+DNK,Denmark,parliament,1920-07-06,11.53,16,139,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,1000,893,1248,211
+DNK,Denmark,parliament,1920-07-06,2.69,4,139,EP,Erhvervspartiet,Industry Party ,6.0,21,1000,893,1248,2429
+DNK,Denmark,parliament,1920-07-06,0.86,0,139,no-seat,no seat,no seat,,21,1000,893,1248,2058
+DNK,Denmark,parliament,1920-09-21,34.0,51,148,V,Venstre,Liberal Party,7.292,21,894,1000,1249,1605
+DNK,Denmark,parliament,1920-09-21,32.2,48,148,Sd,Socialdemokraterne,Social Democrats,3.8011,21,894,1000,1249,1629
+DNK,Denmark,parliament,1920-09-21,17.9,27,148,KF,Konservative,Conservatives,7.2186,21,894,1000,1249,590
+DNK,Denmark,parliament,1920-09-21,12.1,18,148,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,894,1000,1249,211
+DNK,Denmark,parliament,1920-09-21,2.3,3,148,EP,Erhvervspartiet,Industry Party ,6.0,21,894,1000,1249,2429
+DNK,Denmark,parliament,1920-09-21,0.6,1,148,SP,Slesvigsk Parti,Schleswig Party,,21,894,1000,1249,812
+DNK,Denmark,parliament,1920-09-21,0.5,0,148,no-seat,no seat,no seat,,21,894,1000,1249,2058
+DNK,Denmark,parliament,1924-04-11,36.6,55,148,Sd,Socialdemokraterne,Social Democrats,3.8011,21,895,894,1247,1629
+DNK,Denmark,parliament,1924-04-11,28.3,44,148,V,Venstre,Liberal Party,7.292,21,895,894,1247,1605
+DNK,Denmark,parliament,1924-04-11,18.9,28,148,KF,Konservative,Conservatives,7.2186,21,895,894,1247,590
+DNK,Denmark,parliament,1924-04-11,13.0,20,148,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,895,894,1247,211
+DNK,Denmark,parliament,1924-04-11,0.6,1,148,SP,Slesvigsk Parti,Schleswig Party,,21,895,894,1247,812
+DNK,Denmark,parliament,1924-04-11,1.0,0,148,RF,Retsforbund,Justice Party,6.0,21,895,894,1247,1606
+DNK,Denmark,parliament,1926-12-02,37.2,53,148,Sd,Socialdemokraterne,Social Democrats,3.8011,21,896,895,1246,1629
+DNK,Denmark,parliament,1926-12-02,28.3,46,148,V,Venstre,Liberal Party,7.292,21,896,895,1246,1605
+DNK,Denmark,parliament,1926-12-02,20.6,30,148,KF,Konservative,Conservatives,7.2186,21,896,895,1246,590
+DNK,Denmark,parliament,1926-12-02,11.3,16,148,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,896,895,1246,211
+DNK,Denmark,parliament,1926-12-02,1.3,2,148,RF,Retsforbund,Justice Party,6.0,21,896,895,1246,1606
+DNK,Denmark,parliament,1926-12-02,0.8,1,148,SP,Slesvigsk Parti,Schleswig Party,,21,896,895,1246,812
+DNK,Denmark,parliament,1926-12-02,0.4,0,148,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,896,895,1246,1239
+DNK,Denmark,parliament,1929-04-02,41.8,61,148,Sd,Socialdemokraterne,Social Democrats,3.8011,21,897,896,1245,1629
+DNK,Denmark,parliament,1929-04-02,28.3,43,148,V,Venstre,Liberal Party,7.292,21,897,896,1245,1605
+DNK,Denmark,parliament,1929-04-02,16.5,24,148,KF,Konservative,Conservatives,7.2186,21,897,896,1245,590
+DNK,Denmark,parliament,1929-04-02,10.7,16,148,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,897,896,1245,211
+DNK,Denmark,parliament,1929-04-02,1.8,3,148,RF,Retsforbund,Justice Party,6.0,21,897,896,1245,1606
+DNK,Denmark,parliament,1929-04-02,0.7,1,148,SP,Slesvigsk Parti,Schleswig Party,,21,897,896,1245,812
+DNK,Denmark,parliament,1929-04-02,0.2,0,148,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,897,896,1245,1239
+DNK,Denmark,parliament,1932-11-16,42.7,62,148,Sd,Socialdemokraterne,Social Democrats,3.8011,21,898,897,1244,1629
+DNK,Denmark,parliament,1932-11-16,24.7,38,148,V,Venstre,Liberal Party,7.292,21,898,897,1244,1605
+DNK,Denmark,parliament,1932-11-16,18.7,27,148,KF,Konservative,Conservatives,7.2186,21,898,897,1244,590
+DNK,Denmark,parliament,1932-11-16,9.4,14,148,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,898,897,1244,211
+DNK,Denmark,parliament,1932-11-16,2.7,4,148,RF,Retsforbund,Justice Party,6.0,21,898,897,1244,1606
+DNK,Denmark,parliament,1932-11-16,1.1,2,148,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,898,897,1244,1239
+DNK,Denmark,parliament,1932-11-16,0.6,1,148,SP,Slesvigsk Parti,Schleswig Party,,21,898,897,1244,812
+DNK,Denmark,parliament,1932-11-16,0.1,0,148,DNSAP,Danmarks Nationalsocialistiske Arbejderparti,National Socialist Workers' Party of Denmark,8.8,21,898,897,1244,2432
+DNK,Denmark,parliament,1935-10-22,46.1,68,148,Sd,Socialdemokraterne,Social Democrats,3.8011,21,899,898,1243,1629
+DNK,Denmark,parliament,1935-10-22,17.8,28,148,V,Venstre,Liberal Party,7.292,21,899,898,1243,1605
+DNK,Denmark,parliament,1935-10-22,17.8,26,148,KF,Konservative,Conservatives,7.2186,21,899,898,1243,590
+DNK,Denmark,parliament,1935-10-22,9.2,14,148,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,899,898,1243,211
+DNK,Denmark,parliament,1935-10-22,3.2,5,148,Bo,Bondepartiet,Farmers' Party ,5.3,21,899,898,1243,2428
+DNK,Denmark,parliament,1935-10-22,2.5,4,148,RF,Retsforbund,Justice Party,6.0,21,899,898,1243,1606
+DNK,Denmark,parliament,1935-10-22,1.9,2,148,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,899,898,1243,1239
+DNK,Denmark,parliament,1935-10-22,0.8,1,148,SP,Slesvigsk Parti,Schleswig Party,,21,899,898,1243,812
+DNK,Denmark,parliament,1935-10-22,1.0,0,148,DNSAP,Danmarks Nationalsocialistiske Arbejderparti,National Socialist Workers' Party of Denmark,8.8,21,899,898,1243,2432
+DNK,Denmark,parliament,1939-04-03,42.9,64,148,Sd,Socialdemokraterne,Social Democrats,3.8011,21,900,899,1242,1629
+DNK,Denmark,parliament,1939-04-03,18.2,30,148,V,Venstre,Liberal Party,7.292,21,900,899,1242,1605
+DNK,Denmark,parliament,1939-04-03,17.8,26,148,KF,Konservative,Conservatives,7.2186,21,900,899,1242,590
+DNK,Denmark,parliament,1939-04-03,9.5,14,148,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,900,899,1242,211
+DNK,Denmark,parliament,1939-04-03,3.0,4,148,Bo,Bondepartiet,Farmers' Party ,5.3,21,900,899,1242,2428
+DNK,Denmark,parliament,1939-04-03,2.4,3,148,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,900,899,1242,1239
+DNK,Denmark,parliament,1939-04-03,2.0,3,148,RF,Retsforbund,Justice Party,6.0,21,900,899,1242,1606
+DNK,Denmark,parliament,1939-04-03,1.8,3,148,DNSAP,Danmarks Nationalsocialistiske Arbejderparti,National Socialist Workers' Party of Denmark,8.8,21,900,899,1242,2432
+DNK,Denmark,parliament,1939-04-03,0.5,1,148,DS,Dansk Samling,Danish Union,8.8,21,900,899,1242,412
+DNK,Denmark,parliament,1939-04-03,1.0,0,148,NS,National Samvirke,National Cooperation ,7.4,21,900,899,1242,2431
+DNK,Denmark,parliament,1943-03-23,44.5,66,148,Sd,Socialdemokraterne,Social Democrats,3.8011,21,901,900,1241,1629
+DNK,Denmark,parliament,1943-03-23,21.0,31,148,KF,Konservative,Conservatives,7.2186,21,901,900,1241,590
+DNK,Denmark,parliament,1943-03-23,18.7,28,148,V,Venstre,Liberal Party,7.292,21,901,900,1241,1605
+DNK,Denmark,parliament,1943-03-23,8.7,13,148,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,901,900,1241,211
+DNK,Denmark,parliament,1943-03-23,2.2,3,148,DS,Dansk Samling,Danish Union,8.8,21,901,900,1241,412
+DNK,Denmark,parliament,1943-03-23,2.1,3,148,DNSAP,Danmarks Nationalsocialistiske Arbejderparti,National Socialist Workers' Party of Denmark,8.8,21,901,900,1241,2432
+DNK,Denmark,parliament,1943-03-23,1.6,2,148,RF,Retsforbund,Justice Party,6.0,21,901,900,1241,1606
+DNK,Denmark,parliament,1943-03-23,1.2,2,148,Bo,Bondepartiet,Farmers' Party ,5.3,21,901,900,1241,2428
+DNK,Denmark,parliament,1943-03-23,0.0,0,148,none,ingen,no party affiliation,,21,901,900,1241,1128
+DNK,Denmark,parliament,1945-10-30,32.78,48,149,Sd,Socialdemokraterne,Social Democrats,3.8011,21,121,901,10,1629
+DNK,Denmark,parliament,1945-10-30,23.38,38,149,V,Venstre,Liberal Party,7.292,21,121,901,10,1605
+DNK,Denmark,parliament,1945-10-30,18.2,26,149,KF,Konservative,Conservatives,7.2186,21,121,901,10,590
+DNK,Denmark,parliament,1945-10-30,12.5,18,149,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,121,901,10,1239
+DNK,Denmark,parliament,1945-10-30,8.2,11,149,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,121,901,10,211
+DNK,Denmark,parliament,1945-10-30,3.1,4,149,DS,Dansk Samling,Danish Union,8.8,21,121,901,10,412
+DNK,Denmark,parliament,1945-10-30,1.87,3,149,RF,Retsforbund,Justice Party,6.0,21,121,901,10,1606
+DNK,Denmark,parliament,1945-10-30,,1,149,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,121,901,10,1634
+DNK,Denmark,parliament,1947-10-28,40.0,57,150,Sd,Socialdemokraterne,Social Democrats,3.8011,21,541,121,387,1629
+DNK,Denmark,parliament,1947-10-28,27.58,49,150,V,Venstre,Liberal Party,7.292,21,541,121,387,1605
+DNK,Denmark,parliament,1947-10-28,12.4,17,150,KF,Konservative,Conservatives,7.2186,21,541,121,387,590
+DNK,Denmark,parliament,1947-10-28,6.9,10,150,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,541,121,387,211
+DNK,Denmark,parliament,1947-10-28,6.8,9,150,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,541,121,387,1239
+DNK,Denmark,parliament,1947-10-28,4.5,6,150,RF,Retsforbund,Justice Party,6.0,21,541,121,387,1606
+DNK,Denmark,parliament,1947-10-28,,2,150,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,541,121,387,1634
+DNK,Denmark,parliament,1947-10-28,1.2,0,150,DS,Dansk Samling,Danish Union,8.8,21,541,121,387,412
+DNK,Denmark,parliament,1950-09-05,39.6,59,151,Sd,Socialdemokraterne,Social Democrats,3.8011,21,430,541,408,1629
+DNK,Denmark,parliament,1950-09-05,21.3,32,151,V,Venstre,Liberal Party,7.292,21,430,541,408,1605
+DNK,Denmark,parliament,1950-09-05,17.8,27,151,KF,Konservative,Conservatives,7.2186,21,430,541,408,590
+DNK,Denmark,parliament,1950-09-05,8.2,12,151,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,430,541,408,211
+DNK,Denmark,parliament,1950-09-05,8.2,12,151,RF,Retsforbund,Justice Party,6.0,21,430,541,408,1606
+DNK,Denmark,parliament,1950-09-05,4.6,7,151,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,430,541,408,1239
+DNK,Denmark,parliament,1950-09-05,,2,151,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,430,541,408,1634
+DNK,Denmark,parliament,1950-09-05,0.3,0,151,SP,Slesvigsk Parti,Schleswig Party,,21,430,541,408,812
+DNK,Denmark,parliament,1953-04-21,40.4,61,151,Sd,Socialdemokraterne,Social Democrats,3.8011,21,213,430,36,1629
+DNK,Denmark,parliament,1953-04-21,22.1,33,151,V,Venstre,Liberal Party,7.292,21,213,430,36,1605
+DNK,Denmark,parliament,1953-04-21,17.3,26,151,KF,Konservative,Conservatives,7.2186,21,213,430,36,590
+DNK,Denmark,parliament,1953-04-21,8.6,13,151,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,213,430,36,211
+DNK,Denmark,parliament,1953-04-21,5.6,9,151,RF,Retsforbund,Justice Party,6.0,21,213,430,36,1606
+DNK,Denmark,parliament,1953-04-21,4.8,7,151,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,213,430,36,1239
+DNK,Denmark,parliament,1953-04-21,,2,151,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,213,430,36,1634
+DNK,Denmark,parliament,1953-04-21,0.8,0,151,DS,Dansk Samling,Danish Union,8.8,21,213,430,36,412
+DNK,Denmark,parliament,1953-09-22,41.3,74,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,630,213,359,1629
+DNK,Denmark,parliament,1953-09-22,23.1,42,179,V,Venstre,Liberal Party,7.292,21,630,213,359,1605
+DNK,Denmark,parliament,1953-09-22,16.8,30,179,KF,Konservative,Conservatives,7.2186,21,630,213,359,590
+DNK,Denmark,parliament,1953-09-22,7.8,14,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,630,213,359,211
+DNK,Denmark,parliament,1953-09-22,4.3,8,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,630,213,359,1239
+DNK,Denmark,parliament,1953-09-22,3.5,6,179,RF,Retsforbund,Justice Party,6.0,21,630,213,359,1606
+DNK,Denmark,parliament,1953-09-22,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,630,213,359,1634
+DNK,Denmark,parliament,1953-09-22,0.5,1,179,SP,Slesvigsk Parti,Schleswig Party,,21,630,213,359,812
+DNK,Denmark,parliament,1953-09-22,2.7,0,179,DU,De Uafhængige,Independents Party,6.0,21,630,213,359,538
+DNK,Denmark,parliament,1957-05-14,39.4,70,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,263,630,218,1629
+DNK,Denmark,parliament,1957-05-14,25.1,45,179,V,Venstre,Liberal Party,7.292,21,263,630,218,1605
+DNK,Denmark,parliament,1957-05-14,16.6,30,179,KF,Konservative,Conservatives,7.2186,21,263,630,218,590
+DNK,Denmark,parliament,1957-05-14,7.8,14,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,263,630,218,211
+DNK,Denmark,parliament,1957-05-14,5.3,9,179,RF,Retsforbund,Justice Party,6.0,21,263,630,218,1606
+DNK,Denmark,parliament,1957-05-14,3.1,6,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,263,630,218,1239
+DNK,Denmark,parliament,1957-05-14,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,263,630,218,1634
+DNK,Denmark,parliament,1957-05-14,0.4,1,179,SP,Slesvigsk Parti,Schleswig Party,,21,263,630,218,812
+DNK,Denmark,parliament,1957-05-14,2.3,0,179,DU,De Uafhængige,Independents Party,6.0,21,263,630,218,538
+DNK,Denmark,parliament,1960-11-15,42.1,76,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,73,263,467,1629
+DNK,Denmark,parliament,1960-11-15,21.1,38,179,V,Venstre,Liberal Party,7.292,21,73,263,467,1605
+DNK,Denmark,parliament,1960-11-15,17.9,32,179,KF,Konservative,Conservatives,7.2186,21,73,263,467,590
+DNK,Denmark,parliament,1960-11-15,6.1,11,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,73,263,467,1644
+DNK,Denmark,parliament,1960-11-15,5.8,11,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,73,263,467,211
+DNK,Denmark,parliament,1960-11-15,3.3,6,179,DU,De Uafhængige,Independents Party,6.0,21,73,263,467,538
+DNK,Denmark,parliament,1960-11-15,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,73,263,467,1634
+DNK,Denmark,parliament,1960-11-15,0.4,1,179,SP,Slesvigsk Parti,Schleswig Party,,21,73,263,467,812
+DNK,Denmark,parliament,1960-11-15,1.1,0,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,73,263,467,1239
+DNK,Denmark,parliament,1960-11-15,2.2,0,179,RF,Retsforbund,Justice Party,6.0,21,73,263,467,1606
+DNK,Denmark,parliament,1964-09-22,41.9,76,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,288,73,841,1629
+DNK,Denmark,parliament,1964-09-22,20.8,38,179,V,Venstre,Liberal Party,7.292,21,288,73,841,1605
+DNK,Denmark,parliament,1964-09-22,20.1,36,179,KF,Konservative,Conservatives,7.2186,21,288,73,841,590
+DNK,Denmark,parliament,1964-09-22,5.8,10,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,288,73,841,1644
+DNK,Denmark,parliament,1964-09-22,5.3,10,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,288,73,841,211
+DNK,Denmark,parliament,1964-09-22,2.5,5,179,DU,De Uafhængige,Independents Party,6.0,21,288,73,841,538
+DNK,Denmark,parliament,1964-09-22,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,288,73,841,1634
+DNK,Denmark,parliament,1964-09-22,1.2,0,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,288,73,841,1239
+DNK,Denmark,parliament,1964-09-22,1.3,0,179,RF,Retsforbund,Justice Party,6.0,21,288,73,841,1606
+DNK,Denmark,parliament,1966-11-22,38.26,69,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,97,288,660,1629
+DNK,Denmark,parliament,1966-11-22,19.29,35,179,V,Venstre,Liberal Party,7.292,21,97,288,660,1605
+DNK,Denmark,parliament,1966-11-22,18.68,34,179,KF,Konservative,Conservatives,7.2186,21,97,288,660,590
+DNK,Denmark,parliament,1966-11-22,10.9,20,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,97,288,660,1644
+DNK,Denmark,parliament,1966-11-22,7.3,13,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,97,288,660,211
+DNK,Denmark,parliament,1966-11-22,2.5,4,179,LC,Liberalt Centrum,Liberal Centre,6.0,21,97,288,660,1478
+DNK,Denmark,parliament,1966-11-22,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,97,288,660,1634
+DNK,Denmark,parliament,1966-11-22,1.6,0,179,DU,De Uafhængige,Independents Party,6.0,21,97,288,660,538
+DNK,Denmark,parliament,1968-01-23,34.1,62,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,531,97,825,1629
+DNK,Denmark,parliament,1968-01-23,20.4,37,179,KF,Konservative,Conservatives,7.2186,21,531,97,825,590
+DNK,Denmark,parliament,1968-01-23,18.6,34,179,V,Venstre,Liberal Party,7.292,21,531,97,825,1605
+DNK,Denmark,parliament,1968-01-23,15.0,27,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,531,97,825,211
+DNK,Denmark,parliament,1968-01-23,6.1,11,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,531,97,825,1644
+DNK,Denmark,parliament,1968-01-23,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,531,97,825,1634
+DNK,Denmark,parliament,1968-01-23,2.0,4,179,VS,Venstresocialisterne,Left Socialists,0.8,21,531,97,825,189
+DNK,Denmark,parliament,1968-01-23,1.3,0,179,LC,Liberalt Centrum,Liberal Centre,6.0,21,531,97,825,1478
+DNK,Denmark,parliament,1968-01-23,1.04,0,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,531,97,825,1239
+DNK,Denmark,parliament,1971-09-21,37.3,70,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,400,531,596,1629
+DNK,Denmark,parliament,1971-09-21,16.7,31,179,KF,Konservative,Conservatives,7.2186,21,400,531,596,590
+DNK,Denmark,parliament,1971-09-21,15.6,30,179,V,Venstre,Liberal Party,7.292,21,400,531,596,1605
+DNK,Denmark,parliament,1971-09-21,14.3,27,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,400,531,596,211
+DNK,Denmark,parliament,1971-09-21,9.1,17,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,400,531,596,1644
+DNK,Denmark,parliament,1971-09-21,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,400,531,596,1634
+DNK,Denmark,parliament,1971-09-21,2.0,0,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,400,531,596,1331
+DNK,Denmark,parliament,1971-09-21,1.6,0,179,VS,Venstresocialisterne,Left Socialists,0.8,21,400,531,596,189
+DNK,Denmark,parliament,1971-09-21,1.4,0,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,400,531,596,1239
+DNK,Denmark,parliament,1971-09-21,1.7,0,179,RF,Retsforbund,Justice Party,6.0,21,400,531,596,1606
+DNK,Denmark,parliament,1973-12-04,25.6,46,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,64,400,320,1629
+DNK,Denmark,parliament,1973-12-04,15.9,27,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,64,400,320,978
+DNK,Denmark,parliament,1973-12-04,12.3,22,179,V,Venstre,Liberal Party,7.292,21,64,400,320,1605
+DNK,Denmark,parliament,1973-12-04,11.2,20,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,64,400,320,211
+DNK,Denmark,parliament,1973-12-04,9.2,16,179,KF,Konservative,Conservatives,7.2186,21,64,400,320,590
+DNK,Denmark,parliament,1973-12-04,7.8,13,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,64,400,320,1324
+DNK,Denmark,parliament,1973-12-04,6.0,11,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,64,400,320,1644
+DNK,Denmark,parliament,1973-12-04,4.0,7,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,64,400,320,1331
+DNK,Denmark,parliament,1973-12-04,3.6,6,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,64,400,320,1239
+DNK,Denmark,parliament,1973-12-04,2.9,5,179,RF,Retsforbund,Justice Party,6.0,21,64,400,320,1606
+DNK,Denmark,parliament,1973-12-04,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,64,400,320,1634
+DNK,Denmark,parliament,1973-12-04,,1,179,SP,Slesvigsk Parti,Schleswig Party,,21,64,400,320,812
+DNK,Denmark,parliament,1973-12-04,,1,179,DU,De Uafhængige,Independents Party,6.0,21,64,400,320,538
+DNK,Denmark,parliament,1973-12-04,1.5,0,179,VS,Venstresocialisterne,Left Socialists,0.8,21,64,400,320,189
+DNK,Denmark,parliament,1975-01-09,29.9,53,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,464,64,744,1629
+DNK,Denmark,parliament,1975-01-09,23.3,42,179,V,Venstre,Liberal Party,7.292,21,464,64,744,1605
+DNK,Denmark,parliament,1975-01-09,13.6,24,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,464,64,744,978
+DNK,Denmark,parliament,1975-01-09,7.1,13,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,464,64,744,211
+DNK,Denmark,parliament,1975-01-09,5.5,10,179,KF,Konservative,Conservatives,7.2186,21,464,64,744,590
+DNK,Denmark,parliament,1975-01-09,5.0,9,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,464,64,744,1644
+DNK,Denmark,parliament,1975-01-09,5.3,9,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,464,64,744,1331
+DNK,Denmark,parliament,1975-01-09,4.2,7,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,464,64,744,1239
+DNK,Denmark,parliament,1975-01-09,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,464,64,744,1634
+DNK,Denmark,parliament,1975-01-09,2.1,4,179,VS,Venstresocialisterne,Left Socialists,0.8,21,464,64,744,189
+DNK,Denmark,parliament,1975-01-09,2.2,3,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,464,64,744,1324
+DNK,Denmark,parliament,1975-01-09,,1,179,SP,Slesvigsk Parti,Schleswig Party,,21,464,64,744,812
+DNK,Denmark,parliament,1975-01-09,1.8,0,179,RF,Retsforbund,Justice Party,6.0,21,464,64,744,1606
+DNK,Denmark,parliament,1977-02-15,37.0,65,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,409,464,50,1629
+DNK,Denmark,parliament,1977-02-15,14.6,26,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,409,464,50,978
+DNK,Denmark,parliament,1977-02-15,12.0,21,179,V,Venstre,Liberal Party,7.292,21,409,464,50,1605
+DNK,Denmark,parliament,1977-02-15,8.5,15,179,KF,Konservative,Conservatives,7.2186,21,409,464,50,590
+DNK,Denmark,parliament,1977-02-15,6.4,10,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,409,464,50,1324
+DNK,Denmark,parliament,1977-02-15,3.7,7,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,409,464,50,1239
+DNK,Denmark,parliament,1977-02-15,3.9,7,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,409,464,50,1644
+DNK,Denmark,parliament,1977-02-15,3.4,6,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,409,464,50,1331
+DNK,Denmark,parliament,1977-02-15,3.6,6,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,409,464,50,211
+DNK,Denmark,parliament,1977-02-15,3.3,6,179,RF,Retsforbund,Justice Party,6.0,21,409,464,50,1606
+DNK,Denmark,parliament,1977-02-15,2.7,5,179,VS,Venstresocialisterne,Left Socialists,0.8,21,409,464,50,189
+DNK,Denmark,parliament,1977-02-15,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,409,464,50,1634
+DNK,Denmark,parliament,1977-02-15,,1,179,SP,Slesvigsk Parti,Schleswig Party,,21,409,464,50,812
+DNK,Denmark,parliament,1977-02-15,0.9,0,179,no-seat,no seat,no seat,,21,409,464,50,2058
+DNK,Denmark,ep,1979-06-10,20.9,4,16,Fobe,Folkebevægelsen mod EU,People's Movement against the EU,1.835,21,271,409,824,749
+DNK,Denmark,ep,1979-06-10,21.9,3,16,Sd,Socialdemokraterne,Social Democrats,3.8011,21,271,409,824,1629
+DNK,Denmark,ep,1979-06-10,14.5,3,16,V,Venstre,Liberal Party,7.292,21,271,409,824,1605
+DNK,Denmark,ep,1979-06-10,14.0,2,16,KF,Konservative,Conservatives,7.2186,21,271,409,824,590
+DNK,Denmark,ep,1979-06-10,4.7,1,16,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,271,409,824,1644
+DNK,Denmark,ep,1979-06-10,6.2,1,16,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,271,409,824,1324
+DNK,Denmark,ep,1979-06-10,5.8,1,16,FrP,Fremskridtspartiet,Progress Party,9.0259,21,271,409,824,978
+DNK,Denmark,ep,1979-06-10,,1,16,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,271,409,824,1634
+DNK,Denmark,ep,1979-06-10,1.8,0,16,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,271,409,824,1331
+DNK,Denmark,ep,1979-06-10,3.4,0,16,RF,Retsforbund,Justice Party,6.0,21,271,409,824,1606
+DNK,Denmark,ep,1979-06-10,3.3,0,16,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,271,409,824,211
+DNK,Denmark,ep,1979-06-10,3.5,0,16,VS,Venstresocialisterne,Left Socialists,0.8,21,271,409,824,189
+DNK,Denmark,parliament,1979-10-23,38.3,68,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,242,409,824,1629
+DNK,Denmark,parliament,1979-10-23,12.5,22,179,KF,Konservative,Conservatives,7.2186,21,242,409,824,590
+DNK,Denmark,parliament,1979-10-23,12.5,22,179,V,Venstre,Liberal Party,7.292,21,242,409,824,1605
+DNK,Denmark,parliament,1979-10-23,11.0,20,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,242,409,824,978
+DNK,Denmark,parliament,1979-10-23,5.9,11,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,242,409,824,1644
+DNK,Denmark,parliament,1979-10-23,5.4,10,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,242,409,824,211
+DNK,Denmark,parliament,1979-10-23,3.2,6,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,242,409,824,1324
+DNK,Denmark,parliament,1979-10-23,3.7,6,179,VS,Venstresocialisterne,Left Socialists,0.8,21,242,409,824,189
+DNK,Denmark,parliament,1979-10-23,2.6,5,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,242,409,824,1331
+DNK,Denmark,parliament,1979-10-23,2.6,5,179,RF,Retsforbund,Justice Party,6.0,21,242,409,824,1606
+DNK,Denmark,parliament,1979-10-23,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,242,409,824,1634
+DNK,Denmark,parliament,1979-10-23,1.9,0,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,242,409,824,1239
+DNK,Denmark,parliament,1981-12-08,32.9,59,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,179,242,379,1629
+DNK,Denmark,parliament,1981-12-08,14.5,26,179,KF,Konservative,Conservatives,7.2186,21,179,242,379,590
+DNK,Denmark,parliament,1981-12-08,11.3,21,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,179,242,379,1644
+DNK,Denmark,parliament,1981-12-08,11.3,20,179,V,Venstre,Liberal Party,7.292,21,179,242,379,1605
+DNK,Denmark,parliament,1981-12-08,8.9,16,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,179,242,379,978
+DNK,Denmark,parliament,1981-12-08,8.3,15,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,179,242,379,1324
+DNK,Denmark,parliament,1981-12-08,5.1,9,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,179,242,379,211
+DNK,Denmark,parliament,1981-12-08,2.6,5,179,VS,Venstresocialisterne,Left Socialists,0.8,21,179,242,379,189
+DNK,Denmark,parliament,1981-12-08,2.3,4,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,179,242,379,1331
+DNK,Denmark,parliament,1981-12-08,,4,179,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,179,242,379,1634
+DNK,Denmark,parliament,1981-12-08,1.1,0,179,DKP,Danmarks Kommunistiske Parti,Communist Party of Denmark,1.0,21,179,242,379,1239
+DNK,Denmark,parliament,1981-12-08,1.4,0,179,RF,Retsforbund,Justice Party,6.0,21,179,242,379,1606
+DNK,Denmark,parliament,1984-01-10,31.6,56,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,597,179,819,1629
+DNK,Denmark,parliament,1984-01-10,23.4,42,179,KF,Konservative,Conservatives,7.2186,21,597,179,819,590
+DNK,Denmark,parliament,1984-01-10,12.1,22,179,V,Venstre,Liberal Party,7.292,21,597,179,819,1605
+DNK,Denmark,parliament,1984-01-10,11.5,21,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,597,179,819,1644
+DNK,Denmark,parliament,1984-01-10,5.5,10,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,597,179,819,211
+DNK,Denmark,parliament,1984-01-10,4.6,8,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,597,179,819,1324
+DNK,Denmark,parliament,1984-01-10,3.6,6,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,597,179,819,978
+DNK,Denmark,parliament,1984-01-10,2.7,5,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,597,179,819,1331
+DNK,Denmark,parliament,1984-01-10,2.7,5,179,VS,Venstresocialisterne,Left Socialists,0.8,21,597,179,819,189
+DNK,Denmark,parliament,1984-01-10,,1,179,At,Atassut,Solidarity (Greenland),6.0,21,597,179,819,2575
+DNK,Denmark,parliament,1984-01-10,,1,179,Si,Siumut,Forward (Greenland),3.3,21,597,179,819,74
+DNK,Denmark,parliament,1984-01-10,,1,179,FF,Hin føroyski fólkaflokkurin – radikalt sjálvstýri,People's Party (Faroe Islands),7.4,21,597,179,819,2574
+DNK,Denmark,parliament,1984-01-10,,1,179,Sbf,Sambandsflokkurin,Union Party (Faroe Islands),7.4,21,597,179,819,1892
+DNK,Denmark,parliament,1984-01-10,1.5,0,179,RF,Retsforbund,Justice Party,6.0,21,597,179,819,1606
+DNK,Denmark,ep,1984-06-17,20.8,4,16,KF,Konservative,Conservatives,7.2186,21,128,597,195,590
+DNK,Denmark,ep,1984-06-17,20.8,4,16,Fobe,Folkebevægelsen mod EU,People's Movement against the EU,1.835,21,128,597,195,749
+DNK,Denmark,ep,1984-06-17,19.5,3,16,Sd,Socialdemokraterne,Social Democrats,3.8011,21,128,597,195,1629
+DNK,Denmark,ep,1984-06-17,12.5,2,16,V,Venstre,Liberal Party,7.292,21,128,597,195,1605
+DNK,Denmark,ep,1984-06-17,9.2,1,16,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,128,597,195,1644
+DNK,Denmark,ep,1984-06-17,6.6,1,16,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,128,597,195,1324
+DNK,Denmark,ep,1984-06-17,,1,16,GrFa,Grønland og Færøerne,Greenland and Faroe Islands,,21,128,597,195,1634
+DNK,Denmark,ep,1984-06-17,3.5,0,16,FrP,Fremskridtspartiet,Progress Party,9.0259,21,128,597,195,978
+DNK,Denmark,ep,1984-06-17,3.1,0,16,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,128,597,195,211
+DNK,Denmark,ep,1984-06-17,2.7,0,16,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,128,597,195,1331
+DNK,Denmark,ep,1984-06-17,1.3,0,16,VS,Venstresocialisterne,Left Socialists,0.8,21,128,597,195,189
+DNK,Denmark,parliament,1987-09-08,29.3,54,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,226,597,195,1629
+DNK,Denmark,parliament,1987-09-08,20.8,38,179,KF,Konservative,Conservatives,7.2186,21,226,597,195,590
+DNK,Denmark,parliament,1987-09-08,14.6,27,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,226,597,195,1644
+DNK,Denmark,parliament,1987-09-08,10.5,19,179,V,Venstre,Liberal Party,7.292,21,226,597,195,1605
+DNK,Denmark,parliament,1987-09-08,6.2,11,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,226,597,195,211
+DNK,Denmark,parliament,1987-09-08,4.8,9,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,226,597,195,1324
+DNK,Denmark,parliament,1987-09-08,4.8,9,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,226,597,195,978
+DNK,Denmark,parliament,1987-09-08,2.4,4,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,226,597,195,1331
+DNK,Denmark,parliament,1987-09-08,2.2,4,179,FK,Fælles Kurs,Common Course,1.3,21,226,597,195,367
+DNK,Denmark,parliament,1987-09-08,,1,179,At,Atassut,Solidarity (Greenland),6.0,21,226,597,195,2575
+DNK,Denmark,parliament,1987-09-08,,1,179,Si,Siumut,Forward (Greenland),3.3,21,226,597,195,74
+DNK,Denmark,parliament,1987-09-08,,1,179,FF,Hin føroyski fólkaflokkurin – radikalt sjálvstýri,People's Party (Faroe Islands),7.4,21,226,597,195,2574
+DNK,Denmark,parliament,1987-09-08,,1,179,Jf,Javnaðarflokkurin,Social Democratic Party (Faroe Islands),3.3,21,226,597,195,1894
+DNK,Denmark,parliament,1987-09-08,1.3,0,179,Gron,De Gronne,Greens,1.1111,21,226,597,195,797
+DNK,Denmark,parliament,1987-09-08,1.4,0,179,VS,Venstresocialisterne,Left Socialists,0.8,21,226,597,195,189
+DNK,Denmark,parliament,1988-05-10,29.8,55,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,387,226,837,1629
+DNK,Denmark,parliament,1988-05-10,19.3,35,179,KF,Konservative,Conservatives,7.2186,21,387,226,837,590
+DNK,Denmark,parliament,1988-05-10,13.0,24,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,387,226,837,1644
+DNK,Denmark,parliament,1988-05-10,11.8,22,179,V,Venstre,Liberal Party,7.292,21,387,226,837,1605
+DNK,Denmark,parliament,1988-05-10,9.0,16,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,387,226,837,978
+DNK,Denmark,parliament,1988-05-10,5.6,10,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,387,226,837,211
+DNK,Denmark,parliament,1988-05-10,4.7,9,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,387,226,837,1324
+DNK,Denmark,parliament,1988-05-10,2.0,4,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,387,226,837,1331
+DNK,Denmark,parliament,1988-05-10,,1,179,At,Atassut,Solidarity (Greenland),6.0,21,387,226,837,2575
+DNK,Denmark,parliament,1988-05-10,,1,179,Si,Siumut,Forward (Greenland),3.3,21,387,226,837,74
+DNK,Denmark,parliament,1988-05-10,,1,179,FF,Hin føroyski fólkaflokkurin – radikalt sjálvstýri,People's Party (Faroe Islands),7.4,21,387,226,837,2574
+DNK,Denmark,parliament,1988-05-10,,1,179,Sbf,Sambandsflokkurin,Union Party (Faroe Islands),7.4,21,387,226,837,1892
+DNK,Denmark,parliament,1988-05-10,1.4,0,179,Gron,De Gronne,Greens,1.1111,21,387,226,837,797
+DNK,Denmark,parliament,1988-05-10,1.9,0,179,FK,Fælles Kurs,Common Course,1.3,21,387,226,837,367
+DNK,Denmark,ep,1989-06-18,18.9,4,16,Fobe,Folkebevægelsen mod EU,People's Movement against the EU,1.835,21,308,387,57,749
+DNK,Denmark,ep,1989-06-18,23.3,4,16,Sd,Socialdemokraterne,Social Democrats,3.8011,21,308,387,57,1629
+DNK,Denmark,ep,1989-06-18,16.6,3,16,V,Venstre,Liberal Party,7.292,21,308,387,57,1605
+DNK,Denmark,ep,1989-06-18,8.0,2,16,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,308,387,57,1324
+DNK,Denmark,ep,1989-06-18,13.3,2,16,KF,Konservative,Conservatives,7.2186,21,308,387,57,590
+DNK,Denmark,ep,1989-06-18,9.1,1,16,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,308,387,57,1644
+DNK,Denmark,ep,1989-06-18,5.3,0,16,FrP,Fremskridtspartiet,Progress Party,9.0259,21,308,387,57,978
+DNK,Denmark,ep,1989-06-18,2.8,0,16,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,308,387,57,211
+DNK,Denmark,ep,1989-06-18,2.7,0,16,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,308,387,57,1331
+DNK,Denmark,parliament,1990-12-12,37.4,69,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,157,387,57,1629
+DNK,Denmark,parliament,1990-12-12,16.0,30,179,KF,Konservative,Conservatives,7.2186,21,157,387,57,590
+DNK,Denmark,parliament,1990-12-12,15.8,29,179,V,Venstre,Liberal Party,7.292,21,157,387,57,1605
+DNK,Denmark,parliament,1990-12-12,8.3,15,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,157,387,57,1644
+DNK,Denmark,parliament,1990-12-12,6.4,12,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,157,387,57,978
+DNK,Denmark,parliament,1990-12-12,5.1,9,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,157,387,57,1324
+DNK,Denmark,parliament,1990-12-12,3.5,7,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,157,387,57,211
+DNK,Denmark,parliament,1990-12-12,2.3,4,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,157,387,57,1331
+DNK,Denmark,parliament,1990-12-12,,1,179,At,Atassut,Solidarity (Greenland),6.0,21,157,387,57,2575
+DNK,Denmark,parliament,1990-12-12,,1,179,Si,Siumut,Forward (Greenland),3.3,21,157,387,57,74
+DNK,Denmark,parliament,1990-12-12,,1,179,FF,Hin føroyski fólkaflokkurin – radikalt sjálvstýri,People's Party (Faroe Islands),7.4,21,157,387,57,2574
+DNK,Denmark,parliament,1990-12-12,,1,179,Jf,Javnaðarflokkurin,Social Democratic Party (Faroe Islands),3.3,21,157,387,57,1894
+DNK,Denmark,parliament,1990-12-12,1.7,0,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,157,387,57,306
+DNK,Denmark,parliament,1990-12-12,1.8,0,179,FK,Fælles Kurs,Common Course,1.3,21,157,387,57,367
+DNK,Denmark,ep,1994-06-12,19.0,4,16,V,Venstre,Liberal Party,7.292,21,434,157,740,1605
+DNK,Denmark,ep,1994-06-12,17.7,3,16,KF,Konservative,Conservatives,7.2186,21,434,157,740,590
+DNK,Denmark,ep,1994-06-12,15.8,3,16,Sd,Socialdemokraterne,Social Democrats,3.8011,21,434,157,740,1629
+DNK,Denmark,ep,1994-06-12,10.3,2,16,Fobe,Folkebevægelsen mod EU,People's Movement against the EU,1.835,21,434,157,740,749
+DNK,Denmark,ep,1994-06-12,15.2,2,16,JuBe,JuniBevægelsen,June Movement,2.585,21,434,157,740,1450
+DNK,Denmark,ep,1994-06-12,8.5,1,16,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,434,157,740,211
+DNK,Denmark,ep,1994-06-12,8.6,1,16,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,434,157,740,1644
+DNK,Denmark,ep,1994-06-12,2.9,0,16,FrP,Fremskridtspartiet,Progress Party,9.0259,21,434,157,740,978
+DNK,Denmark,ep,1994-06-12,1.1,0,16,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,434,157,740,1331
+DNK,Denmark,parliament,1994-09-21,34.6,62,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,89,157,740,1629
+DNK,Denmark,parliament,1994-09-21,23.3,42,179,V,Venstre,Liberal Party,7.292,21,89,157,740,1605
+DNK,Denmark,parliament,1994-09-21,15.0,27,179,KF,Konservative,Conservatives,7.2186,21,89,157,740,590
+DNK,Denmark,parliament,1994-09-21,7.3,13,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,89,157,740,1644
+DNK,Denmark,parliament,1994-09-21,6.4,11,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,89,157,740,978
+DNK,Denmark,parliament,1994-09-21,4.6,8,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,89,157,740,211
+DNK,Denmark,parliament,1994-09-21,3.1,6,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,89,157,740,306
+DNK,Denmark,parliament,1994-09-21,2.8,5,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,89,157,740,1324
+DNK,Denmark,parliament,1994-09-21,1.0,1,179,none,ingen,no party affiliation,,21,89,157,740,1128
+DNK,Denmark,parliament,1994-09-21,,1,179,At,Atassut,Solidarity (Greenland),6.0,21,89,157,740,2575
+DNK,Denmark,parliament,1994-09-21,,1,179,FF,Hin føroyski fólkaflokkurin – radikalt sjálvstýri,People's Party (Faroe Islands),7.4,21,89,157,740,2574
+DNK,Denmark,parliament,1994-09-21,,1,179,Sbf,Sambandsflokkurin,Union Party (Faroe Islands),7.4,21,89,157,740,1892
+DNK,Denmark,parliament,1994-09-21,,1,179,etc,others,others,,21,89,157,740,2576
+DNK,Denmark,parliament,1994-09-21,1.8,0,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,89,157,740,1331
+DNK,Denmark,parliament,1998-03-11,35.9,63,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,389,89,255,1629
+DNK,Denmark,parliament,1998-03-11,24.0,42,179,V,Venstre,Liberal Party,7.292,21,389,89,255,1605
+DNK,Denmark,parliament,1998-03-11,8.9,16,179,KF,Konservative,Conservatives,7.2186,21,389,89,255,590
+DNK,Denmark,parliament,1998-03-11,7.4,13,179,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,389,89,255,1418
+DNK,Denmark,parliament,1998-03-11,7.6,13,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,389,89,255,1644
+DNK,Denmark,parliament,1998-03-11,4.3,8,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,389,89,255,1324
+DNK,Denmark,parliament,1998-03-11,3.9,7,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,389,89,255,211
+DNK,Denmark,parliament,1998-03-11,2.7,5,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,389,89,255,306
+DNK,Denmark,parliament,1998-03-11,2.5,4,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,389,89,255,1331
+DNK,Denmark,parliament,1998-03-11,2.4,4,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,389,89,255,978
+DNK,Denmark,parliament,1998-03-11,,1,179,Si,Siumut,Forward (Greenland),3.3,21,389,89,255,74
+DNK,Denmark,parliament,1998-03-11,,1,179,FF,Hin føroyski fólkaflokkurin – radikalt sjálvstýri,People's Party (Faroe Islands),7.4,21,389,89,255,2574
+DNK,Denmark,parliament,1998-03-11,,1,179,Jf,Javnaðarflokkurin,Social Democratic Party (Faroe Islands),3.3,21,389,89,255,1894
+DNK,Denmark,parliament,1998-03-11,,1,179,At,Atassut,Solidarity (Greenland),6.0,21,389,89,255,2575
+DNK,Denmark,parliament,1998-03-11,0.3,0,179,no-seat,no seat,no seat,,21,389,89,255,2058
+DNK,Denmark,ep,1999-06-13,23.4,5,16,V,Venstre,Liberal Party,7.292,21,668,389,630,1605
+DNK,Denmark,ep,1999-06-13,16.5,3,16,Sd,Socialdemokraterne,Social Democrats,3.8011,21,668,389,630,1629
+DNK,Denmark,ep,1999-06-13,16.1,3,16,JuBe,JuniBevægelsen,June Movement,2.585,21,668,389,630,1450
+DNK,Denmark,ep,1999-06-13,9.1,1,16,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,668,389,630,211
+DNK,Denmark,ep,1999-06-13,7.1,1,16,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,668,389,630,1644
+DNK,Denmark,ep,1999-06-13,7.3,1,16,Fobe,Folkebevægelsen mod EU,People's Movement against the EU,1.835,21,668,389,630,749
+DNK,Denmark,ep,1999-06-13,8.5,1,16,KF,Konservative,Conservatives,7.2186,21,668,389,630,590
+DNK,Denmark,ep,1999-06-13,5.8,1,16,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,668,389,630,1418
+DNK,Denmark,ep,1999-06-13,3.5,0,16,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,668,389,630,1324
+DNK,Denmark,ep,1999-06-13,2.0,0,16,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,668,389,630,1331
+DNK,Denmark,parliament,2001-11-20,31.2,56,179,V,Venstre,Liberal Party,7.292,21,632,389,630,1605
+DNK,Denmark,parliament,2001-11-20,29.1,52,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,632,389,630,1629
+DNK,Denmark,parliament,2001-11-20,12.0,22,179,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,632,389,630,1418
+DNK,Denmark,parliament,2001-11-20,9.1,16,179,KF,Konservative,Conservatives,7.2186,21,632,389,630,590
+DNK,Denmark,parliament,2001-11-20,6.4,12,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,632,389,630,1644
+DNK,Denmark,parliament,2001-11-20,5.2,9,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,632,389,630,211
+DNK,Denmark,parliament,2001-11-20,2.3,4,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,632,389,630,1331
+DNK,Denmark,parliament,2001-11-20,2.4,4,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,632,389,630,306
+DNK,Denmark,parliament,2001-11-20,,1,179,IA,Inuit Ataqatigiit,Community of the People,1.3,21,632,389,630,1891
+DNK,Denmark,parliament,2001-11-20,,1,179,Si,Siumut,Forward (Greenland),3.3,21,632,389,630,74
+DNK,Denmark,parliament,2001-11-20,,1,179,Sbf,Sambandsflokkurin,Union Party (Faroe Islands),7.4,21,632,389,630,1892
+DNK,Denmark,parliament,2001-11-20,,1,179,T,Tjóðveldi,Republic (Faroe Islands),1.3,21,632,389,630,2568
+DNK,Denmark,parliament,2001-11-20,0.5,0,179,FrP,Fremskridtspartiet,Progress Party,9.0259,21,632,389,630,978
+DNK,Denmark,parliament,2001-11-20,1.8,0,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,632,389,630,1324
+DNK,Denmark,ep,2004-06-13,32.6,5,14,Sd,Socialdemokraterne,Social Democrats,3.8011,21,168,632,482,1629
+DNK,Denmark,ep,2004-06-13,19.4,3,14,V,Venstre,Liberal Party,7.292,21,168,632,482,1605
+DNK,Denmark,ep,2004-06-13,6.4,1,14,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,168,632,482,211
+DNK,Denmark,ep,2004-06-13,9.1,1,14,JuBe,JuniBevægelsen,June Movement,2.585,21,168,632,482,1450
+DNK,Denmark,ep,2004-06-13,5.2,1,14,Fobe,Folkebevægelsen mod EU,People's Movement against the EU,1.835,21,168,632,482,749
+DNK,Denmark,ep,2004-06-13,11.3,1,14,KF,Konservative,Conservatives,7.2186,21,168,632,482,590
+DNK,Denmark,ep,2004-06-13,7.9,1,14,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,168,632,482,1644
+DNK,Denmark,ep,2004-06-13,6.8,1,14,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,168,632,482,1418
+DNK,Denmark,ep,2004-06-13,1.3,0,14,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,168,632,482,1331
+DNK,Denmark,parliament,2005-02-08,29.0,52,179,V,Venstre,Liberal Party,7.292,21,563,632,482,1605
+DNK,Denmark,parliament,2005-02-08,25.8,47,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,563,632,482,1629
+DNK,Denmark,parliament,2005-02-08,13.3,24,179,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,563,632,482,1418
+DNK,Denmark,parliament,2005-02-08,10.3,18,179,KF,Konservative,Conservatives,7.2186,21,563,632,482,590
+DNK,Denmark,parliament,2005-02-08,9.2,17,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,563,632,482,211
+DNK,Denmark,parliament,2005-02-08,6.0,11,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,563,632,482,1644
+DNK,Denmark,parliament,2005-02-08,3.4,6,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,563,632,482,306
+DNK,Denmark,parliament,2005-02-08,,1,179,IA,Inuit Ataqatigiit,Community of the People,1.3,21,563,632,482,1891
+DNK,Denmark,parliament,2005-02-08,,1,179,Si,Siumut,Forward (Greenland),3.3,21,563,632,482,74
+DNK,Denmark,parliament,2005-02-08,,1,179,FF,Hin føroyski fólkaflokkurin – radikalt sjálvstýri,People's Party (Faroe Islands),7.4,21,563,632,482,2574
+DNK,Denmark,parliament,2005-02-08,,1,179,T,Tjóðveldi,Republic (Faroe Islands),1.3,21,563,632,482,2568
+DNK,Denmark,parliament,2005-02-08,1.7,0,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,563,632,482,1331
+DNK,Denmark,parliament,2005-02-08,1.0,0,179,CD,Centrumdemokraterne,Centre Democrats,5.5609,21,563,632,482,1324
+DNK,Denmark,parliament,2007-11-13,26.2,46,179,V,Venstre,Liberal Party,7.292,21,174,563,316,1605
+DNK,Denmark,parliament,2007-11-13,25.5,45,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,174,563,316,1629
+DNK,Denmark,parliament,2007-11-13,13.9,25,179,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,174,563,316,1418
+DNK,Denmark,parliament,2007-11-13,13.0,23,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,174,563,316,1644
+DNK,Denmark,parliament,2007-11-13,10.4,18,179,KF,Konservative,Conservatives,7.2186,21,174,563,316,590
+DNK,Denmark,parliament,2007-11-13,5.1,9,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,174,563,316,211
+DNK,Denmark,parliament,2007-11-13,2.8,5,179,NLA,Ny-Liberal Alliance,New-Liberal Alliance,6.0,21,174,563,316,376
+DNK,Denmark,parliament,2007-11-13,2.2,4,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,174,563,316,306
+DNK,Denmark,parliament,2007-11-13,,1,179,Sbf,Sambandsflokkurin,Union Party (Faroe Islands),7.4,21,174,563,316,1892
+DNK,Denmark,parliament,2007-11-13,,1,179,IA,Inuit Ataqatigiit,Community of the People,1.3,21,174,563,316,1891
+DNK,Denmark,parliament,2007-11-13,,1,179,Si,Siumut,Forward (Greenland),3.3,21,174,563,316,74
+DNK,Denmark,parliament,2007-11-13,,1,179,T,Tjóðveldi,Republic (Faroe Islands),1.3,21,174,563,316,2568
+DNK,Denmark,parliament,2007-11-13,0.9,0,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,174,563,316,1331
+DNK,Denmark,ep,2009-06-07,21.49,4,13,Sd,Socialdemokraterne,Social Democrats,3.8011,21,309,174,71,1629
+DNK,Denmark,ep,2009-06-07,20.23,3,13,V,Venstre,Liberal Party,7.292,21,309,174,71,1605
+DNK,Denmark,ep,2009-06-07,15.86,2,13,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,309,174,71,1644
+DNK,Denmark,ep,2009-06-07,15.28,2,13,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,309,174,71,1418
+DNK,Denmark,ep,2009-06-07,12.68,1,13,KF,Konservative,Conservatives,7.2186,21,309,174,71,590
+DNK,Denmark,ep,2009-06-07,7.2,1,13,Fobe,Folkebevægelsen mod EU,People's Movement against the EU,1.835,21,309,174,71,749
+DNK,Denmark,ep,2009-06-07,2.4,0,13,JuBe,JuniBevægelsen,June Movement,2.585,21,309,174,71,1450
+DNK,Denmark,ep,2009-06-07,4.3,0,13,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,309,174,71,211
+DNK,Denmark,parliament,2011-09-15,26.7,47,179,V,Venstre,Liberal Party,7.292,21,722,174,71,1605
+DNK,Denmark,parliament,2011-09-15,24.8,44,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,722,174,71,1629
+DNK,Denmark,parliament,2011-09-15,12.3,22,179,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,722,174,71,1418
+DNK,Denmark,parliament,2011-09-15,9.5,17,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,722,174,71,211
+DNK,Denmark,parliament,2011-09-15,9.2,16,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,722,174,71,1644
+DNK,Denmark,parliament,2011-09-15,6.7,12,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,722,174,71,306
+DNK,Denmark,parliament,2011-09-15,5.0,9,179,NLA,Ny-Liberal Alliance,New-Liberal Alliance,6.0,21,722,174,71,376
+DNK,Denmark,parliament,2011-09-15,4.9,8,179,KF,Konservative,Conservatives,7.2186,21,722,174,71,590
+DNK,Denmark,parliament,2011-09-15,,1,179,IA,Inuit Ataqatigiit,Community of the People,1.3,21,722,174,71,1891
+DNK,Denmark,parliament,2011-09-15,,1,179,Si,Siumut,Forward (Greenland),3.3,21,722,174,71,74
+DNK,Denmark,parliament,2011-09-15,,1,179,Sbf,Sambandsflokkurin,Union Party (Faroe Islands),7.4,21,722,174,71,1892
+DNK,Denmark,parliament,2011-09-15,,1,179,Jf,Javnaðarflokkurin,Social Democratic Party (Faroe Islands),3.3,21,722,174,71,1894
+DNK,Denmark,parliament,2011-09-15,0.78,0,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,722,174,71,1331
+DNK,Denmark,ep,2014-05-25,26.6,4,13,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,821,722,1074,1418
+DNK,Denmark,ep,2014-05-25,19.1,3,13,Sd,Socialdemokraterne,Social Democrats,3.8011,21,821,722,1074,1629
+DNK,Denmark,ep,2014-05-25,16.7,2,13,V,Venstre,Liberal Party,7.292,21,821,722,1074,1605
+DNK,Denmark,ep,2014-05-25,9.1,1,13,KF,Konservative,Conservatives,7.2186,21,821,722,1074,590
+DNK,Denmark,ep,2014-05-25,8.1,1,13,Fobe,Folkebevægelsen mod EU,People's Movement against the EU,1.835,21,821,722,1074,749
+DNK,Denmark,ep,2014-05-25,6.5,1,13,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,821,722,1074,211
+DNK,Denmark,ep,2014-05-25,11.0,1,13,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,821,722,1074,1644
+DNK,Denmark,ep,2014-05-25,2.9,0,13,NLA,Ny-Liberal Alliance,New-Liberal Alliance,6.0,21,821,722,1074,376
+DNK,Denmark,parliament,2015-06-18,26.3,47,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,976,722,1074,1629
+DNK,Denmark,parliament,2015-06-18,21.1,37,179,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,976,722,1074,1418
+DNK,Denmark,parliament,2015-06-18,19.5,34,179,V,Venstre,Liberal Party,7.292,21,976,722,1074,1605
+DNK,Denmark,parliament,2015-06-18,7.8,14,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,976,722,1074,306
+DNK,Denmark,parliament,2015-06-18,7.5,13,179,NLA,Ny-Liberal Alliance,New-Liberal Alliance,6.0,21,976,722,1074,376
+DNK,Denmark,parliament,2015-06-18,4.8,9,179,A,Alternativet,The Alternative,2.5,21,976,722,1074,2567
+DNK,Denmark,parliament,2015-06-18,4.6,8,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,976,722,1074,211
+DNK,Denmark,parliament,2015-06-18,4.2,7,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,976,722,1074,1644
+DNK,Denmark,parliament,2015-06-18,3.4,6,179,KF,Konservative,Conservatives,7.2186,21,976,722,1074,590
+DNK,Denmark,parliament,2015-06-18,,1,179,IA,Inuit Ataqatigiit,Community of the People,1.3,21,976,722,1074,1891
+DNK,Denmark,parliament,2015-06-18,,1,179,Si,Siumut,Forward (Greenland),3.3,21,976,722,1074,74
+DNK,Denmark,parliament,2015-06-18,,1,179,T,Tjóðveldi,Republic (Faroe Islands),1.3,21,976,722,1074,2568
+DNK,Denmark,parliament,2015-06-18,,1,179,Jf,Javnaðarflokkurin,Social Democratic Party (Faroe Islands),3.3,21,976,722,1074,1894
+DNK,Denmark,parliament,2015-06-18,0.8,0,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,976,722,1074,1331
+DNK,Denmark,ep,2019-05-26,23.5,3,13,V,Venstre,Liberal Party,7.292,21,1049,976,1497,1605
+DNK,Denmark,ep,2019-05-26,21.5,3,13,Sd,Socialdemokraterne,Social Democrats,3.8011,21,1049,976,1497,1629
+DNK,Denmark,ep,2019-05-26,10.1,2,13,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,1049,976,1497,211
+DNK,Denmark,ep,2019-05-26,13.2,2,13,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,1049,976,1497,1644
+DNK,Denmark,ep,2019-05-26,5.5,1,13,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,1049,976,1497,306
+DNK,Denmark,ep,2019-05-26,6.2,1,13,KF,Konservative,Conservatives,7.2186,21,1049,976,1497,590
+DNK,Denmark,ep,2019-05-26,10.8,1,13,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,1049,976,1497,1418
+DNK,Denmark,ep,2019-05-26,2.2,0,13,NLA,Ny-Liberal Alliance,New-Liberal Alliance,6.0,21,1049,976,1497,376
+DNK,Denmark,ep,2019-05-26,3.7,0,13,Fobe,Folkebevægelsen mod EU,People's Movement against the EU,1.835,21,1049,976,1497,749
+DNK,Denmark,ep,2019-05-26,3.4,0,13,A,Alternativet,The Alternative,2.5,21,1049,976,1497,2567
+DNK,Denmark,parliament,2019-06-05,25.9,48,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,1077,976,1497,1629
+DNK,Denmark,parliament,2019-06-05,23.4,43,179,V,Venstre,Liberal Party,7.292,21,1077,976,1497,1605
+DNK,Denmark,parliament,2019-06-05,8.6,16,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,1077,976,1497,211
+DNK,Denmark,parliament,2019-06-05,8.7,16,179,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,1077,976,1497,1418
+DNK,Denmark,parliament,2019-06-05,7.7,14,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,1077,976,1497,1644
+DNK,Denmark,parliament,2019-06-05,6.9,13,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,1077,976,1497,306
+DNK,Denmark,parliament,2019-06-05,6.6,12,179,KF,Konservative,Conservatives,7.2186,21,1077,976,1497,590
+DNK,Denmark,parliament,2019-06-05,3.0,5,179,A,Alternativet,The Alternative,2.5,21,1077,976,1497,2567
+DNK,Denmark,parliament,2019-06-05,2.4,4,179,NB,Nye Borgerlige,The New Right,8.8,21,1077,976,1497,2781
+DNK,Denmark,parliament,2019-06-05,2.3,4,179,NLA,Ny-Liberal Alliance,New-Liberal Alliance,6.0,21,1077,976,1497,376
+DNK,Denmark,parliament,2019-06-05,,1,179,Sbf,Sambandsflokkurin,Union Party (Faroe Islands),7.4,21,1077,976,1497,1892
+DNK,Denmark,parliament,2019-06-05,,1,179,Jf,Javnaðarflokkurin,Social Democratic Party (Faroe Islands),3.3,21,1077,976,1497,1894
+DNK,Denmark,parliament,2019-06-05,,1,179,IA,Inuit Ataqatigiit,Community of the People,1.3,21,1077,976,1497,1891
+DNK,Denmark,parliament,2019-06-05,,1,179,Si,Siumut,Forward (Greenland),3.3,21,1077,976,1497,74
+DNK,Denmark,parliament,2019-06-05,1.7,0,179,KrF,Kristeligt Folkeparti,Christian People's Party,5.6982,21,1077,976,1497,1331
+DNK,Denmark,parliament,2019-06-05,1.8,0,179,SK,Stram Kurs,Hard Line,8.8,21,1077,976,1497,2782
+DNK,Denmark,parliament,2022-11-01,27.5,50,179,Sd,Socialdemokraterne,Social Democrats,3.8011,21,1116,1077,1598,1629
+DNK,Denmark,parliament,2022-11-01,13.3,23,179,V,Venstre,Liberal Party,7.292,21,1116,1077,1598,1605
+DNK,Denmark,parliament,2022-11-01,9.3,16,179,M,Moderaterne,Moderates,6.0,21,1116,1077,1598,2887
+DNK,Denmark,parliament,2022-11-01,8.3,15,179,SF,Socialistisk Folkeparti,Socialist Peoples Party,2.1347,21,1116,1077,1598,1644
+DNK,Denmark,parliament,2022-11-01,7.9,14,179,NLA,Ny-Liberal Alliance,New-Liberal Alliance,6.0,21,1116,1077,1598,376
+DNK,Denmark,parliament,2022-11-01,8.1,14,179,AE,Danmarksdemokraterne,Denmark Demokrats,8.8,21,1116,1077,1598,2888
+DNK,Denmark,parliament,2022-11-01,5.5,10,179,KF,Konservative,Conservatives,7.2186,21,1116,1077,1598,590
+DNK,Denmark,parliament,2022-11-01,5.1,9,179,En-O,Enhedslisten – De Rød-Grønne,Red-Green Alliance,0.8912,21,1116,1077,1598,306
+DNK,Denmark,parliament,2022-11-01,3.8,7,179,RV,Det Radikale Venstre,Danish Social Liberal Party,4.8736,21,1116,1077,1598,211
+DNK,Denmark,parliament,2022-11-01,3.7,6,179,NB,Nye Borgerlige,The New Right,8.8,21,1116,1077,1598,2781
+DNK,Denmark,parliament,2022-11-01,3.3,6,179,A,Alternativet,The Alternative,2.5,21,1116,1077,1598,2567
+DNK,Denmark,parliament,2022-11-01,2.6,5,179,DF,Dansk Folkeparti,Danish Peoples Party,8.2269,21,1116,1077,1598,1418
+DNK,Denmark,parliament,2022-11-01,,1,179,IA,Inuit Ataqatigiit,Community of the People,1.3,21,1116,1077,1598,1891
+DNK,Denmark,parliament,2022-11-01,,1,179,Si,Siumut,Forward (Greenland),3.3,21,1116,1077,1598,74
+DNK,Denmark,parliament,2022-11-01,,1,179,Sbf,Sambandsflokkurin,Union Party (Faroe Islands),7.4,21,1116,1077,1598,1892
+DNK,Denmark,parliament,2022-11-01,,1,179,Jf,Javnaðarflokkurin,Social Democratic Party (Faroe Islands),3.3,21,1116,1077,1598,1894
+DNK,Denmark,parliament,2022-11-01,0.9,0,179,no-seat,no seat,no seat,,21,1116,1077,1598,2058

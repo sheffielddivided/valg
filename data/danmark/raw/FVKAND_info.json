@@ -1,0 +1,211 @@
+{
+"id": "FVKAND",
+"text": "Opstillede og valgte kandidater til folketingsvalg",
+"description": "Opstillede og valgte kandidater til folketingsvalg efter kandidater, parti og tid",
+"unit": "Antal",
+"suppressedDataValue": "0",
+"updated": "2026-04-15T08:00:00",
+"active": true,
+"contacts": [
+{
+"name": "Dorthe Larsen",
+"phone": "+4523498326",
+"mail": "dla@dst.dk"
+}
+],
+"documentation": {
+"id": "ad022707-9eea-4ef3-be59-7f76a5200aee",
+"url": "https://www.dst.dk/statistikdokumentation/ad022707-9eea-4ef3-be59-7f76a5200aee"
+},
+"footnote": null,
+"variables": [
+{
+"id": "KANDIDAT",
+"text": "kandidater",
+"elimination": false,
+"time": false,
+"values": [
+{
+"id": "MOPST",
+"text": "Opstillede mænd"
+},
+{
+"id": "KOPST",
+"text": "Opstillede kvinder"
+},
+{
+"id": "MVALGT",
+"text": "Valgte mænd"
+},
+{
+"id": "KVALGT",
+"text": "Valgte kvinder"
+}
+]
+},
+{
+"id": "PARTI",
+"text": "parti",
+"elimination": false,
+"time": false,
+"values": [
+{
+"id": "5891",
+"text": "A. Socialdemokratiet"
+},
+{
+"id": "5893",
+"text": "B. Radikale Venstre"
+},
+{
+"id": "5895",
+"text": "C. Det Konservative Folkeparti"
+},
+{
+"id": "5896",
+"text": "D. Centrum-Demokraterne"
+},
+{
+"id": "1675319",
+"text": "D. Nye Borgerlige"
+},
+{
+"id": "1675339",
+"text": "E. Klaus Riskær Pedersen"
+},
+{
+"id": "5898",
+"text": "E. Retsforbundet"
+},
+{
+"id": "5897",
+"text": "F. SF - Socialistisk Folkeparti"
+},
+{
+"id": "5902",
+"text": "G. De Grønne"
+},
+{
+"id": "5904",
+"text": "H. Humanistisk parti"
+},
+{
+"id": "2559203",
+"text": "H. Borgernes Parti - Lars Boje Mathiesen"
+},
+{
+"id": "5907",
+"text": "I. Liberal Alliance"
+},
+{
+"id": "5901",
+"text": "K. Kristendemokraterne"
+},
+{
+"id": "5906",
+"text": "M. Minoritetspartiet"
+},
+{
+"id": "1962293",
+"text": "M. Moderaterne"
+},
+{
+"id": "5899",
+"text": "O. Dansk Folkeparti"
+},
+{
+"id": "5908",
+"text": "P. Fælles Kurs"
+},
+{
+"id": "1684467",
+"text": "P. Stram Kurs"
+},
+{
+"id": "1962272",
+"text": "Q. Frie Grønne, Danmarks Nye Venstrefløjsparti"
+},
+{
+"id": "5909",
+"text": "U. Demokratisk Fornyelse"
+},
+{
+"id": "5903",
+"text": "V. Venstre, Danmarks Liberale Parti"
+},
+{
+"id": "5910",
+"text": "Z. Fremskridtspartiet"
+},
+{
+"id": "1968075",
+"text": "Æ. Danmarksdemokraterne - Inger Støjberg"
+},
+{
+"id": "5905",
+"text": "Ø. Enhedslisten - De Rød-Grønne"
+},
+{
+"id": "1487618",
+"text": "Å. Alternativet"
+},
+{
+"id": "9999",
+"text": "Udenfor for partierne"
+}
+]
+},
+{
+"id": "Tid",
+"text": "tid",
+"elimination": false,
+"time": true,
+"values": [
+{
+"id": "1990",
+"text": "1990"
+},
+{
+"id": "1994",
+"text": "1994"
+},
+{
+"id": "1998",
+"text": "1998"
+},
+{
+"id": "2001",
+"text": "2001"
+},
+{
+"id": "2005",
+"text": "2005"
+},
+{
+"id": "2007",
+"text": "2007"
+},
+{
+"id": "2011",
+"text": "2011"
+},
+{
+"id": "2015",
+"text": "2015"
+},
+{
+"id": "2019",
+"text": "2019"
+},
+{
+"id": "2022",
+"text": "2022"
+},
+{
+"id": "2026",
+"text": "2026"
+}
+]
+}
+]
+}

@@ -35,6 +35,18 @@
         "Utjämningsmandat",
         "4 % sperregrense"
       ]
+    },
+    {
+      "id": "208",
+      "navn": "Danmark",
+      "url": "land/danmark/",
+      "periode": "1953–2026",
+      "ingress": "Folketingsvalg med 2 prosent sperregrense og landsdekkende utjevning. Hvor proporsjonalt er det, og hva betyr de fire nordatlantiske mandatene?",
+      "tags": [
+        "Listevalg",
+        "Tillægsmandater",
+        "2 % sperregrense"
+      ]
     }
   ]
 }

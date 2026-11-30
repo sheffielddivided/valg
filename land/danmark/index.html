@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danmark · Folketingsvalg</title>
+  <meta name="description" content="Folketingsvalg 1953–2026: stemmer og mandater, proporsjonalitet, de nordatlantiske mandatene, blokkene og kommuneresultater 2007–2026.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#blokker" class="hide-sm">Blokker</a>
+        <a href="#kommuner" class="hide-sm">Kommuner</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Danmark · Folketingsvalg 1953–2026</div>
+        <h1>Det mest proporsjonale – og de fire avgjørende mandatene</h1>
+        <p class="lead muted">Folketinget har 179 medlemmer. 175 velges i Danmark: 135 kredsmandater i ti storkredser og 40 tillægsmandater, som sørger for at hvert parti over 2 prosent får sin andel på landsbasis. De siste fire velges på Færøyene og i Grønland, utenfor den forholdsmessige fordelingen. Studien dekker alle 26 valg etter grunnloven av 1953. Fra 2007 inneholder den resultater for storkredser og kommuner.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Det mest proporsjonale systemet i studiene</h3>
+            <p>Gallagher-indeksen har ligget mellom 0,4 og 3,4, i snitt 1,5. Det er lavere enn i Sverige (1,9), Norge (rundt 3 siden 2005) og Storbritannia (opptil 23,7). Den lave sperregrensen på 2 prosent og den landsdekkende fordelingen av alle 175 mandater gjør at nesten alle stemmer gir uttelling.</p>
+          </div>
+          <div>
+            <h3>Jordskredsvalget 1973</h3>
+            <p>I 1971 satt fem partier i Folketinget. Etter valget i desember 1973 var det ti. Fremskridtspartiet kom inn som nest største parti med 15,9 prosent, Centrum-Demokraterne fikk 7,8 prosent, og Kristeligt Folkeparti, Retsforbundet og DKP kom også inn. Likevel var avviket fra full proporsjonalitet bare 1,4. Valgordningen tok opp i seg et helt nytt partilandskap uten å skjeve fordelingen.</p>
+          </div>
+          <div>
+            <h3>Nordatlanten avgjorde 1998, 2011 og 2022</h3>
+            <p>I 1998 fikk rød blokk 88 mandater i Danmark og blå blokk 87. De nordatlantiske mandatene delte seg 2–2, og Poul Nyrup Rasmussen beholdt flertallet med 90 mot 89. I 2011 (89 + 3) og 2022 (87 + 3) nådde rød blokk flertall bare med tre av de fire nordatlantiske mandatene. I 2026 fikk ingen blokk flertall, og Moderaterne ble vippeparti.</p>
+          </div>
+          <div>
+            <h3>Få stemmer går tapt</h3>
+            <p>Normalt går under 3 prosent av stemmene til partier som ikke kommer inn. Det høyeste i perioden var 1971 (6,7 prosent) og 2019 (4,4 prosent). I 2019 falt Stram Kurs, Kristendemokraterne og Klaus Riskær Pedersen alle under 2 prosent. I 2026 kom alle partiene som stilte til valg, over sperregrensen. Bare 0,1 prosent av stemmene gikk til kandidater utenfor partiene.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og mandater i <span class="year-out">2026</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Folketinget</h3><p class="small muted">Til venstre: det faktiske Folketinget med de fire nordatlantiske mandatene. Til høyre: de 175 danske mandatene fordelt uten sperregrense med ren Sainte-Laguë, pluss de samme nordatlantiske mandatene.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmeandel og mandatandel (Danmark)</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe andelen av de 175 danske mandatene. Tallet til høyre er mandater i forhold til ren proporsjonalitet.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Mandater</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis tabell for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1953–2026</div>
+        <h2 id="tid-tittel">Mange partier, liten skjevhet</h2>
+        <p class="narrow muted">Klikk på et punkt for å se valget i detalj. Tallene før 2007 bygger på ParlGovs stemmeandeler med én desimal. Det gir litt usikkerhet i de laveste verdiene.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="wasted" aria-pressed="false">Stemmer uten uttelling</button>
+              <button type="button" data-v="parties" aria-pressed="false">Partier i Folketinget</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller av de 175 danske mandatene.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Mandater</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="blokker" aria-labelledby="blokk-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Regjeringsspørsmålet</div>
+        <h2 id="blokk-tittel">Rød og blå blokk – og de nordatlantiske mandatene</h2>
+        <p class="narrow muted">Flertall i Folketinget krever 90 av 179 mandater. Klikk på partiene for å flytte dem mellom blokkene. Radikale Venstre regnes til rød blokk og Moderaterne holdes utenfor som standard. Velg om de nordatlantiske mandatene skal telle med. Diagrammet viser antall mandater for hver blokk. Stemmeandelen i Danmark vises når du holder over et år. Med Radikale Venstre i rød blokk ser det ut som om også 1988 ble avgjort av Nordatlanten, men da støttet Radikale Poul Schlüters borgerlige regjering. Flytt partiet for å se forskjellen.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <div class="seg" role="group" aria-label="Nordatlantiske mandater" data-seg="na">
+              <button type="button" data-v="med" aria-pressed="true">Med Nordatlanten (179)</button>
+              <button type="button" data-v="uten" aria-pressed="false">Bare Danmark (175)</button>
+            </div>
+          </div>
+          <div class="bloc-chips" id="bloc-chips"></div>
+          <div id="bloc-chart" class="chart"></div>
+          <p class="small" id="bloc-summary"></p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kommuner" aria-labelledby="kom-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kommuner og storkredser 2007–2026</div>
+        <h2 id="kom-tittel">Hvordan stemte kommunene?</h2>
+        <p class="narrow muted">Kommunereformen og den nye valgkretsinndelingen trådte i kraft i 2007, og Danmarks Statistik har kommunetall for alle seks valg siden. Tykke streker viser de ti storkredsene. Dra og scroll for å zoome.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="kom"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="kommetric">
+            <button type="button" data-v="largest" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Oppslutning</button>
+            <button type="button" data-v="change" aria-pressed="false">Endring</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+          </div>
+          <label class="kom-search">Finn kommune
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="kom-party-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="kom-map" style="aspect-ratio: 5 / 4"><div class="map-loading muted small">Laster kommunekart …</div></div>
+            <div class="kom-zoom">
+              <button type="button" class="btn" data-zoom="in" aria-label="Zoom inn">+</button>
+              <button type="button" class="btn" data-zoom="out" aria-label="Zoom ut">−</button>
+              <button type="button" class="btn" data-zoom="reset">Hele landet</button>
+              <button type="button" class="btn" data-zoom="kbh">Hovedstaden</button>
+            </div>
+            <div id="kom-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="kom-name">Velg en kommune</h3><p class="small muted" id="kom-sub">Klikk i kartet eller søk etter et navn.</p></figcaption>
+            <div id="kom-bars"></div>
+            <h4 class="mini-h">Oppslutning 2007–2026</h4>
+            <div id="kom-chart" class="chart"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Simuler valget med andre regler</h2>
+        <p class="narrow muted">Endre sperregrensen eller fordelingsmetoden for de 175 danske mandatene. Med de faktiske reglene treffer motoren alle valg fra 2007 eksakt, bortsett fra ett mandat i 2022 (se metodedelen). Stemmene er de faktiske, så simuleringen viser effekten av reglene, ikke hvordan velgerne ville stemt.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="hare">Største brøk / Hare (faktisk)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="dhondt">d'Hondt</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">2,0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="2">
+            </label>
+            <p class="small muted">Til sammenligning: Sverige og Norge har 4 prosent, Tyskland 5 prosent og Nederland i praksis 0,67 prosent.</p>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til faktiske regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) sammenlignet med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>2007–2026:</strong> Eksakte stemmetall per parti for hele landet, landsdelene, storkredsene, opstillingskredsene og kommunene fra Danmarks Statistik (FV07TOT–FV26TOT og FVKOM). Mandater per parti fra FVKAND og valgdeltakelse fra FVPCT.</li>
+          <li><strong>1953–2005:</strong> Stemmeandeler (med én desimal) og mandater fra ParlGov (Döring og Manow, CC BY-SA), inkludert de nordatlantiske mandatene. For 1990–2005 er mandattallene kontrollert mot Danmarks Statistik. Bare 1994 avvek: ParlGov fører et grønlandsk mandat som «andre».</li>
+          <li><strong>Nordatlantiske mandater 2026:</strong> Færøyenes to mandater er beregnet med d'Hondt fra Hagstova Føroyas stemmetall. Grønlands Statistik har ennå ikke publisert valget i 2026, så Grønlands to mandater står som ukjente.</li>
+          <li><strong>Kommuner og storkredser:</strong> Hvilken storkreds hver kommune hører til, er utledet av at kommunenes stemmer må summere seg eksakt til storkredsens i alle seks valg. Kommunegrensene er fra Geodatastyrelsen via <code>magnuslarsen/geoJSON-Danish-municipalities</code>.</li>
+        </ul>
+        <h3>Valgordningen</h3>
+        <ul>
+          <li><strong>Kredsmandater:</strong> 135 mandater fordeles i storkredsene med d'Hondts metode.</li>
+          <li><strong>Tillægsmandater:</strong> Alle 175 mandater fordeles på landsbasis med største brøks metode (Hare) mellom partiene som har minst 2 prosent av stemmene, et kredsmandat eller nok stemmer i to av tre landsdeler. Hvert parti får tillægsmandater opp til sin andel.</li>
+          <li><strong>Løsgjengere og småpartier</strong> som vinner et kredsmandat uten å komme over sperregrensen (Slesvigsk Parti 1953–1977, Jacob Haugaard 1994), beholder mandatet utenfor fordelingen.</li>
+        </ul>
+        <h3>Hvor godt treffer simuleringen?</h3>
+        <p>Fra 2007 bruker motoren eksakte stemmetall og treffer alle partiene eksakt i fem av seks valg. I 2022 får Socialdemokratiet 49 mandater i simuleringen mot faktisk 50, og Venstre 24 mot faktisk 23. Den mest sannsynlige forklaringen er valglovens regel om at et parti beholder kredsmandater som overstiger partiets andel i en landsdel. For å beregne det trengs antallet kredsmandater i hver storkreds, som ikke finnes i dataene. Før 2007 gir de avrundede andelene fra ParlGov avvik på opptil to mandater. Før 1964 gjaldt dessuten strengere vilkår for tillægsmandater.</p>
+        <div class="table-wrap" id="validation-table"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Danmarks Statistik, ParlGov (CC BY-SA), Hagstova Føroya, Grønlands Statistik og Geodatastyrelsen (kommunegrenser).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="danmark.js"></script>
+</body>
+</html>

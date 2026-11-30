@@ -1,0 +1,695 @@
+{
+"id": "FV26TOT",
+"text": "Folketingsvalget",
+"description": "Folketingsvalget efter valgresultat, område og tid",
+"unit": "Antal",
+"suppressedDataValue": "0",
+"updated": "2026-04-15T08:00:00",
+"active": true,
+"contacts": [
+{
+"name": "Dorthe Larsen",
+"phone": "+4523498326",
+"mail": "dla@dst.dk"
+}
+],
+"documentation": {
+"id": "ad022707-9eea-4ef3-be59-7f76a5200aee",
+"url": "https://www.dst.dk/statistikdokumentation/ad022707-9eea-4ef3-be59-7f76a5200aee"
+},
+"footnote": null,
+"variables": [
+{
+"id": "VALRES",
+"text": "valgresultat",
+"elimination": false,
+"time": false,
+"values": [
+{
+"id": "GYLD_IALT",
+"text": "GYLDIGE STEMMER I ALT"
+},
+{
+"id": "5891",
+"text": "A. Socialdemokratiet"
+},
+{
+"id": "5893",
+"text": "B. Radikale Venstre"
+},
+{
+"id": "5895",
+"text": "C. Det Konservative Folkeparti"
+},
+{
+"id": "5897",
+"text": "F. SF - Socialistisk Folkeparti"
+},
+{
+"id": "2559203",
+"text": "H. Borgernes Parti - Lars Boje Mathiesen"
+},
+{
+"id": "5907",
+"text": "I. Liberal Alliance"
+},
+{
+"id": "1962293",
+"text": "M. Moderaterne"
+},
+{
+"id": "5899",
+"text": "O. Dansk Folkeparti"
+},
+{
+"id": "5903",
+"text": "V. Venstre, Danmarks Liberale Parti"
+},
+{
+"id": "1968075",
+"text": "Æ. Danmarksdemokraterne - Inger Støjberg"
+},
+{
+"id": "5905",
+"text": "Ø. Enhedslisten - De Rød-Grønne"
+},
+{
+"id": "1487618",
+"text": "Å. Alternativet"
+},
+{
+"id": "UDENFOR_IALT",
+"text": "Kandidater uden for partierne i alt"
+},
+{
+"id": "PERS_IALT",
+"text": "PERSONLIGE STEMMER I ALT"
+},
+{
+"id": "BREV_IALT",
+"text": "BREVSTEMMER I BETRAGTNING"
+},
+{
+"id": "UGYLD_IALT",
+"text": "UGYLDIGE STEMMER I ALT (1+2)"
+},
+{
+"id": "UGYLD_AO",
+"text": "1. UGYLDIGE STEMMER AFGIVET PÅ AFSTEMNINGSSTEDET (1a-1n)"
+},
+{
+"id": "1",
+"text": "1a. Blanke"
+},
+{
+"id": "2",
+"text": "1b. Andet mærke end kryds eller tilsvarende afmærkning i stedet for kryds eller tilsvarende afmærkning"
+},
+{
+"id": "3",
+"text": "1c. Helt eller delvis overstreget"
+},
+{
+"id": "4",
+"text": "1d. Kryds eller tilsvarende afmærkning alene uden for partifelterne"
+},
+{
+"id": "5",
+"text": "1e. Kryds eller tilsvarende afmærkning i flere partifelter"
+},
+{
+"id": "6",
+"text": "1f. Kryds eller tilsvarende afmærkning rækker ind i flere partifelter"
+},
+{
+"id": "7",
+"text": "1g. Kryds eller tilsvarende afmærkning ud for ordene Uden for partierne"
+},
+{
+"id": "8",
+"text": "1h. Overstreget, udvisket eller halvt kryds"
+},
+{
+"id": "9",
+"text": "1i. Andre grunde til tvivl om vælgerens stemmeafgivning"
+},
+{
+"id": "10",
+"text": "1j. Stemmeseddel ikke udleveret på afstemningsstedet"
+},
+{
+"id": "11",
+"text": "1k. Andet mærke end kryds eller tilsvarende afmærkning foruden kryds eller tilsvarende afmærkning"
+},
+{
+"id": "12",
+"text": "1l. Afmærket med flere end 3 kryds eller tilsvarende afmærkninger"
+},
+{
+"id": "13",
+"text": "1m. Stemmeseddel, der er tegnet, skrevet eller klæbet noget på"
+},
+{
+"id": "14",
+"text": "1n. Afmærket med forskellige farver, iturevet/afrevet og andet særpræg"
+},
+{
+"id": "UGYLD_BREV",
+"text": "2. UGYLDIGE BREVSTEMMER (2a-2l)"
+},
+{
+"id": "15",
+"text": "2a. Blanke"
+},
+{
+"id": "16",
+"text": "2b. Anført kandidat eller parti, der ikke er opstillet i storkreds"
+},
+{
+"id": "17",
+"text": "2c. Kun anført uofficiel bogstavbetegnelse på ét bogstav"
+},
+{
+"id": "18",
+"text": "2d. Kun anført usikker uofficiel bogstavbetegnelse på flere bogstaver"
+},
+{
+"id": "19",
+"text": "2e. Kun anført kryds eller tilsvarende afmærkning"
+},
+{
+"id": "20",
+"text": "2f. Modstrid vedr. bogstavbetegnelse, partinavn eller kandidatnavn"
+},
+{
+"id": "21",
+"text": "2g. Andre grunde til tvivl om, hvilket parti eller hvilken kandidat vælgeren vil stemme på"
+},
+{
+"id": "22",
+"text": "2h. Andet eller mere end én stemmeseddel i konvolutten"
+},
+{
+"id": "23",
+"text": "2i. Stemmeseddel ikke tilvejebragt af ministeren"
+},
+{
+"id": "24",
+"text": "2j. Konvolut, der er tegnet, skrevet eller klæbet noget på"
+},
+{
+"id": "25",
+"text": "2k. Stemmeseddel, der er tegnet, skrevet eller klæbet noget på"
+},
+{
+"id": "26",
+"text": "2l. Udfyldt på bagsiden, iturevet/afrevet og andet særpræg"
+},
+{
+"id": "BREV_EJ",
+"text": "IKKE I BETRAGTNING TAGNE BREVSTEMMER (3a-3g)"
+},
+{
+"id": "B1",
+"text": "3a. Afsenderen var ikke opført på valglisten"
+},
+{
+"id": "B2",
+"text": "3b. Afsenderen var død inden valgdagen"
+},
+{
+"id": "B3",
+"text": "3c. Yderkuverten indeholdt flere end ét følgebrev og én konvolut"
+},
+{
+"id": "B4",
+"text": "3d. Stemmematerialet var ikke det af ministeren tilvejebragte"
+},
+{
+"id": "B5",
+"text": "3e. Den foreskrevne fremgangsmåde ved stemmeafgivning har ikke været fulgt"
+},
+{
+"id": "B6",
+"text": "3f. Brevstemmen var ikke afgivet indenfor de i loven nævnte frister"
+},
+{
+"id": "B7",
+"text": "3g. Vælgeren har afgivet mere end én brevstemme"
+},
+{
+"id": "B9",
+"text": "FOR SENT MODTAGNE BREVSTEMMER"
+},
+{
+"id": "VAELG",
+"text": "ANTAL VÆLGERE"
+}
+]
+},
+{
+"id": "OMRÅDE",
+"text": "område",
+"elimination": true,
+"time": false,
+"values": [
+{
+"id": "0",
+"text": "HELE LANDET"
+},
+{
+"id": "7",
+"text": "HOVEDSTADEN"
+},
+{
+"id": "10",
+"text": "KØBENHAVNS STORKREDS"
+},
+{
+"id": "20",
+"text": "1. ØSTERBRO"
+},
+{
+"id": "21",
+"text": "2. SUNDBYVESTER"
+},
+{
+"id": "22",
+"text": "3. INDRE BY"
+},
+{
+"id": "23",
+"text": "4. SUNDBYØSTER"
+},
+{
+"id": "24",
+"text": "5. NØRREBRO"
+},
+{
+"id": "25",
+"text": "6. BISPEBJERG"
+},
+{
+"id": "26",
+"text": "7. BRØNSHØJ"
+},
+{
+"id": "27",
+"text": "8. VALBY"
+},
+{
+"id": "28",
+"text": "9. VESTERBRO"
+},
+{
+"id": "29",
+"text": "10. FALKONER"
+},
+{
+"id": "30",
+"text": "11. SLOTS"
+},
+{
+"id": "31",
+"text": "12. TÅRNBY"
+},
+{
+"id": "11",
+"text": "KØBENHAVNS OMEGNS STORKREDS"
+},
+{
+"id": "32",
+"text": "1. GENTOFTE"
+},
+{
+"id": "33",
+"text": "2. LYNGBY"
+},
+{
+"id": "34",
+"text": "3. GLADSAXE"
+},
+{
+"id": "35",
+"text": "4. RØDOVRE"
+},
+{
+"id": "36",
+"text": "5. HVIDOVRE"
+},
+{
+"id": "37",
+"text": "6. BRØNDBY"
+},
+{
+"id": "38",
+"text": "7. TAASTRUP"
+},
+{
+"id": "39",
+"text": "8. BALLERUP"
+},
+{
+"id": "12",
+"text": "NORDSJÆLLANDS STORKREDS"
+},
+{
+"id": "40",
+"text": "1. HELSINGØR"
+},
+{
+"id": "41",
+"text": "2. FREDENSBORG"
+},
+{
+"id": "42",
+"text": "3. HILLERØD"
+},
+{
+"id": "43",
+"text": "4. FREDERIKSSUND"
+},
+{
+"id": "44",
+"text": "5. EGEDAL"
+},
+{
+"id": "45",
+"text": "6. RUDERSDAL"
+},
+{
+"id": "13",
+"text": "BORNHOLMS STORKREDS"
+},
+{
+"id": "46",
+"text": "1. RØNNE"
+},
+{
+"id": "47",
+"text": "2. AAKIRKEBY"
+},
+{
+"id": "8",
+"text": "SJÆLLAND-SYDDANMARK"
+},
+{
+"id": "14",
+"text": "SJÆLLANDS STORKREDS"
+},
+{
+"id": "48",
+"text": "1. LOLLAND"
+},
+{
+"id": "49",
+"text": "2. GULDBORGSUND"
+},
+{
+"id": "50",
+"text": "3. VORDINGBORG"
+},
+{
+"id": "51",
+"text": "4. NÆSTVED"
+},
+{
+"id": "52",
+"text": "5. FAXE"
+},
+{
+"id": "53",
+"text": "6. KØGE"
+},
+{
+"id": "54",
+"text": "7. GREVE"
+},
+{
+"id": "55",
+"text": "8. ROSKILDE"
+},
+{
+"id": "56",
+"text": "9. HOLBÆK"
+},
+{
+"id": "57",
+"text": "10. KALUNDBORG"
+},
+{
+"id": "58",
+"text": "11. RINGSTED"
+},
+{
+"id": "59",
+"text": "12. SLAGELSE"
+},
+{
+"id": "15",
+"text": "FYNS STORKREDS"
+},
+{
+"id": "60",
+"text": "1. ODENSE ØST"
+},
+{
+"id": "61",
+"text": "2. ODENSE VEST"
+},
+{
+"id": "62",
+"text": "3. ODENSE SYD"
+},
+{
+"id": "63",
+"text": "4. ASSENS"
+},
+{
+"id": "64",
+"text": "5. MIDDELFART"
+},
+{
+"id": "65",
+"text": "6. NYBORG"
+},
+{
+"id": "66",
+"text": "7. SVENDBORG"
+},
+{
+"id": "67",
+"text": "8. FAABORG"
+},
+{
+"id": "16",
+"text": "SYDJYLLANDS STORKREDS"
+},
+{
+"id": "68",
+"text": "1. SØNDERBORG"
+},
+{
+"id": "69",
+"text": "2. AABENRAA"
+},
+{
+"id": "70",
+"text": "3. TØNDER"
+},
+{
+"id": "71",
+"text": "4. ESBJERG BY"
+},
+{
+"id": "72",
+"text": "5. ESBJERG OMEGN"
+},
+{
+"id": "73",
+"text": "6. VARDE"
+},
+{
+"id": "74",
+"text": "7. VEJEN"
+},
+{
+"id": "75",
+"text": "8. VEJLE NORD"
+},
+{
+"id": "76",
+"text": "9. VEJLE SYD"
+},
+{
+"id": "77",
+"text": "10. FREDERICIA"
+},
+{
+"id": "78",
+"text": "11. KOLDING NORD"
+},
+{
+"id": "79",
+"text": "12. KOLDING SYD"
+},
+{
+"id": "80",
+"text": "13. HADERSLEV"
+},
+{
+"id": "9",
+"text": "MIDTJYLLAND-NORDJYLLAND"
+},
+{
+"id": "17",
+"text": "ØSTJYLLANDS STORKREDS"
+},
+{
+"id": "81",
+"text": "1. AARHUS SYD"
+},
+{
+"id": "82",
+"text": "2. AARHUS VEST"
+},
+{
+"id": "83",
+"text": "3. AARHUS NORD"
+},
+{
+"id": "84",
+"text": "4. AARHUS ØST"
+},
+{
+"id": "85",
+"text": "5. DJURS"
+},
+{
+"id": "86",
+"text": "6. RANDERS NORD"
+},
+{
+"id": "87",
+"text": "7. RANDERS SYD"
+},
+{
+"id": "88",
+"text": "8. FAVRSKOV"
+},
+{
+"id": "89",
+"text": "9. SKANDERBORG"
+},
+{
+"id": "90",
+"text": "10. HORSENS"
+},
+{
+"id": "91",
+"text": "11. HEDENSTED"
+},
+{
+"id": "18",
+"text": "VESTJYLLANDS STORKREDS"
+},
+{
+"id": "92",
+"text": "1. STRUER"
+},
+{
+"id": "93",
+"text": "2. SKIVE"
+},
+{
+"id": "94",
+"text": "3. VIBORG VEST"
+},
+{
+"id": "95",
+"text": "4. VIBORG ØST"
+},
+{
+"id": "96",
+"text": "5. SILKEBORG NORD"
+},
+{
+"id": "97",
+"text": "6. SILKEBORG SYD"
+},
+{
+"id": "98",
+"text": "7. IKAST"
+},
+{
+"id": "99",
+"text": "8. HERNING SYD"
+},
+{
+"id": "100",
+"text": "9. HERNING NORD"
+},
+{
+"id": "101",
+"text": "10. HOLSTEBRO"
+},
+{
+"id": "102",
+"text": "11. RINGKØBING"
+},
+{
+"id": "19",
+"text": "NORDJYLLANDS STORKREDS"
+},
+{
+"id": "103",
+"text": "1. FREDERIKSHAVN"
+},
+{
+"id": "104",
+"text": "2. HJØRRING"
+},
+{
+"id": "105",
+"text": "3. BRØNDERSLEV"
+},
+{
+"id": "106",
+"text": "4. THISTED"
+},
+{
+"id": "107",
+"text": "5. HIMMERLAND"
+},
+{
+"id": "108",
+"text": "6. MARIAGERFJORD"
+},
+{
+"id": "109",
+"text": "7. AALBORG ØST"
+},
+{
+"id": "110",
+"text": "8. AALBORG VEST"
+},
+{
+"id": "111",
+"text": "9. AALBORG NORD"
+}
+]
+},
+{
+"id": "Tid",
+"text": "tid",
+"elimination": false,
+"time": true,
+"values": [
+{
+"id": "2026",
+"text": "2026"
+}
+]
+}
+]
+}
