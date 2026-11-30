@@ -23,6 +23,18 @@
         "Enmannskretser",
         "650 valgkretser"
       ]
+    },
+    {
+      "id": "752",
+      "navn": "Sverige",
+      "url": "land/sverige/",
+      "periode": "1973–2026",
+      "ingress": "Riksdagsvalg med 29 valgkretser og 39 utjevningsmandater. Hvor proporsjonalt er det svenske systemet, og hva betyr sperregrensen?",
+      "tags": [
+        "Listevalg",
+        "Utjämningsmandat",
+        "4 % sperregrense"
+      ]
     }
   ]
 }

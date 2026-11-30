@@ -3,10 +3,15 @@
   "private": true,
   "description": "Bygger assets/geo/verden.json (utsnitt av Natural Earth via world-atlas)",
   "type": "module",
-  "scripts": { "bygg": "node bygg_kart.mjs" },
+  "scripts": {
+    "bygg": "node bygg_kart.mjs",
+    "sverige": "node bygg_sverige_kommunekart.mjs",
+    "norge": "node bygg_kommunekart.mjs"
+  },
   "dependencies": {
     "topojson-client": "3.1.0",
     "topojson-server": "3.0.1",
-    "topojson-simplify": "3.0.3"
+    "topojson-simplify": "3.0.3",
+    "d3-geo": "3.1.1"
   }
 }

@@ -9,6 +9,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | Side | Beskrivelse |
 |---|---|
 | `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
+| `land/sverige/` | Riksdagsvalg 1973–2026: stemmer og mandater per valgkrets og kommune, sperregrensens betydning, blokkene, kommunekart og simulator for andre regler. |
 | `land/norge/` | Stortingsvalg 1945–2025: stemmer og mandater per valgdistrikt, skjevhetsmål over tid, stemmevekt per distrikt, kommunekart for alle valg, blokkanalyse og en simulator for andre valgregler. |
 
 ## Kjøre lokalt

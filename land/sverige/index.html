@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sverige · Riksdagsval</title>
+  <meta name="description" content="Riksdagsvalg 1973–2026: stemmer og mandater per valkrets og kommune, sperregrensens betydning, blokkene og simuleringer med andre regler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#sperre" class="hide-sm">Sperregrensen</a>
+        <a href="#blokker" class="hide-sm">Blokker</a>
+        <a href="#kommuner" class="hide-sm">Kommuner</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Sverige · Riksdagsval 1973–2026</div>
+        <h1>Nesten perfekt proporsjonalt – med én viktig terskel</h1>
+        <p class="lead muted">Sverige velger 349 riksdagsledamöter: 310 faste mandater i 29 valgkretser og 39 utjevningsmandater (utjämningsmandat) som retter opp skjevheter mellom partiene på landsbasis. Studien dekker alle 16 valg til den enkammerske Riksdagen fra 1973 til 2026, med resultater for valgkretser og kommuner.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Det mest proporsjonale systemet i studiene</h3>
+            <p>Gallagher-indeksen har ligget mellom 1,2 og 3,5, i snitt 1,9. Det er lavere enn i Norge (rundt 3 siden 2005) og langt under Storbritannia (opptil 23,7). Grunnen er at utjevningsmandatene fordeles på hele landet, og at de faste mandatene fordeles etter antall stemmeberettigede. Sverige har ingen arealfaktor.</p>
+          </div>
+          <div>
+            <h3>Sperregrensen står for nesten hele skjevheten</h3>
+            <p>Partier under 4 prosent nasjonalt får normalt ingen mandater. I 2006 gikk 5,7 prosent av stemmene til partier som ikke kom inn, blant dem Sverigedemokraterna med 2,9 prosent. I 2014 var det 4,1 prosent, først og fremst Feministiskt initiativ. Når nesten ingen stemmer faller under grensen, som i 2018–2026, er avviket fra full proporsjonalitet rundt 1.</p>
+          </div>
+          <div>
+            <h3>Lotteririksdagen 1973</h3>
+            <p>I 1973 fikk de borgerlige partiene til sammen 50,6 prosent av stemmene. 1,8 prosent av dem gikk imidlertid til KDS, som ikke nådde sperregrensen. Resultatet ble 175–175 mot de sosialistiske partiene, og en rekke voteringer i Riksdagen ble avgjort ved loddtrekning. Antallet mandater ble deretter endret til et oddetall, 349.</p>
+          </div>
+          <div>
+            <h3>Tre mandater avgjør regjeringsmakten</h3>
+            <p>Ved de tre siste valgene har avstanden mellom blokkene vært ett til tre mandater. I 2022 fikk Tidö-partiene (M, KD, L og SD) 176 mandater med 49,6 prosent av stemmene. I 2026 fikk opposisjonen (S, V, MP og C) 176 mandater med 49,6 prosent. Fordelingen fulgte stemmene, men marginene er så små at sperregrensen og småpartier kan bli avgjørende.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og mandater i <span class="year-out">2026</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Riksdagen</h3><p class="small muted">Til venstre: den faktiske fordelingen. Til høyre: fordelingen uten sperregrense, med hele landet som én valgkrets (ren Sainte-Laguë). «Övriga partier» er en samlepost hos SCB og er holdt utenfor.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmeandel og mandatandel</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe mandatandelen. Tallet til høyre er mandater i forhold til ren proporsjonalitet.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Mandater</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis tabell for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1973–2026</div>
+        <h2 id="tid-tittel">Fra fem partier til åtte</h2>
+        <p class="narrow muted">Fra 1973 til 1985 satt fem partier i Riksdagen. Siden 1988 har Miljöpartiet, Kristdemokraterna, Ny demokrati og Sverigedemokraterna kommet inn, og i dag er det åtte. Valgordningen har tatt opp i seg nye partier uten at avviket fra proporsjonalitet har økt. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="wasted" aria-pressed="false">Stemmer uten uttelling</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller mandatene ved hvert valg.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Mandater</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Mandatbonus per parti</h3><p class="small muted">Mandatandel minus stemmeandel, i prosentpoeng. Siden alle partier over sperregrensen får sin andel av alle 349 mandater, er bonusen liten og fordelt likt.</p></figcaption>
+          <div class="chips" id="bonus-chips"></div>
+          <div id="bonus-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="sperre" aria-labelledby="sperre-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Sperregrensen</div>
+        <h2 id="sperre-tittel">Hvem ble stoppet av 4-prosentgrensen?</h2>
+        <p class="narrow muted">Stemmer på partier som ikke kom inn i Riksdagen, i prosent av alle godkjente stemmer. Miljöpartiet lå under grensen i 1982 og 1985 og kom inn i 1988. KDS kom inn med egne lister i 1991. Sverigedemokraterna lå under grensen i 1998–2006 og kom inn i 2010. Ny demokrati kom inn i 1991 og falt ut i 1994.</p>
+        <figure class="card fig">
+          <div id="sperre-chart" class="chart"></div>
+          <div class="legend-row small" id="sperre-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="blokker" aria-labelledby="blokk-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Regjeringsspørsmålet</div>
+        <h2 id="blokk-tittel">Blokkene: stemmer og mandater</h2>
+        <p class="narrow muted">Velg en blokkinndeling eller klikk på partiene for å flytte dem. Åpen sirkel viser stemmeandelen, fylt sirkel mandatandelen. Den stiplede linjen er flertall (175 mandater). Valg der blokken med flest stemmer ikke fikk flest mandater, er markert.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <div class="seg" role="group" aria-label="Blokkinndeling" data-seg="blocpreset">
+              <button type="button" data-v="klassisk" aria-pressed="true">Rødgrønne / borgerlige</button>
+              <button type="button" data-v="tido" aria-pressed="false">Tidö-partiene / opposisjonen</button>
+            </div>
+          </div>
+          <div class="bloc-chips" id="bloc-chips"></div>
+          <div id="bloc-chart" class="chart"></div>
+          <p class="small" id="bloc-summary"></p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kommuner" aria-labelledby="kom-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kommunene</div>
+        <h2 id="kom-tittel">Hvordan stemte kommunene?</h2>
+        <p class="narrow muted">Kartet viser dagens 290 kommuner. SCB oppgir resultatene med kommunene slik de var ved hvert valg. Kommuner som ble skilt ut senere, for eksempel Knivsta fra Uppsala i 2003, har derfor ingen egne tall for de tidligere valgene. Tykke streker viser valgkretsene slik de var ved valget. Dra og scroll for å zoome.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="kom"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="kommetric">
+            <button type="button" data-v="largest" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Oppslutning</button>
+            <button type="button" data-v="change" aria-pressed="false">Endring</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+          </div>
+          <label class="kom-search">Finn kommune
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="kom-party-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="kom-map"><div class="map-loading muted small">Laster kommunekart …</div></div>
+            <div class="kom-zoom">
+              <button type="button" class="btn" data-zoom="in" aria-label="Zoom inn">+</button>
+              <button type="button" class="btn" data-zoom="out" aria-label="Zoom ut">−</button>
+              <button type="button" class="btn" data-zoom="reset">Hele landet</button>
+              <button type="button" class="btn" data-zoom="syd">Sør-Sverige</button>
+            </div>
+            <div id="kom-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="kom-name">Velg en kommune</h3><p class="small muted" id="kom-sub">Klikk i kartet eller søk etter et navn.</p></figcaption>
+            <div id="kom-bars"></div>
+            <h4 class="mini-h">Oppslutning over tid</h4>
+            <div id="kom-chart" class="chart"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Simuler valget med andre regler</h2>
+        <p class="narrow muted">Endre sperregrensen, delingstallet, antall utjevningsmandater eller valgkretsene. Motoren gjenskaper de faktiske resultatene eksakt på landsnivå for alle 16 valg (se metodedelen). Stemmene er de faktiske, så simuleringen viser effekten av opptellingsreglene, ikke hvordan velgerne ville stemt under andre regler.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="1.2">Modifisert Sainte-Laguë, 1,2 (fra 2018)</option>
+                <option value="1.4">Modifisert Sainte-Laguë, 1,4 (1973–2014)</option>
+                <option value="1">Ren Sainte-Laguë (1 – 3 – 5 …)</option>
+                <option value="dhondt">d'Hondt (1 – 2 – 3 …)</option>
+              </select>
+            </label>
+            <label>Valgkretser
+              <select id="sim-system">
+                <option value="svensk">29 valgkretser + utjevningsmandater</option>
+                <option value="kretser">Bare valgkretser, ingen utjevning</option>
+                <option value="nasjonal">Hele landet som én valgkrets</option>
+              </select>
+            </label>
+            <label>Utjevningsmandater: <output id="sim-lev-out">39</output>
+              <input type="range" id="sim-lev" min="0" max="100" step="1" value="39">
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">4,0 %</output>
+              <input type="range" id="sim-thr" min="0" max="12" step="0.5" value="4">
+            </label>
+            <p class="small muted" id="sim-hint"></p>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til faktiske regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) sammenlignet med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <p>Alle tall kommer fra SCBs statistikkdatabase: valgresultat etter region og parti (ME0104T3), mandater etter valgkrets og parti, og antall stemmeberettigede. Tallene finnes per valgkrets og per kommune for alle valg 1973–2026. Kommunegrensene kommer fra Open Knowledge Sveriges <code>sweden-geojson</code>.</p>
+        <ul>
+          <li><strong>«Övriga partier»:</strong> SCB fører alle partier utenom de åtte riksdagspartiene i én samlepost. Feministiskt initiativ (2014) og Ny demokrati (1994) inngår der.</li>
+          <li><strong>Ny demokrati 1991:</strong> Partiet kom inn med 6,7 prosent, men SCBs stemmetabell har det under «övriga». Studien setter Ny demokratis stemmer til det offisielle landstallet, 368 281, og fordeler dem på valgkretsene i forhold til «övriga». Med det gjenskaper motoren de 25 mandatene eksakt.</li>
+          <li><strong>KDS 1985:</strong> Kristdemokratisk samling stilte på felleslister med Centerpartiet. Alf Svensson ble valgt fra disse listene og er hos SCB ført som Centerpartiet.</li>
+          <li><strong>Kommunenes valgkrets:</strong> Kretsene følger länene, unntatt i Stockholm, Skåne og Västra Götaland. Medlemskapet i disse er utledet av SCB-tallene, fordi kommunenes stemmer må summere seg eksakt til valgkretsens. Skåne ble omorganisert i 1994. Västra Götaland ble omorganisert i 1998 og igjen i 2018.</li>
+        </ul>
+        <h3>Valgordningen</h3>
+        <ul>
+          <li><strong>Faste mandater:</strong> 310 mandater fordeles på valgkretsene etter antall stemmeberettigede og deretter på partiene i hver krets. Partier som har minst 4 prosent nasjonalt eller 12 prosent i kretsen, deltar.</li>
+          <li><strong>Utjevningsmandater:</strong> Alle 349 mandater (350 i 1973) fordeles på landsbasis mellom partiene over 4 prosent. Hvert parti får så mange utjevningsmandater som skal til for å nå sin andel.</li>
+          <li><strong>Delingstall:</strong> Modifisert Sainte-Laguë med første delingstall 1,4 til og med 2014 og 1,2 fra 2018. Utjevningsmandatene ble plassert i valgkretsene med det modifiserte delingstallet til og med 1988, og med rene oddetall fra 1991. Det er utledet av dataene og gir eksakt samsvar.</li>
+        </ul>
+        <h3>Hvor godt treffer simuleringen?</h3>
+        <p>Med de faktiske reglene treffer motoren alle partienes mandattall på landsnivå i alle 16 valg. I valgkretsene stemmer alt i 13 valg. I 1988, 1998 og 2026 havner ett mandat i en annen krets, fordi SCBs tall for stemmeberettigede er tatt på et annet tidspunkt enn tallene som ble brukt til å fordele de faste mandatene.</p>
+        <div class="table-wrap" id="validation-table"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: SCB Statistikdatabasen (ME0104) og Open Knowledge Sverige (kommunegrenser).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="sverige.js"></script>
+</body>
+</html>
