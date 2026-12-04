@@ -10,6 +10,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 |---|---|
 | `index.html` | Forside med klikkbart kart. Land med studier er markert (`assets/data/studier.json`). |
 | `land/nederland/` | Tweede Kamer 1918–2025: stemmer og seter for alle lister i 31 valg, oppsplitting av partisystemet, valgdeltakelse før og etter stemmeplikten, kommunekart 2010–2025 og simulator for sperregrense og fordelingsmetode. |
+| `land/finland/` | Eduskunta 1919–2023: stemmer og seter i 30 valg, d'Hondt i 13 valgkretser uten utjevning, stemmer uten uttelling per krets, kommunekart 2015–2023 og simulator med regioner eller landsdekkende fordeling. |
 | `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
 | `land/usa/` | Representantenes hus 1976–2024 og presidentvalg 1976–2024: stemmer og seter, effektivitetsgap og distriktsgrenser per delstat, valgmannskollegiet og stemmevekt, distriktskart 2024 og simulator for forholdstall og flermannskretser. |
 | `land/canada/` | Underhusvalg 1867–2025: stemmer og seter per parti og provins for alle 45 valg, falske flertall og valg der partiet med flest stemmer tapte, kretskart 2021 (omregnet) og 2025, og simulator for forholdstall og MMP. |
@@ -154,6 +155,19 @@ node tests/nederland.test.mjs
 ```
 
 Testen sjekker setetallene for alle valg, at dagens fordelingsregel gjenskaper 2021, 2023 og 2025 eksakt, og kjente tall for seter og valgdeltakelse.
+
+## Data for Finland
+
+1919–2023 nasjonalt er fra ParlGov (CC BY-SA). Valgkretser og kommuner 1983–2023, seter per krets 2003–2023 og valgdeltakelse er fra Tilastokeskus StatFin (PxWeb, CC BY 4.0). Kommune- og valgkretsgrensene er fra geo.stat.fi og er ikke sjekket inn, men hentes med skriptet. De gamle valgkretsene er slått sammen til inndelingen fra 2015.
+
+```bash
+python3 scripts/finland/hent_data.py
+python3 scripts/finland/bygg_data.py
+cd scripts/kart && npm run finland
+node tests/finland.test.mjs
+```
+
+Testen sjekker 200 seter i alle valg og kretser, setetallene i 2023, at d'Hondt per krets gjenskaper 2015 og 2023 eksakt (og 2019 med ett kjent avvik for Liike Nyt), og simulatoren.
 
 ## Kartet
 

@@ -1,0 +1,287 @@
+country_name_short,country_name,election_type,election_date,vote_share,seats,seats_total,party_name_short,party_name,party_name_english,left_right,country_id,election_id,previous_parliament_election_id,previous_cabinet_id,party_id
+FIN,Finland,parliament,1917-10-02,44.79,92,171,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,902,,,395
+FIN,Finland,parliament,1917-10-02,30.17,32,171,SP-V,Suomalainen puolue – Vanhasuomalaiset,Finnish Party -- Old Finns,7.4,67,902,,,2434
+FIN,Finland,parliament,1917-10-02,12.38,26,171,KESK,Keskusta,Centre Party,5.8027,67,902,,,94
+FIN,Finland,parliament,1917-10-02,10.9,21,171,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,902,,,585
+FIN,Finland,parliament,1917-10-02,1.56,0,171,SKrTL,Suomen Kristillisen Työväen Liitto –  Finlands kristliga arbetarförbund,Christian Workers' Union of Finland,3.3,67,902,,,2433
+FIN,Finland,parliament,1919-03-03,38.0,80,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,903,902,1220,395
+FIN,Finland,parliament,1919-03-03,19.7,42,200,KESK,Keskusta,Centre Party,5.8027,67,903,902,1220,94
+FIN,Finland,parliament,1919-03-03,15.7,28,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,903,902,1220,1118
+FIN,Finland,parliament,1919-03-03,12.8,26,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,903,902,1220,1219
+FIN,Finland,parliament,1919-03-03,12.1,22,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,903,902,1220,585
+FIN,Finland,parliament,1919-03-03,1.5,2,200,SKrTL,Suomen Kristillisen Työväen Liitto –  Finlands kristliga arbetarförbund,Christian Workers' Union of Finland,3.3,67,903,902,1220,2433
+FIN,Finland,parliament,1922-07-03,25.1,53,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,904,903,1215,395
+FIN,Finland,parliament,1922-07-03,20.3,45,200,KESK,Keskusta,Centre Party,5.8027,67,904,903,1215,94
+FIN,Finland,parliament,1922-07-03,18.2,35,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,904,903,1215,1118
+FIN,Finland,parliament,1922-07-03,14.8,27,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,904,903,1215,1292
+FIN,Finland,parliament,1922-07-03,12.4,25,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,904,903,1215,585
+FIN,Finland,parliament,1922-07-03,9.2,15,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,904,903,1215,1219
+FIN,Finland,parliament,1927-07-01,28.3,60,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,340,904,1208,395
+FIN,Finland,parliament,1927-07-01,22.6,52,200,KESK,Keskusta,Centre Party,5.8027,67,340,904,1208,94
+FIN,Finland,parliament,1927-07-01,17.7,34,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,340,904,1208,1118
+FIN,Finland,parliament,1927-07-01,12.2,24,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,340,904,1208,585
+FIN,Finland,parliament,1927-07-01,12.1,20,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,340,904,1208,1292
+FIN,Finland,parliament,1927-07-01,6.8,10,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,340,904,1208,1219
+FIN,Finland,parliament,1927-07-01,0.15,0,200,no-seat,no seat,no seat,,67,340,904,1208,2054
+FIN,Finland,parliament,1929-07-01,26.2,60,200,KESK,Keskusta,Centre Party,5.8027,67,577,340,1206,94
+FIN,Finland,parliament,1929-07-01,27.4,59,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,577,340,1206,395
+FIN,Finland,parliament,1929-07-01,14.5,28,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,577,340,1206,1118
+FIN,Finland,parliament,1929-07-01,11.4,23,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,577,340,1206,585
+FIN,Finland,parliament,1929-07-01,13.5,23,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,577,340,1206,1292
+FIN,Finland,parliament,1929-07-01,5.6,7,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,577,340,1206,1219
+FIN,Finland,parliament,1929-07-01,1.1,0,200,SPP,Suomen Pienviljelijäin Puolue – Finska Småbrukarpartiet,Finnish Small Farmers' Party,5.3,67,577,340,1206,920
+FIN,Finland,parliament,1930-10-01,34.2,66,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,269,577,1204,395
+FIN,Finland,parliament,1930-10-01,27.3,59,200,KESK,Keskusta,Centre Party,5.8027,67,269,577,1204,94
+FIN,Finland,parliament,1930-10-01,18.0,42,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,269,577,1204,1118
+FIN,Finland,parliament,1930-10-01,10.0,20,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,269,577,1204,585
+FIN,Finland,parliament,1930-10-01,5.8,11,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,269,577,1204,1219
+FIN,Finland,parliament,1930-10-01,1.8,1,200,SPP,Suomen Pienviljelijäin Puolue – Finska Småbrukarpartiet,Finnish Small Farmers' Party,5.3,67,269,577,1204,920
+FIN,Finland,parliament,1930-10-01,0.82,1,200,SV,Ruotsalainen vasemmisto – Svensk vänster,Swedish Left,1.3,67,269,577,1204,1565
+FIN,Finland,parliament,1930-10-01,1.0,0,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,269,577,1204,1292
+FIN,Finland,parliament,1933-07-01,37.3,78,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,689,269,1202,395
+FIN,Finland,parliament,1933-07-01,22.5,53,200,KESK,Keskusta,Centre Party,5.8027,67,689,269,1202,94
+FIN,Finland,parliament,1933-07-01,10.4,21,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,689,269,1202,585
+FIN,Finland,parliament,1933-07-01,16.9,18,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,689,269,1202,1118
+FIN,Finland,parliament,1933-07-01,,14,200,IK,Isänmaallinen Kansanliike – Fosterländska Folkrörelsen,Patriotic People's Movement,7.4,67,689,269,1202,957
+FIN,Finland,parliament,1933-07-01,7.4,11,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,689,269,1202,1219
+FIN,Finland,parliament,1933-07-01,3.4,3,200,SPP,Suomen Pienviljelijäin Puolue – Finska Småbrukarpartiet,Finnish Small Farmers' Party,5.3,67,689,269,1202,920
+FIN,Finland,parliament,1933-07-01,0.85,2,200,Ka,Kansanpuolue,People's Party,5.3,67,689,269,1202,2292
+FIN,Finland,parliament,1933-07-01,0.24,0,200,no-seat,no seat,no seat,,67,689,269,1202,2054
+FIN,Finland,parliament,1936-07-01,38.6,83,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,142,689,1201,395
+FIN,Finland,parliament,1936-07-01,22.4,53,200,KESK,Keskusta,Centre Party,5.8027,67,142,689,1201,94
+FIN,Finland,parliament,1936-07-01,11.2,21,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,142,689,1201,585
+FIN,Finland,parliament,1936-07-01,10.4,20,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,142,689,1201,1118
+FIN,Finland,parliament,1936-07-01,8.3,14,200,IK,Isänmaallinen Kansanliike – Fosterländska Folkrörelsen,Patriotic People's Movement,7.4,67,142,689,1201,957
+FIN,Finland,parliament,1936-07-01,6.3,7,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,142,689,1201,1219
+FIN,Finland,parliament,1936-07-01,2.0,1,200,SPP,Suomen Pienviljelijäin Puolue – Finska Småbrukarpartiet,Finnish Small Farmers' Party,5.3,67,142,689,1201,920
+FIN,Finland,parliament,1936-07-01,0.63,1,200,Ka,Kansanpuolue,People's Party,5.3,67,142,689,1201,2292
+FIN,Finland,parliament,1939-07-01,39.8,85,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,297,142,1199,395
+FIN,Finland,parliament,1939-07-01,22.9,56,200,KESK,Keskusta,Centre Party,5.8027,67,297,142,1199,94
+FIN,Finland,parliament,1939-07-01,13.6,25,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,297,142,1199,1118
+FIN,Finland,parliament,1939-07-01,9.6,18,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,297,142,1199,585
+FIN,Finland,parliament,1939-07-01,6.6,8,200,IK,Isänmaallinen Kansanliike – Fosterländska Folkrörelsen,Patriotic People's Movement,7.4,67,297,142,1199,957
+FIN,Finland,parliament,1939-07-01,4.8,6,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,297,142,1199,1219
+FIN,Finland,parliament,1939-07-01,2.14,2,200,PMP,Pienviljelijäin ja maalaiskansan puolue,Party of Smallholders and Rural People,5.3,67,297,142,1199,2293
+FIN,Finland,parliament,1939-07-01,0.46,,200,no-seat,no seat,no seat,,67,297,142,1199,2054
+FIN,Finland,parliament,1945-03-18,25.1,50,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,101,297,120,395
+FIN,Finland,parliament,1945-03-18,23.5,49,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,101,297,120,1292
+FIN,Finland,parliament,1945-03-18,21.4,49,200,KESK,Keskusta,Centre Party,5.8027,67,101,297,120,94
+FIN,Finland,parliament,1945-03-18,15.0,28,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,101,297,120,1118
+FIN,Finland,parliament,1945-03-18,7.9,14,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,101,297,120,585
+FIN,Finland,parliament,1945-03-18,5.2,9,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,101,297,120,1219
+FIN,Finland,parliament,1945-03-18,0.5,1,200,SV,Ruotsalainen vasemmisto – Svensk vänster,Swedish Left,1.3,67,101,297,120,1565
+FIN,Finland,parliament,1945-03-18,1.2,0,200,PMP,Pienviljelijäin ja maalaiskansan puolue,Party of Smallholders and Rural People,5.3,67,101,297,120,2293
+FIN,Finland,parliament,1948-07-02,24.2,56,200,KESK,Keskusta,Centre Party,5.8027,67,187,101,125,94
+FIN,Finland,parliament,1948-07-02,26.3,54,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,187,101,125,395
+FIN,Finland,parliament,1948-07-02,20.0,38,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,187,101,125,1292
+FIN,Finland,parliament,1948-07-02,17.0,33,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,187,101,125,1118
+FIN,Finland,parliament,1948-07-02,7.3,13,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,187,101,125,585
+FIN,Finland,parliament,1948-07-02,3.9,5,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,187,101,125,1219
+FIN,Finland,parliament,1948-07-02,0.4,1,200,AS,Åländsk Samling,Aland Coalition,,67,187,101,125,66
+FIN,Finland,parliament,1948-07-02,0.29,0,200,PMP,Pienviljelijäin ja maalaiskansan puolue,Party of Smallholders and Rural People,5.3,67,187,101,125,2293
+FIN,Finland,parliament,1951-07-03,26.5,53,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,575,187,639,395
+FIN,Finland,parliament,1951-07-03,23.3,51,200,KESK,Keskusta,Centre Party,5.8027,67,575,187,639,94
+FIN,Finland,parliament,1951-07-03,21.6,43,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,575,187,639,1292
+FIN,Finland,parliament,1951-07-03,14.6,28,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,575,187,639,1118
+FIN,Finland,parliament,1951-07-03,7.3,14,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,575,187,639,585
+FIN,Finland,parliament,1951-07-03,5.7,10,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,575,187,639,1219
+FIN,Finland,parliament,1951-07-03,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,575,187,639,66
+FIN,Finland,parliament,1951-07-03,0.27,0,200,PMP,Pienviljelijäin ja maalaiskansan puolue,Party of Smallholders and Rural People,5.3,67,575,187,639,2293
+FIN,Finland,parliament,1954-03-08,26.2,54,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,71,575,738,395
+FIN,Finland,parliament,1954-03-08,24.1,53,200,KESK,Keskusta,Centre Party,5.8027,67,71,575,738,94
+FIN,Finland,parliament,1954-03-08,21.6,43,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,71,575,738,1292
+FIN,Finland,parliament,1954-03-08,12.8,24,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,71,575,738,1118
+FIN,Finland,parliament,1954-03-08,7.9,13,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,71,575,738,1219
+FIN,Finland,parliament,1954-03-08,6.8,12,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,71,575,738,585
+FIN,Finland,parliament,1954-03-08,0.2,1,200,AS,Åländsk Samling,Aland Coalition,,67,71,575,738,66
+FIN,Finland,parliament,1954-03-08,0.3,0,200,VL,Vapaamielisten Liitto – De Frisinnades Förbund,Liberal League,6.0,67,71,575,738,1109
+FIN,Finland,parliament,1958-07-07,23.2,50,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,616,71,791,1292
+FIN,Finland,parliament,1958-07-07,23.1,48,200,KESK,Keskusta,Centre Party,5.8027,67,616,71,791,94
+FIN,Finland,parliament,1958-07-07,23.1,48,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,616,71,791,395
+FIN,Finland,parliament,1958-07-07,15.3,29,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,616,71,791,1118
+FIN,Finland,parliament,1958-07-07,6.5,13,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,616,71,791,585
+FIN,Finland,parliament,1958-07-07,5.9,8,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,616,71,791,1219
+FIN,Finland,parliament,1958-07-07,1.7,3,200,TPSL,Tyäväen ja Pienviljelijäin Sosialdemokraattinen Liitto – Arbetarnas och Småbrukarnas Socialdemokratiska Förbund,Social Democratic League of Workers and Smallholders,3.3,67,616,71,791,1108
+FIN,Finland,parliament,1958-07-07,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,616,71,791,66
+FIN,Finland,parliament,1958-07-07,0.3,0,200,VL,Vapaamielisten Liitto – De Frisinnades Förbund,Liberal League,6.0,67,616,71,791,1109
+FIN,Finland,parliament,1962-02-05,22.95,53,200,KESK,Keskusta,Centre Party,5.8027,67,354,616,598,94
+FIN,Finland,parliament,1962-02-05,22.01,47,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,354,616,598,1292
+FIN,Finland,parliament,1962-02-05,19.5,38,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,354,616,598,395
+FIN,Finland,parliament,1962-02-05,15.0,32,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,354,616,598,1118
+FIN,Finland,parliament,1962-02-05,6.1,13,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,354,616,598,585
+FIN,Finland,parliament,1962-02-05,6.3,13,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,354,616,598,1219
+FIN,Finland,parliament,1962-02-05,4.4,2,200,TPSL,Tyäväen ja Pienviljelijäin Sosialdemokraattinen Liitto – Arbetarnas och Småbrukarnas Socialdemokratiska Förbund,Social Democratic League of Workers and Smallholders,3.3,67,354,616,598,1108
+FIN,Finland,parliament,1962-02-05,0.52,1,200,VL,Vapaamielisten Liitto – De Frisinnades Förbund,Liberal League,6.0,67,354,616,598,1109
+FIN,Finland,parliament,1962-02-05,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,354,616,598,66
+FIN,Finland,parliament,1962-02-05,2.2,0,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,354,616,598,200
+FIN,Finland,parliament,1966-03-21,27.2,55,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,460,354,139,395
+FIN,Finland,parliament,1966-03-21,21.2,49,200,KESK,Keskusta,Centre Party,5.8027,67,460,354,139,94
+FIN,Finland,parliament,1966-03-21,21.2,41,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,460,354,139,1292
+FIN,Finland,parliament,1966-03-21,13.8,26,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,460,354,139,1118
+FIN,Finland,parliament,1966-03-21,5.7,11,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,460,354,139,585
+FIN,Finland,parliament,1966-03-21,6.5,9,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,460,354,139,1219
+FIN,Finland,parliament,1966-03-21,2.6,7,200,TPSL,Tyäväen ja Pienviljelijäin Sosialdemokraattinen Liitto – Arbetarnas och Småbrukarnas Socialdemokratiska Förbund,Social Democratic League of Workers and Smallholders,3.3,67,460,354,139,1108
+FIN,Finland,parliament,1966-03-21,1.0,1,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,460,354,139,200
+FIN,Finland,parliament,1966-03-21,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,460,354,139,66
+FIN,Finland,parliament,1966-03-21,0.45,0,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,460,354,139,1463
+FIN,Finland,parliament,1970-03-16,23.4,52,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,77,460,203,395
+FIN,Finland,parliament,1970-03-16,18.0,37,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,77,460,203,1118
+FIN,Finland,parliament,1970-03-16,16.6,36,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,77,460,203,1292
+FIN,Finland,parliament,1970-03-16,17.1,36,200,KESK,Keskusta,Centre Party,5.8027,67,77,460,203,94
+FIN,Finland,parliament,1970-03-16,10.5,18,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,77,460,203,200
+FIN,Finland,parliament,1970-03-16,5.3,11,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,77,460,203,585
+FIN,Finland,parliament,1970-03-16,5.9,8,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,77,460,203,1219
+FIN,Finland,parliament,1970-03-16,0.4,1,200,AS,Åländsk Samling,Aland Coalition,,67,77,460,203,66
+FIN,Finland,parliament,1970-03-16,1.1,1,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,77,460,203,1463
+FIN,Finland,parliament,1970-03-16,1.4,0,200,TPSL,Tyäväen ja Pienviljelijäin Sosialdemokraattinen Liitto – Arbetarnas och Småbrukarnas Socialdemokratiska Förbund,Social Democratic League of Workers and Smallholders,3.3,67,77,460,203,1108
+FIN,Finland,parliament,1972-01-03,25.78,55,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,636,77,391,395
+FIN,Finland,parliament,1972-01-03,17.01,37,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,636,77,391,1292
+FIN,Finland,parliament,1972-01-03,16.4,35,200,KESK,Keskusta,Centre Party,5.8027,67,636,77,391,94
+FIN,Finland,parliament,1972-01-03,17.58,34,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,636,77,391,1118
+FIN,Finland,parliament,1972-01-03,9.16,18,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,636,77,391,200
+FIN,Finland,parliament,1972-01-03,5.1,9,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,636,77,391,585
+FIN,Finland,parliament,1972-01-03,5.2,7,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,636,77,391,1219
+FIN,Finland,parliament,1972-01-03,2.5,4,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,636,77,391,1463
+FIN,Finland,parliament,1972-01-03,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,636,77,391,66
+FIN,Finland,parliament,1972-01-03,1.0,0,200,TPSL,Tyäväen ja Pienviljelijäin Sosialdemokraattinen Liitto – Arbetarnas och Småbrukarnas Socialdemokratiska Förbund,Social Democratic League of Workers and Smallholders,3.3,67,636,77,391,1108
+FIN,Finland,parliament,1975-09-22,24.9,54,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,98,636,143,395
+FIN,Finland,parliament,1975-09-22,18.9,40,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,98,636,143,1292
+FIN,Finland,parliament,1975-09-22,17.6,39,200,KESK,Keskusta,Centre Party,5.8027,67,98,636,143,94
+FIN,Finland,parliament,1975-09-22,18.4,35,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,98,636,143,1118
+FIN,Finland,parliament,1975-09-22,3.3,9,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,98,636,143,1463
+FIN,Finland,parliament,1975-09-22,4.3,9,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,98,636,143,1219
+FIN,Finland,parliament,1975-09-22,4.7,9,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,98,636,143,585
+FIN,Finland,parliament,1975-09-22,3.6,2,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,98,636,143,200
+FIN,Finland,parliament,1975-09-22,1.6,1,200,POP,Perustuslaillinen Oikeistopuolue – Konstitutionella högerpartiet,Constitutional People's Party,7.4,67,98,636,143,1389
+FIN,Finland,parliament,1975-09-22,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,98,636,143,66
+FIN,Finland,parliament,1975-09-22,1.7,1,200,SKYP,Suomen kansan yhtenäisyyden puolueen – Finlands folks enhetsparti,Finnish People's Unity Party,7.4,67,98,636,143,139
+FIN,Finland,parliament,1975-09-22,0.34,0,200,no-seat,no seat,no seat,,67,98,636,143,2054
+FIN,Finland,parliament,1979-03-19,23.9,52,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,84,98,492,395
+FIN,Finland,parliament,1979-03-19,21.7,47,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,84,98,492,1118
+FIN,Finland,parliament,1979-03-19,17.3,36,200,KESK,Keskusta,Centre Party,5.8027,67,84,98,492,94
+FIN,Finland,parliament,1979-03-19,17.9,35,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,84,98,492,1292
+FIN,Finland,parliament,1979-03-19,4.8,9,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,84,98,492,1463
+FIN,Finland,parliament,1979-03-19,4.2,9,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,84,98,492,585
+FIN,Finland,parliament,1979-03-19,4.6,7,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,84,98,492,200
+FIN,Finland,parliament,1979-03-19,3.7,4,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,84,98,492,1219
+FIN,Finland,parliament,1979-03-19,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,84,98,492,66
+FIN,Finland,parliament,1979-03-19,1.2,0,200,POP,Perustuslaillinen Oikeistopuolue – Konstitutionella högerpartiet,Constitutional People's Party,7.4,67,84,98,492,1389
+FIN,Finland,parliament,1983-03-21,26.7,57,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,133,84,34,395
+FIN,Finland,parliament,1983-03-21,22.1,44,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,133,84,34,1118
+FIN,Finland,parliament,1983-03-21,17.6,38,200,KESK,Keskusta,Centre Party,5.8027,67,133,84,34,94
+FIN,Finland,parliament,1983-03-21,13.5,26,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,133,84,34,1292
+FIN,Finland,parliament,1983-03-21,9.7,17,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,133,84,34,200
+FIN,Finland,parliament,1983-03-21,4.6,10,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,133,84,34,585
+FIN,Finland,parliament,1983-03-21,3.0,3,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,133,84,34,1463
+FIN,Finland,parliament,1983-03-21,1.4,2,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,133,84,34,1062
+FIN,Finland,parliament,1983-03-21,0.5,1,200,none,ei kukaan – ingen,no party affiliation,,67,133,84,34,1119
+FIN,Finland,parliament,1983-03-21,0.4,1,200,POP,Perustuslaillinen Oikeistopuolue – Konstitutionella högerpartiet,Constitutional People's Party,7.4,67,133,84,34,1389
+FIN,Finland,parliament,1983-03-21,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,133,84,34,66
+FIN,Finland,parliament,1983-03-21,0.08,0,200,SKYP,Suomen kansan yhtenäisyyden puolueen – Finlands folks enhetsparti,Finnish People's Unity Party,7.4,67,133,84,34,139
+FIN,Finland,parliament,1987-03-16,24.1,56,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,527,133,650,395
+FIN,Finland,parliament,1987-03-16,23.1,53,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,527,133,650,1118
+FIN,Finland,parliament,1987-03-16,17.6,40,200,KESK,Keskusta,Centre Party,5.8027,67,527,133,650,94
+FIN,Finland,parliament,1987-03-16,9.4,16,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,527,133,650,1292
+FIN,Finland,parliament,1987-03-16,5.3,12,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,527,133,650,585
+FIN,Finland,parliament,1987-03-16,6.3,9,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,527,133,650,200
+FIN,Finland,parliament,1987-03-16,2.6,5,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,527,133,650,1463
+FIN,Finland,parliament,1987-03-16,4.2,4,200,Deva,Demokraattinen Vaihtoehto – Demokratiskt Alternativs,Democratic Alternative,1.3,67,527,133,650,229
+FIN,Finland,parliament,1987-03-16,4.0,4,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,527,133,650,1062
+FIN,Finland,parliament,1987-03-16,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,527,133,650,66
+FIN,Finland,parliament,1987-03-16,1.2,0,200,SEP,Suomen Eläkeläisten Puolue– Finlands Pensionärers Parti,Finnish Pensioners Party,,67,527,133,650,1576
+FIN,Finland,parliament,1987-03-16,1.0,0,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,527,133,650,1219
+FIN,Finland,parliament,1991-03-17,24.8,55,200,KESK,Keskusta,Centre Party,5.8027,67,602,527,41,94
+FIN,Finland,parliament,1991-03-17,22.1,48,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,602,527,41,395
+FIN,Finland,parliament,1991-03-17,19.3,40,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,602,527,41,1118
+FIN,Finland,parliament,1991-03-17,10.1,19,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,602,527,41,1292
+FIN,Finland,parliament,1991-03-17,5.5,11,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,602,527,41,585
+FIN,Finland,parliament,1991-03-17,6.8,10,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,602,527,41,1062
+FIN,Finland,parliament,1991-03-17,3.1,8,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,602,527,41,1463
+FIN,Finland,parliament,1991-03-17,4.8,7,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,602,527,41,200
+FIN,Finland,parliament,1991-03-17,0.3,1,200,AS,Åländsk Samling,Aland Coalition,,67,602,527,41,66
+FIN,Finland,parliament,1991-03-17,0.8,1,200,KE|SLK,Kansallinen Edistyspuolue | [Suomen] Liberaalinen Kansanpuolue,National Progressive Party | [Finnish] Liberal People's Party,5.7167,67,602,527,41,1219
+FIN,Finland,parliament,1991-03-17,0.47,0,200,no-seat,no seat,no seat,,67,602,527,41,2054
+FIN,Finland,parliament,1995-03-19,28.3,63,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,24,602,206,395
+FIN,Finland,parliament,1995-03-19,19.8,44,200,KESK,Keskusta,Centre Party,5.8027,67,24,602,206,94
+FIN,Finland,parliament,1995-03-19,17.9,39,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,24,602,206,1118
+FIN,Finland,parliament,1995-03-19,11.2,22,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,24,602,206,1292
+FIN,Finland,parliament,1995-03-19,5.1,11,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,24,602,206,585
+FIN,Finland,parliament,1995-03-19,6.5,9,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,24,602,206,1062
+FIN,Finland,parliament,1995-03-19,3.0,7,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,24,602,206,1463
+FIN,Finland,parliament,1995-03-19,2.8,2,200,NSP,Nuorsuomalaiset – Ungfinnarna,Young Finns,6.0,67,24,602,206,1009
+FIN,Finland,parliament,1995-03-19,0.4,1,200,AS,Åländsk Samling,Aland Coalition,,67,24,602,206,66
+FIN,Finland,parliament,1995-03-19,1.3,1,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,24,602,206,200
+FIN,Finland,parliament,1995-03-19,0.3,1,200,Eko,Ekologinen puolue – Ekologiska partiet,Ecological Party,4.75,67,24,602,206,1105
+FIN,Finland,parliament,1995-03-19,1.01,0,200,VSL,Vapaan Suomen Liitto – Självständighetspartiet,League for Free Finland,,67,24,602,206,979
+FIN,Finland,parliament,1999-03-21,22.9,51,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,15,24,100,395
+FIN,Finland,parliament,1999-03-21,22.4,48,200,KESK,Keskusta,Centre Party,5.8027,67,15,24,100,94
+FIN,Finland,parliament,1999-03-21,21.0,46,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,15,24,100,1118
+FIN,Finland,parliament,1999-03-21,10.9,20,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,15,24,100,1292
+FIN,Finland,parliament,1999-03-21,5.1,11,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,15,24,100,585
+FIN,Finland,parliament,1999-03-21,7.3,11,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,15,24,100,1062
+FIN,Finland,parliament,1999-03-21,4.2,10,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,15,24,100,1463
+FIN,Finland,parliament,1999-03-21,1.0,1,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,15,24,100,200
+FIN,Finland,parliament,1999-03-21,0.4,1,200,AS,Åländsk Samling,Aland Coalition,,67,15,24,100,66
+FIN,Finland,parliament,1999-03-21,1.1,1,200,Rt,Remonttiryhmä,Reform Group,6.6,67,15,24,100,638
+FIN,Finland,parliament,1999-03-21,1.0,0,200,NSP,Nuorsuomalaiset – Ungfinnarna,Young Finns,6.0,67,15,24,100,1009
+FIN,Finland,parliament,2003-03-16,24.7,55,200,KESK,Keskusta,Centre Party,5.8027,67,253,15,663,94
+FIN,Finland,parliament,2003-03-16,24.5,53,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,253,15,663,395
+FIN,Finland,parliament,2003-03-16,18.6,40,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,253,15,663,1118
+FIN,Finland,parliament,2003-03-16,9.9,19,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,253,15,663,1292
+FIN,Finland,parliament,2003-03-16,8.0,14,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,253,15,663,1062
+FIN,Finland,parliament,2003-03-16,4.6,8,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,253,15,663,585
+FIN,Finland,parliament,2003-03-16,5.3,7,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,253,15,663,1463
+FIN,Finland,parliament,2003-03-16,1.6,3,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,253,15,663,200
+FIN,Finland,parliament,2003-03-16,0.4,1,200,AS,Åländsk Samling,Aland Coalition,,67,253,15,663,66
+FIN,Finland,parliament,2003-03-16,0.8,0,200,SKP-Y,Suomen Kommunistinen Puolue  (Yhtenäisyys) – Finlands Kommunistiska Partiet (Enhet),Communist  Party of Finland (Unity),1.3,67,253,15,663,806
+FIN,Finland,parliament,2007-03-18,23.1,51,200,KESK,Keskusta,Centre Party,5.8027,67,314,253,759,94
+FIN,Finland,parliament,2007-03-18,22.3,50,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,314,253,759,1118
+FIN,Finland,parliament,2007-03-18,21.4,45,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,314,253,759,395
+FIN,Finland,parliament,2007-03-18,8.8,17,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,314,253,759,1292
+FIN,Finland,parliament,2007-03-18,8.5,15,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,314,253,759,1062
+FIN,Finland,parliament,2007-03-18,4.6,9,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,314,253,759,585
+FIN,Finland,parliament,2007-03-18,4.9,7,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,314,253,759,1463
+FIN,Finland,parliament,2007-03-18,4.1,5,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,314,253,759,200
+FIN,Finland,parliament,2007-03-18,0.4,1,200,AS,Åländsk Samling,Aland Coalition,,67,314,253,759,66
+FIN,Finland,parliament,2007-03-18,0.7,0,200,SKP-Y,Suomen Kommunistinen Puolue  (Yhtenäisyys) – Finlands Kommunistiska Partiet (Enhet),Communist  Party of Finland (Unity),1.3,67,314,253,759,806
+FIN,Finland,parliament,2011-04-17,20.4,44,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,700,314,383,1118
+FIN,Finland,parliament,2011-04-17,19.1,42,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,700,314,383,395
+FIN,Finland,parliament,2011-04-17,19.1,39,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,700,314,383,200
+FIN,Finland,parliament,2011-04-17,15.8,35,200,KESK,Keskusta,Centre Party,5.8027,67,700,314,383,94
+FIN,Finland,parliament,2011-04-17,8.1,14,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,700,314,383,1292
+FIN,Finland,parliament,2011-04-17,7.3,10,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,700,314,383,1062
+FIN,Finland,parliament,2011-04-17,4.3,9,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,700,314,383,585
+FIN,Finland,parliament,2011-04-17,4.0,6,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,700,314,383,1463
+FIN,Finland,parliament,2011-04-17,0.2,1,200,AS,Åländsk Samling,Aland Coalition,,67,700,314,383,66
+FIN,Finland,parliament,2011-04-17,0.5,0,200,Pi,Piraattipuolue,Pirate Party Finland,,67,700,314,383,2412
+FIN,Finland,parliament,2015-04-19,21.1,49,200,KESK,Keskusta,Centre Party,5.8027,67,855,700,1145,94
+FIN,Finland,parliament,2015-04-19,17.65,38,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,855,700,1145,200
+FIN,Finland,parliament,2015-04-19,18.2,37,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,855,700,1145,1118
+FIN,Finland,parliament,2015-04-19,16.51,34,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,855,700,1145,395
+FIN,Finland,parliament,2015-04-19,8.53,15,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,855,700,1145,1062
+FIN,Finland,parliament,2015-04-19,7.13,12,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,855,700,1145,1292
+FIN,Finland,parliament,2015-04-19,4.88,9,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,855,700,1145,585
+FIN,Finland,parliament,2015-04-19,3.54,5,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,855,700,1145,1463
+FIN,Finland,parliament,2015-04-19,0.56,1,200,one-seat,one seat,one seat,,67,855,700,1145,2413
+FIN,Finland,parliament,2015-04-19,0.85,0,200,Pi,Piraattipuolue,Pirate Party Finland,,67,855,700,1145,2412
+FIN,Finland,parliament,2019-04-14,17.7,40,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,1045,855,1510,395
+FIN,Finland,parliament,2019-04-14,17.5,39,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,1045,855,1510,200
+FIN,Finland,parliament,2019-04-14,17.0,38,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,1045,855,1510,1118
+FIN,Finland,parliament,2019-04-14,13.8,31,200,KESK,Keskusta,Centre Party,5.8027,67,1045,855,1510,94
+FIN,Finland,parliament,2019-04-14,11.5,20,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,1045,855,1510,1062
+FIN,Finland,parliament,2019-04-14,8.2,16,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,1045,855,1510,1292
+FIN,Finland,parliament,2019-04-14,4.5,9,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,1045,855,1510,585
+FIN,Finland,parliament,2019-04-14,3.9,5,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,1045,855,1510,1463
+FIN,Finland,parliament,2019-04-14,0.38,1,200,AS,Åländsk Samling,Aland Coalition,,67,1045,855,1510,66
+FIN,Finland,parliament,2019-04-14,2.25,1,200,LN,Liike Nyt,Movement Now,6.0,67,1045,855,1510,2801
+FIN,Finland,parliament,2019-04-14,0.97,0,200,UV|SIN,Uusi vaihtoehto | Sininen tulevaisuus,New Alternative | Blue Reform,8.8,67,1045,855,1510,2645
+FIN,Finland,parliament,2023-04-02,20.8,48,200,KOK,Kansallinen Kokoomus – Samlingspartiet,National Coalition Party,7.2451,67,1119,1045,1607,1118
+FIN,Finland,parliament,2023-04-02,20.1,46,200,SP|P,Suomen Puolue | Perussuomalaiset,Finnish Party | True Finns,6.6331,67,1119,1045,1607,200
+FIN,Finland,parliament,2023-04-02,19.9,43,200,SSDP,Suomen Sosialidemokraattinen Puolue – Finlands Socialdemokratiska Parti,Social Democratic Party of Finland,3.5595,67,1119,1045,1607,395
+FIN,Finland,parliament,2023-04-02,11.3,23,200,KESK,Keskusta,Centre Party,5.8027,67,1119,1045,1607,94
+FIN,Finland,parliament,2023-04-02,7.0,13,200,VIHR,Vihreä Liitto – Gröna Förbundet,Green League,3.6465,67,1119,1045,1607,1062
+FIN,Finland,parliament,2023-04-02,7.1,11,200,DL|VAS,Demokraattinen Liitto – Demokratiska Förbundet | Vasemmistoliitto – Vänsterförbundet ,Democratic Union | Left Alliance,2.1843,67,1119,1045,1607,1292
+FIN,Finland,parliament,2023-04-02,4.3,9,200,RKP-SFP,Ruotsalainen Kansanpuolue – Svenska Folkepartiet i Finland,Swedish People's Party,6.3906,67,1119,1045,1607,585
+FIN,Finland,parliament,2023-04-02,4.2,5,200,KD,Kristillisdemokraatit – Kristdemokraterna,Christian Democrats,7.1884,67,1119,1045,1607,1463
+FIN,Finland,parliament,2023-04-02,2.4,1,200,LN,Liike Nyt,Movement Now,6.0,67,1119,1045,1607,2801
+FIN,Finland,parliament,2023-04-02,0.5,0,200,no-seat,no seat,no seat,,67,1119,1045,1607,2054

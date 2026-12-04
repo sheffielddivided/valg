@@ -1,0 +1,147 @@
+{
+ "kart/kunta4500k_2015.geojson": {
+  "url": "https://geo.stat.fi/geoserver/tilastointialueet/wfs?service=WFS&version=2.0.0&request=GetFeature&typeName=tilastointialueet:kunta4500k_2015&outputFormat=application/json&srsName=EPSG:4326",
+  "sha256": "5e6821947e61bf2a7626aca3afc089363c66b8808d2e9b50515e2473bd8bea6d",
+  "bytes": 300763
+ },
+ "kart/kunta4500k_2019.geojson": {
+  "url": "https://geo.stat.fi/geoserver/tilastointialueet/wfs?service=WFS&version=2.0.0&request=GetFeature&typeName=tilastointialueet:kunta4500k_2019&outputFormat=application/json&srsName=EPSG:4326",
+  "sha256": "e8e4a363e7e522eaf9a02e4b497be98a8afd7570e7d90182783a3afe1199104b",
+  "bytes": 280093
+ },
+ "kart/kunta4500k_2023.geojson": {
+  "url": "https://geo.stat.fi/geoserver/tilastointialueet/wfs?service=WFS&version=2.0.0&request=GetFeature&typeName=tilastointialueet:kunta4500k_2023&outputFormat=application/json&srsName=EPSG:4326",
+  "sha256": "f61c89a85eccdacbcf1a80a11c48efb483a289e12e4a436d9180df0ce318d637",
+  "bytes": 277720
+ },
+ "kart/vaalipiiri4500k_2023.geojson": {
+  "url": "https://geo.stat.fi/geoserver/tilastointialueet/wfs?service=WFS&version=2.0.0&request=GetFeature&typeName=tilastointialueet:vaalipiiri4500k_2023&outputFormat=application/json&srsName=EPSG:4326",
+  "sha256": "95b08144860425b918c65505ae5dd936b433f2b50f44119fc1befbcf1cc0e8f7",
+  "bytes": 87776
+ },
+ "parlgov_fin.csv": {
+  "url": "https://parlgov.org/data/parlgov-development_csv-utf-8/view_election.csv",
+  "sha256": "50af9d421ab3c1efdf4c3134441770f5aa6a0573afbbb8eaa09ae1e6057bf98f",
+  "bytes": 43823
+ },
+ "px_12i9.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/12i9.px",
+  "sha256": "27c61d9c8141587f786bf0581578a08382da648aeb5081fd1e96785b780ac519",
+  "bytes": 8330
+ },
+ "px_13sv_1983.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "8549ef302f83c1a44d57e62563f1bdc02fa06fb37971f2665010402d0c8530bb",
+  "bytes": 32090
+ },
+ "px_13sv_1987.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "9198f12fe3be8f7554942d32862dd127c08e55891d581045476672ffc9978692",
+  "bytes": 32090
+ },
+ "px_13sv_1991.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "15f162e669f599b7d33f381a40694db6b48665fddfd73506f6da02efd9d6b236",
+  "bytes": 32097
+ },
+ "px_13sv_1995.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "991ce09bc523f3126e273e0191f86562915e68b834785eadc85de18b6e643c9d",
+  "bytes": 32202
+ },
+ "px_13sv_1999.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "d8f03ac026581d98be14859922e0f47e5c8804749e633946c3cea0b15f43ab53",
+  "bytes": 32244
+ },
+ "px_13sv_2003.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "ecf02a34a21cb7338a3c2d4235b079eb01d8907b24d8554b70d2db152ef127f2",
+  "bytes": 32370
+ },
+ "px_13sv_2007.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "e20bcc318c24ec3458fb228b5d34fd26797a658c222e959ef3b102a23835f046",
+  "bytes": 32987
+ },
+ "px_13sv_2011.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "eee3844de98bd56c7e5fbb0bd75564bd2deac83340ef96bee8f3c490d7d2486f",
+  "bytes": 34630
+ },
+ "px_13sv_2015.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "460ed671d8985d6e77ef304cc0c0379c054e6503dca3aa657fdcfbffe4c4d541",
+  "bytes": 35119
+ },
+ "px_13sv_2019.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "d93ae7d1ed4d6a334185eeb3ab68e53a51c085eff3f4a3354386961215dbb7e6",
+  "bytes": 35235
+ },
+ "px_13sv_2023.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sv.px",
+  "sha256": "4fda300480ac1e1b51dce16cdff8a562812e413258e0a49056f3427c8f550509",
+  "bytes": 35274
+ },
+ "px_13sw_1983.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "c96129354f0545f90c02851a809bb7102fd5547534fd18b2cc1aedb59cd68e2d",
+  "bytes": 318408
+ },
+ "px_13sw_1987.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "147870fd0a8c65686e02cfc3f832d54e218c447ee064b48785079dc4ae8ffd9d",
+  "bytes": 298861
+ },
+ "px_13sw_1991.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "f9b32a5b5cb78496c0d48e7d60eaed4f01f562e76e5faf9ed5a06f3d2fc2987c",
+  "bytes": 283137
+ },
+ "px_13sw_1995.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "fd0c67347380a50344e8f2a6664530734dc04641507daeffa2a4ccf5327ac21c",
+  "bytes": 272006
+ },
+ "px_13sw_1999.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "ea7f8f430dfd757ff0126e28cef82e3a898c450dd4f7369d659e7d20856aea3f",
+  "bytes": 271364
+ },
+ "px_13sw_2003.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "e323f1e8a480b1ac43e8ea074117381272bac017ebfc58e99632408311936cb5",
+  "bytes": 289605
+ },
+ "px_13sw_2007.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "5221a1ac46015ce236e7dbe6bdd961635f03440c2b0ba89fe86c499caadb8d1b",
+  "bytes": 294582
+ },
+ "px_13sw_2011.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "1a55483d4602b7b29506c74cc6ffc2c930d844b9c6a7fb5e282e8f5ef0f1228b",
+  "bytes": 302965
+ },
+ "px_13sw_2015.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "3fc5b5f338725534ad486516eefcc835792a24fd17e4a4f7f6eb4741df659440",
+  "bytes": 311399
+ },
+ "px_13sw_2019.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "91640feaf36b98b6950ed7dbd7f2156f77723208a8c42306c0738432f436f17d",
+  "bytes": 298570
+ },
+ "px_13sw_2023.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13sw.px",
+  "sha256": "8d6fb131ad8ea704e2c1545647ddf75493984fffc849430f55e3d30d4c9d49fa",
+  "bytes": 279203
+ },
+ "px_13t4.json": {
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/evaa/13t4.px",
+  "sha256": "e56d4cc4942fa7463e0a43f99f4b204b6d8cdccb84db8501a4724d5010eec0cd",
+  "bytes": 6465
+ }
+}

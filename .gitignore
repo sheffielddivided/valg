@@ -11,3 +11,4 @@ data/italia/raw/*.zip
 data/italia/raw/*.geojson
 data/nederland/raw/*.zip
 data/nederland/raw/kart/
+data/finland/raw/kart/

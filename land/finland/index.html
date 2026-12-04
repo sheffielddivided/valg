@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finland · Riksdagsvalg</title>
+  <meta name="description" content="Valg til Eduskunta 1919–2023: forholdstall uten utjevningsmandater, skjulte sperregrenser i små valgkretser, kommunekart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Finland · Eduskunta 1919–2023</div>
+        <h1>Forholdstall uten utjevning</h1>
+        <p class="lead muted">De 200 setene i Eduskunta fordeles med d'Hondt i 13 valgkretser, fra Uusimaa med 37 seter til Åland med ett. Det finnes ingen formell sperregrense og ingen utjevningsmandater som i de andre nordiske landene. Velgerne stemmer på en kandidat, og stemmen teller også for partiet. Studien dekker alle 30 valg fra 1919 til 2023, med valgkretsene 2003–2023 og kommunene 2015–2023.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Stort sett, men mindre enn i nabolandene</h3>
+            <p>Gallagher-indeksen har i snitt vært 3,1, omtrent dobbelt så høy som i Danmark og Sverige, som har utjevningsmandater. Når partiet er stort nok i hver valgkrets, blir resultatet proporsjonalt. Når det ikke er det, går stemmene tapt.</p>
+          </div>
+          <div>
+            <h3>Små kretser gir en skjult sperregrense</h3>
+            <p>I Uusimaa holder rundt 2 prosent til et sete, i Lappi med 6 seter trengs rundt 11 prosent. I 2023 fikk Vasemmistoliitto 9,9 prosent i Lappi uten å få sete. 18 prosent av stemmene i Lappi og Satakunta gikk til partier uten sete i kretsen, mot 3 prosent i Uusimaa.</p>
+          </div>
+          <div>
+            <h3>De store partiene tjener på det</h3>
+            <p>I 2023 fikk Kokoomus 48 seter. Med forholdstall på landsbasis ville partiet fått 43, mens Kristendemokratene ville fått 8 i stedet for 5 og Liike Nyt 5 i stedet for 1. Valgforbund mellom partier demper effekten noe for de små.</p>
+          </div>
+          <div>
+            <h3>Lavere valgdeltakelse</h3>
+            <p>Valgdeltakelsen nådde 85 prosent i 1962 og 1966, falt til 68 prosent i 1999 og har siden ligget rundt 70–72 prosent. Partisystemet har gått fra de fire store (SDP, Sentrum, Kokoomus og venstresiden) til tre like store partier i 2023: Kokoomus, Perussuomalaiset og SDP.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2023</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Eduskunta</h3><p class="small muted">Til venstre: det faktiske Eduskunta. Til høyre: 200 seter fordelt med d'Hondt på landsbasis, uten valgkretser.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til landsdekkende fordeling.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis partiene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1919–2023</div>
+        <h2 id="tid-tittel">Hundre år med de samme reglene</h2>
+        <p class="narrow muted">Valgordningen fra 1906 med d'Hondt i valgkretser har i hovedsak ligget fast. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 2003–2023</div>
+        <h2 id="krets-tittel">Antall seter avgjør hvor mange stemmer som teller</h2>
+        <p class="narrow muted">Kretsene er vist med inndelingen fra 2015 (Kymi og Sør-Savo ble Kaakkois-Suomi, Nord-Savo og Nord-Karelen ble Savo-Karjala). Den omtrentlige terskelen er 75 % / (seter + 1), et vanlig mål på hvor mye et parti trenger for å være sikker på et sete.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="dist"></div>
+        <figure class="card fig">
+          <figcaption><h3>Stemmer uten uttelling og valgkretsens størrelse, <span id="dist-year">2023</span></h3><p class="small muted">Hvert punkt er en valgkrets: antall seter (vannrett) og andelen av stemmene som gikk til partier uten sete i kretsen (loddrett). Den grå kurven er den omtrentlige terskelen.</p></figcaption>
+          <div id="dist-scatter"></div>
+        </figure>
+        <div class="region-grid" id="dist-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kommunene 2015–2023</div>
+        <h2 id="kart-tittel">Svensk kyst, rødt sør, grønt nord</h2>
+        <p class="narrow muted">Svenska folkpartiet dominerer på den svenskspråklige kysten og Åland, Sentrum i nord og øst, og storbyene stemmer annerledes enn resten. Velg år og mål, eller vis valgkretsene med andelen stemmer uten uttelling.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            <button type="button" data-v="lost" aria-pressed="false">Tapte stemmer (kretser)</button>
+          </div>
+          <label class="kom-search">Finn kommune
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="fi-map" style="aspect-ratio: 3 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en kommune</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Større kretser eller hele landet</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på stemmene i hver valgkrets 2003–2023. «Seks storkretser» slår sammen nabokretser parvis (Åland beholder sitt sete). Dagens regel (d'Hondt i hver krets) gjenskaper 2015 og 2023 eksakt; i 2019 stilte Liike Nyt som valgmannsforening, og tidligere år avviker med noen få seter fordi kretsgrensene var andre og fordi valgforbund ikke er med.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="district">13 valgkretser (dagens)</option>
+                <option value="regions">Seks storkretser</option>
+                <option value="national">Hele landet</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt (dagens)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">ingen</output>
+              <input type="range" id="sim-thr" min="0" max="8" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 2003–2023</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med dagens regler på de samme kretstallene (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Nasjonalt 1919–2023:</strong> ParlGov (parlgov.org, CC BY-SA): stemmeandel og seter per parti. Ålands sete i 2023 mangler i ParlGov og er lagt inn. Valget i 1917 er utelatt fordi ParlGov bare har 171 av 200 seter. I 1933 stilte IKL på felleslister med Kokoomus, og setene er regnet sammen.</li>
+          <li><strong>Valgkretser og kommuner:</strong> Tilastokeskus (StatFin, CC BY 4.0): stemmer per parti per valgkrets og kommune 1983–2023, valgte per parti og valgkrets 2003–2023, stemmeberettigede og stemmegivende. Valgdeltakelsen gjelder finske statsborgere bosatt i Finland.</li>
+          <li><strong>Kart:</strong> Tilastokeskus' kommune- og valgkretsgrenser (geo.stat.fi).</li>
+        </ul>
+        <h3>Partier</h3>
+        <ul>
+          <li>Partiene er gruppert slik at de kan følges over tid: Vasemmistoliitto omfatter SKDL (1945–1987), Perussuomalaiset omfatter SMP (til 1995), Sentrum omfatter Agrarforbundet. Ålands koalition er regnet sammen med Svenska folkpartiet.</li>
+          <li>Gallagher-indeksen er regnet mellom partienes andel av stemmene og setene nasjonalt.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/finland.test.mjs</code> kontrollerer at alle valg har 200 seter, at valgkretsenes seter summerer seg, setene per parti i 2023, og at d'Hondt i hver valgkrets gjenskaper 2015, 2019 (unntatt Liike Nyts sete) og 2023.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Tilastokeskus (StatFin, CC BY 4.0), ParlGov (CC BY-SA).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="finland.js"></script>
+</body>
+</html>

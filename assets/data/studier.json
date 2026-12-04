@@ -131,6 +131,18 @@
         "Én valgkrets",
         "d'Hondt"
       ]
+    },
+    {
+      "id": "246",
+      "navn": "Finland",
+      "url": "land/finland/",
+      "periode": "1919–2023",
+      "ingress": "Riksdagsvalg med d'Hondt i 13 valgkretser, uten sperregrense og uten utjevning. Hvor mange stemmer faller bort i de små kretsene, og hvem tjener på det?",
+      "tags": [
+        "Listevalg",
+        "d'Hondt",
+        "Ingen utjevning"
+      ]
     }
   ]
 }
