@@ -14,6 +14,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/belgia/` | Kammeret 1919–2024: stemmer og seter i 31 valg, språksplittelsen av partiene, Flandern mot Wallonia over 100 år, d'Hondt med 5 % sperregrense i 11 provinskretser, stemmer per sete, kommunekart 2014–2024 og simulator. |
 | `land/osterrike/` | Nationalrat 1919–2024: stemmer og seter i 29 valg, de omvendte flertallene i 1953 og 1959, tre nivåer med d'Hondt i hele landet og 4 % sperregrense (mandatspeilet 2024 gjenskapt), delstater og regionalkretser 1999–2024, kommunekart 2013–2024 og simulator. |
 | `land/sveits/` | Nationalrat 1902–2023: stemmer og seter i 34 valg, overgangen fra flertallsvalg til forholdsvalg i 1919, de 26 kantonene som separate valgkretser 1971–2023 (stemmer uten sete, stemmeberettigede per sete), listeforbindelsenes effekt, språkregioner, kommunekart 1971–2023 og simulator. |
+| `prognose/frankrike-2027/` | Kommende valg: presidentvalget i Frankrike 2027. Vektet snitt av meningsmålingene for første og andre runde (med alle kandidatoppsett), Polymarket-kursene med historikk og en sammenligning av de to. Oppdateres daglig av GitHub Actions. |
 | `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
 | `land/usa/` | Representantenes hus 1976–2024 og presidentvalg 1976–2024: stemmer og seter, effektivitetsgap og distriktsgrenser per delstat, valgmannskollegiet og stemmevekt, distriktskart 2024 og simulator for forholdstall og flermannskretser. |
 | `land/canada/` | Underhusvalg 1867–2025: stemmer og seter per parti og provins for alle 45 valg, falske flertall og valg der partiet med flest stemmer tapte, kretskart 2021 (omregnet) og 2025, og simulator for forholdstall og MMP. |
@@ -210,6 +211,18 @@ node tests/sveits.test.mjs
 ```
 
 Testen sjekker setetallene i alle valg, setene i 2023, at kantonene summerer til landstallene per parti og til partistyrken, at listeforbindelsene flytter seter uten å endre summen, kommunedataene, og at simulatoren alltid fordeler 200 seter.
+
+## Prognose: Frankrike 2027
+
+Målingene leses fra Wikipedia-siden «Opinion polling for the 2027 French presidential election» (CC BY-SA), som lenker til instituttenes rapporter. Markedskursene og kurshistorikken hentes fra Polymarkets åpne API (Gamma og CLOB). Rådataene lagres i `data/prognose/frankrike-2027/raw/` og sjekkes ikke inn. Datafila `prognose/frankrike-2027/data/frankrike2027.json` bygges på nytt hver dag.
+
+```bash
+python3 scripts/prognose/frankrike_2027/hent_data.py
+python3 scripts/prognose/frankrike_2027/bygg_data.py
+node tests/prognose_frankrike.test.mjs
+```
+
+Arbeidsflyten `.github/workflows/prognose.yml` kjører de tre stegene hver morgen kl. 05.17 UTC og committer til main bare når testene går gjennom. Den hopper over dagene med publiseringsforbud før hver valgrunde. Den kan også startes manuelt fra Actions-fanen. Snittet regnes i nettleseren av `prognose/frankrike-2027/snitt.js`, som testen også dekker.
 
 ## Kartet
 

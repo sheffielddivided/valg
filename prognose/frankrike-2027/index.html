@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frankrike 2027 · Presidentvalget</title>
+  <meta name="description" content="Presidentvalget i Frankrike 2027: snitt av meningsmålingene for første og andre runde, Polymarket-kursene og en sammenligning av de to, oppdatert hver dag.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <style>
+    .status { display: inline-block; font-size: .8rem; color: var(--text-2); background: var(--surface-2); border-radius: 99px; padding: 3px 10px; margin-top: 10px; }
+    .notice { border-left: 3px solid var(--warn); padding: 10px 14px; background: var(--surface); border-radius: 6px; margin: 12px 0; }
+    .h2h { display: grid; gap: 14px; }
+    .h2h-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    .h2h-names { display: flex; justify-content: space-between; font-size: .88rem; gap: 8px; }
+    .h2h-names strong { font-weight: 600; }
+    .h2h-bar { position: relative; height: 22px; border-radius: 5px; overflow: hidden; display: flex; }
+    .h2h-bar span { display: flex; align-items: center; padding: 0 8px; font: 600 .8rem var(--sans); color: #fff; white-space: nowrap; }
+    .h2h-bar span:nth-of-type(2) { justify-content: flex-end; }
+    .h2h-mid { position: absolute; left: 50%; top: -2px; bottom: -2px; border-left: 2px dashed var(--surface); }
+    .h2h-sub { font-size: .78rem; color: var(--text-3); }
+    .events { list-style: none; padding: 0; margin: 0; columns: 2 320px; column-gap: 32px; }
+    .events li { break-inside: avoid; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .88rem; }
+    .events time { display: block; font-size: .75rem; color: var(--text-3); }
+    table.polls td.v { min-width: 42px; }
+    table.polls td.lead { font-weight: 600; }
+    table.polls tr.hyp td { color: var(--text-3); font-size: .8rem; border-bottom-style: dotted; }
+    .expand { border: 0; background: none; color: var(--accent); cursor: pointer; font: 500 .8rem var(--sans); padding: 0; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#forste" class="hide-sm">Første runde</a>
+        <a href="#andre" class="hide-sm">Andre runde</a>
+        <a href="#marked" class="hide-sm">Polymarket</a>
+        <a href="#sammenligning" class="hide-sm">Sammenligning</a>
+        <a href="#malinger" class="hide-sm">Målingene</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Kommende valg · Frankrike</div>
+        <h1>Presidentvalget i Frankrike 2027</h1>
+        <p class="lead muted">Første runde holdes 18. april 2027, og hvis ingen får over halvparten av stemmene, møtes de to største i andre runde to uker senere. Siden samler meningsmålingene og kursene i prediksjonsmarkedet Polymarket og oppdateres hver dag. Den viser hva målingene og markedet sier nå, ikke hvem som vil vinne.</p>
+        <div class="status" id="status">Laster data …</div>
+        <div class="notice small" id="frys" hidden></div>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Status nå</h2>
+        <div class="answer-grid" id="svar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="forste" aria-labelledby="forste-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Meningsmålingene</div>
+        <h2 id="forste-tittel">Første runde</h2>
+        <p class="narrow muted">Linjene er et vektet snitt av målingene, og punktene er enkeltmålingene. Instituttene måler ofte flere kandidatoppsett i samme undersøkelse. Snittet bruker oppsettet med flest kandidater fra hver måling, altså hele feltet slik instituttet ser det. Nyere målinger, større utvalg og institutter som måler sjelden, veier mer. Et snitt for en kandidat som er med i få målinger, er usikkert. De små strekene langs bunnen er hendelser i valgkampen.</p>
+        <div class="fig-head">
+          <div class="chips" id="cand-chips"></div>
+          <div class="seg" role="group" aria-label="Periode" data-seg="range">
+            <button type="button" data-v="90" aria-pressed="false">3 mnd</button>
+            <button type="button" data-v="180" aria-pressed="true">6 mnd</button>
+            <button type="button" data-v="all" aria-pressed="false">Alt</button>
+          </div>
+        </div>
+        <figure class="card fig">
+          <div id="poll-chart" class="chart"></div>
+          <div class="legend-row small" id="poll-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Snittet i dag</h3><p class="small muted">Snittet bygger på målinger fra de siste 60 dagene, og vekten halveres for hver 14. dag. Spennet er laveste og høyeste verdi i de samme målingene. Kolonnen «30 dager» viser endringen fra snittet for 30 dager siden. Kolonnene til høyre er Polymarket: midtkursen for å gå videre og sannsynligheten for å vinne, normalisert til 100 prosent.</p></figcaption>
+          <div class="table-wrap" id="avg-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="andre" aria-labelledby="andre-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Meningsmålingene</div>
+        <h2 id="andre-tittel">Andre runde mot Le Pen</h2>
+        <p class="narrow muted">Instituttene måler de mest sannsynlige oppgjørene i andre runde. Tallene er snittet av målingene de siste 120 dagene, med vekt som halveres hver 21. dag, og andelene er regnet av stemmene til de to kandidatene. Oppgjørene er sortert etter hvor jevne de er.</p>
+        <div class="card fig"><div class="h2h" id="h2h"></div></div>
+        <details class="table-details">
+          <summary>Oppgjør med Jordan Bardella (målt før Le Pen fikk stille)</summary>
+          <div class="card fig"><div class="h2h" id="h2h-old"></div></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="marked" aria-labelledby="marked-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Prediksjonsmarkedet</div>
+        <h2 id="marked-tittel">Polymarket</h2>
+        <p class="narrow muted">På Polymarket kjøper og selger deltakerne kontrakter som betaler 1 dollar hvis kandidaten vinner. Prisen kan leses som markedets sannsynlighet. Vi bruker midtpunktet mellom beste kjøps- og salgskurs. Kursene summerer seg til mer enn 100 prosent, og i vinnermarkedene normaliseres de. Polymarket er sperret for brukere i Frankrike, og de som handler, er stort sett utenlandske og bruker kryptovaluta.</p>
+        <div class="fig-head">
+          <div class="seg" role="group" aria-label="Marked" data-seg="market">
+            <button type="button" data-v="vinner" aria-pressed="true">Vinner valget</button>
+            <button type="button" data-v="andre_runde" aria-pressed="false">Videre til andre runde</button>
+            <button type="button" data-v="forste_runde" aria-pressed="false">Størst i første runde</button>
+          </div>
+        </div>
+        <div class="kpis kpis-3" id="market-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3 id="market-title">Sannsynlighet nå</h3><p class="small muted" id="market-desc"></p></figcaption>
+            <div id="market-bars"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Utviklingen</h3><p class="small muted">Daglig kurs (ikke normalisert) for kandidatene som har minst 2 prosent nå.</p></figcaption>
+            <div id="market-chart" class="chart"></div>
+            <div class="legend-row small" id="market-legend"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sammenligning" aria-labelledby="samm-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Målinger og marked</div>
+        <h2 id="samm-tittel">Hvor er markedet uenig med målingene?</h2>
+        <p class="narrow muted">Hvert punkt er en kandidat. Vannrett: snittet i målingene for første runde. Loddrett: Polymarkets sannsynlighet for at kandidaten går videre til andre runde. Når markedet ligger langt over det målingene tilsier, venter det at kandidaten vil stige, at en annen kandidat trekker seg, eller at målingene tar feil.</p>
+        <figure class="card fig">
+          <div id="cmp-chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="malinger" aria-labelledby="mal-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kildene</div>
+        <h2 id="mal-tittel">Enkeltmålingene</h2>
+        <p class="narrow muted">De siste målingene av første runde, med oppsettet med flest kandidater. Klikk på «flere oppsett» for å se de andre oppsettene i samme undersøkelse. Uthevet tall er den største kandidaten.</p>
+        <figure class="card fig">
+          <div class="table-wrap" id="poll-table"></div>
+          <button type="button" class="btn" id="more-polls" style="margin-top:10px">Vis flere målinger</button>
+        </figure>
+        <h3>Hendelser i valgkampen</h3>
+        <p class="small muted">Fra tabellene på Wikipedia (på engelsk).</p>
+        <ul class="events" id="events"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Kilder</h3>
+        <ul>
+          <li><strong>Målinger:</strong> Wikipedia (CC BY-SA), «Opinion polling for the 2027 French presidential election». Tabellene lenker til instituttenes egne rapporter, og alle målinger som publiseres i Frankrike, er registrert hos Commission des sondages. Vi henter tabellene og leser hver måling med alle kandidatoppsettene.</li>
+          <li><strong>Polymarket:</strong> det åpne API-et (Gamma og CLOB) for hendelsene «Next French Presidential Election», «who will advance to the 2nd round» og «First Round Winner»: kjøps- og salgskurs, omsetning, likviditet og daglig kurshistorikk. Plassholdere uten handel og samlekontrakten «Other» er tatt ut.</li>
+          <li><strong>Oppdatering:</strong> en planlagt jobb i GitHub Actions henter dataene hver morgen, bygger datafila, kjører testene og publiserer bare hvis de går gjennom.</li>
+        </ul>
+        <h3>Snittet</h3>
+        <ul>
+          <li>Fra hver måling brukes oppsettet med flest kandidater. En kandidat får snitt bare fra målingene der hun eller han er med, så summen av snittene kan bli over 100.</li>
+          <li>Vekten er 0,5<sup>alder/14 dager</sup> × √(utvalg/1000), med tak på 3000 i utvalget, delt på antall målinger fra samme institutt de siste 60 dagene. Eldre målinger enn 60 dager brukes ikke (120 dager og 21 dager for andre runde).</li>
+          <li>Snittet er ikke korrigert for systematiske forskjeller mellom instituttene. Det kommer i neste fase, sammen med en modell som regner om målingene til sannsynligheter og testes mot valgene 2002–2022.</li>
+        </ul>
+        <h3>Forbehold</h3>
+        <ul>
+          <li>Målinger måler holdninger i dag. Fem måneder før valget er det fortsatt usikkert hvem som stiller, og flere kandidater kan trekke seg eller slå seg sammen.</li>
+          <li>Prediksjonsmarkeder kan ha lite omsetning i enkeltkontrakter. De overvurderer ofte kandidater med små sjanser, og de som handler, er ikke et utvalg av franske velgere.</li>
+          <li>Fransk lov forbyr publisering av målinger fra lørdagen før valget til valglokalene stenger søndag kveld. Dataene oppdateres ikke i de periodene (17.–18. april og 1.–2. mai 2027).</li>
+        </ul>
+        <p>Testen <code>tests/prognose_frankrike.test.mjs</code> kontrollerer at målingene er lest riktig (datoer, utvalg, at andelene i hvert oppsett summerer til rundt 100), at oppgjørene i andre runde summerer til 100, at markedsdataene er gyldige, og beregningen av snittet.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Wikipedia (CC BY-SA) og institutter som lenket der, Polymarket. <span id="footer-time"></span></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script type="module" src="prognose.js"></script>
+</body>
+</html>

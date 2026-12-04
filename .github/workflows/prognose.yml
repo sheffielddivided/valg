@@ -1,0 +1,56 @@
+# Henter nye meningsmålinger og Polymarket-kurser for presidentvalget i Frankrike 2027 hver morgen,
+# bygger datafila, kjører testene og committer til main bare hvis testene går gjennom.
+name: Prognose Frankrike 2027
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prognose
+  cancel-in-progress: false
+
+jobs:
+  oppdater:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Stopp i perioden med publiseringsforbud
+        id: frys
+        run: |
+          # Fransk lov: ingen målinger fra lørdagen før valget til valglokalene stenger søndag kveld.
+          d=$(TZ=Europe/Paris date +%F)
+          case "$d" in
+            2027-04-17|2027-04-18|2027-05-01|2027-05-02) echo "frys=1" >> "$GITHUB_OUTPUT"; echo "Publiseringsforbud $d, hopper over." ;;
+            *) echo "frys=0" >> "$GITHUB_OUTPUT" ;;
+          esac
+
+      - name: Hent og bygg
+        if: steps.frys.outputs.frys == '0'
+        run: |
+          python3 scripts/prognose/frankrike_2027/hent_data.py
+          python3 scripts/prognose/frankrike_2027/bygg_data.py
+
+      - name: Test
+        if: steps.frys.outputs.frys == '0'
+        run: node tests/prognose_frankrike.test.mjs
+
+      - name: Commit
+        if: steps.frys.outputs.frys == '0'
+        run: |
+          git add prognose/frankrike-2027/data/
+          if git diff --cached --quiet; then echo "Ingen endringer."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Prognose Frankrike 2027: data $(date -u +%F)"
+          git push
