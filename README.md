@@ -12,6 +12,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/nederland/` | Tweede Kamer 1918–2025: stemmer og seter for alle lister i 31 valg, oppsplitting av partisystemet, valgdeltakelse før og etter stemmeplikten, kommunekart 2010–2025 og simulator for sperregrense og fordelingsmetode. |
 | `land/finland/` | Eduskunta 1919–2023: stemmer og seter i 30 valg, d'Hondt i 13 valgkretser uten utjevning, stemmer uten uttelling per krets, kommunekart 2015–2023 og simulator med regioner eller landsdekkende fordeling. |
 | `land/belgia/` | Kammeret 1919–2024: stemmer og seter i 31 valg, språksplittelsen av partiene, Flandern mot Wallonia over 100 år, d'Hondt med 5 % sperregrense i 11 provinskretser, stemmer per sete, kommunekart 2014–2024 og simulator. |
+| `land/osterrike/` | Nationalrat 1919–2024: stemmer og seter i 29 valg, de omvendte flertallene i 1953 og 1959, tre nivåer med d'Hondt i hele landet og 4 % sperregrense (mandatspeilet 2024 gjenskapt), delstater og regionalkretser 1999–2024, kommunekart 2013–2024 og simulator. |
 | `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
 | `land/usa/` | Representantenes hus 1976–2024 og presidentvalg 1976–2024: stemmer og seter, effektivitetsgap og distriktsgrenser per delstat, valgmannskollegiet og stemmevekt, distriktskart 2024 og simulator for forholdstall og flermannskretser. |
 | `land/canada/` | Underhusvalg 1867–2025: stemmer og seter per parti og provins for alle 45 valg, falske flertall og valg der partiet med flest stemmer tapte, kretskart 2021 (omregnet) og 2025, og simulator for forholdstall og MMP. |
@@ -182,6 +183,19 @@ node tests/belgia.test.mjs
 ```
 
 Testen sjekker setetallene i alle valg og kretser, setene i 2024, at d'Hondt med 5 % sperregrense i hver krets gjenskaper 2014–2024 eksakt (2003–2010 avviker bare i Brabant-kretsene, der lister kunne slås sammen på tvers av kretser), og simulatoren.
+
+## Data for Østerrike
+
+1919–2019 nasjonalt er fra ParlGov (CC BY-SA). Stemmer per delstat, regionalvalgkrets og kommune 1999–2024, setekvotene og mandatspeilet 2024 er fra Bundesministerium für Inneres (BMI). Kommunegrensene er Eurostat GISCO LAU 2013, 2017, 2019 og 2024 (© EuroGeographics) og er ikke sjekket inn, men hentes med skriptet. Kartskriptet lager også `data/osterrike/kommunenokkel.json`, som knytter eldre kommunekoder til inndelingen i 2024, så det må kjøres før `bygg_data.py`.
+
+```bash
+python3 scripts/osterrike/hent_data.py
+cd scripts/kart && npm run osterrike && cd ../..
+python3 scripts/osterrike/bygg_data.py
+node tests/osterrike.test.mjs
+```
+
+Testen sjekker setetallene i alle valg, setekvotene, at delstater og kretser summerer til landstallet, at d'Hondt i hele landet med 4 % sperregrense eller direkte mandat gjenskaper alle valg 1999–2024 eksakt, at den tredelte beregningen gir BMIs mandatspeil for 2024 på alle nivåer, og simulatoren.
 
 ## Kartet
 

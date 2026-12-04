@@ -155,6 +155,18 @@
         "d'Hondt",
         "To partisystemer"
       ]
+    },
+    {
+      "id": "040",
+      "navn": "Østerrike",
+      "url": "land/osterrike/",
+      "periode": "1919–2024",
+      "ingress": "Valg til Nationalrat med d'Hondt i hele landet og 4 prosent sperregrense, fordelt i tre nivåer. Hvor proporsjonalt er det, og hva skjedde da SPÖ fikk flest stemmer, men færrest seter?",
+      "tags": [
+        "Listevalg",
+        "d'Hondt",
+        "Tre nivåer"
+      ]
     }
   ]
 }

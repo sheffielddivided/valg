@@ -1,0 +1,82 @@
+{
+ "bmi/1999.csv": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_1999/files/nrw1999multi.zip",
+  "sha256": "192c5211780b586af362588d72480e92fd7115c991e925f33d9c92efabaa191e",
+  "bytes": 309921
+ },
+ "bmi/2002.csv": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2002/files/nrw02_multi.zip",
+  "sha256": "05e6d0ca2035fff6dd24bf7bb499330218e0b000a864bfc25ae9caad61d5cdcc",
+  "bytes": 309343
+ },
+ "bmi/2006.xls": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2006/files/nrw_06_endergebnise.xls",
+  "sha256": "04725514732715b7368fb7f091f984e085cfb5ebedd28b489c15e8d2ab81dc8b",
+  "bytes": 1184768
+ },
+ "bmi/2008.xls": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2008/files/ergebnis_end.zip",
+  "sha256": "1fd21f318b7f894990c6762d83680990471cb5193fcc99dd9ad041094140d8c4",
+  "bytes": 1822720
+ },
+ "bmi/2013.xlsx": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2013/files/nrw13_endgueltiges_gesamtergebnis.xlsx",
+  "sha256": "df00e652e2c08db7bee4a1fdfd88d952aefb8d375d10d93016a38d54f5350e64",
+  "bytes": 1204202
+ },
+ "bmi/2017.xlsx": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2017/files/nrw17_endgueltiges_gesamtergebnis.xlsx",
+  "sha256": "be97656f1604622714c5de149ce1456fd0113d19a40dfd6c1b1a9150dce3d56f",
+  "bytes": 1069492
+ },
+ "bmi/2019.xlsx": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2019/files/endgultiges_gesamtergebnis_nrw19_16102019.xlsx",
+  "sha256": "a32100f943222df5de585dd301a66dc645a64044af6cd567df32eb71569f9e33",
+  "bytes": 1092412
+ },
+ "bmi/2024.xlsx": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2024/files/endgueltiges_ergebnis_beschluss_bundeswahlbehoerde_16102024.xlsx",
+  "sha256": "e85ce931f8f6e4b2eb19d7e2ee39461662a04cfb34aee308ce861f98cfb181dc",
+  "bytes": 500588
+ },
+ "bmi/mandatsspiegel_2024.pdf": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2024/files/endgueltiger_mandatsspiegel_bf_24102024.pdf",
+  "sha256": "38ffdd6cc1f776cf7d6043d38699ca89c2013b2503f7502977db4fa06ca31d10",
+  "bytes": 210095
+ },
+ "bmi/wahlkreiseinteilung.html": {
+  "url": "https://www.bmi.gv.at/412/Nationalratswahlen/wahlkreiseinteilung.html",
+  "sha256": "ade32f2b91aa25299f00fdf6c3dd22c4e37fdfbc66cc198fb3e12f7b55126505",
+  "bytes": 69037
+ },
+ "parlgov_aut.csv": {
+  "url": "https://parlgov.org/data/parlgov-development_csv-utf-8/view_election.csv",
+  "sha256": "1c2eb44eb239cd3125651190af2b13fba4fbafd7b3eb29d674557f012161739c",
+  "bytes": 21069
+ },
+ "parlgov_aut_valg.csv": {
+  "url": "https://parlgov.org/data/parlgov-development_csv-utf-8/election.csv",
+  "sha256": "b1943c86e67ca0dfb2edef71e4bfee6ec41dc50bacc7963539bd7296782266db",
+  "bytes": 6495
+ },
+ "kart/lau_2013.json": {
+  "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2013_4326.json",
+  "sha256": "6e6827eed64b4e311b4df824eb06aeb709a4068b90276b03bf88c124b2b90a8c",
+  "bytes": 20136686
+ },
+ "kart/lau_2017.json": {
+  "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2017_4326.json",
+  "sha256": "fe83a4fb7b836d0bf6eb39099320737a26068fbe5a2c7ad21f6d63d1b22ac59c",
+  "bytes": 18522634
+ },
+ "kart/lau_2019.json": {
+  "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2019_4326.json",
+  "sha256": "c61c34535811f11d7218183e5c5ea85895c6455b5f98498a863b091ea6c87e6d",
+  "bytes": 18074781
+ },
+ "kart/lau_2024.json": {
+  "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+  "sha256": "e63c015d9a8cfc5803091b75df471d797f1ab5e4761917acfcf602635bdfeedf",
+  "bytes": 20872705
+ }
+}

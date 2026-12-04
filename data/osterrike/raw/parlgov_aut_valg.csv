@@ -1,0 +1,46 @@
+id,type_id,country_id,date,first_round_election_id,early,wikipedia,seats_total,electorate,votes_cast,votes_valid,data_source,description,comment,previous_parliament_election_id,previous_ep_election_id,previous_cabinet_id,old_countryID,old_parlID
+11,13,59,1953-02-22,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1953",165,4586870,4395519,4318688,"bmi, yb-aut","Early election on 22 February 1953.
+Parliament was dissolved on 1 March 1953 after the end of the Raab I cabinet.",,67,,560,40,19530
+66,13,59,1994-10-09,,0,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1994",183,5774000,4730987,4633114,"bmi, parline","Election on 9 October 1994. 
+Parliament was dissolved on 13 October 1995 after the end of the Vranitzky IV cabinet.",,325,,524,40,19940
+67,13,59,1949-10-09,,0,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1949",165,4391815,4250616,4193733,"bmi, yb-aut","Election on 9 October 1949.
+Parliament was dissolved on 30 October 1953 after the end of the Figl III cabinet.",,402,,884,40,19490
+162,13,59,1995-12-17,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1995",183,5768099,4959455,4844173,"bmi, yb-aut",Early election on 17 December 1995.,Official results include a by-election on 13 October 1996.,66,13,294,40,19950
+169,13,59,1956-05-13,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1956",165,4614464,4427711,4351908,"bmi, yb-aut","Early election on 13 May 1956.
+Parliament was dissolved after the end of the Raab II cabinet.",,11,,659,40,19560
+185,13,59,1971-10-10,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1971",183,4984448,4607616,4556990,"bmi, yb-aut",Early election on 10 October 1971.,,377,,354,40,19710
+197,13,59,2006-10-01,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_2006",183,6107892,4793780,4708281,"bmi, yb-aut","Early election on 1 October 2006.
+Parliament was dissolved after the end of the Gusenbauer cabinet.",,365,45,888,40,20060
+221,13,59,1975-10-05,,0,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1975",183,5019277,4662684,4613432,"bmi, yb-aut","Election on 5 October 1975.
+Parliament was dissolved after a referendum on nuclear energy.",,185,,365,40,19750
+235,13,59,1986-11-23,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1986",183,5461414,4940298,4852188,"bmi, yb-aut","Early election on 23 November 1986.
+Parliament was dissolved on 5 July 1990 and a slightly earlier election date was set.",,456,,828,40,19860
+325,13,59,1990-10-07,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1990",183,5628912,4848741,4704894,"bmi, yb-aut","Early election on 7 October 1990.
+",,235,,873,40,19900
+347,13,59,1959-05-10,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1959",165,4696603,4424658,4362856,"bmi, yb-aut","Early election on 10 May 1959.
+Parliament was dissolved after the end of the Gorbach I cabinet.",,169,,105,40,19590
+365,13,59,2002-11-24,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_2002",183,5912592,4982261,4909645,"bmi, parline, yb-aut","Early election on 24 November 2002.
+Parliament was dissolved on 14 July 2006 and a slightly earlier election date was set. ",,492,16,722,40,20020
+377,13,59,1970-03-01,,0,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1970",165,5045841,4630851,4588961,"bmi, parline, yb-aut","Election on 1 March 1970.
+Parliament was dissolved on 14 July 1971 after the end of the Kreisky I cabinet.",Official results include a by-election on 4 October 1970.,608,,561,40,19700
+402,13,59,1945-11-25,,0,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1945",165,3449605,3253329,3217354,"bmi, yb-aut",Election on 25 October 1945. 	,,1029,,452,40,19450
+452,13,59,1979-05-06,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1979",183,5186735,4784173,4729251,"bmi, parline, yb-aut","Early election on 6 May 1979.
+Parliament was dissolved on 21 February 1983 and a slightly earlier election date was set.
+",,221,,350,40,19790
+456,13,59,1983-04-24,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1983",183,5316436,4922454,4853417,"bmi, parline, yb-aut","Early election on 24 April 1983.
+Parliament was dissolved on 23 September 1986 after the end of the Vranitzky I cabinet.",,452,,463,40,19830
+492,13,59,1999-10-03,,0,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1999",183,5838373,4695225,4622354,"bmi, parline, yb-aut","Election on 3 October 1999.
+Parliament was dissolved on 22 September 2002 after the end of the Schuessel I cabinet.",,162,16,412,40,19990
+495,13,59,1962-11-18,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1962",165,4805351,4506007,4456131,"bmi, yb-aut","Early election on 18 November 1962.
+Parliament was dissolved after the end of the Klaus II cabinet. ",,347,,533,40,19620
+607,13,59,2008-09-28,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_2008",183,6333109,4990952,4887309,bmi,Early election on 28 September 2008.,,197,45,583,40,20080
+608,13,59,1966-03-06,,1,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_1966",165,4886818,4583970,4531885,"bmi, yb-aut","Early election on 6 March 1966.
+",,495,,1035,40,19660
+802,13,59,2013-09-29,,0,"http://en.wikipedia.org/wiki/Austrian_legislative_election,_2013",183,6384308,4782410,4692907,bmi,Election on 29 September 2013.,,607,232,268,,
+1019,13,59,2017-10-15,,0,"https://en.wikipedia.org/wiki/Austrian_legislative_election,_2017",183,6400993,5120881,5069929,bmi,,,802,818,1485,,
+1026,13,59,1920-10-17,,1,"https://en.wikipedia.org/wiki/Austrian_legislative_election,_1920",183,3752212,3011783,2980328,no-2010,,,1030,,1537,,
+1027,13,59,1923-10-21,,0,"https://en.wikipedia.org/wiki/Austrian_legislative_election,_1923",165,3849484,3350855,3312606,no-2010,,,1026,,1542,,
+1028,13,59,1927-04-24,,0,"https://en.wikipedia.org/wiki/Austrian_legislative_election,_1927",165,4119626,3677433,3641526,no-2010,,,1027,,1546,,
+1029,13,59,1930-11-09,,0,"https://en.wikipedia.org/wiki/Austrian_legislative_election,_1930",165,4121282,3716166,3688068,,Last free election in the First Austrian Republic.,,1028,,1550,,
+1030,13,59,1919-02-16,,0,"https://en.wikipedia.org/wiki/Austrian_Constitutional_Assembly_election,_1919",170,3544242,2998297,2973454,no-2010,Elections for the Constitutional Assembly.,,,,,,
+1080,13,59,2019-09-29,,0,https://en.wikipedia.org/wiki/2019_Austrian_legislative_election,183,6396812,4835469,4777246,bmi,,,1019,1074,1600,,

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Østerrike · Nationalrat</title>
+  <meta name="description" content="Valg til det østerrikske Nationalrat 1919–2024: tre nivåer med landsdekkende d'Hondt og 4 % sperregrense, 1950-tallets omvendte flertall, delstater, kommunekart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <style>
+    table.tier-table th, table.tier-table td { padding: 6px 5px; }
+    table.tier-table th:first-child, table.tier-table td:first-child { padding-left: 0; }
+    .heat td.cell { text-align: center; font-size: .78rem; font-weight: 600; padding: 5px 4px; }
+    .sim-controls label.check { flex-direction: row; align-items: center; gap: 8px; font-weight: 400; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#nivaer" class="hide-sm">Tre nivåer</a>
+        <a href="#delstater" class="hide-sm">Delstater</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Østerrike · Nationalrat 1919–2024</div>
+        <h1>Nesten helt proporsjonalt, bortsett fra sperregrensen</h1>
+        <p class="lead muted">De 183 setene i Nationalrat fordeles i tre nivåer: 39 regionalvalgkretser, ni delstater og hele landet. Det avgjørende er det siste nivået, der d'Hondt brukes på alle stemmene i landet. Partiene må ha 4 prosent av stemmene eller et direkte mandat i en regionalkrets for å være med. Studien dekker alle 29 valg fra 1919 til 2024, delstatene og regionalkretsene 1999–2024 og kommunene 2013–2024.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Ja, med ett unntak</h3>
+            <p>Siden 1971 har Østerrike hatt et av de mest proporsjonale valgsystemene i Europa. Gallagher-indeksen var i snitt 1,7 i 1971–1990 og 2,6 fra 1994, mot 4,0 før 1971. Nesten hele skjevheten skyldes sperregrensen på 4 prosent: i 2024 gikk 6,4 prosent av stemmene til partier uten sete, blant dem KPÖ med 2,4 og Bierpartei med 2,0 prosent.</p>
+          </div>
+          <div>
+            <h3>Flere stemmer, men færre seter</h3>
+            <p>Mellom 1923 og 1970 ble 165 seter fordelt med kvoter i 25 valgkretser. Ordningen favoriserte ÖVP på landsbygda. I 1953 og 1959 fikk SPÖ flest stemmer, men ÖVP flest seter. Valgreformen i 1970 økte Nationalrat til 183 seter og gjorde fordelingen nesten nøyaktig proporsjonal.</p>
+          </div>
+          <div>
+            <h3>Fra to store partier til fem</h3>
+            <p>Fram til 1983 fikk SPÖ og ÖVP over 90 prosent av stemmene til sammen, i 2024 bare 47 prosent. Det effektive antallet partier i Nationalrat har økt fra 2,2 til 4,1. FPÖ ble største parti for første gang i 2024, med 28,8 prosent.</p>
+          </div>
+          <div>
+            <h3>Lik vekt, men lavere deltakelse</h3>
+            <p>Setene fordeles på delstatene etter antall statsborgere, ikke innbyggere, så det er omtrent like mange velgere per sete i hele landet. Valgdeltakelsen har falt fra 96,8 prosent i 1949 til 77,7 prosent i 2024. Den er lavest i Wien og Vorarlberg, med 72 prosent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Nationalrat</h3><p class="small muted">Til venstre: det faktiske Nationalrat. Til høyre: de samme setene fordelt med d'Hondt på stemmene i hele landet, uten sperregrense eller krav om direkte mandat.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter sammenlignet med fordelingen i hele landet.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis partiene og listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1919–2024</div>
+        <h2 id="tid-tittel">To store partier, så fem</h2>
+        <p class="narrow muted">I Den første republikk (1919–1930) var de kristelig-sosiale, sosialdemokratene og de tysknasjonale partiene de tre leirene. Etter 1945 hadde SPÖ og ÖVP over 90 prosent av stemmene i nesten 40 år, og de styrte sammen i storkoalisjon i 1945–1966 og flere ganger senere. FPÖ vokste etter 1986, De grønne kom inn samme år, og NEOS i 2013. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Tapte stemmer</button>
+              <button type="button" data-v="enp" aria-pressed="false">Antall partier</button>
+              <button type="button" data-v="big2" aria-pressed="false">SPÖ + ÖVP</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene. Det var ingen frie valg mellom 1930 og 1945.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="nivaer" aria-labelledby="niva-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgsystemet 2024</div>
+        <h2 id="niva-tittel">Tre nivåer, men landsnivået bestemmer</h2>
+        <p class="narrow muted">Hver delstat har en <em>Wahlzahl</em>: de gyldige stemmene i delstaten delt på setene, rundet opp. I regionalkretsene får partiene så mange seter som Wahlzahl går opp i stemmene deres der. På delstatsnivå får de seter for alle hele Wahlzahl de har i delstaten, minus det de alt har fått. Til slutt fordeles alle 183 setene med d'Hondt i hele landet, og partiene får resten av sine seter fra en forbundsliste. De lavere nivåene avgjør altså hvem som får setene, men ikke hvor mange hvert parti får. Beregningen her gjenskaper BMIs mandatspeil for 2024 eksakt på alle tre nivåer.</p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Setene per nivå, 2024</h3><p class="small muted">Mørkest: direkte mandater i regionalkretsene. Mellomtone: delstatsnivået. Lysest: forbundsnivået.</p></figcaption>
+            <div id="tier-bars"></div>
+            <div class="legend-row small"><span><i class="key" style="background:var(--text)"></i>Regionalkrets</span><span><i class="key" style="background:var(--text);opacity:.55"></i>Delstat</span><span><i class="key" style="background:var(--text);opacity:.22"></i>Forbund</span></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Setene per delstat, 2024</h3><p class="small muted">Seter fra regionalkretsene og delstatsnivået. Setekvoten følger antall statsborgere i folketellingen 2021, og forbundssetene kommer i tillegg.</p></figcaption>
+            <div class="table-wrap" id="tier-table"></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis de 39 regionalkretsene i 2024</summary>
+          <div class="table-wrap" id="rwk-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="delstater" aria-labelledby="del-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Delstatene 1999–2024</div>
+        <h2 id="del-tittel">Rødt Wien, ÖVP i vest og FPÖ sterkest i Kärnten</h2>
+        <p class="narrow muted">SPÖ har vært størst i Wien i alle valg i perioden, ÖVP i Tirol og Vorarlberg i alle og i Niederösterreich i alle unntatt 1999. Kärnten var Jörg Haiders hjemstat, og FPÖ og BZÖ har til sammen hatt sin høyeste andel der i alle valg siden 1999. I 2019 vant ÖVP alle delstater unntatt Wien, i 2024 vant FPÖ fire av ni.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="state-title">Wien</h3><p class="small muted">Andel av stemmene, inkludert forhåndsstemmer.</p></figcaption>
+            <label class="small">Delstat <select id="state-select"></select></label>
+          </div>
+          <div id="state-chart" class="chart"></div>
+          <div class="legend-row small" id="state-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Største parti i hver delstat</h3><p class="small muted">Tallet er partiets stemmeandel i delstaten.</p></figcaption>
+          <div class="table-wrap" id="state-heat"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kommunene 2013–2024</div>
+        <h2 id="kart-tittel">Byene mot landsbygda</h2>
+        <p class="narrow muted">FPÖ fikk flest stemmer i 2024, men ÖVP vant flest kommuner: 1021 mot FPÖs 971. ÖVP er sterkest i de mange små landkommunene, og FPÖ i Kärnten, Steiermark og Oberösterreich. SPÖ vant 101 kommuner, blant dem Wien. I 2019 vant ÖVP 1951 av 2093 kommuner. Alle år vises med kommuneinndelingen i 2024: kommuner som er slått sammen etter 2013 er summert. Tallene er stemmer avgitt i kommunen. Forhåndsstemmer telles per distrikt og er ikke med, så små partier med mange forhåndsvelgere kan være noe undervurdert.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+          </div>
+          <label class="kom-search">Finn kommune
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="at-map" style="aspect-ratio: 2 / 1"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en kommune</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Delstater, regionalkretser eller ingen sperregrense</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på stemmene i delstatene og regionalkretsene 1999–2024. Dagens regler (d'Hondt i hele landet, 4 prosent eller direkte mandat) gjenskaper alle valg fra 1999 til 2024 eksakt. Med «ni delstater» eller «39 regionalkretser» fordeles setene i hver enhet for seg, uten utjevning, slik som i Belgia eller Spania. Setekvotene er dagens i alle år. Regionalkretsene ble lagt om i 2013, og kretsalternativet gjelder derfor bare valgene fra 2013.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="national">Hele landet (dagens)</option>
+                <option value="states">Ni delstater</option>
+                <option value="regions">39 regionalkretser</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt (dagens)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense i hele landet: <output id="sim-thr-out">4 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="4">
+            </label>
+            <label class="check"><input type="checkbox" id="sim-grund" checked> Direkte mandat holder (Grundmandat)</label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1999–2024</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med dagens regler (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Nasjonalt 1919–2019:</strong> ParlGov (parlgov.org, CC BY-SA): stemmeandel og seter per parti, og stemmeberettigede, avgitte og gyldige stemmer. Stemmer som ParlGov ikke fordeler på partier (opptil 3,5 prosent i 1920), er regnet som andre. Fra 1999 er stemmetallene erstattet med BMIs endelige resultater. Det var ingen frie valg mellom 1930 og 1945.</li>
+          <li><strong>2024, delstater, regionalkretser og kommuner 1999–2024:</strong> Bundesministerium für Inneres (BMI), endelige resultater per delstat, regionalvalgkrets, distrikt og kommune. Seter per nivå i 2024 er fra BMIs endelige mandatspeil, og setekvotene fra BMIs oversikt over valgkretsinndelingen (folketellingen 2021).</li>
+          <li><strong>Kommuner:</strong> Wiens 23 bydeler er slått sammen til én kommune. Eldre kommuner er knyttet til kommunen i 2024 som dekker tyngdepunktet deres, og summert. Forhåndsstemmer (Wahlkarten) telles per distrikt eller krets og er ikke med i kommunetallene.</li>
+          <li><strong>Kart:</strong> Eurostat GISCO, LAU 2013, 2017, 2019 og 2024 (© EuroGeographics). Delstatene er slått sammen fra kommunene.</li>
+        </ul>
+        <h3>Partier</h3>
+        <ul>
+          <li>ÖVP-serien omfatter Christlichsoziale Partei før 1934. I 1927 stilte de kristelig-sosiale og Großdeutsche på en felles liste, som er regnet som ÖVP. SPÖ omfatter sosialdemokratene (SDAP) før 1934.</li>
+          <li>«Tysknasjonale» samler de tysknasjonale og liberale borgerlige partiene og bondepartiene i 1919–1930 (blant andre Großdeutsche Volkspartei, Landbund og Schoberblock i 1930) og det østerrikske nazipartiet (3 prosent i 1930). FPÖ omfatter VdU/WdU (1949–1953).</li>
+          <li>De grønne omfatter VGÖ og ALÖ i 1983. I 1990 stilte VGÖ mot De grønne og er regnet som «andre». Liste Pilz og JETZT er én serie, og Team Stronach (FRANK) er egen serie.</li>
+          <li>Gallagher-indeksen er regnet mellom partienes andel av stemmene og setene nasjonalt. Antall partier er det effektive antallet partier i Nationalrat (Laakso–Taagepera, regnet på seter). Tapte stemmer er andelen av stemmene som gikk til partier uten sete.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/osterrike.test.mjs</code> kontrollerer setetallene i alle valg, setekvotene, at stemmene i delstater og regionalkretser summerer til landstallet, at d'Hondt i hele landet med 4 prosent sperregrense og direkte mandater gjenskaper alle valg 1999–2024 eksakt, og at den tredelte beregningen gir BMIs mandatspeil for 2024 på alle nivåer.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Bundesministerium für Inneres (BMI), ParlGov (CC BY-SA), Eurostat GISCO (© EuroGeographics).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="osterrike.js"></script>
+</body>
+</html>
