@@ -167,6 +167,18 @@
         "d'Hondt",
         "Tre nivåer"
       ]
+    },
+    {
+      "id": "756",
+      "navn": "Sveits",
+      "url": "land/sveits/",
+      "periode": "1902–2023",
+      "ingress": "Valg til Nationalrat i 26 kantoner uten sperregrense og uten utjevning: forholdsvalg i Zürich, flertallsvalg i Uri. Hvem tjener på listeforbindelsene, og hvor mange stemmer gir ikke sete?",
+      "tags": [
+        "Listevalg",
+        "Hagenbach-Bischoff",
+        "Listeforbindelser"
+      ]
     }
   ]
 }

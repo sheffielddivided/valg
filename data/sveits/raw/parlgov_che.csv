@@ -1,0 +1,366 @@
+country_name_short,country_name,election_type,election_date,vote_share,seats,seats_total,party_name_short,party_name,party_name_english,left_right,country_id,election_id,previous_parliament_election_id,previous_cabinet_id,party_id
+CHE,Switzerland,parliament,1902-10-26,50.39,100,167,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,982,,,26
+CHE,Switzerland,parliament,1902-10-26,23.09,36,167,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,982,,,531
+CHE,Switzerland,parliament,1902-10-26,8.58,20,167,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,982,,,458
+CHE,Switzerland,parliament,1902-10-26,12.6,7,167,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,982,,,35
+CHE,Switzerland,parliament,1902-10-26,3.7,4,167,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,982,,,886
+CHE,Switzerland,parliament,1905-10-29,49.25,104,167,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,981,982,1456,26
+CHE,Switzerland,parliament,1905-10-29,22.51,36,167,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,981,982,1456,531
+CHE,Switzerland,parliament,1905-10-29,6.72,19,167,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,981,982,1456,458
+CHE,Switzerland,parliament,1905-10-29,4.38,6,167,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,981,982,1456,886
+CHE,Switzerland,parliament,1905-10-29,14.66,2,167,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,981,982,1456,35
+CHE,Switzerland,parliament,1908-10-25,50.91,105,167,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,980,981,1457,26
+CHE,Switzerland,parliament,1908-10-25,20.52,35,167,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,980,981,1457,531
+CHE,Switzerland,parliament,1908-10-25,5.93,15,167,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,980,981,1457,458
+CHE,Switzerland,parliament,1908-10-25,17.58,7,167,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,980,981,1457,35
+CHE,Switzerland,parliament,1908-10-25,3.62,5,167,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,980,981,1457,886
+CHE,Switzerland,parliament,1911-10-29,49.47,114,189,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,979,980,1458,26
+CHE,Switzerland,parliament,1911-10-29,19.14,38,189,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,979,980,1458,531
+CHE,Switzerland,parliament,1911-10-29,19.97,15,189,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,979,980,1458,35
+CHE,Switzerland,parliament,1911-10-29,6.75,14,189,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,979,980,1458,458
+CHE,Switzerland,parliament,1911-10-29,3.15,6,189,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,979,980,1458,886
+CHE,Switzerland,parliament,1911-10-29,,2,189,etc,others,others,,40,979,980,1458,2579
+CHE,Switzerland,parliament,1914-10-25,56.15,112,189,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,978,979,1459,26
+CHE,Switzerland,parliament,1914-10-25,21.06,37,189,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,978,979,1459,531
+CHE,Switzerland,parliament,1914-10-25,10.05,19,189,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,978,979,1459,35
+CHE,Switzerland,parliament,1914-10-25,7.39,15,189,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,978,979,1459,458
+CHE,Switzerland,parliament,1914-10-25,2.67,4,189,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,978,979,1459,886
+CHE,Switzerland,parliament,1914-10-25,,2,189,etc,others,others,,40,978,979,1459,2579
+CHE,Switzerland,parliament,1917-10-28,40.84,103,189,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,977,978,1463,26
+CHE,Switzerland,parliament,1917-10-28,16.46,42,189,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,977,978,1463,531
+CHE,Switzerland,parliament,1917-10-28,30.77,20,189,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,977,978,1463,35
+CHE,Switzerland,parliament,1917-10-28,4.89,12,189,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,977,978,1463,458
+CHE,Switzerland,parliament,1917-10-28,3.27,7,189,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,977,978,1463,886
+CHE,Switzerland,parliament,1917-10-28,,5,189,etc,others,others,,40,977,978,1463,2579
+CHE,Switzerland,parliament,1919-10-26,28.8,60,189,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,770,977,1464,26
+CHE,Switzerland,parliament,1919-10-26,21.0,41,189,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,770,977,1464,531
+CHE,Switzerland,parliament,1919-10-26,23.5,41,189,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,770,977,1464,35
+CHE,Switzerland,parliament,1919-10-26,15.3,30,189,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,770,977,1464,750
+CHE,Switzerland,parliament,1919-10-26,3.8,9,189,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,770,977,1464,458
+CHE,Switzerland,parliament,1919-10-26,2.0,4,189,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,770,977,1464,886
+CHE,Switzerland,parliament,1919-10-26,,2,189,GV,Grütliverein –  Grutléen,Grutli Society,3.3,40,770,977,1464,1951
+CHE,Switzerland,parliament,1919-10-26,0.8,1,189,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,770,977,1464,602
+CHE,Switzerland,parliament,1919-10-26,,1,189,one-seat,one seat,one seat,,40,770,977,1464,2303
+CHE,Switzerland,parliament,1922-10-29,28.3,60,198,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,773,770,981,26
+CHE,Switzerland,parliament,1922-10-29,20.9,44,198,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,773,770,981,531
+CHE,Switzerland,parliament,1922-10-29,23.3,43,198,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,773,770,981,35
+CHE,Switzerland,parliament,1922-10-29,16.1,34,198,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,773,770,981,750
+CHE,Switzerland,parliament,1922-10-29,4.0,10,198,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,773,770,981,458
+CHE,Switzerland,parliament,1922-10-29,2.1,3,198,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,773,770,981,886
+CHE,Switzerland,parliament,1922-10-29,1.8,2,198,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,773,770,981,1167
+CHE,Switzerland,parliament,1922-10-29,0.9,1,198,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,773,770,981,602
+CHE,Switzerland,parliament,1922-10-29,,1,198,one-seat,one seat,one seat,,40,773,770,981,2303
+CHE,Switzerland,parliament,1922-10-29,,0,198,GV,Grütliverein –  Grutléen,Grutli Society,3.3,40,773,770,981,1951
+CHE,Switzerland,parliament,1925-10-25,27.8,60,198,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,774,773,980,26
+CHE,Switzerland,parliament,1925-10-25,25.8,49,198,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,774,773,980,35
+CHE,Switzerland,parliament,1925-10-25,20.9,42,198,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,774,773,980,531
+CHE,Switzerland,parliament,1925-10-25,15.3,30,198,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,774,773,980,750
+CHE,Switzerland,parliament,1925-10-25,3.0,7,198,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,774,773,980,458
+CHE,Switzerland,parliament,1925-10-25,2.2,5,198,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,774,773,980,886
+CHE,Switzerland,parliament,1925-10-25,2.0,3,198,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,774,773,980,1167
+CHE,Switzerland,parliament,1925-10-25,0.9,1,198,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,774,773,980,602
+CHE,Switzerland,parliament,1925-10-25,,1,198,UDE,Union de défense économique,National Union,8.8,40,774,773,980,1954
+CHE,Switzerland,parliament,1925-10-25,,0,198,LF/PEB,Liberalsozialistische Partei / Freiwirtschaftliche Bewegung – Parti d'économie franche,Liberal Socialist Party,6.0,40,774,773,980,1960
+CHE,Switzerland,parliament,1928-10-28,27.4,58,198,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,772,774,979,26
+CHE,Switzerland,parliament,1928-10-28,27.4,50,198,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,772,774,979,35
+CHE,Switzerland,parliament,1928-10-28,21.4,46,198,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,772,774,979,531
+CHE,Switzerland,parliament,1928-10-28,15.8,31,198,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,772,774,979,750
+CHE,Switzerland,parliament,1928-10-28,3.0,6,198,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,772,774,979,458
+CHE,Switzerland,parliament,1928-10-28,1.7,3,198,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,772,774,979,886
+CHE,Switzerland,parliament,1928-10-28,1.8,2,198,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,772,774,979,1167
+CHE,Switzerland,parliament,1928-10-28,0.7,1,198,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,772,774,979,602
+CHE,Switzerland,parliament,1928-10-28,,1,198,UDE,Union de défense économique,National Union,8.8,40,772,774,979,1954
+CHE,Switzerland,parliament,1931-10-25,26.9,52,187,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,768,772,978,26
+CHE,Switzerland,parliament,1931-10-25,28.7,49,187,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,768,772,978,35
+CHE,Switzerland,parliament,1931-10-25,21.4,44,187,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,768,772,978,531
+CHE,Switzerland,parliament,1931-10-25,15.3,30,187,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,768,772,978,750
+CHE,Switzerland,parliament,1931-10-25,2.8,6,187,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,768,772,978,458
+CHE,Switzerland,parliament,1931-10-25,1.2,2,187,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,768,772,978,886
+CHE,Switzerland,parliament,1931-10-25,1.5,2,187,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,768,772,978,1167
+CHE,Switzerland,parliament,1931-10-25,1.0,1,187,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,768,772,978,602
+CHE,Switzerland,parliament,1931-10-25,,1,187,one-seat,one seat,one seat,,40,768,772,978,2303
+CHE,Switzerland,parliament,1935-10-27,28.0,50,187,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,769,768,975,35
+CHE,Switzerland,parliament,1935-10-27,23.7,48,187,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,769,768,975,26
+CHE,Switzerland,parliament,1935-10-27,20.3,42,187,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,769,768,975,531
+CHE,Switzerland,parliament,1935-10-27,11.0,21,187,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,769,768,975,750
+CHE,Switzerland,parliament,1935-10-27,4.1,7,187,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,769,768,975,1264
+CHE,Switzerland,parliament,1935-10-27,3.3,6,187,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,769,768,975,458
+CHE,Switzerland,parliament,1935-10-27,,4,187,BHB,Bauernheimatbewegung – Jeunes paysans,Young Peasants Movement,2.5,40,769,768,975,1957
+CHE,Switzerland,parliament,1935-10-27,1.2,3,187,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,769,768,975,886
+CHE,Switzerland,parliament,1935-10-27,,3,187,one-seat,one seat,one seat,,40,769,768,975,2303
+CHE,Switzerland,parliament,1935-10-27,1.4,2,187,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,769,768,975,1167
+CHE,Switzerland,parliament,1935-10-27,0.7,1,187,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,769,768,975,602
+CHE,Switzerland,parliament,1935-10-27,1.18,0,187,LF/PEB,Liberalsozialistische Partei / Freiwirtschaftliche Bewegung – Parti d'économie franche,Liberal Socialist Party,6.0,40,769,768,975,1960
+CHE,Switzerland,parliament,1939-10-29,20.7,49,187,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,767,769,974,26
+CHE,Switzerland,parliament,1939-10-29,25.9,45,187,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,767,769,974,35
+CHE,Switzerland,parliament,1939-10-29,17.0,43,187,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,767,769,974,531
+CHE,Switzerland,parliament,1939-10-29,14.7,22,187,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,767,769,974,750
+CHE,Switzerland,parliament,1939-10-29,7.1,9,187,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,767,769,974,1264
+CHE,Switzerland,parliament,1939-10-29,1.7,6,187,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,767,769,974,458
+CHE,Switzerland,parliament,1939-10-29,2.7,5,187,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,767,769,974,886
+CHE,Switzerland,parliament,1939-10-29,2.6,4,187,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,767,769,974,1167
+CHE,Switzerland,parliament,1939-10-29,,3,187,BHB,Bauernheimatbewegung – Jeunes paysans,Young Peasants Movement,2.5,40,767,769,974,1957
+CHE,Switzerland,parliament,1939-10-29,,1,187,LF/PEB,Liberalsozialistische Partei / Freiwirtschaftliche Bewegung – Parti d'économie franche,Liberal Socialist Party,6.0,40,767,769,974,1960
+CHE,Switzerland,parliament,1939-10-29,0.89,0,187,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,767,769,974,602
+CHE,Switzerland,parliament,1943-10-31,28.6,56,194,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,771,767,973,35
+CHE,Switzerland,parliament,1943-10-31,22.5,47,194,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,771,767,973,26
+CHE,Switzerland,parliament,1943-10-31,20.8,43,194,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,771,767,973,531
+CHE,Switzerland,parliament,1943-10-31,11.6,22,194,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,771,767,973,750
+CHE,Switzerland,parliament,1943-10-31,3.2,8,194,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,771,767,973,458
+CHE,Switzerland,parliament,1943-10-31,5.5,7,194,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,771,767,973,1264
+CHE,Switzerland,parliament,1943-10-31,3.4,5,194,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,771,767,973,886
+CHE,Switzerland,parliament,1943-10-31,,3,194,BHB,Bauernheimatbewegung – Jeunes paysans,Young Peasants Movement,2.5,40,771,767,973,1957
+CHE,Switzerland,parliament,1943-10-31,,2,194,one-seat,one seat,one seat,,40,771,767,973,2303
+CHE,Switzerland,parliament,1943-10-31,0.4,1,194,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,771,767,973,602
+CHE,Switzerland,parliament,1943-10-31,,0,194,LF/PEB,Liberalsozialistische Partei / Freiwirtschaftliche Bewegung – Parti d'économie franche,Liberal Socialist Party,6.0,40,771,767,973,1960
+CHE,Switzerland,parliament,1947-10-26,23.0,52,194,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,684,771,972,26
+CHE,Switzerland,parliament,1947-10-26,26.2,48,194,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,684,771,972,35
+CHE,Switzerland,parliament,1947-10-26,21.2,44,194,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,684,771,972,531
+CHE,Switzerland,parliament,1947-10-26,12.1,21,194,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,684,771,972,750
+CHE,Switzerland,parliament,1947-10-26,4.4,8,194,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,684,771,972,1264
+CHE,Switzerland,parliament,1947-10-26,3.2,7,194,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,684,771,972,458
+CHE,Switzerland,parliament,1947-10-26,5.1,7,194,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,684,771,972,1167
+CHE,Switzerland,parliament,1947-10-26,2.9,5,194,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,684,771,972,886
+CHE,Switzerland,parliament,1947-10-26,,1,194,LF/PEB,Liberalsozialistische Partei / Freiwirtschaftliche Bewegung – Parti d'économie franche,Liberal Socialist Party,6.0,40,684,771,972,1960
+CHE,Switzerland,parliament,1947-10-26,0.9,1,194,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,684,771,972,602
+CHE,Switzerland,parliament,1951-10-28,24.0,51,196,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,21,684,556,26
+CHE,Switzerland,parliament,1951-10-28,26.0,49,196,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,21,684,556,35
+CHE,Switzerland,parliament,1951-10-28,22.5,48,196,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,21,684,556,531
+CHE,Switzerland,parliament,1951-10-28,12.6,23,196,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,21,684,556,750
+CHE,Switzerland,parliament,1951-10-28,5.1,10,196,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,21,684,556,1264
+CHE,Switzerland,parliament,1951-10-28,2.7,5,196,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,21,684,556,1167
+CHE,Switzerland,parliament,1951-10-28,2.6,5,196,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,21,684,556,458
+CHE,Switzerland,parliament,1951-10-28,2.2,4,196,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,21,684,556,886
+CHE,Switzerland,parliament,1951-10-28,1.0,1,196,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,21,684,556,602
+CHE,Switzerland,parliament,1951-10-28,0.83,0,196,LF/PEB,Liberalsozialistische Partei / Freiwirtschaftliche Bewegung – Parti d'économie franche,Liberal Socialist Party,6.0,40,21,684,556,1960
+CHE,Switzerland,parliament,1955-10-30,27.0,53,196,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,30,21,814,35
+CHE,Switzerland,parliament,1955-10-30,23.3,50,196,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,30,21,814,26
+CHE,Switzerland,parliament,1955-10-30,23.2,47,196,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,30,21,814,531
+CHE,Switzerland,parliament,1955-10-30,12.1,22,196,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,30,21,814,750
+CHE,Switzerland,parliament,1955-10-30,5.5,10,196,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,30,21,814,1264
+CHE,Switzerland,parliament,1955-10-30,2.2,5,196,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,30,21,814,458
+CHE,Switzerland,parliament,1955-10-30,2.2,4,196,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,30,21,814,886
+CHE,Switzerland,parliament,1955-10-30,2.6,4,196,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,30,21,814,1167
+CHE,Switzerland,parliament,1955-10-30,1.1,1,196,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,30,21,814,602
+CHE,Switzerland,parliament,1955-10-30,0.35,0,196,LF/PEB,Liberalsozialistische Partei / Freiwirtschaftliche Bewegung – Parti d'économie franche,Liberal Socialist Party,6.0,40,30,21,814,1960
+CHE,Switzerland,parliament,1959-10-25,26.4,51,196,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,674,30,635,35
+CHE,Switzerland,parliament,1959-10-25,23.7,51,196,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,674,30,635,26
+CHE,Switzerland,parliament,1959-10-25,23.3,47,196,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,674,30,635,531
+CHE,Switzerland,parliament,1959-10-25,11.6,23,196,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,674,30,635,750
+CHE,Switzerland,parliament,1959-10-25,5.5,10,196,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,674,30,635,1264
+CHE,Switzerland,parliament,1959-10-25,2.3,5,196,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,674,30,635,458
+CHE,Switzerland,parliament,1959-10-25,2.2,4,196,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,674,30,635,886
+CHE,Switzerland,parliament,1959-10-25,2.7,3,196,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,674,30,635,1167
+CHE,Switzerland,parliament,1959-10-25,1.4,2,196,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,674,30,635,602
+CHE,Switzerland,parliament,1963-10-27,26.6,53,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,108,674,623,35
+CHE,Switzerland,parliament,1963-10-27,23.9,51,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,108,674,623,26
+CHE,Switzerland,parliament,1963-10-27,23.4,48,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,108,674,623,531
+CHE,Switzerland,parliament,1963-10-27,11.4,22,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,108,674,623,750
+CHE,Switzerland,parliament,1963-10-27,5.0,10,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,108,674,623,1264
+CHE,Switzerland,parliament,1963-10-27,2.2,6,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,108,674,623,458
+CHE,Switzerland,parliament,1963-10-27,2.2,4,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,108,674,623,1167
+CHE,Switzerland,parliament,1963-10-27,1.8,4,200,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,108,674,623,886
+CHE,Switzerland,parliament,1963-10-27,1.6,2,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,108,674,623,602
+CHE,Switzerland,parliament,1967-10-29,23.5,50,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,373,108,513,35
+CHE,Switzerland,parliament,1967-10-29,23.2,49,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,373,108,513,26
+CHE,Switzerland,parliament,1967-10-29,22.1,45,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,373,108,513,531
+CHE,Switzerland,parliament,1967-10-29,11.0,21,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,373,108,513,750
+CHE,Switzerland,parliament,1967-10-29,9.1,16,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,373,108,513,1264
+CHE,Switzerland,parliament,1967-10-29,2.3,6,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,373,108,513,458
+CHE,Switzerland,parliament,1967-10-29,2.9,5,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,373,108,513,1167
+CHE,Switzerland,parliament,1967-10-29,1.4,3,200,DG,Gruppe der Demokraten – Groupe des democrates,Democratic Group,3.3,40,373,108,513,886
+CHE,Switzerland,parliament,1967-10-29,1.6,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,373,108,513,602
+CHE,Switzerland,parliament,1967-10-29,0.6,1,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,373,108,513,628
+CHE,Switzerland,parliament,1967-10-29,,1,200,one-seat,one seat,one seat,,40,373,108,513,2303
+CHE,Switzerland,parliament,1967-10-29,0.17,0,200,RB,Republikanische Bewegung,Republican Movement,8.8,40,373,108,513,564
+CHE,Switzerland,parliament,1971-10-31,21.8,49,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,176,373,777,26
+CHE,Switzerland,parliament,1971-10-31,22.9,46,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,176,373,777,35
+CHE,Switzerland,parliament,1971-10-31,20.3,44,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,176,373,777,531
+CHE,Switzerland,parliament,1971-10-31,11.1,23,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,176,373,777,750
+CHE,Switzerland,parliament,1971-10-31,7.6,13,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,176,373,777,1264
+CHE,Switzerland,parliament,1971-10-31,4.3,7,200,RB,Republikanische Bewegung,Republican Movement,8.8,40,176,373,777,564
+CHE,Switzerland,parliament,1971-10-31,2.2,6,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,176,373,777,458
+CHE,Switzerland,parliament,1971-10-31,2.6,5,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,176,373,777,1167
+CHE,Switzerland,parliament,1971-10-31,3.2,4,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,176,373,777,628
+CHE,Switzerland,parliament,1971-10-31,2.1,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,176,373,777,602
+CHE,Switzerland,parliament,1971-10-31,0.3,0,200,CsP-PCS,Christlich-soziale Partei – Parti chrétien-social,Christian Social Party,6.2,40,176,373,777,1012
+CHE,Switzerland,parliament,1975-10-26,24.9,55,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,371,176,79,35
+CHE,Switzerland,parliament,1975-10-26,22.2,47,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,371,176,79,26
+CHE,Switzerland,parliament,1975-10-26,21.1,46,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,371,176,79,531
+CHE,Switzerland,parliament,1975-10-26,9.9,21,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,371,176,79,750
+CHE,Switzerland,parliament,1975-10-26,6.1,11,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,371,176,79,1264
+CHE,Switzerland,parliament,1975-10-26,2.4,6,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,371,176,79,458
+CHE,Switzerland,parliament,1975-10-26,3.0,4,200,RB,Republikanische Bewegung,Republican Movement,8.8,40,371,176,79,564
+CHE,Switzerland,parliament,1975-10-26,2.4,4,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,371,176,79,1167
+CHE,Switzerland,parliament,1975-10-26,2.0,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,371,176,79,602
+CHE,Switzerland,parliament,1975-10-26,2.5,2,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,371,176,79,628
+CHE,Switzerland,parliament,1975-10-26,0.3,1,200,PSA,Partito socialista autonomo,Autonomous Socialist Party,1.3,40,371,176,79,224
+CHE,Switzerland,parliament,1975-10-26,1.0,0,200,POCH,Progressive Organisationen der Schweiz – Organisations progressistes de Suisse,Progressive Organisations of Switzerland,1.3,40,371,176,79,964
+CHE,Switzerland,parliament,1979-10-21,24.4,51,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,435,371,20,35
+CHE,Switzerland,parliament,1979-10-21,24.0,51,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,435,371,20,26
+CHE,Switzerland,parliament,1979-10-21,21.3,44,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,435,371,20,531
+CHE,Switzerland,parliament,1979-10-21,11.6,23,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,435,371,20,750
+CHE,Switzerland,parliament,1979-10-21,2.8,8,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,435,371,20,458
+CHE,Switzerland,parliament,1979-10-21,4.1,8,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,435,371,20,1264
+CHE,Switzerland,parliament,1979-10-21,0.44,3,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,435,371,20,1167
+CHE,Switzerland,parliament,1979-10-21,2.2,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,435,371,20,602
+CHE,Switzerland,parliament,1979-10-21,0.18,2,200,POCH,Progressive Organisationen der Schweiz – Organisations progressistes de Suisse,Progressive Organisations of Switzerland,1.3,40,435,371,20,964
+CHE,Switzerland,parliament,1979-10-21,1.32,2,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,435,371,20,628
+CHE,Switzerland,parliament,1979-10-21,0.63,1,200,Grue,Grüne – Écologiste,Greens,1.6886,40,435,371,20,141
+CHE,Switzerland,parliament,1979-10-21,0.6,1,200,RB,Republikanische Bewegung,Republican Movement,8.8,40,435,371,20,564
+CHE,Switzerland,parliament,1979-10-21,1.7,1,200,PSA,Partito socialista autonomo,Autonomous Socialist Party,1.3,40,435,371,20,224
+CHE,Switzerland,parliament,1979-10-21,,1,200,EJ,Entente jurassienne,Agreement Jura,,40,435,371,20,1964
+CHE,Switzerland,parliament,1979-10-21,,1,200,one-seat,one seat,one seat,,40,435,371,20,2303
+CHE,Switzerland,parliament,1979-10-21,0.3,0,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,435,371,20,1318
+CHE,Switzerland,parliament,1983-10-23,23.3,54,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,631,435,723,26
+CHE,Switzerland,parliament,1983-10-23,22.8,47,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,631,435,723,35
+CHE,Switzerland,parliament,1983-10-23,20.2,42,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,631,435,723,531
+CHE,Switzerland,parliament,1983-10-23,11.1,23,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,631,435,723,750
+CHE,Switzerland,parliament,1983-10-23,2.8,8,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,631,435,723,458
+CHE,Switzerland,parliament,1983-10-23,4.0,8,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,631,435,723,1264
+CHE,Switzerland,parliament,1983-10-23,2.9,4,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,631,435,723,628
+CHE,Switzerland,parliament,1983-10-23,1.9,3,200,Grue,Grüne – Écologiste,Greens,1.6886,40,631,435,723,141
+CHE,Switzerland,parliament,1983-10-23,2.1,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,631,435,723,602
+CHE,Switzerland,parliament,1983-10-23,2.2,3,200,POCH,Progressive Organisationen der Schweiz – Organisations progressistes de Suisse,Progressive Organisations of Switzerland,1.3,40,631,435,723,964
+CHE,Switzerland,parliament,1983-10-23,0.5,1,200,PSA,Partito socialista autonomo,Autonomous Socialist Party,1.3,40,631,435,723,224
+CHE,Switzerland,parliament,1983-10-23,0.9,1,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,631,435,723,1167
+CHE,Switzerland,parliament,1983-10-23,0.5,1,200,RB,Republikanische Bewegung,Republican Movement,8.8,40,631,435,723,564
+CHE,Switzerland,parliament,1983-10-23,,1,200,KHM,Komitee Herbert Maeder,Committee Herbert Maeder,,40,631,435,723,1967
+CHE,Switzerland,parliament,1983-10-23,,1,200,one-seat,one seat,one seat,,40,631,435,723,2303
+CHE,Switzerland,parliament,1983-10-23,1.01,0,200,FGr-ASF,Feministische und grün-alternative Gruppierungen – Alternative socialiste verte et groupements féministes,Feminists and Green-Alternative Groups,2.5,40,631,435,723,569
+CHE,Switzerland,parliament,1987-10-18,22.9,51,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,358,631,129,26
+CHE,Switzerland,parliament,1987-10-18,19.6,42,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,358,631,129,531
+CHE,Switzerland,parliament,1987-10-18,18.4,41,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,358,631,129,35
+CHE,Switzerland,parliament,1987-10-18,11.0,25,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,358,631,129,750
+CHE,Switzerland,parliament,1987-10-18,2.7,9,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,358,631,129,458
+CHE,Switzerland,parliament,1987-10-18,4.9,9,200,Grue,Grüne – Écologiste,Greens,1.6886,40,358,631,129,141
+CHE,Switzerland,parliament,1987-10-18,4.2,8,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,358,631,129,1264
+CHE,Switzerland,parliament,1987-10-18,1.9,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,358,631,129,602
+CHE,Switzerland,parliament,1987-10-18,1.3,3,200,POCH,Progressive Organisationen der Schweiz – Organisations progressistes de Suisse,Progressive Organisations of Switzerland,1.3,40,358,631,129,964
+CHE,Switzerland,parliament,1987-10-18,2.5,3,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,358,631,129,628
+CHE,Switzerland,parliament,1987-10-18,2.6,2,200,FPS,Auto-Partei | Freiheitspartei der Schweiz,Automobile Party | Freedom Party of Switzerland,8.0556,40,358,631,129,1602
+CHE,Switzerland,parliament,1987-10-18,0.8,1,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,358,631,129,1167
+CHE,Switzerland,parliament,1987-10-18,,1,200,KHM,Komitee Herbert Maeder,Committee Herbert Maeder,,40,358,631,129,1967
+CHE,Switzerland,parliament,1987-10-18,0.6,1,200,PSA,Partito socialista autonomo,Autonomous Socialist Party,1.3,40,358,631,129,224
+CHE,Switzerland,parliament,1987-10-18,2.4,1,200,FGr-ASF,Feministische und grün-alternative Gruppierungen – Alternative socialiste verte et groupements féministes,Feminists and Green-Alternative Groups,2.5,40,358,631,129,569
+CHE,Switzerland,parliament,1987-10-18,0.91,0,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,358,631,129,1318
+CHE,Switzerland,parliament,1991-10-20,21.0,44,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,521,358,426,26
+CHE,Switzerland,parliament,1991-10-20,18.5,41,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,521,358,426,35
+CHE,Switzerland,parliament,1991-10-20,18.0,35,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,521,358,426,531
+CHE,Switzerland,parliament,1991-10-20,11.9,25,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,521,358,426,750
+CHE,Switzerland,parliament,1991-10-20,6.1,14,200,Grue,Grüne – Écologiste,Greens,1.6886,40,521,358,426,141
+CHE,Switzerland,parliament,1991-10-20,3.0,10,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,521,358,426,458
+CHE,Switzerland,parliament,1991-10-20,5.1,8,200,FPS,Auto-Partei | Freiheitspartei der Schweiz,Automobile Party | Freedom Party of Switzerland,8.0556,40,521,358,426,1602
+CHE,Switzerland,parliament,1991-10-20,2.8,5,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,521,358,426,1264
+CHE,Switzerland,parliament,1991-10-20,3.4,5,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,521,358,426,628
+CHE,Switzerland,parliament,1991-10-20,1.9,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,521,358,426,602
+CHE,Switzerland,parliament,1991-10-20,0.8,2,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,521,358,426,1167
+CHE,Switzerland,parliament,1991-10-20,1.4,2,200,LdT,Lega dei Ticinesi,Ticino League,8.8,40,521,358,426,1500
+CHE,Switzerland,parliament,1991-10-20,,1,200,EJ,Entente jurassienne,Agreement Jura,,40,521,358,426,1964
+CHE,Switzerland,parliament,1991-10-20,0.6,1,200,PSA,Partito socialista autonomo,Autonomous Socialist Party,1.3,40,521,358,426,224
+CHE,Switzerland,parliament,1991-10-20,0.4,1,200,CsP-PCS,Christlich-soziale Partei – Parti chrétien-social,Christian Social Party,6.2,40,521,358,426,1012
+CHE,Switzerland,parliament,1991-10-20,1.0,1,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,521,358,426,1318
+CHE,Switzerland,parliament,1991-10-20,1.3,1,200,FGr-ASF,Feministische und grün-alternative Gruppierungen – Alternative socialiste verte et groupements féministes,Feminists and Green-Alternative Groups,2.5,40,521,358,426,569
+CHE,Switzerland,parliament,1991-10-20,,1,200,KHM,Komitee Herbert Maeder,Committee Herbert Maeder,,40,521,358,426,1967
+CHE,Switzerland,parliament,1991-10-20,0.2,0,200,POCH,Progressive Organisationen der Schweiz – Organisations progressistes de Suisse,Progressive Organisations of Switzerland,1.3,40,521,358,426,964
+CHE,Switzerland,parliament,1995-10-22,21.8,54,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,105,521,773,35
+CHE,Switzerland,parliament,1995-10-22,20.2,45,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,105,521,773,26
+CHE,Switzerland,parliament,1995-10-22,16.8,34,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,105,521,773,531
+CHE,Switzerland,parliament,1995-10-22,14.9,29,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,105,521,773,750
+CHE,Switzerland,parliament,1995-10-22,5.0,8,200,Grue,Grüne – Écologiste,Greens,1.6886,40,105,521,773,141
+CHE,Switzerland,parliament,1995-10-22,2.7,7,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,105,521,773,458
+CHE,Switzerland,parliament,1995-10-22,4.0,7,200,FPS,Auto-Partei | Freiheitspartei der Schweiz,Automobile Party | Freedom Party of Switzerland,8.0556,40,105,521,773,1602
+CHE,Switzerland,parliament,1995-10-22,1.2,3,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,105,521,773,1167
+CHE,Switzerland,parliament,1995-10-22,1.8,3,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,105,521,773,1264
+CHE,Switzerland,parliament,1995-10-22,3.1,3,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,105,521,773,628
+CHE,Switzerland,parliament,1995-10-22,1.5,2,200,FGr-ASF,Feministische und grün-alternative Gruppierungen – Alternative socialiste verte et groupements féministes,Feminists and Green-Alternative Groups,2.5,40,105,521,773,569
+CHE,Switzerland,parliament,1995-10-22,1.8,2,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,105,521,773,602
+CHE,Switzerland,parliament,1995-10-22,0.9,1,200,LdT,Lega dei Ticinesi,Ticino League,8.8,40,105,521,773,1500
+CHE,Switzerland,parliament,1995-10-22,1.3,1,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,105,521,773,1318
+CHE,Switzerland,parliament,1995-10-22,0.3,1,200,CsP-PCS,Christlich-soziale Partei – Parti chrétien-social,Christian Social Party,6.2,40,105,521,773,1012
+CHE,Switzerland,parliament,1995-10-22,0.3,0,200,S,solidaritéS,Solidarity,1.3,40,105,521,773,1226
+CHE,Switzerland,parliament,1999-10-24,22.5,51,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,427,105,38,35
+CHE,Switzerland,parliament,1999-10-24,22.5,44,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,427,105,38,750
+CHE,Switzerland,parliament,1999-10-24,19.9,43,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,427,105,38,26
+CHE,Switzerland,parliament,1999-10-24,15.9,35,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,427,105,38,531
+CHE,Switzerland,parliament,1999-10-24,5.0,8,200,Grue,Grüne – Écologiste,Greens,1.6886,40,427,105,38,141
+CHE,Switzerland,parliament,1999-10-24,2.3,6,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,427,105,38,458
+CHE,Switzerland,parliament,1999-10-24,1.8,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,427,105,38,602
+CHE,Switzerland,parliament,1999-10-24,1.0,2,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,427,105,38,1167
+CHE,Switzerland,parliament,1999-10-24,0.9,2,200,LdT,Lega dei Ticinesi,Ticino League,8.8,40,427,105,38,1500
+CHE,Switzerland,parliament,1999-10-24,1.8,1,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,427,105,38,628
+CHE,Switzerland,parliament,1999-10-24,0.4,1,200,CsP-PCS,Christlich-soziale Partei – Parti chrétien-social,Christian Social Party,6.2,40,427,105,38,1012
+CHE,Switzerland,parliament,1999-10-24,1.3,1,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,427,105,38,1318
+CHE,Switzerland,parliament,1999-10-24,0.7,1,200,LdU-ADI,Landesring der Unabhängigen – Alliance des Indépendants,Independents Alliance,3.3,40,427,105,38,1264
+CHE,Switzerland,parliament,1999-10-24,0.5,1,200,S,solidaritéS,Solidarity,1.3,40,427,105,38,1226
+CHE,Switzerland,parliament,1999-10-24,0.3,1,200,FGr-ASF,Feministische und grün-alternative Gruppierungen – Alternative socialiste verte et groupements féministes,Feminists and Green-Alternative Groups,2.5,40,427,105,38,569
+CHE,Switzerland,parliament,1999-10-24,0.85,0,200,FPS,Auto-Partei | Freiheitspartei der Schweiz,Automobile Party | Freedom Party of Switzerland,8.0556,40,427,105,38,1602
+CHE,Switzerland,parliament,2003-10-19,26.7,55,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,206,427,198,750
+CHE,Switzerland,parliament,2003-10-19,23.3,52,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,206,427,198,35
+CHE,Switzerland,parliament,2003-10-19,17.3,36,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,206,427,198,26
+CHE,Switzerland,parliament,2003-10-19,14.4,28,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,206,427,198,531
+CHE,Switzerland,parliament,2003-10-19,7.4,13,200,Grue,Grüne – Écologiste,Greens,1.6886,40,206,427,198,141
+CHE,Switzerland,parliament,2003-10-19,2.2,4,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,206,427,198,458
+CHE,Switzerland,parliament,2003-10-19,2.3,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,206,427,198,602
+CHE,Switzerland,parliament,2003-10-19,0.7,2,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,206,427,198,1167
+CHE,Switzerland,parliament,2003-10-19,1.3,2,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,206,427,198,1318
+CHE,Switzerland,parliament,2003-10-19,0.4,1,200,CsP-PCS,Christlich-soziale Partei – Parti chrétien-social,Christian Social Party,6.2,40,206,427,198,1012
+CHE,Switzerland,parliament,2003-10-19,1.0,1,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,206,427,198,628
+CHE,Switzerland,parliament,2003-10-19,0.5,1,200,S,solidaritéS,Solidarity,1.3,40,206,427,198,1226
+CHE,Switzerland,parliament,2003-10-19,0.4,1,200,LdT,Lega dei Ticinesi,Ticino League,8.8,40,206,427,198,1500
+CHE,Switzerland,parliament,2003-10-19,0.5,1,200,FGr-ASF,Feministische und grün-alternative Gruppierungen – Alternative socialiste verte et groupements féministes,Feminists and Green-Alternative Groups,2.5,40,206,427,198,569
+CHE,Switzerland,parliament,2003-10-19,0.2,0,200,FPS,Auto-Partei | Freiheitspartei der Schweiz,Automobile Party | Freedom Party of Switzerland,8.0556,40,206,427,198,1602
+CHE,Switzerland,parliament,2007-10-21,28.9,62,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,310,206,855,750
+CHE,Switzerland,parliament,2007-10-21,19.5,43,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,310,206,855,35
+CHE,Switzerland,parliament,2007-10-21,14.5,31,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,310,206,855,531
+CHE,Switzerland,parliament,2007-10-21,15.8,31,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,310,206,855,26
+CHE,Switzerland,parliament,2007-10-21,9.6,20,200,Grue,Grüne – Écologiste,Greens,1.6886,40,310,206,855,141
+CHE,Switzerland,parliament,2007-10-21,1.9,4,200,LPS,Liberale Partei der Schweiz – Parti liberal suisse,Liberal Party of Switzerland,7.2961,40,310,206,855,458
+CHE,Switzerland,parliament,2007-10-21,1.4,3,200,GPL-PVL,Grünliberale Partei der Schweiz – Parti Vert-Libéral,Green Liberal Party,2.5,40,310,206,855,308
+CHE,Switzerland,parliament,2007-10-21,2.4,2,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,310,206,855,602
+CHE,Switzerland,parliament,2007-10-21,0.6,1,200,LdT,Lega dei Ticinesi,Ticino League,8.8,40,310,206,855,1500
+CHE,Switzerland,parliament,2007-10-21,1.3,1,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,310,206,855,1318
+CHE,Switzerland,parliament,2007-10-21,0.4,1,200,CsP-PCS,Christlich-soziale Partei – Parti chrétien-social,Christian Social Party,6.2,40,310,206,855,1012
+CHE,Switzerland,parliament,2007-10-21,0.7,1,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,310,206,855,1167
+CHE,Switzerland,parliament,2007-10-21,0.5,0,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,310,206,855,628
+CHE,Switzerland,parliament,2011-10-23,26.56,54,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,779,310,903,750
+CHE,Switzerland,parliament,2011-10-23,18.72,46,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,779,310,903,35
+CHE,Switzerland,parliament,2011-10-23,15.1,30,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,779,310,903,26
+CHE,Switzerland,parliament,2011-10-23,12.3,28,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,779,310,903,531
+CHE,Switzerland,parliament,2011-10-23,8.43,15,200,Grue,Grüne – Écologiste,Greens,1.6886,40,779,310,903,141
+CHE,Switzerland,parliament,2011-10-23,5.38,12,200,GPL-PVL,Grünliberale Partei der Schweiz – Parti Vert-Libéral,Green Liberal Party,2.5,40,779,310,903,308
+CHE,Switzerland,parliament,2011-10-23,5.42,9,200,BDP,Bürgerlich–Demokratische Partei (BDP) Graubünden,Conservative Democratic Party of Switzerland,7.4,40,779,310,903,1213
+CHE,Switzerland,parliament,2011-10-23,2.0,2,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,779,310,903,602
+CHE,Switzerland,parliament,2011-10-23,0.8,2,200,LdT,Lega dei Ticinesi,Ticino League,8.8,40,779,310,903,1500
+CHE,Switzerland,parliament,2011-10-23,,1,200,one-seat,one seat,one seat,,40,779,310,903,2303
+CHE,Switzerland,parliament,2011-10-23,0.44,1,200,MCR,Mouvement Citoyens Genevois,Geneva Citizens' Movement,8.8,40,779,310,903,2599
+CHE,Switzerland,parliament,2011-10-23,1.27,0,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,779,310,903,1318
+CHE,Switzerland,parliament,2015-10-18,29.39,65,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,995,779,989,750
+CHE,Switzerland,parliament,2015-10-18,18.84,43,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,995,779,989,35
+CHE,Switzerland,parliament,2015-10-18,16.4,33,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,995,779,989,26
+CHE,Switzerland,parliament,2015-10-18,11.65,27,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,995,779,989,531
+CHE,Switzerland,parliament,2015-10-18,7.06,11,200,Grue,Grüne – Écologiste,Greens,1.6886,40,995,779,989,141
+CHE,Switzerland,parliament,2015-10-18,4.63,7,200,GPL-PVL,Grünliberale Partei der Schweiz – Parti Vert-Libéral,Green Liberal Party,2.5,40,995,779,989,308
+CHE,Switzerland,parliament,2015-10-18,4.1,7,200,BDP,Bürgerlich–Demokratische Partei (BDP) Graubünden,Conservative Democratic Party of Switzerland,7.4,40,995,779,989,1213
+CHE,Switzerland,parliament,2015-10-18,2.1,2,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,995,779,989,602
+CHE,Switzerland,parliament,2015-10-18,1.0,2,200,LdT,Lega dei Ticinesi,Ticino League,8.8,40,995,779,989,1500
+CHE,Switzerland,parliament,2015-10-18,0.86,1,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,995,779,989,1167
+CHE,Switzerland,parliament,2015-10-18,,1,200,etc,others,others,,40,995,779,989,2579
+CHE,Switzerland,parliament,2015-10-18,0.32,1,200,MCR,Mouvement Citoyens Genevois,Geneva Citizens' Movement,8.8,40,995,779,989,2599
+CHE,Switzerland,parliament,2015-10-18,1.19,0,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,995,779,989,1318
+CHE,Switzerland,parliament,2019-10-20,25.59,53,200,SVP-UDC,Schweizerische Volkspartei – Union Démocratique du Centre,Swiss People's Party,7.3575,40,1083,995,1212,750
+CHE,Switzerland,parliament,2019-10-20,16.84,39,200,SP-PS,Sozialdemokratische Partei der Schweiz – Parti Socialiste Suisse,Social Democratic Party of Switzerland,1.8319,40,1083,995,1212,35
+CHE,Switzerland,parliament,2019-10-20,15.11,29,200,FDP-PRD,Freisinnig-Demokratische Partei der Schweiz – Parti Radical-Democratique Suisse,Radical Democratic Party,6.3249,40,1083,995,1212,26
+CHE,Switzerland,parliament,2019-10-20,13.2,28,200,Grue,Grüne – Écologiste,Greens,1.6886,40,1083,995,1212,141
+CHE,Switzerland,parliament,2019-10-20,11.38,25,200,KK/CVP,Katholische Konservative / Christlichdemokratische Volkspartei – Conservateurs catholiques  /  Parti démocrate-chrétien,Catholic Conservative / Christian Democratic Peoples Party,4.7288,40,1083,995,1212,531
+CHE,Switzerland,parliament,2019-10-20,7.8,16,200,GPL-PVL,Grünliberale Partei der Schweiz – Parti Vert-Libéral,Green Liberal Party,2.5,40,1083,995,1212,308
+CHE,Switzerland,parliament,2019-10-20,2.08,3,200,EVP-PEP,Evangelische Volkspartei der Schweiz – Parti Populaire Evangelique Suisse,Protestant Peoples Party,4.9248,40,1083,995,1212,602
+CHE,Switzerland,parliament,2019-10-20,2.44,3,200,BDP,Bürgerlich–Demokratische Partei (BDP) Graubünden,Conservative Democratic Party of Switzerland,7.4,40,1083,995,1212,1213
+CHE,Switzerland,parliament,2019-10-20,1.05,1,200,PdA,Partei der Arbeit der Schweiz,Swiss Party of Labour,0.5263,40,1083,995,1212,1167
+CHE,Switzerland,parliament,2019-10-20,,1,200,S,solidaritéS,Solidarity,1.3,40,1083,995,1212,1226
+CHE,Switzerland,parliament,2019-10-20,1.0,1,200,EDU-UDF,Eidgenössisch-Demokratische Union – Union Démocratique Fédérale,Federal Democratic Union of Switzerland,8.6579,40,1083,995,1212,1318
+CHE,Switzerland,parliament,2019-10-20,0.75,1,200,LdT,Lega dei Ticinesi,Ticino League,8.8,40,1083,995,1212,1500
+CHE,Switzerland,parliament,2019-10-20,0.26,0,200,CsP-PCS,Christlich-soziale Partei – Parti chrétien-social,Christian Social Party,6.2,40,1083,995,1212,1012
+CHE,Switzerland,parliament,2019-10-20,0.32,0,200,FGr-ASF,Feministische und grün-alternative Gruppierungen – Alternative socialiste verte et groupements féministes,Feminists and Green-Alternative Groups,2.5,40,1083,995,1212,569
+CHE,Switzerland,parliament,2019-10-20,0.13,0,200,NA|SD,Nationale Aktion – Action Nationale | Schweizer Demokraten – Démocrates Suisses,National Action -- Swiss Democrats,9.4247,40,1083,995,1212,628
+CHE,Switzerland,parliament,2019-10-20,0.22,0,200,MCR,Mouvement Citoyens Genevois,Geneva Citizens' Movement,8.8,40,1083,995,1212,2599

@@ -13,6 +13,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/finland/` | Eduskunta 1919–2023: stemmer og seter i 30 valg, d'Hondt i 13 valgkretser uten utjevning, stemmer uten uttelling per krets, kommunekart 2015–2023 og simulator med regioner eller landsdekkende fordeling. |
 | `land/belgia/` | Kammeret 1919–2024: stemmer og seter i 31 valg, språksplittelsen av partiene, Flandern mot Wallonia over 100 år, d'Hondt med 5 % sperregrense i 11 provinskretser, stemmer per sete, kommunekart 2014–2024 og simulator. |
 | `land/osterrike/` | Nationalrat 1919–2024: stemmer og seter i 29 valg, de omvendte flertallene i 1953 og 1959, tre nivåer med d'Hondt i hele landet og 4 % sperregrense (mandatspeilet 2024 gjenskapt), delstater og regionalkretser 1999–2024, kommunekart 2013–2024 og simulator. |
+| `land/sveits/` | Nationalrat 1902–2023: stemmer og seter i 34 valg, overgangen fra flertallsvalg til forholdsvalg i 1919, de 26 kantonene som separate valgkretser 1971–2023 (stemmer uten sete, stemmeberettigede per sete), listeforbindelsenes effekt, språkregioner, kommunekart 1971–2023 og simulator. |
 | `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
 | `land/usa/` | Representantenes hus 1976–2024 og presidentvalg 1976–2024: stemmer og seter, effektivitetsgap og distriktsgrenser per delstat, valgmannskollegiet og stemmevekt, distriktskart 2024 og simulator for forholdstall og flermannskretser. |
 | `land/canada/` | Underhusvalg 1867–2025: stemmer og seter per parti og provins for alle 45 valg, falske flertall og valg der partiet med flest stemmer tapte, kretskart 2021 (omregnet) og 2025, og simulator for forholdstall og MMP. |
@@ -196,6 +197,19 @@ node tests/osterrike.test.mjs
 ```
 
 Testen sjekker setetallene i alle valg, setekvotene, at delstater og kretser summerer til landstallet, at d'Hondt i hele landet med 4 % sperregrense eller direkte mandat gjenskaper alle valg 1999–2024 eksakt, at den tredelte beregningen gir BMIs mandatspeil for 2024 på alle nivåer, og simulatoren.
+
+## Data for Sveits
+
+1902–1967 nasjonalt er fra ParlGov (CC BY-SA). 1971–2023 er fra Bundesamt für Statistik (BFS), PXWeb-tabellene px-x-1702020000_101, _103, _104 og _105: stemmeberettigede og velgere per kanton og kommune, valgte per parti og kanton, partistemmer og partistyrke per kanton, og partistemmer per kommune regnet om til dagens kommuneinndeling. Kommunegrensene er Eurostat GISCO LAU 2024 (© EuroGeographics) og er ikke sjekket inn, men hentes med skriptet. Kartskriptet bruker kommunenavnene i `kommuner.json`, så `bygg_data.py` må kjøres først.
+
+```bash
+python3 scripts/sveits/hent_data.py
+python3 scripts/sveits/bygg_data.py
+cd scripts/kart && npm run sveits && cd ../..
+node tests/sveits.test.mjs
+```
+
+Testen sjekker setetallene i alle valg, setene i 2023, at kantonene summerer til landstallene per parti og til partistyrken, at listeforbindelsene flytter seter uten å endre summen, kommunedataene, og at simulatoren alltid fordeler 200 seter.
 
 ## Kartet
 

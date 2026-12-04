@@ -1,0 +1,167 @@
+{
+ "bfs/104.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_104/px-x-1702020000_104.px",
+  "sha256": "44ea6d46c8409d9b4fada7d192fdc09eb7e0f90e4fdf948b2c3e35db30203ff2",
+  "bytes": 425061
+ },
+ "bfs/103.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_103/px-x-1702020000_103.px",
+  "sha256": "66170f1e8af021160ba75322f33943fc85bab293a77ecf1c6b1659681b54ec36",
+  "bytes": 128791
+ },
+ "bfs/101_2023.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "50e91c68725840e8669b6ef451501b6b3abff517fd20a3efa3347d5d67aab502",
+  "bytes": 135916
+ },
+ "bfs/105_2023.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "70236e0920c03214cdbb33385232153a807f20ff5ca946daa7e149371d19ec04",
+  "bytes": 868704
+ },
+ "bfs/101_2019.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "17ead8d492a45b602b1b1368970468598b481676b5e79e420f0762fbd34e2c0d",
+  "bytes": 135517
+ },
+ "bfs/105_2019.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "0eea131f79ce1a6a1a7d659344ca91a1654b8f4af2d1ff1e7a4da177aa90f025",
+  "bytes": 835671
+ },
+ "bfs/101_2015.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "b0980bc8772ff10a74de976c13f26bf9c2d0897d5df6d1be53593d185bf3cc54",
+  "bytes": 135698
+ },
+ "bfs/105_2015.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "d18c114b763140a6e03a40ea19318a50d585935fecce5c342edc7abb364c4ca4",
+  "bytes": 844898
+ },
+ "bfs/101_2011.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "114dc8b88a75e562e0e50f75d24f1593c787b4afdcb39551e33a83335470fbf3",
+  "bytes": 135846
+ },
+ "bfs/105_2011.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "9883f9979f26a8d0b65be06b95afe0e051038214d33ab716b5000b02507c6435",
+  "bytes": 823956
+ },
+ "bfs/101_2007.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "dabb87f2f8a3fe63c8bd5a65972a835024ba710e38990146c931bc3bec41a992",
+  "bytes": 137419
+ },
+ "bfs/105_2007.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "30b5524722d5171be14b66af1f70b19eb4f49ec129d735e445a3a22c6d631086",
+  "bytes": 882663
+ },
+ "bfs/101_2003.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "bae5735e29af95848917f6419f2640cdb0083563be24ffe16d2dc3dd547c2d70",
+  "bytes": 136350
+ },
+ "bfs/105_2003.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "e42b54b4703b4efbd0e4061f2d9d6636a806961275bddba903466d5ae2e861ab",
+  "bytes": 890170
+ },
+ "bfs/101_1999.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "a5a0f3ea601748f345fedae215009c781a830fc66442ca8f8b02796fb18200d2",
+  "bytes": 136724
+ },
+ "bfs/105_1999.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "a4e0bb953858daf104d4e1822a0d486de4910c24f4a489c42717ac0d18190a65",
+  "bytes": 879488
+ },
+ "bfs/101_1995.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "797c5c5e8bd2779dca1cd21fb0bc6e6f38e6c764699a117b1dfbf4f9b07b4ea0",
+  "bytes": 136380
+ },
+ "bfs/105_1995.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "9b0936665fbbff7e33ff07667c7b10cdb637113e9f5175a2f07bbeddbbf38a3c",
+  "bytes": 841900
+ },
+ "bfs/101_1991.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "c65ba8b684a8869d9f7f8f00324075479adf5769f852b627e43a8ff07c5dd4b0",
+  "bytes": 137029
+ },
+ "bfs/105_1991.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "0009faaf8a4643bff70ea825ac99a2c433d2c0d541b7320b9407e4bb3622c2ed",
+  "bytes": 871593
+ },
+ "bfs/101_1987.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "d04c04a9b98234bf053053d1a2a82db9a85f170fd773e98694cb1ea2eb005320",
+  "bytes": 138285
+ },
+ "bfs/105_1987.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "287c7a29984bc0dff4746edf5ee59af2dccaa884818a2dddf496afb55d303421",
+  "bytes": 872523
+ },
+ "bfs/101_1983.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "73b2468ecc18c00ed9cc097d21766580e01687e8dcc0f3dd2cc11deea2dc39a0",
+  "bytes": 136372
+ },
+ "bfs/105_1983.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "b3c6e9170d2d2863032dad57faa29369920339d89e91b744f9796912e40ceb68",
+  "bytes": 917126
+ },
+ "bfs/101_1979.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "0d96e9c579286dc6d8852f9b7fd62a6b9ccf4d38ad6275f3f55681d5c81dcfea",
+  "bytes": 138295
+ },
+ "bfs/105_1979.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "722b18b8b6d55b4ac2cc5b460fb9adcfa3e8f264a75d0be9460a9c68ab5384cb",
+  "bytes": 919673
+ },
+ "bfs/101_1975.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "0c8110ef787e6e1ee1b4f15a0f1e9448ab0d0b7cc1f81b7f5deaf969ec1a81cb",
+  "bytes": 135720
+ },
+ "bfs/105_1975.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "b5186b0e15100e1523e75cf9ae9ec6eb6ce976732bda8c7b2c23c9a8906f1c27",
+  "bytes": 884143
+ },
+ "bfs/101_1971.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_101/px-x-1702020000_101.px",
+  "sha256": "dfa9a8157493f06fb2ce650fbca65ca125a99476c171a38b58f975dbc702b069",
+  "bytes": 136809
+ },
+ "bfs/105_1971.json": {
+  "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1702020000_105/px-x-1702020000_105.px",
+  "sha256": "41259f85f82c22cce6dd02c4bd152998d4f2a6aab3404d4e469a6be18171b9aa",
+  "bytes": 943063
+ },
+ "parlgov_che.csv": {
+  "url": "https://parlgov.org/data/parlgov-development_csv-utf-8/view_election.csv",
+  "sha256": "d62a1bb949e7dbc819c6a874e32fbe896f5486529a7a07f9b607c1f3d77c9e44",
+  "bytes": 62439
+ },
+ "parlgov_che_valg.csv": {
+  "url": "https://parlgov.org/data/parlgov-development_csv-utf-8/election.csv",
+  "sha256": "8b71d5a7d6d8add63ec5ab78c91a3badf1e0ba2b6cbbe9413e9a42d55bb07e42",
+  "bytes": 4896
+ },
+ "kart/lau_2024.json": {
+  "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+  "sha256": "3493a818d7977e403d4b51b532db7bf856bfa6b55886cc566618c6f35381cbb4",
+  "bytes": 20903217
+ }
+}

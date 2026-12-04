@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sveits · Nationalrat</title>
+  <meta name="description" content="Valg til det sveitsiske Nationalrat 1902–2023: fra flertallsvalg til forholdsvalg i 26 kantoner, listeforbindelser, enmannskantoner, språkregioner, kommunekart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <style>
+    .kom-map .sjo { fill: var(--surface-2); stroke: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kantoner" class="hide-sm">Kantoner</a>
+        <a href="#forbindelser" class="hide-sm">Listeforbindelser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Sveits · Nationalrat 1902–2023</div>
+        <h1>Forholdsvalg i Zürich, flertallsvalg i Uri</h1>
+        <p class="lead muted">De 200 setene i Nationalrat fordeles på de 26 kantonene etter folketall, og hver kanton er en egen valgkrets. Der fordeles setene etter Hagenbach-Bischoffs metode (samme resultat som d'Hondt), og listene kan inngå forbindelser med hverandre. Det er ingen sperregrense og ingen utjevning, så setefordelingen i landet er summen av 26 separate valg. Zürich velger 36 representanter, mens seks kantoner bare har ett sete og i praksis har flertallsvalg. Studien dekker alle valg fra 1902, kantonene og kommunene fra 1971.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Rimelig godt i sum</h3>
+            <p>Overgangen til forholdsvalg i 1919 var et brudd: under flertallsvalgene 1902–1917 var Gallagher-indeksen i snitt 11,4, og FDP hadde 55–63 prosent av setene med 41–56 prosent av stemmene. Siden 1919 har snittet vært 3,2. Med d'Hondt i hele landet som én valgkrets ville indeksen siden 1971 vært 1,2–2,6.</p>
+          </div>
+          <div>
+            <h3>Små kantoner er i praksis flertallsvalg</h3>
+            <p>Uri, Obwalden, Nidwalden, Glarus og begge Appenzell har ett sete hver. I 2023 ga over halvparten av stemmene i Glarus, Nidwalden og Appenzell Ausserrhoden ikke sete, og i Jura med to seter like mye. I hele landet gikk 11 prosent av stemmene til partier som ikke fikk sete i kantonen der de ble avgitt.</p>
+          </div>
+          <div>
+            <h3>Listeforbindelser hjelper de små</h3>
+            <p>Lister som er forbundet, regnes som én liste i første runde av fordelingen. Det lar mindre partier samle restene sine. SVP inngår sjelden slike forbindelser og fikk i 2011 ni seter færre enn d'Hondt på partienes stemmer ville gitt, i 2015 og 2019 seks færre. GLP fikk fem seter ekstra både i 2011 og 2019.</p>
+          </div>
+          <div>
+            <h3>Seter etter innbyggere, ikke velgere</h3>
+            <p>Setene fordeles etter hele folketallet, også de rundt 25 prosent som ikke er sveitsiske borgere. I Genève var det 23 100 stemmeberettigede per sete i 2023, i Bern 31 100. Valgdeltakelsen har falt fra 80 prosent i 1919 til 47 prosent i 2023. Kvinner fikk stemmerett ved nasjonale valg først i 1971.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2023</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Nationalrat</h3><p class="small muted">Til venstre: det faktiske Nationalrat. Til høyre: de samme setene fordelt med d'Hondt på stemmene i hele landet, som om Sveits var én valgkrets.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser partistyrken, mørk stolpe seteandelen. Tallet til høyre er seter sammenlignet med fordelingen i hele landet.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis partiene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1902–2023</div>
+        <h2 id="tid-tittel">Fire like store partier, så SVP</h2>
+        <p class="narrow muted">Fra 1919 til slutten av 1980-tallet var FDP, SP og de katolsk-konservative (senere CVP, nå Mitte) omtrent like store, med SVP (til 1971 BGB) som et klart mindre fjerde parti. Fra 1959 til 2003 delte de fire forbundsrådet etter «trylleformelen» 2–2–2–1. Fra 1991 vokste SVP fra 12 til 29 prosent, og i 2003 fikk partiet sitt andre sete i forbundsrådet. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Tapte stemmer</button>
+              <button type="button" data-v="enp" aria-pressed="false">Antall partier</button>
+              <button type="button" data-v="top" aria-pressed="false">Største parti</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene (fra 1971 BFS' partistyrke) eller setene.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kantoner" aria-labelledby="kt-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kantonene 1971–2023</div>
+        <h2 id="kt-tittel">Fra ett sete til 36</h2>
+        <p class="narrow muted">Hver kanton får minst ett sete, og resten fordeles etter folketallet. Med to seter må et parti ha rundt en tredjedel av stemmene for å være sikker på et sete, med 36 seter under 3 prosent. Den omtrentlige terskelen er 100 % / (seter + 1).</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="kt"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Stemmer uten uttelling, <span id="kt-year">2023</span></h3><p class="small muted">Hvert punkt er en kanton: antall seter (vannrett, logaritmisk) og andelen av stemmene som gikk til partier uten sete i kantonen. Kurven er den omtrentlige terskelen.</p></figcaption>
+            <div id="kt-scatter"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmeberettigede per sete</h3><p class="small muted">Setene fordeles etter folketall, også innbyggere uten stemmerett. Kantoner med mange utlendinger, som Genève og Vaud, får derfor flere seter per velger. Appenzell Innerrhoden er liten og har minstesetet.</p></figcaption>
+            <div id="kt-price"></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="lang-title">Tyskspråklige kantoner</h3><p class="small muted">Partistyrke i kantonene gruppert etter flertallsspråket. Fribourg og Valais er regnet som fransktalende, Bern og Graubünden som tysktalende.</p></figcaption>
+            <div class="seg" role="group" aria-label="Språkregion" data-seg="lang">
+              <button type="button" data-v="D" aria-pressed="true">Tysk</button>
+              <button type="button" data-v="F" aria-pressed="false">Fransk</button>
+              <button type="button" data-v="I" aria-pressed="false">Italiensk (Ticino)</button>
+            </div>
+          </div>
+          <div id="lang-chart" class="chart"></div>
+          <div class="legend-row small" id="lang-legend"></div>
+        </figure>
+        <div class="region-grid" id="kt-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="forbindelser" aria-labelledby="lf-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Listeforbindelser 1971–2023</div>
+        <h2 id="lf-tittel">Hvem vinner på å slå seg sammen?</h2>
+        <p class="narrow muted">I hver kanton kan listene inngå forbindelser (Listenverbindungen). Setene fordeles først mellom forbindelsene, så mellom listene i hver forbindelse. Figuren sammenligner de faktiske setene med d'Hondt brukt på partienes samlede stemmer i hver kanton. Forskjellen skyldes nesten bare listeforbindelser, men også at lokale lister som BFS regner til samme parti, kan ha stilt hver for seg. Positive tall betyr flere seter enn partiets stemmer alene ville gitt.</p>
+        <figure class="card fig">
+          <figcaption><h3>Seter vunnet eller tapt, netto</h3><p class="small muted">Faktiske seter minus d'Hondt per kanton uten forbindelser.</p></figcaption>
+          <div id="lf-chart" class="chart"></div>
+          <div class="legend-row small" id="lf-legend"></div>
+        </figure>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="lf"></div>
+        <figure class="card fig">
+          <figcaption><h3>Kantonene der forbindelsene flyttet seter, <span id="lf-year">2023</span></h3></figcaption>
+          <div class="table-wrap" id="lf-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kommunene 1971–2023</div>
+        <h2 id="kart-tittel">SVP på landet, venstresiden i byene og i vest</h2>
+        <p class="narrow muted">BFS har regnet om resultatene til dagens kommuner, så alle valg fra 1971 kan vises på samme kart. Partiandelene i en kommune er andelen av partistemmene der. Innsjøene er tegnet grå.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+          </div>
+          <label class="kom-search">Finn kommune
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="ch-map" style="aspect-ratio: 8 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en kommune</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Hele landet, Sainte-Laguë eller en sperregrense</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på partistemmene i kantonene 1971–2023. «26 kantoner» er dagens ordning uten listeforbindelser. «Hele landet» bruker partistyrken i hele landet. Med Sainte-Laguë gir det de samme partitallene som «dobbelt Pukelsheim», som Zürich, Aargau og flere andre kantoner bruker i sine egne valg: setene per parti bestemmes i hele kantonen og fordeles deretter på valgkretsene. Kantoner med stille valg beholder de faktiske setene. «Andre» er mange små lister og får ikke seter.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="cantons">26 kantoner (dagens, uten forbindelser)</option>
+                <option value="national">Hele landet</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt / Hagenbach-Bischoff (dagens)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense i hele landet: <output id="sim-thr-out">ingen</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1971–2023</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket), d'Hondt per kanton uten forbindelser (stiplet) og den faktiske fordelingen (grå).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Nasjonalt 1902–1967:</strong> ParlGov (parlgov.org, CC BY-SA): stemmeandel og seter per parti, og stemmeberettigede og avgitte stemmer. Før 1919 har ParlGov bare gyldige stemmer, og de er brukt til valgdeltakelsen. Stemmer som ParlGov ikke fordeler på partier, er regnet som andre. I 1939 var det stille valg i flere kantoner, og tallene dekker bare kantonene som stemte.</li>
+          <li><strong>1971–2023, kantoner og kommuner:</strong> Bundesamt für Statistik (BFS), PXWeb-tabellene px-x-1702020000_101, _103, _104 og _105: stemmeberettigede og velgere, valgte per parti og kanton, partistemmer og partistyrke per kanton, og partistemmer per kommune med dagens kommuneinndeling.</li>
+          <li><strong>Partistyrke:</strong> Hver velger har like mange stemmer som kantonen har seter. BFS deler derfor partistemmene på antall seter i kantonen («fiktive velgere») før de summeres for hele landet. Partistyrken i landet og simulatoren for hele landet bruker de fiktive velgerne, og fordelingen i hver kanton bruker partistemmene.</li>
+          <li><strong>Stille valg:</strong> Når det ikke er flere kandidater enn seter, blir det ingen avstemning. Det gjelder blant annet Zug 1971, Appenzell Ausserrhoden 1979 og 1987, Obwalden 1999 og Nidwalden 2007. Kantonene er utelatt fra stemmetallene og beholder setene sine i simulatoren.</li>
+          <li><strong>Kart:</strong> Eurostat GISCO, LAU 2024 (© EuroGeographics). Kantongrensene er grensene mellom kommuner i ulike kantoner.</li>
+        </ul>
+        <h3>Partier</h3>
+        <ul>
+          <li>Mitte omfatter de katolsk-konservative og CVP. BDP (2008–2020) er egen serie. Etter sammenslåingen i 2021 er BDP en del av Mitte. FDP omfatter fra 2011 de liberale (LPS), som gikk inn i FDP i 2009.</li>
+          <li>SVP omfatter BGB (bonde-, håndverks- og borgerpartiet) før 1971. De grønne omfatter de feministiske og grønn-alternative listene (FGA). Ytre venstre samler PdA (før 1944 kommunistpartiet), POCH, Solidarités og Partito socialista autonomo. Nasjonal høyre samler Nationale Aktion/Schweizer Demokraten, Republikanerne og Autopartei/Freiheits-Partei. Lega dei Ticinesi og Mouvement citoyens genevois er én serie.</li>
+          <li>Gallagher-indeksen er regnet mellom partistyrken og seteandelen i hele landet. Tapte stemmer er andelen av de fiktive velgerne i kantoner med avstemning som stemte på partier uten sete i kantonen.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/sveits.test.mjs</code> kontrollerer setetallene i alle valg, at kantonenes seter summerer til 200 og til landstallene per parti, setene i 2023, at stemmene i kantonene summerer til landstallene, og at simulatoren alltid fordeler 200 seter.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Bundesamt für Statistik (BFS), ParlGov (CC BY-SA), Eurostat GISCO (© EuroGeographics).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="sveits.js"></script>
+</body>
+</html>
