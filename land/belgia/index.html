@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Belgia · Kammervalg</title>
+  <meta name="description" content="Valg til det belgiske Kammeret 1919–2024: to partisystemer, d'Hondt med 5 % sperregrense i små provinskretser, regioner, kommunekart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#regioner" class="hide-sm">Regioner</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Belgia · Kammeret 1919–2024</div>
+        <h1>Ett parlament, to partisystemer</h1>
+        <p class="lead muted">De 150 setene i det belgiske Kammeret fordeles med d'Hondt i 11 valgkretser, med 5 prosent sperregrense i hver krets og uten utjevningsmandater. Siden de store partiene delte seg etter språk mellom 1968 og 1978, stemmer flamlendere og franskspråklige på helt forskjellige partier. Bare PVDA-PTB stiller i hele landet. Det er stemmeplikt. Studien dekker alle 31 valg fra 1919 til 2024, valgkretsene 2003–2024 og kommunene 2014–2024.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Stort sett, men skjevere etter 2003</h3>
+            <p>Gallagher-indeksen har i snitt vært 3,6 siden 1919, men 4,7 etter at landet i 2003 gikk over til 11 provinskretser med 5 prosent sperregrense. Med forholdstall på landsbasis ville skjevheten i 2024 vært 3,4 i stedet for 4,7.</p>
+          </div>
+          <div>
+            <h3>Flamlendere og vallonere har ulike partier</h3>
+            <p>Siden 1978 har det ikke funnets noe stort parti som stiller i hele landet. En velger i Gent kan ikke stemme på PS, og en velger i Liège kan ikke stemme på N-VA. Det største partiet fikk 16,7 prosent i 2024, og det effektive antallet partier i Kammeret er over 9, blant de høyeste i verden.</p>
+          </div>
+          <div>
+            <h3>Små kretser straffer de små partiene</h3>
+            <p>I Brabant wallon med 5 seter ga 30 prosent av stemmene ikke sete i 2024, i Luxembourg med 4 seter 20 prosent. I Antwerpen og Oost-Vlaanderen var andelen under 3 prosent. Med landsdekkende fordeling i 2024 ville MR fått 16 seter i stedet for 20, og N-VA 27 i stedet for 24.</p>
+          </div>
+          <div>
+            <h3>En stemme i Brussel veier mer</h3>
+            <p>Setene fordeles etter folketall, ikke etter velgere. Brussel har mange innbyggere uten belgisk statsborgerskap, så i 2024 kostet et sete 32 400 stemmer der, mot 50 000 i Flandern. Stemmeplikten gir valgdeltakelse på rundt 90 prosent, men 5–8 prosent av stemmene er blanke eller ugyldige.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Kammeret</h3><p class="small muted">Til venstre: det faktiske Kammeret. Til høyre: de samme setene fordelt med d'Hondt på landsbasis, uten valgkretser og sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til landsdekkende fordeling.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis partiene og listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1919–2024</div>
+        <h2 id="tid-tittel">Fra tre partier til tolv</h2>
+        <p class="narrow muted">Fram til 1960-tallet var Belgia et trepartisystem med katolikker, sosialister og liberale. Språkstriden delte først de kristelige (1968), så de liberale (1971) og sosialistene (1978). Antallet partier i Kammeret økte fra 5 til 12–13. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="enp" aria-pressed="false">Antall partier</button>
+              <button type="button" data-v="top" aria-pressed="false">Største parti</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+              <button type="button" data-v="blank" aria-pressed="false">Blanke</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene. Samme farge, ulik nyanse: de flamske og franskspråklige partiene som kom ut av de gamle nasjonale partiene.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="regioner" aria-labelledby="reg-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Regionene 1919–2024</div>
+        <h2 id="reg-tittel">Flandern og Wallonia har alltid stemt ulikt</h2>
+        <p class="narrow muted">Partiene er slått sammen til familier, slik at for eksempel CD&amp;V og Les Engagés regnes som kristendemokrater. I Flandern var de kristelige størst fram til 1990-tallet, og fra 2010 har N-VA og Vlaams Belang vært de to største. I Wallonia har sosialistene vært størst i alle valg unntatt 2007 og 2024, da MR var større. Brussel er her regnet sammen med Halle-Vilvoorde, slik den gamle valgkretsen var, for at tallene skal kunne sammenlignes over tid.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="reg-title">Flandern</h3><p class="small muted">Andel av stemmene per partifamilie.</p></figcaption>
+            <div class="seg" role="group" aria-label="Region" data-seg="region">
+              <button type="button" data-v="F" aria-pressed="true">Flandern</button>
+              <button type="button" data-v="W" aria-pressed="false">Wallonia</button>
+              <button type="button" data-v="B" aria-pressed="false">Brussel-Halle-Vilvoorde</button>
+            </div>
+          </div>
+          <div id="region-chart" class="chart"></div>
+          <div class="legend-row small" id="region-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Avstanden mellom regionene</h3><p class="small muted">Halvparten av summen av forskjellene i partifamilienes stemmeandel mellom Flandern og Wallonia (prosentpoeng). 0 betyr at regionene stemmer likt, 100 at de stemmer på helt forskjellige partier. Familiene er de samme på begge sider, så tallet måler ulik politisk tyngde, ikke at partiene har ulike navn.</p></figcaption>
+          <div id="region-gap" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 2003–2024</div>
+        <h2 id="krets-tittel">Fra Luxembourg med 4 seter til Antwerpen med 24</h2>
+        <p class="narrow muted">Siden 2003 er hver provins en valgkrets, og et parti må ha 5 prosent i kretsen for å være med. Fram til 2010 var Brussel og Halle-Vilvoorde én krets (BHV), og Leuven var egen krets. Den omtrentlige terskelen er 75 % / (seter + 1), og den er høyere enn 5 prosent i alle kretser med færre enn 14 seter.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="dist"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Stemmer uten uttelling, <span id="dist-year">2024</span></h3><p class="small muted">Hvert punkt er en valgkrets: antall seter (vannrett) og andelen av stemmene som gikk til partier uten sete i kretsen (loddrett). Den grå kurven er den omtrentlige terskelen, den stiplede linjen sperregrensen på 5 prosent.</p></figcaption>
+            <div id="dist-scatter"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer per sete</h3><p class="small muted">Gyldige stemmer per sete i hver valgkrets. Setene fordeles etter folketall, så kretser med mange innbyggere uten stemmerett får billige seter.</p></figcaption>
+            <div id="dist-price"></div>
+            <div class="legend-row small"><span><i class="key" style="background:#e0b400"></i>Flandern</span><span><i class="key" style="background:#d2232a"></i>Wallonia</span><span><i class="key" style="background:#4a6fb5"></i>Brussel (BHV til 2010)</span></div>
+          </figure>
+        </div>
+        <div class="region-grid" id="dist-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kommunene 2014–2024</div>
+        <h2 id="kart-tittel">Språkgrensen går rett gjennom kartet</h2>
+        <p class="narrow muted">Nord for språkgrensen vinner N-VA eller Vlaams Belang nesten overalt, sør for den PS, MR eller Les Engagés. I Brussel er PVDA-PTB, MR og PS størst. Velg år og mål, eller vis valgkretsene med andelen stemmer uten uttelling.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            <button type="button" data-v="lost" aria-pressed="false">Tapte stemmer (kretser)</button>
+          </div>
+          <label class="kom-search">Finn kommune
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="be-map" style="aspect-ratio: 6 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en kommune</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Regioner, hele landet eller en annen sperregrense</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på stemmene i hver valgkrets 2003–2024. «Tre regioner» slår sammen kretsene i Flandern, Wallonia og Brussel (BHV til 2010). Dagens regler (d'Hondt og 5 prosent i hver krets) gjenskaper 2014, 2019 og 2024 eksakt. I 2003–2010 kunne lister i BHV slå seg sammen med partiets liste i Leuven eller Brabant wallon ved fordelingen, og der avviker simuleringen med noen få seter.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="district">11 valgkretser (dagens)</option>
+                <option value="regions">Tre regioner</option>
+                <option value="national">Hele landet</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt (dagens)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">5 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="5">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 2003–2024</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med dagens regler på de samme kretstallene (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Nasjonalt 1919–1999:</strong> ParlGov (parlgov.org, CC BY-SA): stemmeandel og seter per parti. Valgene før 1919 er utelatt fordi bare halve kammeret ble fornyet om gangen, og fordi noen velgere hadde flere stemmer.</li>
+          <li><strong>Valgkretser 2003–2024, regioner og kommuner:</strong> det offisielle resultatarkivet til FOD Binnenlandse Zaken / SPF Intérieur (api.electionresults.belgium.be), med stemmer og seter per liste. I 2003 mangler setene for Vest-Flandern på kretsnivå. De er regnet ut som landstallet minus de andre kretsene.</li>
+          <li><strong>Regioner:</strong> arkivets stemmer per arrondissement (1919–1991), valgkrets (1995–1999) og kanton (2003–2024). Arkivet har noen få avvik i eldre år (blant annet 1958 og 1968), så regionstallene før 1970 er omtrentlige.</li>
+          <li><strong>Valgdeltakelse og blanke:</strong> samme arkiv, landsnivå. Gyldige, blanke og ugyldige stemmer delt på stemmeberettigede. I 1932 og 1939 er landstallet inkonsistent med listene, og kretssummene er brukt. 1919, 1925 og 1958 mangler.</li>
+          <li><strong>Kart:</strong> Eurostat GISCO, LAU 2014 og 2024 (© EuroGeographics). Valgkretsene er slått sammen fra kommunene.</li>
+        </ul>
+        <h3>Partier</h3>
+        <ul>
+          <li>De gamle nasjonale partiene er egne serier fram til de delte seg: de kristelige til 1968, de liberale til 1971 og sosialistene til 1978. Deretter følges de flamske og franskspråklige partiene hver for seg: CD&amp;V og Les Engagés, Open Vld og MR, Vooruit og PS, Groen og Ecolo.</li>
+          <li>N-VA-serien omfatter Frontpartij, VNV og Volksunie. Kartellet CD&amp;V/N-VA i 2007 er regnet som CD&amp;V. PVDA-PTB omfatter kommunistpartiet. DéFI-serien omfatter FDF og Rassemblement wallon.</li>
+          <li>Gallagher-indeksen er regnet mellom partienes andel av stemmene og setene nasjonalt. Antall partier er det effektive antallet partier i Kammeret (Laakso–Taagepera, regnet på seter).</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/belgia.test.mjs</code> kontrollerer setetallene i alle valg og kretser, setene per parti i 2024, at d'Hondt med 5 prosent i hver krets gjenskaper 2014, 2019 og 2024 eksakt, og at avvikene 2003–2010 bare gjelder Brabant-kretsene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: FOD Binnenlandse Zaken / SPF Intérieur (resultatarkivet), ParlGov (CC BY-SA), Eurostat GISCO (© EuroGeographics).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="belgia.js"></script>
+</body>
+</html>

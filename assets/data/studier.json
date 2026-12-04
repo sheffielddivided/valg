@@ -143,6 +143,18 @@
         "d'Hondt",
         "Ingen utjevning"
       ]
+    },
+    {
+      "id": "056",
+      "navn": "Belgia",
+      "url": "land/belgia/",
+      "periode": "1919–2024",
+      "ingress": "Kammervalg med d'Hondt og 5 prosent sperregrense i 11 provinskretser. Ett parlament, men to partisystemer: hvor godt speiler setene velgerne i Flandern, Wallonia og Brussel?",
+      "tags": [
+        "Listevalg",
+        "d'Hondt",
+        "To partisystemer"
+      ]
     }
   ]
 }

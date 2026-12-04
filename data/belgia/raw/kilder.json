@@ -1,0 +1,232 @@
+{
+ "api/chamber.json": {
+  "url": "https://api.electionresults.belgium.be/election?Types=Chamber&PageSize=500",
+  "sha256": "829c3bc6a181af6605e8eac09d07e757966d645cb1e3fe92d86b6438951d7e4a",
+  "bytes": 2611
+ },
+ "api/1894-10-14.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40981&Detailed=true",
+  "sha256": "435b6ee143bc4f25cdb105e6ad8a14e46512a63802f76c923bfff29e9bd8ddbd",
+  "bytes": 35940
+ },
+ "api/1896-07-12.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40980&Detailed=true",
+  "sha256": "6d3039e99d13df3e8a3323eb4e9f06b48a29469e05bb0307cdd7c93b492bc221",
+  "bytes": 19006
+ },
+ "api/1898-05-22.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40979&Detailed=true",
+  "sha256": "f14562d3240d1439093cca6e4b917122369529b299a13f796f033effaa7cac3a",
+  "bytes": 17793
+ },
+ "api/1900-05-27.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40978&Detailed=true",
+  "sha256": "7da362a518ee27ae46657ec47f43d7e3435573abdb0176f1fd03dde86af84dd6",
+  "bytes": 37151
+ },
+ "api/1902-05-25.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40977&Detailed=true",
+  "sha256": "28e245afb66466fd777aa84f887cc76d8a5803b28e76c08849055bb64d598f15",
+  "bytes": 88283
+ },
+ "api/1904-05-29.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40976&Detailed=true",
+  "sha256": "c37eded70f60bdea31e5e15913ceb4e0514213983efa0b847e171ce99fa567d6",
+  "bytes": 16858
+ },
+ "api/1906-05-27.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40975&Detailed=true",
+  "sha256": "9a081abbfd9054fdfd770f76954ff8e9392ee9e142eb43de2cf7c2aba78e86c8",
+  "bytes": 17250
+ },
+ "api/1908-05-24.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40974&Detailed=true",
+  "sha256": "eaea0cc608602ed20e91890884b4530fac87515e6d8d39029c9e7ded2f0bf86d",
+  "bytes": 17748
+ },
+ "api/1910-05-22.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40973&Detailed=true",
+  "sha256": "14913103a1bd6d84476e4ca911d9914daa4b306a1a075dbc451d19ff59745adf",
+  "bytes": 17466
+ },
+ "api/1912-06-12.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40972&Detailed=true",
+  "sha256": "472e1c2114a3ac4ab4baca6fa1bcd50d4b0b55c010d53da4e5b6db42c2dfa9a3",
+  "bytes": 28904
+ },
+ "api/1914-05-24.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40971&Detailed=true",
+  "sha256": "0a78c6ca3b2073fac5659999659f44bf9072c6e80ad8597c6fe758853d8c6b7e",
+  "bytes": 14524
+ },
+ "api/1919-11-16.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40970&Detailed=true",
+  "sha256": "a7ede61d8ca121bfe5b8450437b975d283a479d6245cb4189e39521a25d0b907",
+  "bytes": 40080
+ },
+ "api/1921-11-20.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40969&Detailed=true",
+  "sha256": "174c47a60d74d10d8f19af291bbb8b72b9eabca5ab8de52f7c7112d3234f3533",
+  "bytes": 43877
+ },
+ "api/1925-04-15.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40968&Detailed=true",
+  "sha256": "dccbcb581adf2c422523494e8212e1df59293cc1d908cab4ddeaddd77c39fc98",
+  "bytes": 221109
+ },
+ "api/1929-05-26.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40967&Detailed=true",
+  "sha256": "26cbe9945b3b1d33e9922983b7208562b61dea5d9d3c82b7a7608e46a317f9f6",
+  "bytes": 42774
+ },
+ "api/1932-11-27.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40966&Detailed=true",
+  "sha256": "e33e66a4917edb381c19f02ca7e72c31001ff9ca9d87ceef9b999ed59c25c06a",
+  "bytes": 244912
+ },
+ "api/1936-05-24.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40965&Detailed=true",
+  "sha256": "7821f7e1c64f47ac1e78b97c88834f5c0b30c663f8af39c495af9de2b28be76d",
+  "bytes": 274918
+ },
+ "api/1939-04-12.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40964&Detailed=true",
+  "sha256": "0ed2d9ca21da2f5b9a7b98bc013defe00715dba2598c5894421f3a82bd1f464f",
+  "bytes": 233124
+ },
+ "api/1946-02-17.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40936&Detailed=true",
+  "sha256": "202ab196892b70b71cf65c3a9aabd582a26482400e5c22b27ae44610ef6e335d",
+  "bytes": 238616
+ },
+ "api/1949-06-26.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40935&Detailed=true",
+  "sha256": "616c7be03f5ac67a323660cf8dc8c0b3554f6396c5d187b2d23a8b936880ac84",
+  "bytes": 259556
+ },
+ "api/1950-06-14.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40934&Detailed=true",
+  "sha256": "a18e43205a8e3bdbd43582e964470a328f1eea6fcdffcbc5a957b02f5407cbc6",
+  "bytes": 198373
+ },
+ "api/1954-04-11.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40933&Detailed=true",
+  "sha256": "2ca05faa6d9bc57bf3c14c2e16e75c7f2e1cbfa66a551528db685f38f12ab999",
+  "bytes": 234963
+ },
+ "api/1958-06-01.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40932&Detailed=true",
+  "sha256": "70d8677e837deb98225e200e52a8163ed5a1c7a2a44b0d6631493987fadba218",
+  "bytes": 208106
+ },
+ "api/1961-03-26.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40931&Detailed=true",
+  "sha256": "a8af81924767f15005e4482888e36816564129301e9c3eb8d43391c6957524fc",
+  "bytes": 258236
+ },
+ "api/1965-05-23.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40930&Detailed=true",
+  "sha256": "9c9013807ea557ea35cc653c1f690c24ba7fafc65a423b784d01973315fe32f8",
+  "bytes": 286241
+ },
+ "api/1968-03-31.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40929&Detailed=true",
+  "sha256": "7e9b3beec42883c42c67a67838e234dcdebacd8391603d5ae20d199d87cef6a4",
+  "bytes": 257332
+ },
+ "api/1971-11-07.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40928&Detailed=true",
+  "sha256": "24c124176d569151938a78bef1358d9eb3d034675bbd9f70613db307a26078df",
+  "bytes": 248200
+ },
+ "api/1974-03-10.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40927&Detailed=true",
+  "sha256": "3c708c3c070135ae7f558a1eec357be58d679d2f181c37b670071247c98f784f",
+  "bytes": 276658
+ },
+ "api/1977-04-17.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40926&Detailed=true",
+  "sha256": "38f938060cb2ca5ced5c010310c6ee2606d9df4b2cefff4e8d45e0b1f3b5bcdd",
+  "bytes": 303491
+ },
+ "api/1978-12-17.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40956&Detailed=true",
+  "sha256": "484a3ef0666b3136fa28b8dafcf629ca223449d74be638a17a9b6f064598b4e8",
+  "bytes": 338713
+ },
+ "api/1981-11-08.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40925&Detailed=true",
+  "sha256": "c6c26e334c25702f80c7b8c88ea7a0018c576d1588c9530665b76c45e207c842",
+  "bytes": 388170
+ },
+ "api/1985-10-13.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40924&Detailed=true",
+  "sha256": "dbf69741fd22f24effed9a9bdbcec76984e956062928077a47dbee724cc85e91",
+  "bytes": 409949
+ },
+ "api/1987-12-13.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40923&Detailed=true",
+  "sha256": "e2e6542515889ea54d5bfb514e87134af20ce24405b224f7fefbbcbf4680de13",
+  "bytes": 352364
+ },
+ "api/1991-11-24.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40922&Detailed=true",
+  "sha256": "75b2d368018f178f264ac540465351d97b6d111f4a56ecfcd9404334929f1d6f",
+  "bytes": 355944
+ },
+ "api/1995-05-21.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40921&Detailed=true",
+  "sha256": "aef41bd3841304ea46e247cf8ed41f047dbd65dbc0d790345ed752c09d2db967",
+  "bytes": 432321
+ },
+ "api/1999-06-13.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=40920&Detailed=true",
+  "sha256": "9770cf28bb06ed39ba0860306c4d8a1f57dd1fa25716c129f382eace8a88a1a4",
+  "bytes": 429879
+ },
+ "api/2003-05-18.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=41000&Detailed=true",
+  "sha256": "5a997665fb2c66d73b26b1c1a2dadaaa21e4f3ea02bcf666b591bf3688eea17f",
+  "bytes": 454751
+ },
+ "api/2007-06-10.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=51187&Detailed=true",
+  "sha256": "2989ab1f98d9b35c715d49cabd57a4c2faba78a7f15e981e3714397ebe25f19c",
+  "bytes": 1109495
+ },
+ "api/2010-06-13.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=51193&Detailed=true",
+  "sha256": "474e70a82ead4883c0f8b1910e50b22e69fcb44f370fbd3a7b9702ba2f8b53bb",
+  "bytes": 1075563
+ },
+ "api/2014-05-25.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=51199&Detailed=true",
+  "sha256": "a28589622c81014704fbb5de4b29b8f1837fc2bfe681a499b927445610a00089",
+  "bytes": 2907032
+ },
+ "api/2019-05-26.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=51204&Detailed=true",
+  "sha256": "792c587603060623ec1534d241ae548f2694e6e1e76c2d374228a8c3b75fcfc7",
+  "bytes": 2419111
+ },
+ "api/2024-06-09.json": {
+  "url": "https://api.electionresults.belgium.be/election-level?ElectionId=51207&Detailed=true",
+  "sha256": "437ce9802652ea07e9480293e97b9db325aa3877a8e0b01172f777591771aa19",
+  "bytes": 2409330
+ },
+ "parlgov_bel.csv": {
+  "url": "https://parlgov.org/data/parlgov-development_csv-utf-8/view_election.csv",
+  "sha256": "57a98101277b206145def968a413541fed6721e95c71f9efabab36eb6bf85fa9",
+  "bytes": 47438
+ },
+ "kart/lau_2014.json": {
+  "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2014_4326.json",
+  "sha256": "40f16d03227df7332252d1ce3845303b43084af3d83a2a09ce2f173a11ba3d7d",
+  "bytes": 20414840
+ },
+ "kart/lau_2024.json": {
+  "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+  "sha256": "4c685cb2412c052583dfa8a52b931af8d0038d61d3cdf465597536cbb799ac1f",
+  "bytes": 20515189
+ }
+}
