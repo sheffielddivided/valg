@@ -34,7 +34,7 @@ export function simulate(e, rules) {
   const total = Object.values(votes).reduce((a, b) => a + b, 0);
   const passes = (k) => k !== "andre" && votes[k] / total >= rules.threshold;
   // Partier og løsgjengere under sperregrensen som likevel vant kredsmandater (f.eks.
-  // Slesvigsk Parti 1953–1977 og Jacob Haugaard 1994), beholder dem utenfor fordelingen.
+  // Slesvigsk Parti 1953–1960 og Jacob Haugaard 1994), beholder dem utenfor fordelingen.
   // Avgjøres mot den faktiske grensen på 2 %, slik at en høyere grense i simulatoren ikke lar
   // partier beholde mandater de fikk som tillægsmandater.
   const reserved = Object.fromEntries(Object.entries(e.seats).filter(([k, n]) => n > 0 && (k === "andre" || votes[k] / total < 0.02) && !passes(k)));

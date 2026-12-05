@@ -75,6 +75,14 @@ PARLGOV = {
     "Si": "NA_SI", "IA": "NA_IA", "At": "NA_AT", "Sbf": "NA_SBF", "FF": "NA_FF", "Jf": "NA_JF",
     "T": "NA_T", "GrFa": "NA_X",
 }
+# Rettelser av ParlGovs mandattall 1953–1987 (kontrollert mot Nohlen & Stöver 2010 via Wikipedia).
+# 1973: ParlGov gir De Uafhængige ett mandat; det tilhørte Fremskridtspartiet (28 mandater).
+# 1973–1977: Slesvigsk Partis mandat ble vunnet på Centrum-Demokraternes liste, og stemmene står hos CD.
+RETTELSER = {
+    "1973-12-04": [("DU", "Z", 1), ("SP", "CD", 1)],
+    "1975-01-09": [("SP", "CD", 1)],
+    "1977-02-15": [("SP", "CD", 1)],
+}
 DST_LETTER = {"A": "A", "B": "B", "C": "C", "F": "F", "H": "H", "I": "I", "K": "K", "M": "M", "O": "O",
               "P": "P", "Q": "Q", "V": "V", "Z": "Z", "Æ": "AE", "Ø": "OE", "Å": "AA"}
 FAROE = {"C": "NA_JF", "B": "NA_SBF", "A": "NA_FF", "E": "NA_T"}
@@ -171,6 +179,14 @@ def main():
                 e["votesPct"][key] = round(e["votesPct"].get(key, 0) + share, 2)
                 if seats:
                     e["seats"][key] = e["seats"].get(key, 0) + seats
+        for fra, til, n in RETTELSER.get(date, []):
+            assert e["seats"].get(fra, 0) >= n, (date, fra)
+            e["seats"][fra] -= n
+            e["seats"][til] = e["seats"].get(til, 0) + n
+            if not e["seats"][fra]:
+                del e["seats"][fra]
+            if not e["votesPct"].get(fra):
+                e["votesPct"].pop(fra, None)
         if year in kand:
             check = {k: v for k, v in kand[year].items() if v}
             if check != e["seats"]:
