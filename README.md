@@ -14,6 +14,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/belgia/` | Kammeret 1919–2024: stemmer og seter i 31 valg, språksplittelsen av partiene, Flandern mot Wallonia over 100 år, d'Hondt med 5 % sperregrense i 11 provinskretser, stemmer per sete, kommunekart 2014–2024 og simulator. |
 | `land/osterrike/` | Nationalrat 1919–2024: stemmer og seter i 29 valg, de omvendte flertallene i 1953 og 1959, tre nivåer med d'Hondt i hele landet og 4 % sperregrense (mandatspeilet 2024 gjenskapt), delstater og regionalkretser 1999–2024, kommunekart 2013–2024 og simulator. |
 | `land/sveits/` | Nationalrat 1902–2023: stemmer og seter i 34 valg, overgangen fra flertallsvalg til forholdsvalg i 1919, de 26 kantonene som separate valgkretser 1971–2023 (stemmer uten sete, stemmeberettigede per sete), listeforbindelsenes effekt, språkregioner, kommunekart 1971–2023 og simulator. |
+| `sammenligning/` | Valgsystemene i alle landstudiene side om side: Gallagher-indeks, effektivt antall partier, setebonus til største parti, stemmer uten sete og valgdeltakelse ved siste valg og over tid, effektiv terskel, skapte flertall og «feil vinner», og en oversikt over systemene. |
 | `prognose/frankrike-2027/` | Kommende valg: presidentvalget i Frankrike 2027. Vektet snitt av meningsmålingene for første og andre runde (med alle kandidatoppsett), Polymarket-kursene med historikk og en sammenligning av de to. Oppdateres daglig av GitHub Actions. |
 | `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
 | `land/usa/` | Representantenes hus 1976–2024 og presidentvalg 1976–2024: stemmer og seter, effektivitetsgap og distriktsgrenser per delstat, valgmannskollegiet og stemmevekt, distriktskart 2024 og simulator for forholdstall og flermannskretser. |
@@ -223,6 +224,19 @@ node tests/prognose_frankrike.test.mjs
 ```
 
 Arbeidsflyten `.github/workflows/prognose.yml` kjører de tre stegene hver morgen kl. 05.17 UTC og committer til main bare når testene går gjennom. Den hopper over dagene med publiseringsforbud før hver valgrunde. Den kan også startes manuelt fra Actions-fanen. Snittet regnes i nettleseren av `prognose/frankrike-2027/snitt.js`, som testen også dekker.
+
+## Sammenligning
+
+`sammenligning/` bygges fra dataene i landstudiene:
+
+```bash
+node scripts/sammenligning/bygg_data.mjs   # skriver sammenligning/data/sammenligning.json
+node tests/sammenligning.test.mjs
+```
+
+`scripts/sammenligning/adaptere.mjs` har én adapter per land, med ISO-koden fra `assets/data/studier.json` som nøkkel. Adapteren beskriver valgsystemet (type, seter, kretser, metode, sperregrense, effektiv terskel), periodene med ulike ordninger, og gir stemmer, seter og valgdeltakelse i hele landet for hvert valg. Målene regnes ut i `sammenligning/maal.js`, som brukes av både siden og testen.
+
+**Nytt land:** legg til en adapter og kjør byggeskriptet. Testen feiler hvis et land i `studier.json` mangler adapter, eller hvis datafila ikke er bygd på nytt etter at dataene i en studie er endret.
 
 ## Kartet
 

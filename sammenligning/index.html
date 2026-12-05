@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sammenligning av valgsystemer</title>
+  <meta name="description" content="Valgsystemene i alle landstudiene side om side: proporsjonalitet, antall partier, setebonus til største parti, stemmer uten sete og valgdeltakelse.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/felles.css">
+  <link rel="stylesheet" href="../assets/css/studie.css">
+  <link rel="stylesheet" href="sammenligning.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#tabell" class="hide-sm">Siste valg</a>
+        <a href="#rangering" class="hide-sm">Rangering</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#terskel" class="hide-sm">Terskel</a>
+        <a href="#storste" class="hide-sm">Største parti</a>
+        <a href="#systemene" class="hide-sm">Systemene</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../">Alle studier</a> · Sammenligning</div>
+        <h1>Valgsystemene side om side</h1>
+        <p class="lead muted">Hver landstudie spør om parlamentet speiler det velgerne stemte. Her stilles landene ved siden av hverandre med de samme målene, regnet på samme måte for alle: hvor proporsjonalt setene ble fordelt, hvor mange partier som reelt deler makten, hvor mye det største partiet tjener på systemet, og hvor mange stemmer som ikke ga noe sete. Siden bygges fra dataene i studiene, så nye land kommer med automatisk.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid" id="svar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="tabell" aria-labelledby="tabell-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Det siste valget</div>
+        <h2 id="tabell-tittel">Alle landene ved siste valg</h2>
+        <p class="narrow muted">Klikk på en kolonne for å sortere. Største parti er partiet (eller partifamilien) med flest seter, med stemmeandel og seteandel. Landsnavnet lenker til studien.</p>
+        <figure class="card fig">
+          <div class="table-wrap" id="siste-tabell"></div>
+          <div class="legend-row small" id="type-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="rangering" aria-labelledby="rangering-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Rangering</div>
+        <h2 id="rangering-tittel">Hvem ligger høyest og lavest?</h2>
+        <p class="narrow muted" id="maal-tekst"></p>
+        <div class="fig-head">
+          <div class="seg" role="group" aria-label="Mål" data-seg="maal" id="maal-seg"></div>
+          <div class="seg" role="group" aria-label="Periode" data-seg="periode">
+            <button type="button" data-v="siste" aria-pressed="true">Siste valg</button>
+            <button type="button" data-v="system" aria-pressed="false">Snitt i dagens system</button>
+            <button type="button" data-v="2000" aria-pressed="false">Snitt siden 2000</button>
+            <button type="button" data-v="alle" aria-pressed="false">Snitt alle valg</button>
+          </div>
+        </div>
+        <figure class="card fig">
+          <div id="rang" class="chart"></div>
+          <p class="small muted" id="rang-note"></p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Over tid</div>
+        <h2 id="tid-tittel">Utviklingen valg for valg</h2>
+        <p class="narrow muted">Velg land med knappene. De andre landene ligger som grå linjer i bakgrunnen. Endringer i valgsystemet er markert med en ring på det første valget etter endringen.</p>
+        <div class="fig-head">
+          <div class="seg" role="group" aria-label="Mål" data-seg="tidmaal" id="tidmaal-seg"></div>
+          <div class="seg" role="group" aria-label="Periode" data-seg="fra">
+            <button type="button" data-v="1945" aria-pressed="true">Fra 1945</button>
+            <button type="button" data-v="1900" aria-pressed="false">Alt</button>
+          </div>
+        </div>
+        <div class="chips" id="land-chips"></div>
+        <figure class="card fig">
+          <div id="tid" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="terskel" aria-labelledby="terskel-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva bestemmer proporsjonaliteten?</div>
+        <h2 id="terskel-tittel">Den effektive terskelen</h2>
+        <p class="narrow muted">Et parti trenger en viss andel av stemmene for å være sikker på sete. Med sperregrense og utjevning i hele landet er det sperregrensen. Med forholdsvalg i kretser uten utjevning er det mest gjennomsnittlig kretsstørrelse som avgjør, og vi bruker Taageperas tommelfingerregel 75 % / (M + 1), der M er antall seter per krets. Med flertallsvalg i enmannskretser blir den 37,5 %. Jo høyere terskel, jo færre partier og jo mer uproporsjonalt, men sammenhengen er ikke perfekt. Punktene er snittet av valgene i dagens system.</p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Terskel og Gallagher-indeks</h3></figcaption>
+            <div id="sc-gallagher" class="chart"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Terskel og effektivt antall partier</h3></figcaption>
+            <div id="sc-enp" class="chart"></div>
+          </figure>
+        </div>
+        <div class="legend-row small" id="type-legend-2"></div>
+      </div>
+    </section>
+
+    <section class="section" id="storste" aria-labelledby="storste-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Største parti</div>
+        <h2 id="storste-tittel">Stemmer og seter for det største partiet</h2>
+        <p class="narrow muted" id="storste-tekst"></p>
+        <div class="fig-head">
+          <div class="seg" role="group" aria-label="Valgsystem" data-seg="typefilter" id="typefilter-seg"></div>
+        </div>
+        <figure class="card fig">
+          <div id="sc-storste" class="chart"></div>
+          <p class="small muted">Punkter over diagonalen er valg der det største partiet fikk større andel av setene enn av stemmene. Punkter i det øvre venstre feltet er skapte flertall: flertall i parlamentet uten flertall blant velgerne. Hold over et punkt for detaljer, og klikk for å åpne studien.</p>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Skapte flertall og «feil vinner»</h3><p class="small muted">Antall valg der største parti fikk flertall av setene med mindre enn halvparten av stemmene, og der et annet parti fikk flest seter enn det som fikk flest stemmer. Tallene gjelder alle valgene i studien.</p></figcaption>
+          <div class="table-wrap" id="flertall-tabell"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="systemene" aria-labelledby="systemene-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Systemene</div>
+        <h2 id="systemene-tittel">Slik velges parlamentet i hvert land</h2>
+        <p class="narrow muted">Dagens system og tidligere ordninger i perioden studien dekker.</p>
+        <div class="system-list" id="system-liste"></div>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <ul>
+          <li><strong>Samme data som studiene:</strong> skriptet <code>scripts/sammenligning/bygg_data.mjs</code> leser dataene til hver landstudie og regner ut stemmer og seter per parti i hele landet for hvert valg. Hver studie har en liten adapter i <code>scripts/sammenligning/adaptere.mjs</code> som også beskriver valgsystemet og periodene med ulike ordninger. Når et nytt land legges til i <code>assets/data/studier.json</code>, feiler testen til landet har en adapter, så sammenligningen alltid har med alle studiene.</li>
+          <li><strong>Mål på landsnivå:</strong> alle mål regnes på partienes stemmer og seter i hele landet. Gallagher-indeksen er kvadratroten av halve summen av de kvadrerte forskjellene mellom stemmeandel og seteandel. Effektivt antall partier er 1 / Σ p², der p er andelene (Laakso og Taagepera).</li>
+          <li><strong>Partier og partifamilier:</strong> noen studier slår sammen partier til familier eller valgforbund (Nederland før 1977, Italia, Frankrike og deler av Spania). Der regnes familien som ett parti, og det gir lavere effektivt antall partier og noe lavere Gallagher enn om hvert parti ble regnet for seg. Små partier er i flere land slått sammen til «andre». Samleposten regnes som én enhet, men kan ikke være største parti.</li>
+          <li><strong>Stemmer uten sete</strong> er bare stemmer til partier som ikke fikk noe sete i hele landet. I enmannskretser går mange flere stemmer til tapende kandidater, men det er ikke med her. Det er beskrevet i hver studie.</li>
+          <li><strong>Valgsystem:</strong> inndelingen i fem typer er grov. «Forholdsvalg med utjevning eller én krets» betyr at setene i praksis fordeles proporsjonalt i hele landet (Norge fra 1989, Sverige, Danmark, Tyskland, Nederland, Østerrike). Italia fra 1994 og Frankrike regnes som blandet eller flertall. Den effektive terskelen for Italia er et vektet snitt av enmannskretsene og listedelen.</li>
+          <li><strong>Mangler:</strong> USA-studien har ikke valgdeltakelse for Representantenes hus, og Spania-studien har ikke tall for deltakelse. Studiene dekker ulike perioder, se tabellen over systemene.</li>
+        </ul>
+        <p>Testen <code>tests/sammenligning.test.mjs</code> kontrollerer at alle studiene har en adapter, at datafila er bygd fra de nyeste dataene, at setene summerer til parlamentets størrelse og stemmeandelene til 100, og regnestykkene for målene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: dataene i hver landstudie, se metodedelen der.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script type="module" src="sammenligning.js"></script>
+</body>
+</html>
