@@ -1,0 +1,296 @@
+{{short description|none}}
+{{Infobox legislative election
+| previous_election = [[1961 Israeli legislative election|1961]]
+| next_election = [[1969 Israeli legislative election|1969]]
+| election_date = 2 November 1965
+| outgoing_members = List of members of the fifth Knesset
+| elected_members = List of members of the sixth Knesset
+
+| seats_for_election = All 120 seats in the [[Knesset]]
+| majority_seats = 61
+| turnout = 85.86% ({{gain}} 4.29[[Percentage point|pp]])
+| country = Israel
+
+| party1 = [[Alignment (Israel)|Labor Alignment]]
+| color1 = #F21D21
+| leader1 = [[Levi Eshkol]]
+| seats1 = 45
+| last_election1 = 50
+| percentage1 = 36.74
+
+| party2 = Gahal
+| leader2 = [[Menachem Begin]]
+| seats2 = 26
+| last_election2 = 34
+| percentage2 =	21.29
+
+| party3 = National Religious Party
+| leader3 = {{nowrap|[[Haim-Moshe Shapira]]}}
+| seats3 = 11
+| last_election3 = 12
+| percentage3 = 8.95
+
+| party4 = Rafi (political party)
+| leader4 = [[David Ben-Gurion]]
+| seats4 = 10
+| last_election4 = new
+| percentage4 = 7.90
+
+| party5 = Mapam
+| leader5 = [[Meir Ya'ari]]
+| seats5 = 8
+| last_election5 = 9
+| percentage5 = 6.63
+
+| party6 = Independent Liberals (Israel)
+| leader6 = [[Pinchas Rosen]]
+| seats6 = 5
+| last_election6 = new
+| percentage6 = 3.75
+
+| party7 = Agudat Yisrael
+| leader7 = [[Yitzhak-Meir Levin]]
+| seats7 = 4
+| last_election7 = 4
+| percentage7 = 3.30
+
+| party8 = [[Maki (political party)|Rakah]]
+| leader8 = [[Meir Vilner]]
+| seats8 = 3
+| last_election8 = new
+| percentage8 = 2.27
+
+| party9 = Poalei Agudat Yisrael
+| leader9 = [[Kalman Kahana]]
+| seats9 = 2
+| last_election9 = 2
+| percentage9 = 1.83
+
+| party10 = Progress and Development
+| leader10 = [[Seif el-Din el-Zoubi]]
+| seats10 = 2
+| last_election10 = 2
+| percentage10 = 1.36
+
+| party11 = Cooperation and Brotherhood
+| leader11 = [[Diyab Obeid]]
+| seats11 = 2
+| last_election11 = 2
+| percentage11 = 1.36
+
+| party12 = [[Meri (political party)|HaOlam HaZeh]]
+| leader12 = [[Uri Avnery]]
+| seats12 = 1
+| last_election12 = new
+| percentage12 = 1.17
+
+| party13 = Maki (historical political party)
+| leader13 = [[Shmuel Mikunis]]
+| seats13 = 1
+| last_election13 = 5
+| percentage13 = 1.13
+
+| before_election = [[Levi Eshkol]]
+| before_party = [[Mapai]]
+| after_election = [[Levi Eshkol]]
+| after_party = [[Alignment (political party)|Alignment]]
+| title = [[Prime Minister of Israel|Prime Minister]]
+}}
+
+Elections for the sixth Knesset were held in [[Israel]] on 2 November 1965.<ref>Haim Hillel Ben-Sasson, ed. ''A History of the Jewish People'' (Harvard University Press, 1976) p1092</ref><ref>[https://news.google.com/newspapers?nid=Fr8DH2VBP9sC&dat=19651103&printsec=frontpage&hl=en "Labor Leads Israeli Election"], ''Montreal Gazette'', 3 November 1965, p1</ref> Voter turnout was 85.9%.<ref>[[Dieter Nohlen]], Florian Grotz & Christof Hartmann (2001) ''Elections in Asia: A data handbook, Volume I'', p124 {{ISBN|0-19-924958-X}}</ref>
+
+==Background==
+{{see also|1965 Mapai leadership election}}
+
+Prior to the elections, two major alliances were formed; [[Mapai]] and [[Ahdut HaAvoda]] united to form the [[Alignment (political party)|Alignment]], whilst [[Herut]] and the [[Liberal Party (Israel)|Liberal Party]] had formed the [[Gahal]] alliance towards the end of the [[1961 Israeli legislative election|previous Knesset session]]. However, both Mapai and the Liberal Party had been hit by breakaway factions, the Ben-Gurion led [[Rafi (political party)|Rafi]] and the [[Independent Liberals (Israel)|Independent Liberals]] (largely composed of former [[Progressive Party (Israel)|Progressive Party]] members) respectively.
+
+The communist [[Maki (historical political party)|Maki]] had also experienced a split earlier in the year, with most of its Arab members and some Jewish members breaking away to establish [[Maki (current political party)|Rakah]].
+[[File:Elder Israeli citizen of Moroccan origin voting in the 1965 Israeli legislative election, Ashdod.jpg|thumb|Elder Israeli citizen of Moroccan origin voting in [[Ashdod]], 1965]]
+A new [[Mapai]]-affiliated [[Israeli Arab|Arab]] party, [[Cooperation and Brotherhood]] was formed to contest the election, whilst the Arab Socialist List was prevented from running by the [[Israeli Central Elections Committee|Central Elections Committee]] due to its links with the banned [[al-Ard]] organisation. Peace activist [[Abie Nathan]] entered a party list, Nes.
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the [[6th Knesset]].
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 1961 result
+! rowspan="2" |Seats at 1964<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Mapai}};"|
+| [[Mapai]]
+| [[Social democracy]]<br />[[Labor Zionism]]
+| {{Script/Hebrew|א}}
+| [[Levi Eshkol]]
+| style="text-align:center;"|34.7%
+| {{Composition bar|42|120|{{party color|Mapai}}}}
+|{{Composition bar|34|120|{{party color|Mapai}}}}
+|-
+| style="background:{{party color|Herut}};"|
+| [[Herut]]
+| [[Revisionist Zionism]]
+| {{Script/Hebrew|ח}}
+| [[Menachem Begin]]
+| style="text-align:center;" rowspan=1|13.8%
+| {{Composition bar|17|120|{{party color|Herut}}}}
+| {{Composition bar|17|120|{{party color|Herut}}}}
+|-
+| style="background:{{party color|Liberal Party (Israel)}};"|
+| [[Liberal Party (Israel)|Libralit]]
+| [[Liberalism]]
+| {{Script/Hebrew|ל}}
+| [[Peretz Bernstein]]<br />[[Yosef Serlin]]
+| style="text-align:center;" rowspan=1|13.6%
+| {{Composition bar|17|120|{{party color|Liberal Party (Israel)}}}}
+| {{Composition bar|10|120|{{party color|Liberal Party (Israel)}}}}
+|-
+| style="background:{{party color|National Religious Party}};"|
+| [[National Religious Party|Mafdal]]
+| [[Religious Zionism]]
+| {{Script/Hebrew|ב}}
+| [[Haim-Moshe Shapira]]
+| style="text-align:center;"|9.8%
+| {{Composition bar|12|120|{{party color|National Religious Party}}}}
+|{{Composition bar|12|120|{{party color|National Religious Party}}}}
+|-
+| style="background:{{party color|Mapam}};"|
+| [[Mapam]]
+| [[Labor Zionism]]<br />[[Marxism]]
+| {{Script/Hebrew|מ}}
+| [[Meir Ya'ari]]
+| style="text-align:center;"|7.8%
+| {{Composition bar|9|120|{{party color|Mapam}}}}
+|{{Composition bar|9|120|{{party color|Mapam}}}}
+|-
+| style="background:{{party color|Ahdut HaAvoda}};"|
+| [[Ahdut HaAvoda]]
+| [[Labor Zionism]]
+| {{Script/Hebrew|תו}}
+| [[Yisrael Galili]]
+| style="text-align:center;"|6.6%
+| {{Composition bar|8|120|{{party color|Ahdut HaAvoda}}}}
+|{{Composition bar|8|120|{{party color|Ahdut HaAvoda}}}}
+|-
+| style="background:{{party color|Rafi (political party)}};"|
+| [[Rafi (political party)|Rafi]]
+| [[Social democracy]]
+| {{Script/Hebrew|כא}}
+| [[David Ben-Gurion]]
+| style="text-align:center;"|-
+| {{Composition bar|0|120|{{party color|Rafi (political party)}}}}
+|{{Composition bar|8|120|{{party color|Rafi (political party)}}}}
+|-
+| style="background:{{party color|Independent Liberals (Israel)}};"|
+| [[Independent Liberals (Israel)|Independent Liberals]] 
+| [[Liberalism]]
+| {{Script/Hebrew|לע}}
+| [[Pinchas Rosen]]
+| style="text-align:center;"|-
+| {{Composition bar|0|120|{{party color|Independent Liberals (Israel)}}}}
+|{{Composition bar|7|120|{{party color|Independent Liberals (Israel)}}}}
+|-
+| style="background:{{party color|Maki (historical political party)}};"|
+| [[Maki (historical political party)|Maki]]
+| [[Communism]]
+| {{Script/Hebrew|ק}}
+| [[Shmuel Mikunis]]
+| style="text-align:center;"|4.2%
+| {{Composition bar|5|120|{{party color|Maki (historical political party)}}}}
+|{{Composition bar|5|120|{{party color|Maki (historical political party)}}}}
+|-
+| style="background:{{party color|Agudat Yisrael}};"|
+| [[Agudat Yisrael]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Yitzhak-Meir Levin]]
+| style="text-align:center;"|3.7%
+| {{Composition bar|4|120|{{party color|Agudat Yisrael}}}}
+|{{Composition bar|4|120|{{party color|Agudat Yisrael}}}}
+|-
+| style="background:{{party color|Poalei Agudat Yisrael}};"|
+| [[Poalei Agudat Yisrael]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ד}}
+| [[Kalman Kahana]]
+| style="text-align:center;"|1.9%
+| {{Composition bar|2|120|{{party color|Poalei Agudat Yisrael}}}}
+|{{Composition bar|2|120|{{party color|Poalei Agudat Yisrael}}}}
+|-
+| style="background:#C61318;"|
+| [[Cooperation and Brotherhood]]
+| [[Arab satellite list]]
+| {{Script/Hebrew|יא}}
+| [[Diyab Obeid]]
+| style="text-align:center;"|1.9%
+| {{Composition bar|2|120|#C61318}}
+|{{Composition bar|2|120|#C61318}}
+|-
+| style="background:#C61318;"|
+| [[Progress and Development]]
+| [[Arab satellite list]]
+| {{Script/Hebrew|רא}}
+| [[Ahmed A-Dahar]]
+| style="text-align:center;"|1.6%
+| {{Composition bar|2|120|#C61318}}
+|{{Composition bar|2|120|#C61318}}
+|-
+|}
+
+==Results==
+{{Election results
+|image=[[File:1965 Knesset.svg]]
+|party1=[[Alignment (Israel)|Labour Alignment]]|votes1=443379|seats1=45|sc1=−5|color1=#F21D21
+|party2=[[Gahal]]|votes2=256957|seats2=26|sc2=−8
+|party3=[[National Religious Party]]|votes3=107966|seats3=11|sc3=−1
+|party4=[[Rafi (political party)|Rafi]]|votes4=95328|seats4=10|sc4=New
+|party5=[[Mapam]]|votes5=79985|seats5=8|sc5=−1
+|party6=[[Independent Liberals (Israel)|Independent Liberals]]|votes6=45299|seats6=5|sc6=New
+|party7=[[Agudat Yisrael]]|votes7=39795|seats7=4|sc7=0
+|party8=[[Maki (political party)|Rakah]]|votes8=27413|seats8=3|sc8=New
+|party9=[[Progress and Development]]|votes9=23430|seats9=2|sc9=0
+|party10=[[Poalei Agudat Yisrael]]|votes10=22066|seats10=2|sc10=0
+|party11=[[Cooperation and Brotherhood]]|votes11=16464|seats11=2|sc11=0
+|party12=[[Meri (political party)|HaOlam HaZeh – Koah Hadash]]|votes12=14124|seats12=1|sc12=New
+|party13=[[Maki (historical political party)|Maki]]|votes13=13617|seats13=1|sc13=−4
+|party15=Movement for Brotherhood|votes15=11244|seats15=0|sc15=New
+|party16=Peace List|votes16=5536|seats16=0|sc16=New
+|party17=[[Abie Nathan#Flight for Peace|Nes]]|votes17=2135|seats17=0|sc17=New
+|party18=Young Israel|votes18=1990|seats18=0|sc18=New
+|invalid=37978
+|total_sc=0
+|electorate=1449709
+|source=IDI,<ref>[https://en.idi.org.il/israeli-elections-and-parties/elections/1965/ IDI]</ref> Nohlen ''et al.''
+|color16={{Party color|Rafi (political party)}}}}
+
+==Aftermath==
+{{see also|List of members of the sixth Knesset}}
+The sixth Knesset started with [[Levi Eshkol]]'s Alignment forming the [[Thirteenth government of Israel|thirteenth government]] on 12 January 1966. His coalition included the National Religious Party, Mapam, the Independent Liberals, Poalei Agudat Yisrael, Progress and Development and Cooperation and Brotherhood, and had eighteen ministers. [[Kadish Luz]] of the Alignment retained his position as [[List of Knesset speakers|Knesset Speaker]]. At the end of August, 1966 the new [[Knesset]] at [[Givat Ram]] in [[Jerusalem]] was opened. When the [[Six-Day War]] broke out on 5 June 1967, Gahal and Rafi joined the coalition to form a [[national unity government]] with 21 ministers. The government was ended by Eshkol's death on 26 February 1969.
+
+[[Golda Meir]] of the Alignment formed the [[Fourteenth government of Israel|fourteenth government]], also a national unity government, on 17 March 1969. The coalition partners were Gahal, the National Religious Party, the Independent Liberals, Progress and Development and Cooperation and Brotherhood.
+
+In 1968 Rafi, Mapai and Ahdut HaAvoda merged into the [[Israeli Labor Party|Labor Party]] in 1968, although [[David Ben-Gurion]] (Rafi) became an independent. In 1969 the Labor Party formed an alliance with Mapam also named the Alignment. The new Alignment held 63 seats, the only time a single faction has ever held a majority in the Knesset. Other affiliation changes during the Knesset term included [[Yizhar Harari]] leaving the Independent Liberals to join the Alignment, four MKs breaking away from Gahal to establish the [[Free Centre]] and Progress and Development and Cooperation and Brotherhood merging to form [[Cooperation and Development]] (which then broke up into the two original parties, the [[Druze Party]] and [[Jewish-Arab Brotherhood]], each with a single seat).
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.knesset.gov.il/review/ReviewPage.aspx?kns=6&lng=3 Historical overview of the Sixth Knesset] Knesset website
+*[https://www.knesset.gov.il/description/eng/eng_mimshal_res6.htm Election results on the Knesset website]
+*[https://www.knesset.gov.il/history/eng/eng_hist6_s.htm The Sixth Knesset on the Knesset website]
+
+{{Israeli elections}}
+
+[[Category:1965 elections in Israel|Legislative]]
+[[Category:1965 in Israel|Legislative election]]
+[[Category:Legislative elections in Israel]]
+[[Category:November 1965 in Asia|Israel]]
+[[Category:1965 elections in Asia|Israel]]
+[[Category:Levi Eshkol]]
+[[Category:Menachem Begin]]
+[[Category:David Ben-Gurion]]

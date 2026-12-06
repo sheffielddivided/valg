@@ -1,0 +1,174 @@
+{
+ "filer": {
+  "wiki/1949.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1949_Israeli_Constituent_Assembly_election&action=raw",
+   "sha256": "7f3c5afd1b0c183a908cdb1cad19867420e68d3a5944a9ed51d96c6fd8ea12e5",
+   "bytes": 14512
+  },
+  "wiki/1951.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1951_Israeli_legislative_election&action=raw",
+   "sha256": "c4c0e6ce9183345da9b82c5655c4168eed1a06cb756992f6602ee05e7317f893",
+   "bytes": 7850
+  },
+  "wiki/1955.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1955_Israeli_legislative_election&action=raw",
+   "sha256": "240bed6e0edb9ca03f8077760fb6a6a49bcedde5279ea984aaf25c2ee270113d",
+   "bytes": 12356
+  },
+  "wiki/1959.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1959_Israeli_legislative_election&action=raw",
+   "sha256": "e4d3af85d5e9ee393bae8e83a26cbb64df49cb9756fc59badc9838e5152f28ed",
+   "bytes": 6371
+  },
+  "wiki/1961.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1961_Israeli_legislative_election&action=raw",
+   "sha256": "4cb77725273d9077f3d7b702a7c6c8288ee353ac8dcbf66b63f4b7bd97e6c119",
+   "bytes": 11071
+  },
+  "wiki/1965.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1965_Israeli_legislative_election&action=raw",
+   "sha256": "7ff5fc025ae5fd4788b0ce8170c8c4ebbfd9ed0b412de3269aa8836bada1a129",
+   "bytes": 12888
+  },
+  "wiki/1969.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1969_Israeli_legislative_election&action=raw",
+   "sha256": "fdc61eb486ce9c110c2fbe118112f3d4c71b44a1d7f7f059e9291a6d934b8f56",
+   "bytes": 11673
+  },
+  "wiki/1973.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1973_Israeli_legislative_election&action=raw",
+   "sha256": "219de58aab4a69a06405f261ebcd393b811b4a3c27717dba3ebbd98dc210dc05",
+   "bytes": 18913
+  },
+  "wiki/1977.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1977_Israeli_legislative_election&action=raw",
+   "sha256": "b0f9f5c13033fbc45a87d7157240fc35a741a78c741b3eb77319fea13c5d1999",
+   "bytes": 23241
+  },
+  "wiki/1981.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1981_Israeli_legislative_election&action=raw",
+   "sha256": "59897d43bd76f5f08134c336f05d66877208101ddb0a9b911fbd97d21c3020bc",
+   "bytes": 29615
+  },
+  "wiki/1984.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1984_Israeli_legislative_election&action=raw",
+   "sha256": "466d2c57a8f49b7d639f12d96e445a0613fc6df93729bf1459593057cbf1fa94",
+   "bytes": 33768
+  },
+  "wiki/1988.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1988_Israeli_legislative_election&action=raw",
+   "sha256": "eb1f41b70a7624b93052bc75ff510115b970889cee1a7ee7db09dc4e907714bb",
+   "bytes": 39434
+  },
+  "wiki/1992.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1992_Israeli_legislative_election&action=raw",
+   "sha256": "ed6108f754b37a57eae9b2eed3a9ddb6c7f2551bda023bde1885e8aaa3229f36",
+   "bytes": 34450
+  },
+  "wiki/2003.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=2003_Israeli_legislative_election&action=raw",
+   "sha256": "cbb201f4c42bf5b57a06af6c00eff3aa6741740eecbb7c5a3046e44cd34f2ad0",
+   "bytes": 30997
+  },
+  "wiki/2006.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=2006_Israeli_legislative_election&action=raw",
+   "sha256": "57beb7debecb375f0cd435eae66694c44d979adc3e2696977f8de062f062be6d",
+   "bytes": 42565
+  },
+  "wiki/2009.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=2009_Israeli_legislative_election&action=raw",
+   "sha256": "c021f3bc00c82db7e45f7e698bf88a162295f62a3611e13fffe2436fdc874710",
+   "bytes": 43394
+  },
+  "wiki/2013.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=2013_Israeli_legislative_election&action=raw",
+   "sha256": "872da2aea0b0ce1e662e125e2eabd92df94e92dc14995a793ac9a9298c8f6716",
+   "bytes": 110536
+  },
+  "wiki/2015.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=2015_Israeli_legislative_election&action=raw",
+   "sha256": "3d1fd78fc0afe68c11c4ad22345ae0f8ce11d2e1c71f9f73209b441911355b99",
+   "bytes": 107180
+  },
+  "wiki/2020.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=2020_Israeli_legislative_election&action=raw",
+   "sha256": "8ac211eed8d296911fce822de2c6cfb1baf4b6d83a06122e344ea413b013664c",
+   "bytes": 56224
+  },
+  "wiki/2021.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=2021_Israeli_legislative_election&action=raw",
+   "sha256": "5b93b44dd317927992938db6c4c3416b891496ad3e80cf5a1c7e57a618d1d11c",
+   "bytes": 51226
+  },
+  "wiki/2022.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=2022_Israeli_legislative_election&action=raw",
+   "sha256": "315d60daa641fb1e8d15d4cd9fa3dfd6d5089752a7d120d1d876974d2d3ab890",
+   "bytes": 101053
+  },
+  "wiki/1996.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1996_Israeli_general_election&action=raw",
+   "sha256": "956017e47e62a2cd94081d3ee4e946f6dd655cbead1b80ea4c3db8e254253bbe",
+   "bytes": 35405
+  },
+  "wiki/1999.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=1999_Israeli_general_election&action=raw",
+   "sha256": "1281050afcd965c1379b717f49362a3ea1bf73dcd0e3b1a23ad16c2738982e50",
+   "bytes": 32374
+  },
+  "wiki/2019a.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=April_2019_Israeli_legislative_election&action=raw",
+   "sha256": "4840f97fd593600554977417314b4e3f532b4fca1931679ef90303d04778c5b8",
+   "bytes": 56574
+  },
+  "wiki/2019b.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=September_2019_Israeli_legislative_election&action=raw",
+   "sha256": "896eafdb7eeaeddc854230f674ecb91dd60a34e39e81509833e67e2befbbc433",
+   "bytes": 58606
+  },
+  "cec/18.json": {
+   "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=840edb33-90ac-4176-8ad9-4cdcb8e5caa5",
+   "sha256": "80c1464a99b02d355e98eaef669c365e2f0bc1ff299431137c83f835b774f79b",
+   "bytes": 5352423
+  },
+  "cec/19.json": {
+   "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=c20cdcef-4d42-4241-a41b-6ca7ae51002d",
+   "sha256": "9b385d105d750f365423e6162393b6bef5507e285c80f14b611a04cc8c412917",
+   "bytes": 712552
+  },
+  "cec/20.json": {
+   "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=929b50c6-f455-4be2-b438-ec6af01421f2",
+   "sha256": "2d6830eef8335e6e69f783ae0c4472501047dd0aa9816be45d1b89283cff2ef9",
+   "bytes": 601032
+  },
+  "cec/21.json": {
+   "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=1a1c7b2b-e819-4ba9-b159-d68e3566c58b",
+   "sha256": "cd97cfe629c6a9d834552bb1e884ec98835961b89b623ece7ab899529456138f",
+   "bytes": 753183
+  },
+  "cec/22.json": {
+   "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=bd22cd14-138c-4917-931a-ef628c2a5a30",
+   "sha256": "1b0fabce5c47fd7e7a6ea1d22f2776dc7cfaf56873a887757834b6f7a4d348b2",
+   "bytes": 637035
+  },
+  "cec/23.json": {
+   "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=3dc36e20-25d6-4496-ba6a-71d9bc917349",
+   "sha256": "0f8a617c6d9fb0f5be9eb345d9a72590f5fd846065cf108bbb9d9cbef3a4169a",
+   "bytes": 608444
+  },
+  "cec/24.json": {
+   "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=9921a347-8466-4ef4-81f9-22523c5c4632",
+   "sha256": "779563e565eb34e2789c66225c32ee80036e8af44f694e30c4ddf8585738548e",
+   "bytes": 725572
+  },
+  "cec/25.json": {
+   "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=b392b8ee-ba45-4ea0-bfed-f03a1a36e99c",
+   "sha256": "501b521ada43b092078bfd19b0c35e48a2251e87133dd0d2552a298a9c2e6861",
+   "bytes": 731764
+  },
+  "bycode2023.json": {
+   "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=d47a54ff-87f0-44b3-b33a-f284c0c38e5a",
+   "sha256": "6544163ffb7ec215bee416c27e14ad85d1b7e13515135b87bd7c4629a4a579f8",
+   "bytes": 1567582
+  }
+ }
+}

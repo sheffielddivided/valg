@@ -1,4 +1,4 @@
-// Forside: klikkbart kart over Europa og Nord-Amerika der land med studier er markert.
+// Forside: klikkbart kart over Europa, Nord-Amerika og Midtøsten der land med studier er markert.
 import { initTheme, tooltip, escapeHtml } from "./felles.js";
 
 initTheme();
@@ -22,6 +22,8 @@ const REGION = {
   "320": "Guatemala", "340": "Honduras", "558": "Nicaragua", "591": "Panama", "192": "Cuba",
   "214": "Den dominikanske republikk", "332": "Haiti", "388": "Jamaica", "044": "Bahamas",
   "780": "Trinidad og Tobago", "052": "Barbados", "630": "Puerto Rico",
+  // Midtøsten
+  "376": "Israel",
 };
 
 const tip = tooltip();

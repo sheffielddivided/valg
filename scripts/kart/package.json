@@ -18,7 +18,8 @@
     "finland": "node bygg_finland_kart.mjs",
     "belgia": "node bygg_belgia_kart.mjs",
     "osterrike": "node bygg_osterrike_kart.mjs",
-    "sveits": "node bygg_sveits_kart.mjs"
+    "sveits": "node bygg_sveits_kart.mjs",
+    "israel": "node bygg_israel_kart.mjs"
   },
   "dependencies": {
     "d3-geo": "3.1.1",

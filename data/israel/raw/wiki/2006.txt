@@ -1,0 +1,1107 @@
+{{short description|none}}
+{{Use dmy dates|date=April 2025}}
+{{Use Oxford spelling|date=February 2012}}
+{{Infobox legislative election
+| previous_election = [[2003 Israeli legislative election|2003]]
+| next_election = [[2009 Israeli legislative election|2009]]
+| election_date = 28 March 2006
+| outgoing_members = List of members of the sixteenth Knesset
+| elected_members = List of members of the seventeenth Knesset
+| seats_for_election = All 120 seats in the [[Knesset]]
+| majority_seats = 61
+| turnout = 63.55% ({{decrease}} 4.26[[Percentage point|pp]])
+| country = Israel
+
+| party1 = Kadima
+| leader1 = [[Ehud Olmert]]
+| seats1 = 29
+| last_election1 = new
+| percentage1 = 22.02
+
+| party2 = Israeli Labor Party
+| leader2 = [[Amir Peretz]]
+| seats2 = 19
+| last_election2 = 19
+| percentage2 = 15.06
+
+| party3 = Shas
+| leader3 = [[Eli Yishai]]
+| seats3 = 12
+| last_election3 = 11
+| percentage3 = 9.53
+
+| party4 = Likud
+| leader4 = [[Benjamin Netanyahu]]
+| seats4 = 12
+| last_election4 = 38
+| percentage4 = 8.99
+
+| party5 = Yisrael Beiteinu
+| leader5 = [[Avigdor Lieberman]]
+| seats5 = 11
+| last_election5 = 3
+| percentage5 = 8.99
+
+| party6 = {{nowrap|[[National Union (Israel)|National Union]]–[[National Religious Party|NRP]]}}
+| leader6 = [[Benny Elon]]
+| seats6 = 9
+| last_election6 = 10
+| percentage6 = 7.14
+| color6 = #01367B
+
+| party7 = [[Gil (political party)|Gil]]
+| leader7 = [[Rafi Eitan]]
+| seats7 = 7
+| last_election7 = new
+| percentage7 = 5.92
+| color7 = #519C57
+
+| party8 = United Torah Judaism
+| leader8 = [[Yaakov Litzman]]
+| seats8 = 6
+| last_election8 = 5
+| percentage8 = 4.69
+
+| party9 = Meretz
+| leader9 = [[Yossi Beilin]]
+| seats9 = 5
+| last_election9 = 6
+| percentage9 = 3.77
+
+| party10 = [[United Arab List|Ra'am]]–[[Ta'al]]
+| leader10 = [[Ibrahim Sarsur]]
+| seats10 = 4
+| last_election10 = 2
+| percentage10 = 3.02 
+
+| party11 = Hadash
+| leader11 = {{nowrap|[[Mohammad Barakeh]]}}
+| seats11 = 3
+| last_election11 = 3
+| percentage11 = 2.74
+
+| party12 = Balad (political party)
+| leader12 = [[Azmi Bishara]]
+| seats12 = 3
+| last_election12 = 3
+| percentage12 = 2.30
+
+| before_election = [[Ariel Sharon]]<br />[[Ehud Olmert]] (acting)
+| before_party = [[Kadima]] ([[Thirtieth government of Israel|30th]])
+| before_image = [[File:Ariel Sharon Headshot.jpg|x70px|Ariel Sharon]]
+| after_election = [[Ehud Olmert]]
+| after_party = [[Kadima]] ([[Thirty-first government of Israel|31st]])
+| after_image = [[File:Ehud_Olmert_2007Feb19.jpg|x70px|Ehud Olmert]]
+| title = [[Prime Minister of Israel|Prime Minister]]}}
+'''[[Elections in Israel|Elections]] for the [[List of members of the seventeenth Knesset|17th]] [[Knesset]]''' were held in [[Israel]] on 28 March 2006. The voting resulted in a plurality of seats for the then-new [[Kadima]] party, followed by the [[Israeli Labor Party|Labor Party]], and a major loss for the [[Likud]] party.
+
+After the election, the government was formed by the Kadima, Labor, [[Shas]], and [[Gil (political party)|Gil]] parties, with the [[Yisrael Beiteinu]] party joining the government later. The Prime Minister was [[Ehud Olmert]], leader of Kadima, who had been the acting prime minister going into the election.
+
+==Background==
+
+===2003 election and later developments===
+In the [[2003 Israeli legislative election|2003 elections]], Likud, under the leadership of [[Prime Minister of Israel|Prime Minister]] [[Ariel Sharon]], achieved a convincing win by Israeli standards, winning 38 seats in the 120-member Knesset (parliament), with Sharon perceived as tough anti-terrorist leader on the wings of his 2002 [[Operation Defensive Shield]]. Labor, led by [[Amram Mitzna]] under slogans for "disengagement" from Gaza, won only 19 seats and did not initially join the new government.
+
+Following the 2003 elections Likud suffered severe divisions over several positions taken by Sharon, most notably his adoption of a [[Israeli disengagement from Gaza|plan]] to withdraw Israeli settlers and troops from the [[Gaza Strip]].<ref>[https://web.archive.org/web/20060210072607/http://www.algemeiner.com/generic.asp?id=428 Events » Israel » Disengagement from Gaza » Gaza Vs. Berlin<!-- Bot generated title -->]</ref> This was exactly the position taken by Labor and denounced as being defeatist by Sharon prior to the 2003 elections, so it caused tension within the Likud party and in January 2005 [[Shimon Peres]] led Labor into a coalition with Sharon to allow the Gaza withdrawal to proceed despite opposition from a majority of Likud members.
+
+===Fall of the Likud-led government===
+As of the fall of 2005, Peres's Labor Party was providing the votes necessary for the Likud-led 30th Government to maintain its majority support in the Knesset. In Labor's internal leadership election scheduled for early November, [[Amir Peretz]] campaigned for the party leadership on a platform that included withdrawing Labor from the Sharon-led coalition. Peretz narrowly defeated Peres in the leadership election on November 9, 2005, and two days later all Labor ministers resigned from the Cabinet and Labor withdrew its support for the Government, leaving it without majority support in the Knesset.
+
+Negotiations between Sharon and Peretz set the election date for 28 March 2006. "I'm letting him [Sharon] choose a date in that period between the end of February and the end of March and whatever date he chooses is acceptable to me, the earlier the better," Peretz said at the time. Sharon said: "As soon as it became clear that the existing political framework was falling apart, I came to the conclusion that the best thing for the country is to hold new elections as soon as possible."
+
+===Likud split and the formation of Kadima===
+The impending elections raised the prospect of a leadership election within Likud, with former prime minister [[Binyamin Netanyahu]] expected to challenge Sharon for the party leadership. In late November, Sharon and a number of other Likud ministers and Knesset members announced that they were leaving Likud to form a new, more centrist party, which was eventually named Kadima. The formation of Kadima turned the election into a three-way race among the new party, Labor and Likud, marking a shift from Israel's tradition of elections dominated by [[two-party system|two major parties]].
+
+Although Kadima was formed primarily of former Likud members, Peres (having lost the Labor leadership election to Peretz) also announced his support for the new party, and later officially left Labor. Peres cited Sharon's leadership skills as a reason for his party switch.
+
+Polls taken through the end of 2005 showed Sharon's Kadima Party enjoying a commanding lead over both Labor and Likud.
+
+===Party leadership and list selections===
+{{main|Party lists for the 2006 Israeli legislative election}}
+Sharon, as founder of Kadima and incumbent prime minister, was universally expected to lead the new party into the March 2006 election. However, on 4 January 2006, Sharon suffered a [[haemorrhagic stroke]], leaving him in a coma. On 31 January 2006, Kadima submitted its list of candidates, with Sharon excluded from the list due to his inability to sign the necessary documents to be a candidate. [[Ehud Olmert]] who had become Acting Prime Minister and acting chairman of Kadima when Sharon became incapacitated, now officially became the new party's candidate for prime minister. Peres was placed second on Labor's list of candidates. Foreign Minister [[Tzipi Livni]] was placed third on the Kadima list, with the understanding that she would be the senior Vice Premier if Kadima formed the next government.
+
+In the [[Shinui]] primaries, [[Tel Aviv]] council member Ron Levintal defeated [[Avraham Poraz]] for the number 2 spot. Poraz, a close ally of party leader [[Yosef Lapid]], subsequently resigned from Shinui, as did most Shinui Knesset members, forming a breakaway party called [[Hetz (political party)|Hetz]] (ha-Miflaga ha-Hilonit Tzionit or 'the Secular Zionist Party'). Lapid resigned as party leader on 25 January 2006, and Leventhal was subsequently elected the new party leader. Neither Shinui nor Hetz received sufficient votes to win any seats in the 17th Knesset. Shinui had won 15 seats in the 2003 election and was the third largest party in the 16th Knesset.
+
+On 30 January 2006 the right-wing [[National Union (Israel)|National Union]] (Halchud HaLeumi), a coalition of three small parties ([[Moledet]], [[Tkuma (political party)|Tkuma]], Tzionut Datit Leumit Mitchadeshet), submitted a joint list with the [[National Religious Party]]. The merged list was headed by [[Binyamin Elon]]. The largely Russian immigrant [[Israel Beytenu]] (Israel Is Our Home) party separated from National Union and ran on a separate list.
+
+This separation occurred following polls that predicted that, when running separately, these two major rightist blocs would receive between 20 and 25 seats (in the previous elections, they had received only 7), and it turned out to be true: the ''National Union'' bloc received 9 seats and ''Israel Beytenu'' received 11.
+
+Likud selected Netanyahu as its leader, over then-Defense Minister [[Silvan Shalom]]. At Netanyahu's insistence, Shalom and the other remaining Likud ministers resigned from the Olmert-led government in January 2006.
+
+Polls conducted from January through March showed Kadima still enjoying a substantial lead, though somewhat reduced from polls taken under Sharon's leadership.
+
+==Key issues==
+
+===The Israeli–Palestinian conflict===
+
+====Fighting Palestinian militancy====
+{{Main|Targeted killing}}
+During the [[al-Aqsa Intifada]], more than a thousand Israelis were killed in Palestinian terrorist attacks. Israel's security policy during that time was focused on arresting or killing members of the militant organizations, through frequent military excursions into the [[Palestinian territories]] and (somewhat controversially) [[targeted killing]]s, and to curb the movement of suspected militants – especially would-be suicide bombers – through the use of checkpoints. This policy won the support of the Jewish mainstream, but elements in the Jewish left, as well as the vast majority of the Arab population, vehemently opposed what they saw as excessive response to the security threat. Some claimed that Israel's policy was in fact encouraging more violence from the Palestinian side.
+Despite the decrease in violence during 2005 and 2006, or perhaps because of it, popular support for the security policy remained high among the Israeli public, which continued to fear suicide bombings and [[Qassam rocket]] attacks.
+
+During the 2006 electoral campaign, the center and right parties vowed to continue the relentless fight against the Palestinian militants. Even [[Labor (Israel)|Labor]], which was traditionally known for its dovish views, put "combating terrorism" at the top of its agenda on the Conflict. Opposition to the current{{clarify timeframe|date=February 2013|reason=see [[WP:DATED]]}} security policy, especially the use of targeted killings and the existence of checkpoints on Palestinian soil, comes mainly from Jewish left parties such as [[Meretz]] and from the Arab parties.
+
+====Solutions to the conflict====
+In the wake of the [[Israel's unilateral disengagement plan|disengagement plan]], the political field in Israel split into two roughly distinct groups: those who are in favour of withdrawing from most or all of the [[West Bank]] (unofficially nicknamed "Blues"), and those who wish for that area to remain under Israeli control (so-called "Orange"). In particular, [[Ariel Sharon]] and his faction left [[Likud]] to form [[Kadima]] because of their support of ending Israeli control over the West Bank. However, the two groups are also divided internally as to what practical steps need to be taken during the next few years.
+
+*[[Meretz]] supported bilateral negotiations as the only path towards peace.
+*[[Israeli Labor Party|Labor]] and [[Kadima]] both advocated further negotiations, but the supposed non-existence of a partner for peace on the Palestinian side (following [[Hamas]] victory in the [[2006 Palestinian legislative election|2006 Palestinian elections]]) brings them to strongly consider "shaping Israel's permanent borders" through a unilateral withdrawal from most of the West Bank, leaving in place the large [[Israeli settlement|settlement]] blocs and the Jewish neighbourhoods in [[East Jerusalem]]. These borders will be marked by the completed [[Israeli West Bank barrier|separation barrier]]. Kadima leader [[Ehud Olmert]] used the term "[[Israeli Convergence Plan|Convergence Plan]]" (תכנית ההתכנסות).
+*[[Yisrael Beytenu]] supported continued Israeli control of most settlements, but offers to cede some Israeli Arab cities and uninhabited territories to the Palestinian Authority in exchange.
+*[[Likud]] advocated an expansion of the separation barrier to include more territory on the Israeli side, and continued Israeli control of the [[Jordan Valley (Middle East)|Jordan Valley]], the whole of Jerusalem and the settlement blocs.
+*[[National Union (Israel)|National Union]]-[[National Religious Party]] vehemently opposed any more unilateral withdrawals, and supports the strengthening of Jewish settlements in the West Bank.
+*[[Herut – The National Movement]] and the [[Jewish National Front]], two fringe nationalist groups, supported a massive [[population transfer]] of the Arabs under Israeli control – both Palestinians and Israeli citizens – to neighbouring Arab countries as a solution to the conflict. While Herut supports "voluntary transfer" through the creation of a compensation mechanism, the Front does not rule out forced transfer.
+
+===Economic and social issues===
+[[File:PeretzCampaign.JPG|right|thumb|420px|Peretz Labor campaign billboard in Tel Aviv, "Ki Higi'a Hazman" – "Because The Time Has Come"]]
+Since Israel's establishment, the political scene has been dominated by security and peace issues. The major parties were mainly divided by the different approaches with regard to the [[Arab–Israeli Conflict|Arab–Israeli]] and [[Israeli–Palestinian conflict]]s.
+
+The 2006 elections mark the first time a major party – the [[Israeli Labor Party|Labor Party]] – has placed economic and social issues on top of its agenda. This is mainly attributed to [[Amir Peretz]]'s surprise victory over [[Shimon Peres]] in the November 2005 Labor leadership election; Peretz had left the party a few years earlier to form the socialist [[One Nation (Israel)|One Nation]], which had only recently merged into Labor.
+
+Labor's [[social democracy|social democratic]] approach, which includes promises to raise the [[minimum wage]] and allocate a [[pension]] for every worker, now stands in sharp contrast to the [[neo-liberal]] agenda promoted by [[Likud]] leader [[Binyamin Netanyahu]]. Serving as Finance Minister from 2003 to 2005, Netanyahu led a policy that encouraged [[economic growth]] and lower taxes at the expense of Israel's long-running welfare mechanism. This has alienated him from many [[Likud]] supporters, which traditionally hail from the lower and middle classes. In the campaign, Netanyahu claimed to have done this to "save the [[Economy of Israel|Israeli economy]] from collapse."
+
+In addition to Labor, the orthodox religious [[Shas]], which has always claimed to champion the poor in Israeli society, also attacked Netanyahu's policies during the campaign, as did a number of small (and often new) socialist parties.
+
+===Israel as a Jewish and democratic state===
+{{main|A Jewish and Democratic State}}
+
+====Relations between Jewish Law ([[Halacha]]) and the state====
+From 1948 to 2003, religious parties played a part in every coalition formed in Israel. [[Religious Zionism|Zionist religious]] parties focused on maintaining the balance between observants and seculars in issues such as [[education]], [[Kashrut]], keeping the [[Shabbat|Sabbath]], and [[matrimonial law]], while [[Haredi Judaism|Haredi]] parties demanded funds for religious scholars and the continued exemption of their followers from military service (decided on by [[David Ben-Gurion]] in 1951.) All of this alienated many secular Israelis, who felt their personal freedoms were being infringed upon, and that they were unfairly carrying most of the burden. This led to the rise of [[Shinui]], which at the [[2003 Israeli legislative election|2003 elections]] won 15 out of 120 seats and joined [[Ariel Sharon]]'s coalition. Shinui failed in making significant changes to the status quo on religious issues, and quit the government in 2005 after Sharon decided to transfer funds to the ultra-Orthodox [[United Torah Judaism]] party. An internal quarrel caused most Knesset members from Shinui to form a new party ([[Hetz (political party)|Hetz]]); both parties ran in the 2006 elections, although neither of them received any mandates.
+
+[[Shinui]], Hetz, [[Meretz]], and [[Ale Yarok]] wish to promote what they see as key secular and democratic principles:
+*Allowing businesses to remain open, and public transportation to operate, during the [[Shabbat|Sabbath]];
+*Abolishing the Orthodox monopoly on conducting marriage and divorce between [[Jewish]] couples (which in fact prevents some couples from getting married in Israel) by instituting [[civil marriage]], including for same-sex couples;
+*Allowing the public sale of [[pork]] (forbidden under [[Kashrut]] laws);
+*Committing ultra-Orthodox religious scholars to military service.
+
+The various religious parties, both Zionist ([[National Religious Party]]) and Haredi ([[Shas]], [[United Torah Judaism]]) strictly oppose these changes. They wish to see Israel's Jewish character strengthened through further enforcement of the [[Shabbat|Sabbath]] and changes in the educational system.
+
+====Relations between Jews and Arabs====
+[[Israeli Arabs]] constitute roughly 20% of the population in Israel. Many Israeli-Arab groups claim continued institutional and social discrimination against them in Israel.{{Citation needed|date=December 2010}} Because they are not Jews and many identify ethnically with [[Palestinians]] their identity often clashes with their citizenship in the Jewish state. There are large disparities in general living standard and education between Israeli Arabs and the non-Arab Israeli population.
+
+The Arab parties, the largest of which are the [[United Arab List]], [[Balad (political party)|Balad]] and [[Hadash]] (a Jewish-Arab communist party, with mostly Arab composition and electorate), advocate abolition of all forms of ethnic inequality, and the establishment of a democratic bi-national state.
+
+==Procedures==
+{{See also|Elections in Israel}}
+
+Elections to the Knesset allocate 120 seats by [[party-list proportional representation]], using the [[d'Hondt method]]. The [[election threshold]] for the 2006 election was set at 2% (up from 1.5% in previous elections), which is a little over two seats.
+
+After official results are published, the [[President of Israel]] delegates the task of forming a government to the Member of Knesset with the best chance of assembling a majority coalition (usually the leader of the largest party.) That designee has up to 42 days to negotiate with the different parties, and then present their government to the Knesset for a [[vote of confidence]]. Once the government is approved (by a vote of at least 61 members), they becomes [[Prime Minister of Israel|Prime Minister]].
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the [[16th Knesset]].
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 2003 result
+! rowspan="2" |Seats at 2005<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[National liberalism]]<br />[[Conservatism]]
+| {{Script/Hebrew|מחל}}
+| [[Benjamin Netanyahu]]
+| style="text-align:center;"|29.39%	
+| {{Composition bar|38|120|{{party color|Likud}}}}
+|{{Composition bar|29|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Israeli Labor Party}};"|
+| [[Israeli Labor Party|Labor-Meimad]]
+| [[Social democracy]]<br />[[Labor Zionism]]
+| {{Script/Hebrew|אמת}}
+| [[Amir Peretz]]
+| style="text-align:center;"|14.46%	
+| {{Composition bar|19|120|{{party color|Israeli Labor Party}}}}
+|{{Composition bar|21|120|{{party color|Israeli Labor Party}}}}
+|-
+| style="background:{{party color|Kadima}};"|
+| [[Kadima]]
+| [[Liberalism]]
+| {{Script/Hebrew|כן}}
+| [[Ehud Olmert]]
+| style="text-align:center;"|-	
+| {{Composition bar|0|120|{{party color|Kadima}}}}
+|{{Composition bar|14|120|{{party color|Kadima}}}}
+|-
+| style="background:{{party color|Shinui}};"|
+| [[Shinui]] 
+| [[Secular liberalism]]
+| {{Script/Hebrew|יש}}
+| [[Ron Levintal]]
+| style="text-align:center;"|12.28%	
+| {{Composition bar|15|120|{{party color|Shinui}}}}
+|{{Composition bar|2|120|{{party color|Shinui}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]<br />[[Right-wing populism]]
+| {{Script/Hebrew|שס}}
+| [[Eli Yishai]]
+| style="text-align:center;"|8.22%	
+| {{Composition bar|11|120|{{party color|Shas}}}}
+|{{Composition bar|11|120|{{party color|Shas}}}}
+|-
+| style="background:#04569F;"|
+| [[Hetz (political party)|Hetz]] 
+| [[Liberalism]]<br />[[Secularism]]
+| {{Script/Hebrew|חץ}}
+| [[Avraham Poraz]]
+| style="text-align:center;"|-	
+| {{Composition bar|0|120|#04569F}}
+|{{Composition bar|11|120|#04569F}}
+|-
+| style="background:{{party color|National Union (Israel)}};"|
+| [[National Union (Israel)|National Union]]
+| [[Right-wing populism]]<br />[[National conservatism]]
+| {{Script/Hebrew|ט}}
+| [[Benny Elon]]
+| style="text-align:center;" rowspan=2|5.52%{{efn|name=A|group=note|National Union and Yisrael Beiteinu ran as a joint list.}}
+| {{Composition bar|4|120|{{party color|National Union (Israel)}}}}
+| {{Composition bar|4|120|{{party color|National Union (Israel)}}}}
+|-
+| style="background:{{party color|Yisrael Beiteinu}};"|
+|[[Yisrael Beiteinu]]
+|[[National conservatism|Right-wing nationalism]]<br />[[Secularism]]
+| {{Script/Hebrew|ל}}
+|[[Avigdor Lieberman]]
+|{{Composition bar|3|120|{{party color|Yisrael Beiteinu}}}}
+|{{Composition bar|3|120|{{party color|Yisrael Beiteinu}}}}
+|-
+| style="background:{{party color|Meretz}};"|
+| [[Meretz|Meretz-Yachad]]
+| [[Progressivism]]<br />[[Social democracy]]
+| {{Script/Hebrew|מרצ}}
+| [[Yossi Beilin]]
+| style="text-align:center;"|5.21%	
+| {{Composition bar|6|120|{{party color|Meretz}}}}
+|{{Composition bar|6|120|{{party color|Meretz}}}}
+|-
+| style="background:{{party color|National Religious Party}};"|
+| [[National Religious Party|Mafdal]]
+| [[Religious Zionism]]
+| {{Script/Hebrew|ב}}
+| [[Zevulun Orlev]]
+| style="text-align:center;"|4.20%		
+| {{Composition bar|6|120|{{party color|National Religious Party}}}}
+|{{Composition bar|6|120|{{party color|National Religious Party}}}}
+|-
+| style="background:{{party color|United Torah Judaism}};"|
+| [[United Torah Judaism|UTJ]]
+| [[Social conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Yaakov Litzman]]
+| style="text-align:center;"|4.29%	
+| {{Composition bar|5|120|{{party color|United Torah Judaism}}}}
+|{{Composition bar|5|120|{{party color|United Torah Judaism}}}}
+|-
+| style="background:{{party color|Hadash}};"|
+| [[Hadash]]
+| [[Communism]]<br />[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Mohammad Barakeh]]
+| style="text-align:center;"|2.98%	
+| {{Composition bar|3|120|{{party color|Hadash}}}}
+|{{Composition bar|2|120|{{party color|Hadash}}}}
+|-
+| style="background:{{party color|Balad (political party)}};"|
+| [[Balad (political party)|Balad]]
+| [[Palestinian nationalism]]<br>[[Left-wing nationalism]]
+| {{Script/Hebrew|ד}}
+| [[Azmi Bishara]]
+| style="text-align:center;"|2.26%	
+| {{Composition bar|3|120|{{party color|Balad (political party)}}}}
+|{{Composition bar|3|120|{{party color|Balad (political party)}}}}
+|-
+| style="background:{{party color|United Arab List}};"|
+| [[United Arab List|Ra'am]]-[[Ta'al]]
+| [[Arab nationalism]]<br />[[Islamism]]
+| {{Script/Hebrew|עם}}
+| [[Ibrahim Sarsur]]
+| style="text-align:center;"|2.08%	
+| {{Composition bar|2|120|{{party color|United Arab List}}}}
+|{{Composition bar|3|120|{{party color|United Arab List}}}}
+|-
+|}
+
+==Extraparliamentary parties==
+{| class="wikitable"
+|-
+|[[Tafnit]]
+|פ
+|
+|[[Uzi Dayan]]
+|New party, anti-corruption
+|-
+|[[Ale Yarok]]
+|קנ
+|
+|[[Boaz Wachtel]]
+|Advocates legalization of [[marijuana]] and ecological issues, legalizing same-sex marriage
+|-
+|[[Brit Olam]]
+|ה
+|
+|[[Ofer Lifshits]]
+|
+|-
+|[[Gil (political party)|Gil]]
+|זך
+|
+|[[Rafi Eitan]]
+|Retiree (pensioner) rights
+|-
+|[[Organization for Democratic Action]]
+|ק
+|
+|Agbariyyah Asama'
+|Communist
+|-
+|[[The Greens (Israel)|Green Party]]
+|רק
+|
+|[[Pe'er Visner]]
+|Environmentalist
+|-
+|[[The Party for the War against Banks|HaLev]]
+|פץ
+|
+|Eliezer Levinger
+|Consumer rights
+|-
+|[[Arab National Party]]
+|קפ
+|
+|Muhammad Kanan
+|Arab, [[anti-Zionism|anti-Zionist]]
+|-
+|[[New Zionism]]
+|צה
+|
+|Ya'akov Kfir
+|Advocates rights of [[The Holocaust|Holocaust]] survivors
+|-
+|[[Jewish National Front]]
+|כ
+|
+|[[Baruch Marzel]]
+|Jewish nationalist, [[Kahanism|Kahanist]]
+|-
+|[[Lev LaOlim]]
+|פז
+|
+|Ovadia Fathov
+|
+|-
+|[[Herut – The National Movement]]
+|נץ
+|
+|[[Michael Kleiner]]
+|Nationalist
+|-
+|[[Lekhem]]
+|ז
+|
+|Yisrael Tvito
+|
+|-
+|[[Leader (political party)|Leader]]
+|ף
+|
+|Aleksandr Radko
+|Russian immigrant, related to [[Liberal Democratic Party of Russia]]
+|-
+|[[Oz LaAniyim]]
+|פכ
+|
+|Felix Angel
+|Socialist
+|-
+|[[Atid Ehad]]
+|זה
+|
+|[[Avraham Neguise]]
+|Ethiopian and American immigrants
+|-
+|[[Justice for All (political party)|Justice for All]]
+|קז
+|
+|Yaakov Shlosser
+|Men's rights
+|-
+|[[Tzomet]]
+|כץ
+|
+|Moshe Grin
+|Nationalist
+|}
+
+Note: traditional [[left-wing politics|left]]-[[right-wing politics|right]] divisions in Israel are different from in most countries, being mostly based on the different positions with regard to security and the [[Israeli–Palestinian conflict]]. For example, the left-wing [[Meretz-Yachad]] mainly advocates negotiations with the Palestinians along the lines of the [[Geneva Initiative]], while the right-wing [[National Union (Israel)|National Union]] is opposed to any territorial concessions, yet both parties have strong histories of tabling social/welfare laws.
+
+==Campaign==
+
+During the campaign, Meretz attacked Shinui (previously one of Meretz's co-founders) for being a 'passing fad' party, in the same way as [[Democratic Movement for Change|Dash]], [[Tzomet]] and the [[Centre Party (Israel)|Centre Party]] had been.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=dGNvWpwnp_g |title=Meretz is a mindset |date=2003 |last= |first= |type= |language=he |access-date=2025-12-31 |via=YouTube}}</ref>
+
+===Party slogans===
+
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Party or alliance
+!Original slogan<ref name="wq">{{cite web |title=סיסמאות בפוליטיקה הישראלית |url=https://he.wikiquote.org/wiki/%D7%A1%D7%99%D7%A1%D7%9E%D7%90%D7%95%D7%AA_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA |access-date=28 December 2025 |website=Hebrew Wikiquote}}</ref>
+!English translation
+|-
+| width="1" style="color:inherit;background:{{party color|Likud}}" |
+|Likud
+|{{Script/Hebrew|"חזק מול החמאס, נתניהו הליכוד."}}
+|“Strong against Hamas - Netanyahu, Likud.”
+|-
+| style="color:inherit;background:{{party color|Israeli Labor Party}}" |
+|Labor-Meimad
+|{{Script/Hebrew|"נלחמים בטרור, מנצחים את העוני/בחינוך/בפנסיה/בשכר המינימום."}}
+|"Fighting terrorism, winning against poverty/in education/in retirement/for a minimum wage"
+|-
+| style="color:inherit;background:{{party color|Kadima}}" |
+|Kadima
+|{{Script/Hebrew|"ישראל רוצה קדימה"}}
+|"Israel wants to move forward [Kadima]"
+|-
+| width="1" style="color:inherit;background:{{party color|Shas}}" |
+|Shas
+|{{Script/Hebrew|"סדר חברתי חדש"}}
+|"A new social order"
+|-
+| width="1" style="color:inherit;background:{{party color|Hetz (political party)}}" |
+|Hetz
+|{{Script/Hebrew|"חץ חילוני לכנסת"}}
+|"A secular Hetz [arrow] for the Knesset"
+|-
+| rowspan="1"; style="color:inherit;background:{{party color|National Union (Israel)}}" |
+| rowspan="1" | National Union-Mafdal
+|{{Script/Hebrew|"לצאת מהמילכוד – ימין חדש עולה."}}
+|"Leaving the Catch-22 [Likud] behind, a new right is rising!
+|- 
+| rowspan="2"; style="color:inherit;background:{{party color|Yisrael Beiteinu}}" |
+| rowspan="2" | Yisrael Beiteinu
+|{{Script/Hebrew|"ליברמן - הולכים על בטוח!"}}
+| "[[Avigdor Lieberman|Lieberman]] - playing it safe!"
+|-
+|{{lang|ru|"Нетаньяху? Нет. Ольмерт? Нет. Либерман? Да."}}
+|"Netanyahu? No. Olmert? No. Lieberman? Yes."
+|-
+| style="color:inherit;background:{{party color|Meretz}}" |
+|Meretz
+|{{Script/Hebrew|"מרצ בממשלה/בשמאל, האדם במרכז."}}
+|"Meretz in the government/on the left, the human being in the centre."
+|-
+| style="color:inherit;background:{{party color|United Torah Judaism}}" |
+|UTJ
+|{{Script/Hebrew|"משפחה יהודית גדולה"}}
+|"A large Jewish family"
+|-
+| style="color:inherit;background:{{party color|Hadash}}" |
+|Hadash
+|{{Script/Hebrew|"עולם חד"ש אפשרי"}}
+|"A new [Hadash] world is possible"
+|-
+| style="color:inherit;background:{{party color|Shinui}}" |
+|Shinui
+|{{Script/Hebrew|"שינוי - שלטון החוק"}}
+|"Shinui - the rule of law"
+|}
+
+==Pre-election opinion polling==
+Numbers in the table below are seats, out of a total of 120, as predicted by opinion polls prior to the election.
+
+As the [[electoral threshold]] stood at 2%, it was impossible for a party to receive only one seat in the Knesset.
+
+Note: Most Israeli pollsters lump the "Arab" parties together, so that the listed number is the total number of seats that the three main Arab lists (Raam, Balad, Hadash) were expected to obtain. In the event that one or more of the three lists would not have passed the 2% threshold, the representation of these parties would have been one to three fewer seats than listed by the polls.
+
+{| class="wikitable"
+|-
+!rowspan=2|Party
+!colspan=3|22 March
+!colspan=2|23 March
+!colspan=4|26 March
+!colspan=2|27 March
+|-
+!Geocartographia
+![[Jerusalem Post]]
+!Teleseker
+!Dahaf<sup>2</sup>
+!Globes- Smith
+!Dialogue
+!Maagar Mohot
+!Dahaf<sup>2</sup>
+!Teleseker
+!Jerusalem Post
+!Ma'ariv
+|-
+|[[Kadima]] 14
+|33.5
+|34
+|37
+|36
+|34
+|36
+|34
+|34
+|34
+|33.5
+|34
+|-
+|[[Likud]] 27
+|16.5
+|15
+|14
+|14
+|15
+|14
+|12
+|13
+|14
+|15
+|14
+|-
+|[[Labor (Israel)|Labor]] 21
+|17.5
+|19.5
+|21
+|20
+|21
+|18
+|19
+|21
+|17
+|20.5
+|17
+|-
+|[[Shinui]] 15
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|[[Shas]] 11
+|9.5
+|11
+|9
+|11
+|10
+|11
+|8
+|11
+|12
+|10
+|12
+|-
+|Arab parties ([[Ra'am]]-[[Ta'al]], [[Balad (political party)|Balad]], [[Hadash]]) 8
+|8.5
+|9
+|7
+|7
+|7
+|8
+|7
+|7
+|7
+|9
+|7
+|-
+|[[Meretz-Yachad]] 6
+|6
+|5
+|5
+|6
+|5
+|6
+|6
+|5
+|5
+|6
+|5
+|-
+|[[National Union (Israel)|National Union]] – [[National Religious Party|Mafdal]] 7 & 6 <sup>[[#Footnotes|1]]</sup>
+|9
+|10
+|11
+|9
+|9.5
+|12
+|8
+|9
+|11
+|9.5
+|11
+|-
+|[[Yisrael Beiteinu]] 7 <sup>[[#Footnotes|2]]</sup>
+|10.5
+|10.5
+|10
+|11
+|10.5
+|7
+|15
+|12
+|12
+|11
+|12
+|-
+|[[United Torah Judaism]] 5
+|7
+|5.5
+|5
+|5
+|5
+|6
+|6
+|6
+|6
+|6
+|6
+|-
+|[[Ale Yarok]] 0
+|0
+|0
+|0
+|0
+|2
+|0
+|1
+|0
+|0
+|0
+|0
+|-
+|[[Gil (political party)|Gil]] 0
+|2
+|0
+|0
+|0
+|2
+|2
+|2
+|2
+|2
+|0
+|2
+|-
+|[[Tafnit]] 0
+|4.5
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|[[The Greens (Israel)|Green Party]] 0
+|0
+|0
+|0
+|0
+|0
+|0
+|1
+|0
+|0
+|0
+|0
+|}
+
+<sup>1</sup> National Union and Yisrael Beiteinu together have 7 seats.
+
+<sup>2</sup> Dahaf – published in [[Yedioth Ahronoth]] (and/or its affiliate site [http://ynet.co.il/ Ynet]) with the remark "The votes of the undecided were assigned to parties on the basis of additional questions."
+
+==Results==
+[[Voter turnout]] was the lowest in the history of Knesset elections, with only 63.6% of eligible voters voting.<ref group=note>The official turnout is based on the number of eligible voters, however, that number is somewhat misleading since the count of eligible voters includes a significant number of Israeli citizens who in fact cannot vote. This consists mainly of a large number of citizens residing or travelling abroad on the day of the election (and are thus prohibited from voting, unless they are members of the diplomatic corps who are allowed to vote abroad; otherwise they must travel to Israel on election day if they wish to exercise their right to vote). It also includes some deceased voters who have yet to be removed from the voter registration rolls. All Israeli citizens are automatically registered to vote, and thus in Israel there is no distinction between registered voters and eligible voters, as there is in the U.S., for example. Moreover, the rules defining who is allowed to vote by absentee ballot are much more restrictive than those in the U.S., for example. When these factors are taken into account the actual voter turnout is about 5% higher than the figure cited above.</ref> Turnout was down from 68.9% in [[2003 Israeli legislative election|2003]] and 78.7% in [[1999 Israeli legislative election|1999]]. However, it was higher than the 62.5% in the [[2001 Israeli prime ministerial election|2001 elections for Prime Minister]].
+
+{{Election results
+|image=[[File:17th Knesset Composition.svg]]
+|party1=[[Kadima]]|votes1=690901|seats1=29|sc1=New
+|party2=[[Israeli Labor Party|Labor]]–[[Meimad]]|votes2=472366|seats2=19|sc2=0
+|party3=[[Shas]]|votes3=299054|seats3=12|sc3=+1
+|party4=[[Likud]]|votes4=281996|seats4=12|sc4=–26
+|party5=[[Yisrael Beiteinu]]|votes5=281880|seats5=11|sc5=+8
+|party6=[[National Union (Israel)|National Union]]–[[National Religious Party]]|votes6=224083|seats6=9|sc6=–1
+|party7=[[Dor (political party)|Gil]]|votes7=185759|seats7=7|sc7=New
+|party8=[[United Torah Judaism]]|votes8=147091|seats8=6|sc8=+1
+|party9=[[Meretz|Meretz-Yachad]]|votes9=118302|seats9=5|sc9=–1
+|party10=[[United Arab List]]–[[Ta'al]]|votes10=94786|seats10=4|sc10=+1
+|party11=[[Hadash]]|votes11=86092|seats11=3|sc11=+1
+|party12=[[Balad (political party)|Balad]]|votes12=72066|seats12=3|sc12=0
+|party13=[[The Greens (Israel)|Green Party]]|votes13=47595|seats13=0|sc13=0
+|party14=[[Ale Yarok]]|votes14=40353|seats14=0|sc14=0
+|party15=[[Jewish National Front]]|votes15=24824|seats15=0|sc15=New|color15=#2239C6
+|party16=[[Tafnit]]|votes16=18753|seats16=0|sc16=New|color16=#012D74
+|party17=[[Atid Ehad]]|votes17=14005|seats17=0|sc17=New
+|party18=[[Hetz (political party)|Hetz]]|votes18=10113|seats18=0|sc18=New
+|party19=[[Shinui]]|color19=#2B5B1F|votes19=4675|seats19=0|sc19=–15
+|party20=[[Man's Rights in the Family Party|Justice for All]]|votes20=3819|seats20=0|sc20=0
+|party21=[[Da'am Workers Party]]|votes21=3692|seats21=0|sc21=0
+|party22=[[Herut – The National Movement]]|color22=#0100A4|votes22=2387|seats22=0|sc22=0
+|party23=[[Koah HaKesef|HaLev]]|votes23=2163|seats23=0|sc23=New
+|party24=[[Brit Olam]]|votes24=2011|seats24=0|sc24=New
+|party25=[[Lev LaOlim|Lev]]|votes25=1765|seats25=0|sc25=New
+|party26=Lehem|votes26=1381|seats26=0|sc26=New
+|party27=[[Tzomet]]|votes27=1342|seats27=0|sc27=0
+|party28=The New Zionism|votes28=1278|seats28=0|sc28=New
+|party29=[[Oz LaAniyim]]|votes29=1214|seats29=0|sc29=New
+|party30=[[Arab National Party]]|votes30=738|seats30=0|sc30=New
+|party31=[[Leader (political party)|Leader]]|votes31=580|seats31=0|sc31=0
+|invalid=49675
+|total_sc=0
+|electorate=5014622
+|source=[https://en.idi.org.il/israeli-elections-and-parties/elections/2006/ IDI]
+}}
+
+===By city===
+{| class="wikitable sortable" style="text-align:center"
+|-
+! Party
+! [[Ariel (city)|Ariel]]
+! [[Ashdod]]
+! [[Ashkelon]]
+! [[Bat Yam]]
+! [[Bnei Brak]]
+! [[Beersheba]]
+! [[Eilat]]
+! [[Haifa]]
+! [[Herzliya]]
+! [[Holon]]
+! [[Jerusalem]]
+! [[Kiryat Shmona]]
+! [[Modi'in]]
+! [[Netanya]]
+! [[Ofakim]]
+! [[Petah Tikva]]
+! [[Rishon LeZion]]
+! [[Ramat Gan]]
+! [[Tel Aviv]]
+! [[Umm al-Fahm]]
+|-
+| [[Kadima]]
+| 12.4
+| 19.5
+| 19.7
+| ''25.1''
+| 3.1
+| ''21.5''
+| ''31.4''
+| ''28.9''
+| '''''35.1'''''
+| ''28.9''
+| 12
+| 17.6
+| ''32.3''
+| ''23.8''
+| 9.1
+| ''23.4''
+| ''32.4''
+| ''30''
+| ''27.8''
+| 1.4
+|-
+| [[Labor Party (Israel)|Labor]]-[[Meimad]]
+| 3.9
+| 10.3
+| 11.2
+| 11.8
+| 1.9
+| 16.7
+| '''21.2'''
+| 16.9
+| 17.5
+| 14.5
+| 10.3
+| ''17.8''
+| 20.4
+| 10.9
+| 16.3
+| 12.2
+| 15
+| 16.8
+| 19.8
+| 3.7
+|-
+| [[Likud]]
+| '''24.1'''
+| 10.1
+| 13
+| 11.6
+| 3
+| 9.5
+| 9.1
+| 8.3
+| 8.7
+| 11.4
+| 10.6
+| 12.1
+| 10.2
+| 12.2
+| 10
+| 11
+| 10.7
+| 10.9
+| 8.7
+|–
+|-
+| [[Yisrael Beiteinu]]
+| '''''34.6'''''
+| ''19.9''
+| ''22.3''
+| 16.9
+| 1.8
+| 20.1
+| 7.3
+| 12.1
+| 5.4
+| 8.7
+| 6.5
+| 16.7
+| 5.1
+| 13.5
+| 16.3
+| 11
+| 10.9
+| 5
+| 4.2
+| –
+|-
+| [[Shas]]
+| 4.2
+| 17.1
+| 15.1
+| 12.3
+| '''23.8'''
+| 14
+| 8.9
+| 3.6
+| 5.6
+| 12.8
+| 15.2
+| 14.3
+| 2.8
+| 12.9
+| ''22.2''
+| 9.3
+| 6.6
+| 5.5
+| 7.5
+| 0.7
+|-
+| [[Gil (political party)|Gil]]
+| 5
+| 3.2
+| 3.8
+| 9.5
+| 1.6
+| 4.2
+| 7.7
+| 7.1
+| 9.5
+| 11.6
+| 4.2
+| 4.2
+| 8.1
+| 6.3
+| 0.7
+| 9
+| 10.7
+| '''13.1'''
+| 9.2
+| –
+|-
+| [[National Union (Israel)|National Union]]-[[National Religious Party|NRP]]
+| 8.5
+| 4.4
+| 6.8
+| 5.2
+| 5.9
+| 6.4
+| 4.7
+| 4.2
+| 4.2
+| 3.9
+| '''12.2'''
+| 10.4
+| 8
+| 9.1
+| 6.7
+| 12
+| 3.9
+| 6.8
+| 3.3
+| –
+|-
+| [[United Torah Judaism]]
+| 0.3
+| 9.3
+| 1.5
+| 1.2
+| '''''56.4'''''
+| 0.9
+| 0.7
+| 2.4
+| 0.8
+| 0.7
+| ''18.6''
+| 0.4
+| 0.4
+| 2.2
+| 13.3
+| 4
+| 0.8
+| 1
+| 1.3
+| –
+|-
+| [[Meretz-Yachad|Meretz]]
+| 0.5
+| 1
+| 1.1
+| 1.5
+| 0.2
+| 1.5
+| 2.2
+| 3.8
+| 6
+| 2.3
+| 3.1
+| 0.8
+| 5.3
+| 1.6
+| 2.2
+| 2.2
+| 2.6
+| 4.3
+| '''8.7'''
+| 2.3
+|-
+| [[United Arab List]]-[[Ta'al]]
+| –
+| –
+| –
+| –
+| –
+| 0.1
+| –
+| 0.2
+| –
+| –
+| 0.1
+| –
+| –
+| –
+| –
+| –
+| –
+| –
+| 0.7
+| '''10.6'''
+|-
+| [[Hadash]]
+| –
+| –
+| –
+| 0.1
+| –
+| 0.1
+| 0.1
+| 2.8
+| 0.1
+| –
+| 0.3
+| 0.1
+| –
+| –
+| –
+| –
+| –
+| 0.2
+| 0.9
+| '''''56.1'''''
+|-
+| [[Balad (political party)|Balad]]
+| –
+| –
+| –
+| –
+| –
+| 0.1
+| –
+| 2.9
+| –
+| –
+| 0.2
+| –
+| –
+| –
+| –
+| –
+| –
+| –
+| 0.3
+| '''21.7'''
+|-
+! colspan="21" |Sources: [http://www.ynet.co.il/articles/0,7340,L-3233587,00.html Yedioth Ahronoth], [https://web.archive.org/web/20060410132423/http://elections.walla.co.il/?w=%2F%40displayMlmData.full Walla.co.il]
+|}
+
+==Immediate impact and coalition formation==
+For the second time in Israeli history (previously in 1999), no dominant party sat in the Knesset, only two medium (Kadima and Labor) and small-sized ones. Following the election Olmert stated that he prefers entering into a coalition with Labor, and that Peretz is a "suitable partner."
+
+On 2 April both Gil and Meretz recommended to President [[Moshe Katsav]] that Olmert become prime minister. The next day, at a joint appearance, Olmert and Peretz announced that Kadima and Labor would be coalition partners and that Peretz would advise the President to tap Olmert as prime minister.<ref>{{cite web|last=Barkat |first=Amiram |url=https://www.haaretz.com/hasen/spages/702110.html |archive-url=https://web.archive.org/web/20060410170007/http://www.haaretz.com/hasen/spages/702110.html |url-status=dead |archive-date=10 April 2006 |title=Katsav to summon Olmert on Thursday to form government – Haaretz Daily Newspaper &#124; Israel News |publisher=Haaretz.com |access-date=2011-03-14}}</ref>
+
+On 6 April President Katsav formally asked Olmert to form a government officially making him Prime Minister-designate. A [[coalition government]] was formed consisting of [[Kadima]], [[Labor Party (Israel)|Labor]], [[Shas]] and [[Gil (political party)|Gil]]. Olmert refused to accede to Peretz's demands for the Finance ministry, who was forced to accept the Defense ministry instead.
+
+In October 2006 with the coalition shaken after the [[2006 Lebanon War]], Olmert brought the right-wing [[Yisrael Beiteinu]] into government as well. However, they left the coalition in January 2008 in protest at peace talks with the [[Palestinian National Authority]].
+
+According to the [[Congressional Research Service]]: <blockquote>The March 28, 2006, Knesset election results were surprising in many respects. The voter turnout of 63.2% was the lowest ever. The contest was widely viewed as a referendum on Kadima’s plans to disengage from the West Bank, but it also proved to be a vote on economic policies that many believed had harmed the disadvantaged. Kadima came in first, but by a smaller margin than polls had predicted. Labor, emphasizing socioeconomic issues, came in a respectable second. Likud lost 75% of its votes from 2003 because Kadima drained off supporters. Its decline also was due to Netanyahu, whose policies as Finance Minister were blamed for social distress and whose opposition to unilateral disengagement was unpopular with an increasingly pragmatic, non-ideological electorate.<ref>{{cite web|url=https://fpc.state.gov/documents/organization/66767.pdf |title=Israel: Background and Relations with the United States |format=PDF |access-date=2011-03-14}}</ref></blockquote>
+
+==See also==
+*[[List of members of the seventeenth Knesset|List of 17th Knesset members]]
+*[[2006 Israeli Labor Party primary]]
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category}}
+*[https://www.knesset.gov.il/review/ReviewPage.aspx?kns=17&lng=3 Historical overview of the Seventeenth Knesset] Knesset website
+*[https://web.archive.org/web/20060413080221/http://www.exc.com/JoelHoffman/Resources/Israel2006-1.html All the parties running for the 17th Knesset]
+*[https://www.knesset.gov.il/elections17/eng/index_eng.asp Elections for the 17th Knesset] Knesset website
+*[http://www.imra.org.il/ Opinion polls]
+*[https://web.archive.org/web/20090131084110/http://israel-election-results.info/polls2006.htm Election Polls from the Official Israeli Media]
+*[https://www.youtube.com/watch?v=ejStXBdQh8Q&t=240s Documentary about the 2006 election by KAN] [VPN needed with an Israeli IP address]
+*
+[https://elections.kaplanopensource.co.il/17/?lang=en Results by localities]
+
+{{Israeli elections}}
+
+[[Category:2006 elections in Israel|Legislative]]
+[[Category:2006 in Israeli politics|Legislative election]]
+[[Category:Legislative elections in Israel]]
+[[Category:March 2006 in Israel|Israel]]
+[[Category:2006 elections in Asia|Israel]]
+[[Category:Ehud Olmert]]
+[[Category:Benjamin Netanyahu]]
+[[Category:Avigdor Lieberman]]
+[[Category:Amir Peretz]]
+[[Category:Ariel Sharon]]

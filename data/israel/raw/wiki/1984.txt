@@ -1,0 +1,851 @@
+{{short description|none}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox legislative election
+| previous_election  = [[1981 Israeli legislative election|1981]]
+| next_election = [[1988 Israeli legislative election|1988]]
+| election_date = 23 July 1984
+| seats_for_election = All 120 seats in the [[Knesset]]
+| majority_seats = 61
+| turnout  = 78.8% ({{gain}} 0.3 [[Percentage point|pp]])
+| country = Israel
+| outgoing_members = List of members of the tenth Knesset
+| elected_members = List of members of the eleventh Knesset
+
+| party1 = Alignment (political party)
+| leader1 = [[Shimon Peres]]
+| seats1 = 44
+| last_election1 = 47
+| percentage1 = 34.9
+
+| party2 = Likud
+| leader2 = [[Yitzhak Shamir]]
+| seats2 = 41
+| last_election2 = 48
+| percentage2 = 31.9
+
+<!--party3-->
+| party3 = [[Tehiya]]-[[Tzomet]]
+| color3 = #1E2FAA
+| leader3 = [[Yuval Ne'eman]]
+| seats3 = 5
+| last_election3 = 3
+| percentage3 = 4.0
+
+<!--party4-->
+| party4 = National Religious Party
+| leader4 = [[Yosef Burg]]
+| seats4 = 4
+| last_election4 = 6
+| percentage4 = 3.5	
+
+<!--party5-->
+| party5 = Hadash
+| leader5 = [[Meir Vilner]]
+| seats5 = 4
+| last_election5 = 4
+| percentage5 = 3.4
+
+<!--party6-->
+| party6 = Shas
+| colour6 = #000000
+| leader6 = [[Yitzhak Peretz (politician born 1938)|Yitzhak Peretz]]
+| seats6 = 4
+| last_election6 = new
+| percentage6 = 3.1
+
+<!--party7-->
+| party7 = Shinui
+| leader7 = [[Amnon Rubinstein]]
+| seats7 = 3
+| last_election7 = 2
+| percentage7 = 2.7
+
+<!--party8-->
+| party8 = Ratz (political party)
+| leader8 = [[Shulamit Aloni]]
+| seats8 = 3
+| last_election8 = 1
+| percentage8 = 2.4
+
+<!--party9-->
+| party9 = [[Yahad (defunct political party)|Yahad]]
+| leader9 = [[Ezer Weizman]]
+| color9 = #0000FE
+| seats9 = 3
+| last_election9 = new
+| percentage9 = 2.2
+
+<!--party10-->
+| party10 = Progressive List for Peace
+| leader10 = [[Mohammed Miari]]
+| seats10 = 2
+| last_election10 = new
+| percentage10 = 1.8
+
+<!--party11-->
+| party11 = Agudat Yisrael
+| leader11 = [[Avraham Yosef Shapira]]
+| seats11 = 2
+| last_election11 = 4
+| percentage11 = 1.7
+
+<!--party12-->
+| party12 = [[Morasha]]
+| leader12 = [[Haim Drukman]]
+| color12 = #2F4F4F
+| seats12 = 2
+| last_election12 = new
+| percentage12 = 1.6
+
+<!--party13-->
+| party13 = [[Tami (political party)|Tami]]
+| leader13 = [[Aharon Abuhatzira]]
+| color13 = #5294AE
+| seats13 = 1
+| last_election13 = 3
+| percentage13 = 1.5	
+
+<!--party14-->
+| party14 = [[Kach and Kahane Chai|Kach]]
+| leader14 = [[Meir Kahane]]
+| color14 = #FFD800
+| seats14 = 1
+| last_election14 = 0
+| percentage14 = 1.2
+
+<!--party15-->
+| party15 = [[Ometz (political party)|Ometz]]
+| leader15 = [[Yigal Hurvitz]]
+| color15 = #132414
+| seats15 = 1
+| last_election15 = new
+| percentage15 = 1.2
+
+| before_election = [[Yitzhak Shamir]]
+| before_party = [[Likud]]
+| after_election = [[Shimon Peres]]
+| after_party = [[Alignment (political party)|Alignment]]
+| title = [[Prime Minister of Israel|Prime Minister]]
+}}
+
+Legislative elections were held in [[Israel]] on 23 July 1984 to elect the eleventh [[Knesset]]. Voter turnout was 78.8%.<ref>[[Dieter Nohlen]], Florian Grotz & Christof Hartmann (2001) ''Elections in Asia: A data handbook, Volume I'', p127 {{ISBN|0-19-924958-X}}</ref> The results saw the [[Alignment (Israel)|Alignment]] return to being the largest party in the Knesset, a status it had lost in [[1977 Israeli legislative election|1977]]. However, the party could not form a government with any of the smaller parties, resulting in a [[grand coalition]] government with [[Likud]],<ref>{{Cite journal |last=Beilin |first=Yossi |date=1 April 1985 |title=The Israeli general election of 1984 |url=https://www.sciencedirect.com/science/article/abs/pii/0261379485900356 |journal=Electoral Studies |volume=4 |issue=1 |pages=79–83 |doi=10.1016/0261-3794(85)90035-6 |issn=0261-3794|url-access=subscription }}</ref> with both party leaders, [[Shimon Peres]] and [[Yitzhak Shamir]], holding the post of [[Prime Minister of Israel|prime minister]] for two years each.
+
+==Background==
+===The ongoing South Lebanon conflict===
+{{main|South Lebanon conflict (1982–2000)|Sabra and Shatila massacre|1982 Tyre headquarters bombing}}
+
+===Bus 300 affair===
+{{main|Bus 300 affair}}
+
+==Parliamentary factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the [[10th Knesset]].
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 1981 result
+! rowspan="2" |Seats at 1983<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[National liberalism]]
+| {{Script/Hebrew|מחל}}
+| [[Yitzhak Shamir]]
+| style="text-align:center;" rowspan=1|37.1%
+| {{Composition bar|48|120|{{party color|Likud}}}}
+| {{Composition bar|46|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Alignment (Israel)}};"|
+| [[Alignment (Israel)|Alignment]]
+| [[Social democracy]]<br>[[Labor Zionism]]
+| {{Script/Hebrew|אמת}}
+| [[Shimon Peres]]
+| style="text-align:center;"|36.6%	
+| {{Composition bar|47|120|{{party color|Alignment (Israel)}}}}
+|{{Composition bar|49|120|{{party color|Alignment (Israel)}}}}
+|-
+| style="background:{{party color|National Religious Party}};"|
+| [[National Religious Party|Mafdal]]
+| [[Religious Zionism]]
+| {{Script/Hebrew|ב}}
+| [[Yosef Burg]]
+| style="text-align:center;"|4.9%		
+| {{Composition bar|6|120|{{party color|National Religious Party}}}}
+|{{Composition bar|6|120|{{party color|National Religious Party}}}}
+|-
+| style="background:{{party color|Agudat Yisrael}};"|
+| [[Agudat Yisrael]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Avraham Yosef Shapira]]
+| style="text-align:center;"|3.7%	
+| {{Composition bar|4|120|{{party color|Agudat Yisrael}}}}
+|{{Composition bar|4|120|{{party color|Agudat Yisrael}}}}
+|-
+| style="background:{{party color|Hadash}};"|
+| [[Hadash]]
+| [[Communism]]<br>[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Meir Vilner]]
+| style="text-align:center;"|3.4%	
+| {{Composition bar|4|120|{{party color|Hadash}}}}
+|{{Composition bar|4|120|{{party color|Hadash}}}}
+|-
+| style="background:{{party color|Tehiya}};"|
+| [[Tehiya]] 
+| [[Ultranationalism]]<br>[[Revisionist Zionism]]
+| {{Script/Hebrew|ת}}
+| [[Yuval Ne'eman]]<br>[[Geula Cohen]]
+| style="text-align:center;"|2.3
+| {{Composition bar|3|120|{{party color|Tehiya}}}}
+|{{Composition bar|3|120|{{party color|Tehiya}}}}
+|-
+| style="background:#5294AE;"|
+| [[Tami (political party)|Tami]]
+| [[Religious Zionism]]<br>[[Mizrahi Jews|Mizrahi]] interests
+| {{Script/Hebrew|ני}}
+| [[Aharon Abuhatzira]]
+| style="text-align:center;"|2.3%		
+| {{Composition bar|2|120|#5294AE}}
+|{{Composition bar|2|120|#5294AE}}
+|-
+| style="background:#825A47;"|
+| [[Telem (1981 political party)|Telem]] 
+| [[Centrism]]
+| {{Script/Hebrew|כן}}
+| [[Moshe Dayan]]
+| rowspan="3" style="text-align:center;" |1.6%	
+| {{Composition bar|2|120|#825A47}}
+|{{Composition bar|0|120|#825A47}}
+|-
+| style="background:#132414;"|
+|[[Ometz (political party)|Ometz]]
+|[[Conservatism]]
+|
+|[[Yigal Hurvitz]]
+|''did not exist''
+|{{Composition bar|1|120|#132414}}
+|-
+| style="background:{{party color|Movement for the Renewal of Social Zionism}};"|
+|[[Movement for the Renewal of Social Zionism]]
+|[[Zionism]]
+| -
+|[[Mordechai Ben-Porat]]
+|''did not exist''
+|{{Composition bar|1|120|{{party color|Movement for the Renewal of Social Zionism}}}}
+|-
+| style="background:{{party color|Shinui}};"|
+| [[Shinui]] 
+| [[Liberalism]]<br>[[Centrism]]
+| {{Script/Hebrew|הן}}
+| [[Amnon Rubinstein]]
+| style="text-align:center;"|1.5%	
+| {{Composition bar|2|120|{{party color|Shinui}}}}
+|{{Composition bar|2|120|{{party color|Shinui}}}}
+|-
+| style="background:#C80004;"|
+| [[Ratz (political party)|Ratz]]
+| [[Progressivism]]<br>[[Secularism]]
+| {{Script/Hebrew|רצ}}
+| [[Shulamit Aloni]]
+| style="text-align:center;"|1.4%	
+| {{Composition bar|1|120|#C80004}}
+|{{Composition bar|1|120|#C80004}}
+|}
+
+== Campaign ==
+
+Since the previous election, hyperinflation increased to 350%. Up to election week, opinion polls (among those with telephones) showed a clear lead for the Alignment, scoring 42% over the Likud's 28%.<ref>{{cite news |title=Survey |url=https://www.nli.org.il/en/newspapers/hadashot/1984/07/20/01/article/7/?e=01-07-1984-23-07-1984--en-20--1--img-txIN%7CtxTI--------Arabic%2CHebrew%2CYiddish------1 |access-date=18 March 2026 |work=Hadashot |date=3 July 1984}}</ref>
+
+The televised [[Party political broadcast|party political broadcasts]] of the two major parties were intensified. The Likud brought in comedian [[Sefi Rivlin]] to mock Alignment leader Shimon Peres, and in turn, the Alignment brought in the comedy trio [[HaGashash HaHiver]] to ridicule the Likud.<ref>{{Cite web |date=2026 |title="מגרש משחקים עקום": מה באמת קורה לתעמולת הבחירות בישראל |url=https://www.maariv.co.il/news/elections-2026/article-1376065 |access-date=2026-10-17 |website=www.maariv.co.il |language=he}}</ref>
+
+1984 became an important year for the Arab vote. Turnout went from 68% in 1981 to 76% in 1984, thanks to the rise of the Progressive List for Peace. The new party was especially successful in getting younger Arab voters to the ballot box. Hadash called for voters to 'eliminate' the Progressives.<ref name=":4">{{Cite news |last=Khalila |first=Muhammad |date=24 July 1984 |title=הצבעת המגזר הערבי: מחאה פוליטית |url=https://www.nli.org.il/en/newspapers/dav/1984/07/24/01/article/119/?srpos=2&e=01-01-1981-01-01-1985--en-20--1--img-txIN%7CtxTI-%D7%94%D7%A6%D7%91%D7%A2%D7%AA+%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%9D-------------1 |work=Davar}}</ref> The Progressives claimed that the actions of Hadash were akin to 'fascism, Nazism, and the [[Gush Emunim]]'. Hadash accused the Progressives of being set up on the command of the PLO, as well as being CIA agents. The Electoral Commission briefly banned the Progressives from running due to the alleged ties to the PLO that Hadash had raised. [[Nayef Hawatmeh]] of the [[Democratic Front for the Liberation of Palestine]] condemned the Progressives for 'serving' the Likud and the Alignment.<ref name=":0">{{Cite news |date=20 July 1984 |title=Close relatives |url=https://www.nli.org.il/en/newspapers/hairtlv/1984/07/20/01/article/21/?srpos=18&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%A8%D7%A6----1984---------1 |work=Ha'ir Tel Aviv}}</ref>
+
+Infighting also happened within the Jewish left. Ratz advised people not to vote for [[Aryeh Eliav]]'s list, claiming it would fail to surpass the threshold, and that "several hundred, and perhaps, God forbid, several thousand votes from good people" would be burnt. Ratz had previously offered to place Eliav second on their list. This came after the disintegration of Eliav's [[Left Camp of Israel|Sheli]] party, which Ratz had absorbed many remnants of. When a poll was published showing Eliav over the electoral threshold, he wrote to Ratz leader [[Shulamit Aloni]], “I’m glad we’re both clearing the electoral threshold; see you in the next Knesset". Eliav only received 0.74% of votes, which did not win him a seat in the Knesset.<ref name=":0" />
+
+Ratz and Shinui had a public spat when a report in ''[[Haaretz]]'' claimed that Ratz had received [[Old Israeli shekel|IS]]40,000 to support its election campaign in exchange for abstaining on a vote around the parliamentary immunity of [[Aharon Abuhatzira]]. [[David Zucker (politician)|David Zucker]] of Ratz denied this. Ratz then published a leaflet criticising Shinui for its surplus agreement with the centrist Yahad, and for supporting the government on the [[1982 Lebanon War]].
+
+Morasha and Mafdal's conflict was also made public; the two parties enlisted the support of multiple rabbis to try and gain the upper hand over each other.<ref name=":0" />
+
+=== Party slogans ===
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Party or alliance
+!Original slogan<ref>{{cite web |title=סיסמאות בפוליטיקה הישראלית |url=https://he.wikiquote.org/wiki/%D7%A1%D7%99%D7%A1%D7%9E%D7%90%D7%95%D7%AA_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA |access-date=28 December 2025 |website=Hebrew Wikiquote}}</ref>
+!English translation
+|-
+| style="color:inherit;background:{{party color|Likud}}" |
+|Likud
+|{{Script/Hebrew|"העם רוצה ליכוד"}}
+|"The people want Likud"
+|-
+| width="1" rowspan="2" style="color:inherit;background:{{party color|Alignment (Israel)}}" |
+|rowspan="2" | Alignment
+|"{{Script/Hebrew|המערך הוא התקווה היחידה}}"
+|rowspan="2"| "The Alignment is the only hope"
+|-
+|"{{Script/Arabic|التجمع - هو الأمل}}"
+|-
+| style="color:inherit;background:{{party color|National Religious Party}}" |
+|Mafdal
+|{{Script/Hebrew|"בלי אבל- הצבע מפד"ל!"}}
+|"No buts about it - vote for Mafdal!"
+|-
+| style="color:inherit;background:{{party color|Hadash}}" |
+|Hadash
+|"{{Script/Hebrew|קו חד"ש לשלום}}"
+|"A new [Hadash] line for peace"
+|-
+| style="color:inherit;background:{{party color|Tehiya}}" |
+|Tehiya-Tzomet
+|"{{Script/Hebrew|התחייה-צומת: בראש כל המחנה הציוני-לאומי}}"
+|"Tehiya-Tzomet: at the head of the entire Nationalist Zionist camp"
+|-
+| style="color:inherit;background:{{party color|Shinui}}" |
+|Shinui
+|{{Script/Hebrew|"הפעם ממשלה בלי עבריינים"}}
+|"This time a government without criminals"
+|-
+| style="color:inherit;background:{{party color|Ratz (political party)}}" |
+|Ratz
+|"{{Script/Hebrew|אתה רצ או הולך לאיבוד}}"
+|"Either you run [Ratz] or get left behind"
+|-
+| style="color:inherit;background:{{party color|Kach (political party)}}" |
+|Kach
+|{{Script/Hebrew|"כהנא: האיש שאומר מה שאתם חושבים"}}
+|"[[Meir Kahane|Kahane]]: The man who says what you think"
+|-
+| style="color:inherit;background:{{party color|Shas}}" |
+|Shas
+|{{Script/Hebrew|"ש"ס - להשיב עטרה ליושנה"}}
+|"Shas - restoring the crown to its former glory"
+|-
+| rowspan="2" style="color:inherit;background:{{party color|Progressive List for Peace}}" |
+|rowspan="2"|Progressive List for Peace<ref>{{cite news |title=Progressive List For Peace |url=https://www.nli.org.il/en/newspapers/assennara/1984/07/06/01/?e=01-07-1984-23-07-1984--en-20--1--img-txIN%7CtxTI--------Arabic%2CHebrew%2CYiddish------1 |access-date=18 March 2026 |work=As-Senara |date=6 July 1984}}</ref>
+|{{Script/Hebrew|"הצדק איתנו - הכוח איתם! חזקו אותנו, החלישו אותם!"}}
+|"Justice is on our side - power is on theirs! Strengthen us, weaken them!"
+|-
+|{{Script/Arabic|"نعم للمساواه فن نعم للسلام . ف نعم للدولة الفلسطينة.ف"}}
+|"Yes to equality. Yes to peace. Yes to a [[State of Palestine|Palestinian state]]."
+|-
+| rowspan="2" style="color:inherit;background:#0000FE" |
+|rowspan="2"|Yahad<ref>{{cite news |title=Yahad |work=Hadashot |date=3 July 1984}}</ref><ref>{{cite news |title=Yahad  |work=As-Senara |date=6 July 1984}}</ref>
+|{{Script/Hebrew|אני מאמין בוויצמן!}}
+|rowspan="2"|"I trust [[Ezer Weizman|Weizman]]!"
+|-
+|{{Script/Arabic|أنا أؤمن بويزمان!}}
+|}
+{{Infobox anthem
+| title         = Likud campaign jingle 1984
+| sound         = Likud party 1984 campaign song (Jingle).ogg
+}}
+
+=== Surplus-vote agreements ===
+{{further|D'Hondt method}}
+Two parties could make a [[Apparentment#Israel|surplus-vote agreement]] so that they were considered to be running on a joint list when leftover seats were distributed. The [[Hagenbach-Bischoff system|Bader–Ofer method]] favors larger lists, meaning that a joint list is more likely to receive leftover seats than each list would individually. If such a joint list were to receive a leftover seat, the Bader–Ofer method would be applied a second time to determine which of the parties that make up the joint list would receive it.<ref>[https://www.knesset.gov.il/lexicon/eng/seats_eng.htm The Distribution of Knesset Seats Among the Lists – the Bader-Offer Method], [[Knesset]] website</ref> The following agreements were signed by parties prior to the election:
+
+* Alignment - Ratz
+* Shas - Agudat Yisrael
+* Shinui - Yahad
+* Likud - Tehiya-Tzomet
+
+== Opinion polls ==
+The parties can be grouped by the [[Israel Broadcasting Authority]]'s bloc classification:
+
+* Left-wing:
+** Jewish: Alignment, Ratz, Shinui, Yahad (retroactively), ''Aryeh Eliav List''
+** [[Left Camp of Israel|Sheli]] 
+** Arab: Hadash, PLFP
+* Yahad
+* Right-wing:
+** Secular: Likud, Tehiya, Telem, Ometz, Movement for the Renewal of Social Zionism (MRSZ). [[Hadashot]] also included Kach in this grouping.
+** Religious: Agudat Yisrael, Shas, Tami, Mafdal, Morasha
+
+=== Seat projections ===
+'''Note:''' Political blocs do not necessarily determine the exact makeup of post-election coalitions. Hadashot published most polls in percentages, which have been approximated into seat totals through the [[D'Hondt method]], assuming surplus-vote agreements stay the same when possible.
+{| class="wikitable sortable" style="text-align:center; font-size:90%"
+! rowspan="2" |Date
+! rowspan="2" style="text-align:left;" |Poll client
+! class="sortable" style="width:45px;" |Likud
+! class="sortable" style="width:45px;" |Alignment
+! class="sortable" style="width:45px;" |Mafdal
+! class="sortable" style="width:45px;" |Agudat Yisrael
+! class="sortable" style="width:45px;" |Hadash
+! class="sortable" style="width:45px;" |PLFP
+! class="sortable" style="width:45px;" |Tehiya
+! class="sortable" style="width:45px;" |Tami
+! class="sortable" style="width:45px;" |Telem
+! class="sortable" style="width:45px;" |Shinui
+! class="sortable" style="width:45px;" |Ratz
+! class="sortable" style="width:45px;" |Shas
+! class="sortable" style="width:45px;" |Yahad
+! class="sortable" style="width:45px;" |Morasha
+! class="sortable" style="width:45px;" |Kach
+! class="sortable" style="width:45px;" |Ometz
+!MRSZ
+!Sheli
+!Aryeh Eliav
+! class="sortable" style="width:45px;" |Others
+! rowspan="2" class="sortable" style="width:45px;" |Lead
+! class="sortable" style="width:45px;" |Left
+! class="sortable" style="width:45px;" |Right
+! rowspan="2" class="sortable" style="width:45px;" |'''Lead'''
+|-
+! class="sortable" style="color:inherit;background:{{party color|Likud}};" |
+! class="sortable" style="color:inherit;background:{{party color|Alignment (Israel)}};" |
+! class="sortable" style="color:inherit;background:{{party color|National Religious Party}};" |
+! class="sortable" style="color:inherit;background:{{party color|Agudat Yisrael}};" |
+! class="sortable" style="color:inherit;background:{{party color|Hadash}};" |
+! class="sortable" style="color:inherit;background:{{party color|Progressive List for Peace}};" |
+! class="sortable" style="color:inherit;background:{{party color|Tehiya}};" |
+! class="sortable" style="color:inherit;background:#5294AE;" |
+! class="sortable" style="color:inherit;background:#825A47 " |
+! class="sortable" style="color:inherit;background:{{party color|Shinui}};" |
+! class="sortable" style="color:inherit;background:{{party color|Ratz (political party)}};" |
+! class="sortable" style="color:inherit;background:{{party color|Shas}};" |
+! class="sortable" style="color:inherit;background:#0000FF " |
+! class="sortable" style="color:inherit;background:#2F4F4F" |
+! class="sortable" style="color:inherit;background:{{party color|Kach (political party)}};" |
+! class="sortable" style="color:inherit;background:#132414" |
+! class="sortable" style="color:inherit;background:{{party color|Movement for the Renewal of Social Zionism}};" |
+! class="sortable" style="color:inherit;background:{{party color|Left Camp of Israel}};" |
+! class="sortable" style="color:inherit;background:{{party color|Left Camp of Israel}};" |
+! class="sortable" style="color:inherit;background:#999999;" |
+! class="sortable" style="color:inherit;background:{{party color|Israeli Labor Party}};" |
+! class="sortable" style="color:inherit;background:{{party color|Likud}};" |
+|-
+| colspan="2" |Final results
+|41
+|'''44'''
+|4
+|2
+|4
+|2
+|5
+|1
+| rowspan="12" |''defunct''
+|3
+|3
+|4
+|3
+|2
+|1
+|1
+|0
+| rowspan="2" |''defunct''
+|0
+|0
+|3
+|59
+|'''61'''
+|8
+|-
+|23 July 1984
+|Exit poll on [[Channel 1 (Israel)|Channel 1]]<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=DNpMoxUfw9Y?t=1883 |title=1984 Election |date=23 July 1984 |last= |type=Television production |language=Hebrew |publisher=Israeli Broadcasting Authority |access-date=15 September 2026 |via=YouTube}}</ref>
+|43
+|'''46'''
+|5
+|2
+|4
+|1
+|3
+|1
+|4
+|3
+|3
+|2
+|2
+|1
+|0
+|0
+|0
+|0
+|3
+|60
+|60
+|Tie
+|-
+|22 July 1984
+|Hadashot<ref name=":1">{{Cite news |title=Poll: Alignment leads |url=https://www.nli.org.il/en/newspapers/hadashot/1984/07/22/01/article/3/?srpos=20&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%A8%D7%A6----1984---------1}}</ref>
+|39
+|'''53'''
+|4
+| -
+| -
+| -
+|6
+| -
+| colspan="2" |5
+| -
+|1
+| -
+| -
+| -
+|1
+| -
+| -
+| -
+|14
+|''59''
+|''52''
+|
+|-
+|20 July 1984
+|[[Alignment (Israel)|Alignment]]<ref name=":1" />
+|40
+|'''52'''
+|4
+| -
+| colspan="2" |4
+|7
+|
+| colspan="2" |6
+| -
+|4
+| -
+| -
+|1
+|0
+| -
+|0
+| -
+|13
+|'''66'''
+|54
+|12
+|-
+|20 July 1984
+|Davar<ref>{{Cite news |title=Sikorsky Survey: 55 for the Alignment, 37 for the Likud |url=https://www.nli.org.il/en/newspapers/dav/1984/07/20/01/article/16/?srpos=19&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%A8%D7%A6----1984---------1 |work=Davar}}</ref>
+|37
+|'''53'''
+|4
+|3
+|3.5
+| -
+|5
+|2
+|2
+|2
+|
+|5
+|2
+| -
+| -
+| -
+| -
+| -
+|
+|16
+|65.5
+|N/A
+|
+|-
+|20 July 1984
+|Hadashot<ref>{{Cite news |date=20 July 1984 |title=Three years ago vs today |url=https://www.nli.org.il/en/newspapers/hadashot/1984/07/20/01/article/65/?srpos=16&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%A8%D7%A6----1984---------1 |work=Hadashot}}</ref>
+|40
+|'''52'''
+|4.5
+|4
+| -
+| -
+|6.5
+| -
+| -
+|3
+| -
+| -
+| -
+| -
+| -
+| -
+| -
+|
+|13
+|12
+|'''55'''
+|42
+|13
+|-
+|17 July 1984
+|Ma'ariv<ref>{{Cite news |date=17 July 1984 |title=16 seat advantage for the Alignment |url=https://www.nli.org.il/en/newspapers/mar/1984/07/17/01/article/17/?srpos=14&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%A8%D7%A6----1984---------1 |work=Ma'ariv}}</ref>
+|36
+|'''52'''
+|4
+|2
+| colspan="2" |5
+|6
+|1
+|2.5
+|3
+|2
+|3
+|2
+|~1
+|1
+| -
+| -
+|0.5
+| -
+|18
+|'''66'''
+|54
+|12
+|-
+|17 July 1984
+|Davar<ref>{{Cite news |date=17 July 1984 |title=Alignment's 16-seat advantage over the Likud |url=https://www.nli.org.il/en/newspapers/dav/1984/07/17/01/article/2/?srpos=15&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%A8%D7%A6----1984---------1}}</ref>
+|36
+|'''52'''
+|4
+|2
+|3
+|1
+|6
+| -
+|2.5
+|3
+|2
+|3
+|2
+|0
+|1
+|0
+|
+|0
+| -
+|16
+|'''64.5'''
+|55.5
+|9
+|-
+|19 June 1984
+|Hadashot<ref>{{Cite news |date=29 June 1984 |title=Polls: Alignment holds, Likud falls |url=https://www.nli.org.il/en/newspapers/hadashot/1984/06/29/01/article/58/?srpos=19&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8+AND+%D7%AA%D7%97%D7%99%D7%94-------------1 |work=Hadashot}}</ref>
+|40
+|'''59'''
+| colspan="2" |4
+| colspan="2" |''4''
+|4
+| -
+|3
+|1
+| -
+|2
+| -
+| -
+| -
+| -
+| -
+|0
+|''3''
+|19
+|69
+|48
+|21
+|-
+|23 May 1984
+|Hadashot
+|30
+|'''60'''
+| colspan="2" |5
+| colspan="2" |''4''
+|6
+| -
+|2
+|2
+| -
+|4
+| -
+| -
+| -
+| -
+| -
+|0
+|''8''
+|30
+|'''72'''
+|40
+|32
+|-
+|11 May 1984
+|Hadashot<ref>{{Cite news |date=11 May 1984 |title=Survey |url=https://www.nli.org.il/en/newspapers/hadashot/1984/05/11/01/article/53/?srpos=15&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8+AND+%D7%AA%D7%97%D7%99%D7%94-------------1 |work=Hadashot}}</ref>
+|29
+|'''58'''
+|3
+|''0.9%''
+| colspan="2" |''4''
+|6
+| -
+|2
+|2
+| -
+|3
+| -
+| -
+| -
+| -
+|''0.2%''
+| -
+|''8''
+|29
+|'''69'''
+|43
+|26
+|-
+| colspan="2" |Outgoing Knesset
+|46
+|'''49'''
+|6
+|4
+|4
+| -
+|3
+|3
+|2
+|1
+| -
+| -
+| -
+| -
+|1
+|1
+|
+| -
+|0
+|3
+|56
+|'''64'''
+|8
+|-
+| colspan="2" |1981 results
+|'''48'''
+|47
+|6
+|4
+|4
+| -
+|3
+|3
+|2
+|2
+|1
+| -
+| -
+| -
+|''0.3%''
+| -
+| -
+|''0.5%''
+| -
+|0
+|1
+|54
+|'''66'''
+|12
+|}
+A hypothetical poll was conducted on 14 May 1984, where people were asked who they would vote for in the event of Likud splitting back into [[Herut]] and the [[Israeli Liberal Party|Liberals]]. 18.4% of people would have voted for Herut and 2.3% for the Liberals.<ref>{{Cite news |date=14 May 1984 |title=The Liberals alone only get 2% |url=https://www.nli.org.il/en/newspapers/hadashot/1984/05/14/01/article/43/?srpos=16&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8+AND+%D7%AA%D7%97%D7%99%D7%94-------------1 |work=Hadashot}}</ref>
+
+=== Leadership polling ===
+{| class="wikitable"
+|+
+!Date
+!Poll client
+![[Yitzhak Rabin|Rabin]]
+![[Yitzhak Navon|Navon]]
+![[Shimon Peres|Peres]]
+![[Ezer Weizman|Weizman]]
+![[Ariel Sharon|Sharon]]
+![[Yitzhak Shamir|Shamir]]
+|-
+|16 November 1981
+|Davar<ref>{{Cite news |date=16 November 1981 |title=Rabin is the favourite to lead government |url=https://www.nli.org.il/en/newspapers/dav/1981/11/16/01/article/11/?srpos=6&e=01-07-1981-01-01-1985--en-20--1-byDA-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8+AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Davar}}</ref>
+|'''27.3%'''
+|15.4%
+|13.2%
+|12.9%
+|12.1%
+|4.6%
+|}
+
+==Results==
+{{Election results
+|image=[[File:1984 Knesset.svg]]
+|party1=[[Alignment (Israel)|Alignment]]|votes1=724074|seats1=44|sc1=−3
+|party2=[[Likud]]|votes2=661302|seats2=41|sc2=−7
+|party3=[[Tehiya]]–[[Tzomet]]|votes3=83037|seats3=5|sc3=+2
+|party4=[[National Religious Party]]|votes4=73530|seats4=4|sc4=−2
+|party5=[[Hadash]]|votes5=69815|seats5=4|sc5=0
+|party6=[[Shas]]|votes6=63605|seats6=4|sc6=New
+|party7=[[Shinui]]|votes7=54747|seats7=3|sc7=+1
+|party8=[[Ratz (political party)|Ratz]]|votes8=49698|seats8=3|sc8=+2
+|party9=[[Yahad (defunct political party)|Yahad]]|votes9=46302|seats9=3|sc9=New|color9=#0000FE
+|party10=[[Progressive List for Peace]]|votes10=38012|seats10=2|sc10=New
+|party11=[[Agudat Yisrael]]|votes11=36079|seats11=2|sc11=−2
+|party12=[[Morasha]]|votes12=33287|seats12=2|sc12=New|color12=#2F4F4F
+|party13=[[Tami (political party)|Tami]]|votes13=31103|seats13=1|sc13=−2|color13=#5294AE
+|party14=[[Kach (political party)|Kach]]|votes14=25907|seats14=1|sc14=+1
+|party15=[[Ometz (political party)|Ometz]]|votes15=23845|seats15=1|sc15=New|color15=#132414
+|party17=[[Aryeh Eliav]]|votes17=15348|seats17=0|sc17=New
+|party18=Handicapped Organisation|votes18=12329|seats18=0|sc18=New
+|party19=[[Movement for the Renewal of Social Zionism]]|votes19=5876|seats19=0|sc19=New
+|party20=Aliyah and Youth Movement|votes20=5794|seats20=0|sc20=New
+|party21=Shiluv|votes21=5499|seats21=0|sc21=New
+|party22=Independence|votes22=4887|seats22=0|sc22=New
+|party23=National Organisation for the Defence of the Tenant|votes23=3195|seats23=0|sc23=New
+|party24=[[Development and Peace (political party)|Development and Peace]]|votes24=2430|seats24=0|sc24=0
+|party25=Has Mas|votes25=1472|seats25=0|sc25=New
+|party26=Movement for the Homeland|votes26=1415|seats26=0|sc26=New
+|party27=[[Victor Tayar|Amkha]]|votes27=733|seats27=0|sc27=0
+|invalid=18081
+|total_sc=0
+|electorate=2654613
+|source=[https://en.idi.org.il/israeli-elections-and-parties/elections/1984/ IDI], Nohlen ''et al.''
+|color17={{Party color|Left Camp of Israel}}}}
+
+==Aftermath==
+{{see also|List of members of the eleventh Knesset}}
+Hadash lost 4% of the Arab vote, going from 38.1% to 34.1%.  The Alignment dropped from 29% to 22.5%, and the Likud from 7% to 4.6%. Yahad won 5.9% of Arab votes, Shinui won 5.2% (the same as in 1981), Mafdal won 4.2%, Yahad won 5.9% and the Progressives won 18.2%.
+
+The Alignment won 19% of the Druze vote, a drop from 30% in 1981. Likud fell from 35.5% to 19.2%. Shinui won out, with 24.5% of Druze votes compared to 7.5% in 1981.
+
+The Alignment and the Likud remained steady in the Bedouin community; they won 49.2 and 10.3% respectively, close to their 1981 vote totals. Hadash fell from 10.5% to 4.4%. The Progressives won 10.1%.<ref name=":4" />
+
+While the right-leaning parties had 61 seats, they could not form another government, as the presence of Kach in a coalition was untenable. Likud's attempt to invite Yahad into a coalition failed. Yahad, as well as centre-right Ometz, backed Shimon Peres's nomination to form a government, along with the Alignment itself, Ratz, Hadash, the Progressives and Shinui, a group of 60 MKs. The Likud, Tehiya, Shas, Agudat Yisrael, and Morasha, who had 54 MKs together, supported Yitzhak Shamir to be nominated. Mafdal and Tami's sole MK, Aharon Abuhatzira, supported a broad government, while Meir Kahane was not invited to the session. Mafdal offered to join a Peres-led coalition to displace Shas as the potential party in charge of the [[Ministry of Religious Services|Ministry of Religious Affairs]], but only on the condition that the Arab parties be dropped, which was not numerically possible. President [[Chaim Herzog]], with the advice of Yahad leader Ezer Weizman, facilitated the formation of a [[national unity government]], with the Alignment and Likud holding the leadership for two years each. The Alignment's [[Shimon Peres]] formed the [[Twenty-first government of Israel|twenty-first government]] on 13 September 1984. Alongside the Alignment and Likud, the coalition government included the National Religious Party, Yahad, Agudat Yisrael, Shas, Morasha, Shinui and Ometz. However, once this government was announced, [[Mapam]] and its six MKs quit the Alignment, as did [[Yossi Sarid]], who defected to Ratz. Outside national unity governments formed during wartime (notably the government formed during the [[Six-Day War]] in the term of the [[1965 Israeli legislative election|sixth Knesset]], which had 111 MKs), it was the largest-ever coalition in Israeli political history, with 97 MKs.
+
+In accordance with the [[Rotation government|rotation agreement]], Peres resigned in 1986 and Likud's [[Yitzhak Shamir]] formed the [[Twenty-second government of Israel|twenty-second government]] on 20 October 1986. Shinui left the coalition on 26 May 1987.
+
+The eleventh Knesset also contained two controversial parties, [[Kach and Kahane Chai|Kach]] and the [[Progressive List for Peace]] (PLFP). Kach was a far-right party that advocated the expulsion of most [[Israeli Arab]]s, and although it had run in previous elections, it had not passed the [[Election threshold|electoral threshold]]. Ultimately the party was banned after a law was passed barring parties that incited racism. The attempts made to stop Kach from competing in the [[1988 Israeli legislative election|next elections]] also affected the PLFP, as the addition of section 7a to the [[Basic Laws of Israel|Basic Law]] dealing with the Knesset ("Prevention of Participation of Candidates List") included the banning of parties that denied Israel's existence as a Jewish state:
+
+:''A candidates' list shall not participate in elections to the Knesset if its objects or actions, expressly or by implication, include one of the following... negation of the existence of the State of Israel as the state of the Jewish people.''
+
+On this basis, the [[Israeli Central Elections Committee|Central Elections Committee]] initially banned the PLFP from running for the 1988 elections, arguing that its policies promoted the scrapping of Israel as a Jewish state. However, the decision was eventually overturned by the [[Supreme Court of Israel]], and the party was able to compete in the elections, winning two seats. Nevertheless, the law was not overturned, the Supreme Court merely deciding it was impossible to determine if "the real, central and active purpose [of the PFLP] is to bring about the elimination of the State of Israel as the state of the Jewish people",<ref>[http://www.haaretzdaily.com/hasen/pages/ShArt.jhtml?itemNo=162890&contrassID=2&subContrassID=4&sbSubContrassID=0&listSrc=Y Entry barriers to the Knesset race]{{Dead link|date=February 2019 |bot=InternetArchiveBot |fix-attempted=yes }} Haaretz</ref> and attempts were made to ban the [[Israeli Arab]] parties [[Balad (Israel)|Balad]] (PFLP's partial successor) and [[Ta'al]] using the same law prior to the [[2003 Israeli legislative election|2003 elections]].
+
+During the Knesset term nine MKs left the Alignment; Mapam's six, Yossi Sarid for Ratz, [[Abdulwahab Darawshe]] to establish the [[Arab Democratic Party (Israel)|Arab Democratic Party]], and [[Yitzhak Artzi]] to Shinui. The Alignment also gained three MKs when Yahad merged into it.
+
+Ometz and Tami merged into Likud. [[Mordechai Virshubski]] defected from Shinui to Ratz. [[Rafael Eitan]] formally merged Tehiya with his [[Tzomet]] in 1986, but pulled Tzomet out of the merger and the parliamentary group altogether in 1987. [[Haim Drukman]] defected from Morasha to the National Religious Party. [[Shimon Ben-Shlomo]] broke away from Shas to sit as an independent.
+
+==See also==
+*[[1984 Herut leadership election]]
+*[[1984 Israeli Labor Party leadership election]]
+*[[Party lists for the 1984 Israeli legislative election]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.knesset.gov.il/review/ReviewPage.aspx?kns=11&lng=3 Historical overview of the Eleventh Knesset] Knesset website
+*[https://www.knesset.gov.il/history/eng/eng_hist11_s.htm Election results] Knesset website
+
+{{Israeli elections}}
+
+[[Category:1984 elections in Israel|Israel]]
+[[Category:1984 in Israeli politics|Legislative election]]
+[[Category:Legislative elections in Israel]]
+[[Category:July 1984 in Asia|Israel]]
+[[Category:1984 elections in Asia|Israel]]
+[[Category:Shimon Peres]]
+[[Category:Yitzhak Shamir]]

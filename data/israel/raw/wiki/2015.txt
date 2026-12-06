@@ -1,0 +1,1182 @@
+{{short description|none}}
+{{pp|small=yes}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox legislative election
+| country = Israel
+| previous_election = [[2013 Israeli legislative election|2013]]
+| next_election = {{nowrap|[[April 2019 Israeli legislative election|Apr 2019]]}}
+| election_date = 17 March 2015
+| seats_for_election = All 120 seats in the [[Knesset]]
+| outgoing_members = List of members of the nineteenth Knesset
+| elected_members = List of members of the 20th Knesset
+| majority_seats = 61
+| turnout = 72.34% ({{gain}} 4.57[[Percentage point|pp]])
+
+| party1 = Likud
+| leader1 = {{nowrap|[[Benjamin Netanyahu]]}}
+| percentage1 = 23.40
+| seats1 = 30
+| last_election1 = 18<!--Likud ran in a joint ticket with Yisrael Beiteinu in 2013 that won 31 mandates, *18* of which were Likud, and 13 of which were Yisreal Beiteinu. Likud ran on its own in the 2015 election; so, their current result should be compared to *only* the 18 Likud MKs elected in 2013, not the combined Likud-Yisrael Beiteinu total-->
+
+| party2 = Zionist Union
+| leader2 = [[Isaac Herzog]]
+| percentage2 = 18.67
+| seats2 = 24
+| last_election2 = 21
+
+| party3 = Joint List
+| leader3 = [[Ayman Odeh]]
+| percentage3 = 10.54
+| seats3 = 13
+| last_election3 = 11
+
+| party4 = Yesh Atid
+| leader4 = [[Yair Lapid]]
+| percentage4 = 8.81
+| seats4 = 11
+| last_election4 = 19
+
+| party5 = Kulanu
+| leader5 = [[Moshe Kahlon]]
+| percentage5 = 7.49
+| seats5 = 10
+| last_election5 = new
+
+| party6 = The Jewish Home
+| leader6 = [[Naftali Bennett]]
+| percentage6 = 6.74
+| seats6 = 8
+| last_election6 = 12
+
+| party7 = Shas
+| leader7 = [[Aryeh Deri]]
+| percentage7 = 5.73
+| seats7 = 7
+| last_election7 = 11
+
+| party8 = Yisrael Beiteinu
+| leader8 = [[Avigdor Lieberman]]
+| percentage8 = 5.11
+| seats8 = 6
+| last_election8 = 13
+
+| party9 = United Torah Judaism
+| leader9 = [[Yaakov Litzman]]
+| percentage9 = 5.03
+| seats9 = 6
+| last_election9 = 7
+
+| party10 = Meretz
+| leader10= [[Zehava Gal-On]]
+| percentage10 = 3.93
+| seats10 = 5
+| last_election10= 6
+
+| title = [[Prime Minister of Israel|Prime Minister]]
+| before_election= [[Benjamin Netanyahu]]
+| before_party = [[Likud]] ([[Thirty-third government of Israel|33rd]])
+| after_election= [[Benjamin Netanyahu]]
+| after_party = [[Likud]] ([[Thirty-fourth government of Israel|34th]])
+}}
+[[File:Israel Elections 2015 Givataayim.jpg|thumb|Various party banners at a house in [[Givatayim]]]]
+[[File:Reuven Rivlin vote in Israeli legislative election, 2015.jpg|thumb|President [[Reuven Rivlin]] casts his vote in [[Jerusalem]]]]
+{{Politics of Israel}}
+
+Early legislative elections were held in [[Israel]] on 17 March 2015 to elect the 120 members of the [[List of members of the twentieth Knesset|twentieth Knesset]]. Disagreements within the [[Thirty-third government of Israel|governing coalition]], particularly over the budget and a [[Basic Law proposal: Israel as the Nation-State of the Jewish People|"Jewish state" proposal]], led to the dissolution of the government in December 2014. The [[Israeli Labor Party|Labor Party]] and [[Hatnuah]] formed a coalition, called [[Zionist Union]], with the hope of defeating the [[Likud]] party, which had led the previous governing coalition along with [[Yisrael Beiteinu]], [[Yesh Atid]], [[The Jewish Home]], and Hatnuah.
+
+The incumbent [[Prime Minister of Israel|prime minister]], [[Benjamin Netanyahu]] of [[Likud]], declared victory in the election, with Likud picking up the highest number of votes. President [[Reuven Rivlin]] granted Netanyahu an extension until 6 May 2015 to build a coalition when one had not been finalized in the first four weeks of negotiations.<ref>[https://www.jpost.com/Israel-News/Politics-And-Diplomacy/Rivlin-grants-Netanyahu-2-week-extension-to-form-coalition-398640 Rivlin grants Netanyahu 2 week extension to form coalition] The Jerusalem Post, 20 April 2015</ref> He formed a [[Thirty-fourth government of Israel|coalition government]] within two hours of the midnight 6 May deadline.<ref name="TimesIsrael05062015">{{cite news |date=6 May 2015 |title=In the 11th hour, Netanyahu finalizes 61-strong coalition |url=https://www.timesofisrael.com/in-the-11th-hour-netanyahu-finalizes-61-strong-coalition/ |newspaper=[[The Times of Israel]] |location=[[Jerusalem]] |access-date=6 May 2015|quote=Prime minister reaches deal with Jewish home's Bennett, finalizing a right-wing government; two men set to deliver a statement; Ayelet Shaked will be named justice minister.}}</ref> His Likud party formed the coalition with [[the Jewish Home]], [[United Torah Judaism]], [[Kulanu]], and [[Shas]], with the bare minimum 61 seats.<ref name="TimesIsrael05062015"/><ref name=reuters6may>{{cite news |last=Heller |first=Jeffery |date=6 May 2015 |title=Netanyahu clinches deal to form new Israeli government |url=https://www.reuters.com/article/us-israel-politics-idUSKBN0NR29R20150506 |newspaper=Reuters |location=London |access-date=6 May 2015 }}</ref> [[Yisrael Beiteinu]] later joined the coalition in May 2016.
+{{TOC limit|3}}
+
+==Background==
+{{further|2013 Israeli legislative election|Thirty-third government of Israel}}
+During late November and early December 2014, there were serious disagreements between parties in the [[Thirty-third government of Israel|governing coalition]], particularly over the budget and a [[Basic Law proposal: Israel as the Nation-State of the Jewish People|"Jewish state" proposal]].<ref>{{Cite news |url=https://www.cbc.ca/news/world/israel-s-benjamin-netanyahu-fires-2-ministers-election-likely-1.2857502|title=Israel's Benjamin Netanyahu fires 2 ministers, election likely|agency=CBC News|date=2 December 2014}}</ref><ref>[https://www.reuters.com/article/us-mideast-israel-politics-idUSKCN0JF1MR20141201 Netanyahu says Israel could be headed to early election] Reuters, 1 December 2014</ref> On 2 December, [[Likud]] announced it would support a dissolution bill, with a vote scheduled for 8 December. Hours later, Prime Minister [[Benjamin Netanyahu]] fired [[Tzipi Livni]] and [[Yair Lapid]] from their cabinet portfolios.<ref>[https://www.timesofisrael.com/netanyahu-lapid-and-livni-to-blame-for-new-elections/ Accusing Lapid and Livni of attempted ‘putsch’, Netanyahu fires them, calls elections] Times of Israel, 2 December 2014</ref> In the first reading of the dissolution bill on 3 December, it was approved by a vote of 84–0, with one abstention.<ref name=HA>{{cite news | url=https://www.haaretz.com/news/national/1.629758 | archive-url=https://web.archive.org/web/20141203122231/http://www.haaretz.com/news/national/1.629758 | url-status=dead | archive-date=3 December 2014 | title=Israel's next election to be held on March 17, Knesset faction heads decide | newspaper=Haaretz | date=3 December 2014}}</ref> The second and third readings were held on 8 December, with the third reading passing with a vote of 93–0.<ref name=TOI2>{{cite news | url=https://www.timesofisrael.com/knesset-votes-unanimously-to-dissolve-ushering-in-new-elections/ | title=Knesset votes to dissolve, sets new elections for March 17 | newspaper=Times of Israel | date=8 December 2014}}</ref>
+
+The final election turnout was 72.3%,<ref>{{cite web|url=http://www.srugim.co.il/110810-%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA-2015-%D7%94%D7%AA%D7%95%D7%A6%D7%90%D7%95%D7%AA-%D7%94%D7%A1%D7%95%D7%A4%D7%99%D7%95%D7%AA|title=בחירות 2015: התוצאות הסופיות|work=סרוגים|access-date=31 March 2015|archive-url=https://web.archive.org/web/20150321115907/http://www.srugim.co.il/110810-%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA-2015-%D7%94%D7%AA%D7%95%D7%A6%D7%90%D7%95%D7%AA-%D7%94%D7%A1%D7%95%D7%A4%D7%99%D7%95%D7%AA|archive-date=21 March 2015|url-status=dead}}</ref> 4.6% higher than in [[2013 Israeli legislative election|the previous election]] and the highest since the [[1999 Israeli general election#Knesset|1999 elections]], which saw a 78.7% turnout.
+
+Initially, exit polls reported a virtual tie between the Likud and the [[Zionist Union]], a coalition headed by Leader of the Opposition [[Isaac Herzog]] and former justice minister [[Tzipi Livni]]. Both Netanyahu and Herzog began attempts to build a coalition in preparation for a possible government, with Herzog calling Netanyahu's statement "premature".<ref name="Jerusalem Post">{{cite web|last1=Hoffman|first1=Gil|title=Netanyahu declares victory in Knesset race; Herzog says Likud celebration is premature|url=https://www.jpost.com/Israel-Elections/Netanyahu-declares-victory-in-election-Herzog-says-Likud-celebration-is-premature-394235|access-date=18 March 2015|date=17 March 2015}}</ref> However, when the counting of the votes on 18 March 2015 revealed a significant lead for Likud, Herzog acknowledged that "the only realistic option" was to remain in the opposition.<ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Herzog-The-opposition-is-the-Zionist-Unions-only-realistic-option-394338|title=Isaac Herzog: The opposition is the Zionist Union's only realistic option|work=Jerusalem Post|date=18 March 2015 }}</ref> He stated in a 19 March 2015 post-election interview that he still hopes to be the prime minister.<ref>{{cite web|url=https://www.timesofisrael.com/march-19-2015-obama-netanyahu-herzog-coalition-palestinians-white-house/|title=Walking back pre-vote pitch, PM says he is not a one-stater|work=Times of Israel}}</ref>
+
+==Date==
+During the meeting held with [[List of Knesset speakers|Speaker]] [[Yuli-Yoel Edelstein]] on setting the date of the election, Likud and [[the Jewish Home]] favoured 10 March, the [[Israeli Labor Party|Labor Party]] requested 17 March, [[Shas]] and [[United Torah Judaism]] preferred 24 March, whilst the Arab parties requested that the elections be delayed until May.<ref name=TOI>[https://www.timesofisrael.com/new-elections-called-for-march-17-2015/ Knesset votes to dissolve; new elections called for March 17] The Times of Israel, 3 December 2014</ref> The date was ultimately set for 17 March.<ref name=TOI2/>
+
+==Calendar==
+* 29 January 2015 – Deadline for parties to submit final Knesset candidate lists to the Central Elections Commission
+* 5 March 2015 – '''Election Day for members of Israeli diplomatic missions''' – Israeli diplomatic staff, their spouses, and [[Jewish Agency for Israel|Jewish Agency]] representatives vote, with ballot boxes set up in 96 Israeli diplomatic missions worldwide.<ref>{{cite news |url=https://www.ynetnews.com/articles/0,7340,L-4633638,00.html|title=The voting begins: Israel's foreign diplomats cast ballots|work=ynet|date=4 March 2015|access-date=18 March 2015|last1=Eichner |first1=Itamar }}</ref>
+* 13 March 2015 – Deadline for publishing election polls and predictions
+* 15 March 2015 – '''Election day for serving soldiers'''. 668 ballot boxes set up on military bases, and mobile polling stations are deployed to travel between remote army posts. Serving soldiers may vote from this day to the end of the elections.<ref>{{cite news|url=https://www.ynetnews.com/articles/0,7340,L-4637300,00.html|title=Voting for 2015 elections starts on IDF bases|work=ynet|date=15 March 2015|access-date=18 March 2015|last1=Zitun |first1=Yoav }}</ref><ref>{{cite news |url=https://www.ynetnews.com/articles/0,7340,L-4638042,00.html|title=59% of soldiers voted by 5 PM|work=ynet|date=17 March 2015|access-date=18 March 2015|last1=Zitun |first1=Yoav }}</ref>
+* 16 March 2015 – Starting from 19:00 campaigning using assemblies, meetings, speakers, and media is prohibited.
+* 17 March 2015 – '''Election Day'''. Most polling stations for the general public opened at 7:00 AM, although some polling stations in rural communities, hospitals, and prisons opened an hour later. Some 10,372 polling stations were set up, including 56 ballot boxes in prisons and 255 ballot boxes in hospitals.<ref>{{cite news|url=https://www.ynetnews.com/articles/0,7340,L-4637591,00.html|title=71.8% voter turnout in Israel elections|work=ynet|date=17 March 2015|access-date=18 March 2015|last1=Azulay |first1=Moran }}</ref><ref>{{cite web|url=https://www.timesofisrael.com/netanyahu-or-herzog-israelis-head-to-polls/|title=Netanyahu or Herzog? Israelis vote in election too close, complex to call|work=The Times of Israel|date=17 March 2015|access-date=18 March 2015}}</ref> Polls in prisons closed at 9:20 PM. Polling stations open to the general public closed at 10:00 PM. Hospital staff and emergency room patients who were not able to vote while polling stations were open were issued special documents allowing them to vote after 10:00 PM.<ref name="auto3">{{cite web|url=https://www.jpost.com/Israel-Elections/Election-Live-Blog-Follow-the-latest-updates-394059|title=Race to the Knesset: Follow the latest Election Day updates|work=Jerusalem Post|date=19 March 2015 }}</ref><ref>{{cite web|url=https://www.jpost.com/Israel-Elections/General-psychiatric-and-geriatric-patients-in-hospitals-to-get-their-chance-to-vote-393996|title=General, psychiatric and geriatric patients in hospitals to get their chance to vote|work=Jerusalem Post|date=15 March 2015|access-date=18 March 2015}}</ref>
+
+==Electoral system==
+{{further|Elections in Israel}}
+[[File:קלפי בבחירות 2015 בגבעת נשר 01.jpg|thumb|upright|Israeli polling booth]]
+The 120 seats in the [[Knesset]] are elected by [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the [[2013 Israeli legislative election|2013 elections]] was 2%, but on 11 March 2014, the Knesset voted to raise the threshold to 3.25%. The vote was boycotted by the opposition.<ref>{{cite web|url=https://www.reuters.com/article/us-israel-knesset-idUSBREA2A0MX20140311|title=Israel ups threshold for Knesset seats despite opposition boycott|publisher=Reuters|date=11 March 2014}}</ref> In almost all cases, this is equivalent to a minimum party size of four seats, but on rare occasions, a party can end up with three.<ref>{{cite news|title=With Bader-Ofer method, not every ballot counts|url=https://www.jpost.com/Israel-Elections/With-Bader-Ofer-method-not-every-ballot-counts-394027|work=Jerusalem Post|date=16 March 2014}}</ref>
+
+===Joint electoral lists===
+{{further|Electoral alliance}}
+Continuing their long-standing alliance, [[Degel HaTorah]] and [[Agudat Israel]] ran on a joint electoral list named [[United Torah Judaism]].<ref name=arutzsheva22dec>{{cite web|url=https://www.israelnationalnews.com/News/News.aspx/188966|title=Hareidi-Religious Fear Loss of Nationalist Votes|publisher=Israel National News|date=22 December 2014}}</ref>
+
+In December 2014, the [[Israeli Labor Party|Labor Party]] and [[Hatnuah]] agreed to form a joint electoral list named [[Zionist Union]].<ref name="haaretz10dec-zu">{{cite web|url=https://www.haaretz.com/news/national/1.631032|archive-url=https://web.archive.org/web/20141213043616/http://www.haaretz.com/news/national/1.631032|url-status=dead|archive-date=13 December 2014|title=Labor, Livni agree to join forces ahead of elections|publisher=Haaretz|date=10 December 2014}}</ref>
+
+The new [[Yachad (political party)|Yachad]] party and [[Otzma Yehudit]] agreed on a joint electoral list.<ref name=arutzsheva29jan/>
+
+Following the raising of the electoral threshold, [[Balad (political party)|Balad]], [[Hadash]], the southern branch of the [[Islamic Movement in Israel|Islamic Movement]], [[Ta'al]], and the [[United Arab List]] agreed in January 2015 to form a joint electoral list named [[Joint List]].<ref name=toi22jan>{{cite web|url=https://www.timesofisrael.com/arab-parties-and-hadash-finalize-unity-deal/|title=Arab parties finalize unity deal|publisher=Times of Israel|date=22 January 2014}}</ref>
+
+===Surplus-vote agreements===
+{{further|D'Hondt method}}
+Two parties could make a [[Apparentment#Israel|surplus-vote agreement]] so that they were considered to be running on a joint list when leftover seats were distributed. The [[Hagenbach-Bischoff system|Bader–Ofer method]] favors larger lists, meaning that a joint list is more likely to receive leftover seats than each list would individually. If such a joint list were to receive a leftover seat, the Bader–Ofer method would be applied a second time to determine which of the parties that make up the joint list would receive it.<ref>[https://www.knesset.gov.il/lexicon/eng/seats_eng.htm The Distribution of Knesset Seats Among the Lists – the Bader-Offer Method], [[Knesset]] website</ref> The following agreements were signed by parties prior to the election:
+
+*[[Likud]] and [[the Jewish Home]]<ref name=TOI2/>
+*[[Yisrael Beiteinu]] and [[Kulanu]]<ref name=TOI2/>
+*[[Zionist Union]] and [[Meretz]]<ref>{{cite news|url=https://www.jpost.com/Breaking-News/Meretz-and-Labor-sign-vote-sharing-agreement-384010 |title=Meretz and Labor sign vote-sharing agreement |newspaper=The Jerusalem Post |date=8 December 2014}}</ref>
+*[[Shas]] and [[United Torah Judaism]]<ref>{{cite news |url=https://www.haaretz.com/2015-03-05/ty-article/.premium/zionist-union-meretz-may-revoke-surplus-vote-accord/0000017f-ee3f-ddba-a37f-ee7fc9100000 |title=Zionist Union, Meretz may revoke their surplus-vote accord and sign with other parties |author=Ilan Lior |newspaper=Haaretz |date=3 March 2015}}</ref>
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the [[19th Knesset]].
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 2013 result
+! rowspan="2" |Seats at 2014<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[National liberalism]]<br />[[Conservatism]]
+| {{Script/Hebrew|מחל}}
+| [[Benjamin Netanyahu]]
+| style="text-align:center;" rowspan=2|23.34%{{efn|name=A|Likud and Yisrael Beiteinu ran as a joint list called [[Likud Yisrael Beiteinu]].}}
+| {{Composition bar|20|120|{{party color|Likud}}}}
+| {{Composition bar|18|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Yisrael Beiteinu}};"|
+|[[Yisrael Beiteinu]]
+|[[Right-wing nationalism]]<br>[[Secularism]]
+| {{Script/Hebrew|ל}}
+|[[Avigdor Lieberman]]
+|{{Composition bar|11|120|{{party color|Yisrael Beiteinu}}}}
+|{{Composition bar|13|120|{{party color|Yisrael Beiteinu}}}}
+|-
+| style="background:{{party color|Yesh Atid}};"|
+| [[Yesh Atid]]
+| [[Liberalism]]
+| {{Script/Hebrew|פה}}
+| [[Yair Lapid]]
+| style="text-align:center;"|14.33%	
+| {{Composition bar|19|120|{{party color|Yesh Atid}}}}
+|{{Composition bar|19|120|{{party color|Yesh Atid}}}}
+|-
+| style="background:{{party color|Israeli Labor Party}};"|
+| [[Israeli Labor Party|Labor]]
+| [[Social democracy]]
+| {{Script/Hebrew|אמת}}
+| [[Isaac Herzog]]
+| style="text-align:center;"|11.39%	
+| {{Composition bar|15|120|{{party color|Israeli Labor Party}}}}
+|{{Composition bar|15|120|{{party color|Israeli Labor Party}}}}
+|-
+| style="background:{{party color|The Jewish Home}};"|
+| [[The Jewish Home]]
+| [[Religious Zionism]]<br>[[National conservatism]]
+| {{Script/Hebrew|טב}}
+| [[Naftali Bennett]]
+| style="text-align:center;"|9.12%	
+| {{Composition bar|12|120|{{party color|The Jewish Home}}}}
+|{{Composition bar|12|120|{{party color|The Jewish Home}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|שס}}
+| [[Aryeh Deri]]
+| style="text-align:center;"|8.75%	
+| {{Composition bar|11|120|{{party color|Shas}}}}
+|{{Composition bar|11|120|{{party color|Shas}}}}
+|-
+| style="background:{{party color|United Torah Judaism}};"|
+| [[United Torah Judaism|UTJ]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Yaakov Litzman]]
+| style="text-align:center;"|5.16%	
+| {{Composition bar|7|120|{{party color|United Torah Judaism}}}}
+|{{Composition bar|7|120|{{party color|United Torah Judaism}}}}
+|-
+| style="background:{{party color|Hatnua}};"|
+| [[Hatnua]]
+| [[Social liberalism]]
+| {{Script/Hebrew|צפ}}
+| [[Tzipi Livni]]
+| style="text-align:center;"|4.99%	
+| {{Composition bar|6|120|{{party color|Hatnua}}}}
+|{{Composition bar|6|120|{{party color|Hatnua}}}}
+|-
+| style="background:{{party color|Meretz}};"|
+| [[Meretz]]
+| [[Progressivism]]<br>[[Secularism]]
+| {{Script/Hebrew|מרצ}}
+| [[Zehava Gal-On]]
+| style="text-align:center;"|4.55%	
+| {{Composition bar|6|120|{{party color|Meretz}}}}
+|{{Composition bar|6|120|{{party color|Meretz}}}}
+|-
+| style="background:{{party color|United Arab List}};"|
+| [[United Arab List|Ra'am]]-[[Ta'al]]
+| [[Arab nationalism]]<br>[[Islamism]]
+| {{Script/Hebrew|עם}}
+| [[Ibrahim Sarsur]]
+| style="text-align:center;"|3.65%	
+| {{Composition bar|4|120|{{party color|United Arab List}}}}
+|{{Composition bar|4|120|{{party color|United Arab List}}}}
+|-
+| style="background:{{party color|Hadash}};"|
+| [[Hadash]]
+| [[Communism]]<br>[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Ayman Odeh]]
+| style="text-align:center;"|2.99%	
+| {{Composition bar|4|120|{{party color|Hadash}}}}
+|{{Composition bar|4|120|{{party color|Hadash}}}}
+|-
+| style="background:{{party color|Balad (political party)}};"|
+| [[Balad (political party)|Balad]]
+| [[Palestinian nationalism]]
+| {{Script/Hebrew|ד}}
+| [[Jamal Zahalka]]
+| style="text-align:center;"|2.56%	
+| {{Composition bar|3|120|{{party color|Balad (political party)}}}}
+|{{Composition bar|3|120|{{party color|Balad (political party)}}}}
+|-
+| style="background:{{party color|Kadima}};"|
+| [[Kadima]]
+| [[Liberalism]]
+| {{Script/Hebrew|כן}}
+| [[Shaul Mofaz]]
+| style="text-align:center;"|2.09%	
+| {{Composition bar|2|120|{{party color|Kadima}}}}
+|{{Composition bar|2|120|{{party color|Kadima}}}}
+|-
+|}
+
+==Campaign==
+{{See also|Party lists for the 2015 Israeli legislative election}}
+===Likud===
+{{see also|2014 Likud leadership election}}
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+| colspan="2" style="background: #EEE; text-align: center;" | '''Likud leadership election'''
+|- style="text-align:center;"
+| style="width:50%;" | <u>'''[[Benjamin Netanyahu|Netanyahu]]'''</u> || style="text-align:center; width:50%;" | <u>'''[[Danny Danon|Danon]]'''</u>
+|- style="text-align:center;"
+| style="width:50%;" | 75% || style="text-align:center; width:50%;" | 19%
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The Likud list'''<ref>{{cite web|url=https://www.timesofisrael.com/benny-begin-named-to-safe-slot-on-likud-knesset-list/|title=Benny Begin named to safe slot on Likud Knesset list|work=Times of Israel|date=29 January 2015}}</ref><ref name="likud-candidates">{{cite web|url=http://bechirot.gov.il/election/Candidates/Pages/OneListCandidates.aspx?LPF=Search&WebId=6adadc15-e476-480b-9746-04490aedeb0f&ListID=ba72a662-765c-45af-9d48-fb68080956af&ItemID=56&FieldID=ListNickname_GxS_Text|title=Candidate List – Likud Led By Benjamin Netanyahu for Prime Minister|language=he|access-date=11 November 2016|archive-url=https://web.archive.org/web/20160303225612/http://bechirot.gov.il/election/Candidates/Pages/OneListCandidates.aspx?LPF=Search&WebId=6adadc15-e476-480b-9746-04490aedeb0f&ListID=ba72a662-765c-45af-9d48-fb68080956af&ItemID=56&FieldID=ListNickname_GxS_Text|archive-date=3 March 2016|url-status=dead}}</ref>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Benjamin Netanyahu]]
+| style="width:8px" | 2
+| style= | [[Gilad Erdan]]
+|-
+| 3
+| [[Yuli Edelstein]]
+| 4
+| [[Yisrael Katz (politician born 1955)|Yisrael Katz]]
+|-
+| 5
+| [[Miri Regev]]
+| 6
+| [[Silvan Shalom]]
+|-
+| 7
+| [[Moshe Ya'alon]]
+| 8
+| [[Ze'ev Elkin]]
+|-
+| 9
+| [[Danny Danon]]
+| 10
+| [[Yariv Levin]]
+|-
+| 11
+| [[Benny Begin]]
+| 12
+| [[Tzachi Hanegbi]]
+|-
+| 13
+| [[Yuval Steinitz]]
+| 14
+| [[Gila Gamliel]]
+|-
+| 15
+| [[Ofir Akunis]]
+| 16
+| [[David Bitan]]{{efn|name=Bitan|Slot reserved for candidate from the Shfela region}}
+|-
+| 17
+| [[Haim Katz]]
+| 18
+| [[Jackie Levy]]{{efn|name=Levy|Slot reserved for candidate from the Galilee region}}
+|-
+| 19
+| [[Yoav Kish]]{{efn|name=Kish|Slot reserved for candidate from the greater Tel Aviv area}}
+| 20
+| [[Tzipi Hotovely]]
+|-
+| 21
+| [[Dudu Amsalem]]{{efn|name=Amsalem|Slot reserved for candidate from the Jerusalem area}}
+| 22
+| [[Miki Zohar]]{{efn|name=Zohar|Slot reserved for candidate from the Negev region}}
+|-
+| 23
+| [[Anat Berko]]
+| 24
+| [[Ayoob Kara]]
+|-
+| 25
+| [[Nava Boker]]
+| 26
+| [[Avi Dichter]]
+|-
+| 27
+| [[Avraham Neguise]]{{efn|name=Avraham|Slot reserved for an immigrant}}
+| 28
+| [[Nurit Koren]]
+|-
+| 29
+| [[Yaron Mazuz]]
+| 30
+| [[Oren Hazan]]
+|-
+| 31
+| [[Sharren Haskel]]
+| 32
+| [[Amir Ohana]]
+|-
+|33
+|[[Yehuda Glick]]
+|34
+|[[Osnat Mark]]
+|}
+|}
+
+Prime Minister Netanyahu called a primary for 25 December 2014; however, it was postponed until 6 January. After the election was called, the prime minister demanded a vote of the central committee to move it back up to 31 December. This was passed in a mini-referendum.<ref name="haaretz10dec-likud">{{cite web|url=https://www.haaretz.com/news/israel-election-2015/1.630958|archive-url=https://web.archive.org/web/20141213043257/http://www.haaretz.com/news/israel-election-2015/1.630958|url-status=dead|archive-date=13 December 2014|title=Likud members vote on Netanyahu's request to advance date of leadership race|date=10 December 2014|work=Haaretz}}</ref> The candidates were Netanyahu<ref>{{cite web|url=https://www.timesofisrael.com/netanyahu-to-call-for-december-25-likud-primaries/|title=Netanyahu to call for December 25 Likud primaries|date=5 November 2014|work=Times of Israel}}</ref> and former deputy defense minister [[Danny Danon]].<ref name=toi8dec>{{Cite news|url=https://www.timesofisrael.com/danon-submits-candidacy-for-likud-leadership/|title=Danny Danon submits candidacy for Likud leadership|agency=Times of Israel|date=8 December 2014|access-date=9 December 2014}}</ref>
+Likud's internal court changed the date to 6 January 2015 after finding that the vote lacked a two-thirds majority.<ref>{{Cite news|url=https://www.timesofisrael.com/likud-court-knocks-down-vote-for-earlier-primaries/|title=Likud court knocks down vote for earlier primaries|agency=Times of Israel|date=15 December 2014|access-date=15 December 2014}}</ref> A panel of Likud judges accepted Netanyahu's appeal and allowed the vote to occur on 31 December 2014.<ref>{{Cite news|url=https://www.timesofisrael.com/likud-to-hold-early-primaries-after-all/|title=Likud to hold early primaries after all|agency=Times of Israel|date=17 December 2014|access-date=17 December 2014}}</ref>
+
+The controversy over the timing of the primaries led to an internal investigation resulting in a report by party comptroller Shay Galilee that claimed Netanyahu had misused party employees. Galilee subsequently invited Netanyahu to a pre-disqualification hearing, which resulted in Netanyahu being prevented from running in the primaries. The prime minister immediately appealed to the Likud internal court.<ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Likud-comptroller-disqualifies-Netanyahu-from-Likud-leadership-race-PM-likely-to-appeal-385611|title=Likud comptroller disqualifies Netanyahu from Likud leadership race; PM likely to appeal|work=Jerusalem Post|date=24 December 2014}}</ref> Menachem Ne’eman, the chairman of the Likud election committee, has claimed that Galilee acted outside his authority and that his decision is invalid. Netanyahu's attorney and his primary campaign have contested the disqualification.<ref>{{cite web|url=https://www.timesofisrael.com/likud-comptroller-disqualifies-pm-from-running-for-party-leadership/|title=Likud comptroller seeks to bar PM from running for party leadership|work=Times of Israel|date=24 December 2014}}</ref> Netanyahu was allowed to run.<ref>{{cite web |url=https://www.timesofisrael.com/likud-comptroller-clears-way-for-pm-to-run-in-primary/|title=Likud comptroller clears way for PM to run in primary|work=Times of Israel|date=20 December 2014}}</ref>
+
+====Primary results and aftermath====
+The primary results were widely seen as a victory for Netanyahu and the more moderate faction within Likud, as opposed to the far-right fringe.<ref name="feiglin">{{cite web|url=https://www.timesofisrael.com/the-day-netanyahu-regained-control-of-likud/|title=The day Netanyahu regained control of Likud|work=The Times of Israel|date=1 January 2015}}</ref> [[Moshe Feiglin]], who for a long time led his own far-rightist faction within Likud and once challenged Netanyahu for the chairmanship, suffered a major defeat in the primary, failing to win a realistic spot on the ticket. In response, he left Likud and announced plans to form a new party.<ref name="feiglin" /><ref>{{cite web|url=https://www.jpost.com/Breaking-News/Moshe-Feiglin-leaving-Likkud-386741|title=Moshe Feiglin leaving Likkud|date=5 January 2015|work=Jerusalem Post}}</ref> Feiglin said his new party, which may be called the Jewish State Party, will not run in the 2015 election, but will run in the next election after that.<ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Feiglin-not-running-in-election-387408 |title=Feiglin not running in election|work=Jerusalem Post|date=11 January 2015|access-date=11 January 2015}}</ref>
+
+====Platform====
+{{Broader|Arab voters are streaming in quantity to the polling stations}}
+The major foreign policy focus of Benjamin Netanyahu during this campaign has been to "prevent Iran from obtaining a nuclear capability, by turning world opinion in favor of maintaining and expanding economic and diplomatic sanctions against Tehran".<ref name="Platforms"/> Netanyahu reiterated his positions on Iran to a [[List of joint sessions of the United States Congress#2010s|joint session of the United States Congress]]. In the Middle East peace process, "Netanyahu has spoken out against further withdrawals from land, further releases of terrorists from prisons, or dividing Jerusalem in any way".<ref name="Platforms"/> Additionally, Netanyahu and other Likud members suggested that positions that he had made in his famous [[Benjamin Netanyahu#Bar-Ilan speech|Bar Ilan speech]] were now null and void.<ref>{{cite web|last1=Ronen|first1=Gil|title=Netanyahu: Bar Ilan Speech is Dead|date=8 March 2015 |url=https://www.israelnationalnews.com/News/News.aspx/192311#.VQZfTLDIa7I|publisher=Arutz Sheva|access-date=16 March 2015}}</ref> He reiterated this position on the last day of the campaign, telling [[Makor Rishon]] that "If I'm elected, there will be no Palestinian State".<ref>{{cite news |last1=Ravid|first1=Barak|title=Netanyahu: If I'm elected, there will be no Palestinian state|url=https://www.haaretz.com/news/israel-election-2015/1.647212|archive-url=https://web.archive.org/web/20150316220232/http://www.haaretz.com/news/israel-election-2015/1.647212|url-status=dead|archive-date=16 March 2015|work=Haaretz|access-date=16 March 2015}}</ref>
+
+Domestically, Likud "calls for a free-market economy with social sensitivity", suggesting that in order "to remain competitive in a global market, there is a need for budgetary discipline, lowering taxes, an effectively managed stock market, and growth of the private sector".<ref name="Platforms"/> The party has also pledged to "implement State Comptroller Joseph Shapira's recommendations for ending the housing crisis and improve benefits for the self-employed".<ref name="Platforms"/>
+
+On election day, Netanyahu made a public statement, claiming:<ref>[https://www.theguardian.com/world/2015/mar/17/binyamin-netanyahu-israel-arab-election Binyamin Netanyahu: 'Arab voters are heading to the polling stations in droves'], [[The Guardian]], 17 March 2015</ref>
+{{blockquote|The right-wing government is in danger. Arab voters are going in droves to the polls. Left-wing organizations are bringing them on buses. We only have you, Go to the polls, bring your friends and family, vote [[Likud]], to close the gap between us and Labor [[Zionist Union]]. With your help and God's help, we will form a nationalist government that will protect the State of Israel.}}
+
+It has been argued that this statement had implications on the Likud victory in the election. Following the elections, Netanyahu said he regretted the message.<ref>{{cite news|title=Benjamin Netanyahu Says He Regrets Warning About Israeli Arabs Voting|url=https://www.huffpost.com/entry/benjamin-netanyahu-arabs_n_6924784|work=The Huffington Post|access-date=23 March 2015|first=Samantha|last=Lachman
+|archive-date=24 March 2015|archive-url=https://web.archive.org/web/20150324013951/http://www.huffingtonpost.com/2015/03/23/benjamin-netanyahu-arabs-_n_6924784.html|url-status=live|date=23 March 2015}}</ref>
+
+The [[President of the United States|president]] of the [[United States]], [[Barack Obama]], criticized that statement.<ref>{{cite news|date=25 March 2015|title=Obama doesn't buy Netanyahu flip on Palestinian statehood|publisher=CNN|url=https://edition.cnn.com/2015/03/21/politics/obama-netanyahu-comments/|access-date=23 March 2015}}</ref>
+
+=== Zionist Union ===
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+| colspan="2" style="background: #EEE; text-align: center;" | '''The Labor leadership election'''
+|- style="text-align:center;"
+| style="width:50%;" | <u>'''[[Isaac Herzog|Herzog]]'''</u>
+| style="width:50%;" | <u>'''[[Shelly Yachimovich|Yachimovich]]'''</u>
+|- style="text-align:center;"
+| style="width:50%;" | 58.5%
+| style="width:50%;" | 41.5%
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''[[Zionist Union]] list'''<ref>{{cite news|url=https://www.ynetnews.com/articles/0,7340,L-4614882,00.html|title=Labor primary results: Yachimovich, Shaffir, Shmuly nab first spots|work=ynet|date=14 January 2015|last1=Azulay |first1=Moran }}</ref><ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Labor-Hatnua-to-approve-list-388827|title=Labor-Hatnua to approve list|work=Jerusalem Post|date=25 January 2015}}</ref><ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Environmentalist-Yael-Cohen-Paran-chosen-for-24th-spot-on-Labor-Hatnua-list-388901|title=Environmentalist Yael Cohen Paran chosen for 24th spot on Labor-Hatnua list|work=Jerusalem Post|date=25 January 2015}}</ref>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Isaac Herzog]]
+| style="width:8px" | 2
+| style= | [[Tzipi Livni]]
+|-
+| 3
+| [[Shelly Yachimovich]]
+| 4
+| [[Stav Shaffir]]
+|-
+| 5
+| [[Itzik Shmuli]]
+| 6
+| [[Omer Bar-Lev]]
+|-
+| 7
+| [[Yehiel Bar]]
+| 8
+| [[Amir Peretz]]
+|-
+| 9
+| [[Merav Michaeli]]
+| 10
+| [[Eitan Cabel]]
+|-
+| 11
+| [[Manuel Trajtenberg]]
+| 12
+| [[Erel Margalit]]
+|-
+| 13
+| [[Mickey Rosenthal]]
+| 14
+| [[Revital Swid]]
+|-
+| 15
+| [[Danny Atar]]
+| 16
+| [[Yoel Hasson]]
+|-
+| 17
+| [[Zouheir Bahloul]]
+| 18
+| [[Eitan Broshi]]
+|-
+| 19
+| [[Michal Biran]]
+| 20
+| [[Nachman Shai]]
+|-
+| 21
+| [[Ksenia Svetlova]]
+| 22
+| [[Ayelet Nahmias-Verbin]]
+|-
+| 23
+| [[Yossi Yona]]
+| 24
+| [[Eyal Ben-Reuven]]
+|-
+| 25
+| [[Yael Cohen Paran]]
+| 26
+| [[Saleh Saad]]
+|-
+| 27
+| [[Leah Fadida]]
+| 28
+| [[Robert Tiviayev]]
+|-
+| 29
+| [[Moshe Mizrahi (politician)|Moshe Mizrahi]]
+| 30
+| Eldad Yaniv
+|}
+|}
+{{see also|2013 Israeli Labor Party leadership election}}
+
+The [[Israeli Labor Party|Labor Party]] held [[2015 Israeli Labor Party primary|its primaries]] on 13 January 2015, in which [[Isaac Herzog]] won against [[Shelly Yachimovich]].<ref>{{cite web|url=https://www.timesofisrael.com/labor-members-kick-off-party-primaries/|title=Labor holds primaries to elect its Knesset slate|work=Times of Israel|date=13 January 2015|access-date=13 January 2015}}</ref>
+The Labor Party and [[Hatnuah]] agreed on 10 December 2014 to form a joint ticket.<ref name="haaretz10dec-zu" /> Hatnuah head [[Tzipi Livni]] has said that other parties will also be part of the alliance.<ref>{{cite web|url=https://www.aljazeera.com/news/middleeast/2014/12/israel-election-labour-hatnuah-netanyahu-2014121103058316273.html|title=Two Israeli parties unite against Netanyahu|publisher=Al Jazeera English|date=11 December 2014}}</ref> Herzog and Livni initially said that if they won enough votes to form the next government, they would take turns in the role of prime minister, with Herzog serving for the first two years and Livni for the second two, in a compromise known as rotation,<ref>[https://www.nytimes.com/2014/12/11/world/middleeast/alliance-adds-twist-to-israeli-elections.html?_r=0 Alliance Adds Twist to Israeli Elections]. The New York Times. 10 December 2014.</ref> though Livni announced on 16 March 2015 that only Herzog would serve as prime minister.<ref>[https://www.timesofisrael.com/livni-forgoes-premiership-rotation-with-herzog/ Livni forgoes rotating premiership with Herzog]. Times of Israel. 16 March 2015.</ref>
+
+[[Aluf]] ([[Major General]], res.) [[Amos Yadlin]] was the party's candidate for [[Ministry of Defence (Israel)|Ministry of Defence]], though he did not run in the election itself.<ref>{{cite web|url=https://www.theyeshivaworld.com/news/headlines-breaking-stories/281781/yadlin-not-seeking-a-knesset-seat.html|title=Yadlin Not Seeking a Knesset Seat|publisher=Yeshiva World News|date=20 January 2015}}</ref>
+
+The alliance was expanded further when Livni selected [[Yael Cohen Paran]], a co-chair of [[The Green Movement (Israel)|the Green Movement]], [[Major General]] (res.) [[Eyal Ben-Reuven]], and [[Yoel Hasson]] for Hatnuah's reserved slots on the Zionist Union list.<ref name=haaretz25jan>{{cite news|url=https://www.haaretz.com/news/israel-election-2015/1.638818|archive-url=https://web.archive.org/web/20150126222529/http://www.haaretz.com/news/israel-election-2015/1.638818|url-status=dead|archive-date=26 January 2015|title=Israel election updates / Labor OKs Knesset slate; Livni: Netanyahu is on his way out|newspaper=Haaretz |date=25 January 2015}}</ref><ref>{{cite web|url=https://www.haaretz.com/2015-01-26/ty-article/.premium/labor-announces-its-election-slate/0000017f-e82c-df5f-a17f-fbfee0ae0000|title=Israel's Labor Party finalizes its election slate|work=Haaretz|date=26 January 2015}}</ref>
+
+The slate was endorsed by former prime minister [[Ehud Barak]],<ref>{{cite news|url=https://www.haaretz.com/news/israel-election-2015/1.647104|archive-url=https://web.archive.org/web/20150316190115/http://www.haaretz.com/news/israel-election-2015/1.647104|url-status=dead|archive-date=16 March 2015|title=Israel election live blog / Livni gives up power-sharing deal with Herzog|newspaper=Haaretz|date=16 March 2015}}</ref> former prime minister and president [[Shimon Peres]],<ref>{{cite web|url=https://www.timesofisrael.com/peres-endorses-herzog-for-prime-minister/|title=Peres endorses 'levelheaded' Herzog for prime minister|work=The Times of Israel}}</ref> former [[Shin Bet]] chief [[Yuval Diskin]],<ref>{{cite news |url=https://www.ynetnews.com/articles/0,7340,L-4636758,00.html |title=Diskin: Netanyahu failed, give Herzog a chance |author=Moran Azulay |publisher=Ynetnews |date=13 March 2015}}</ref> former [[Mossad]] chief [[Meir Dagan]],<ref>{{cite news|url=https://www.haaretz.com/news/diplomacy-defense/1.646938 |archive-url=https://web.archive.org/web/20150316111203/http://www.haaretz.com/news/diplomacy-defense/1.646938 |url-status=dead |archive-date=16 March 2015 |title=Ex-Mossad chief Dagan: I would have resigned if Netanyahu ordered Iran strike |newspaper=Haaretz |date=15 March 2015}}</ref> head of Israel's wealthiest family [[Stef Wertheimer]],<ref>{{cite news|url=https://www.haaretz.com/2015-03-13/ty-article/.premium/wertheimers-vote/0000017f-e955-df5f-a17f-fbdfed500000 |title=How is one of Israel's wealthiest men voting in the election? |author=Danna Harman |newspaper=Haaretz |date=13 March 2015}}</ref> columnist [[Ari Shavit]],<ref>{{cite news|url=https://www.theglobeandmail.com/news/world/isaac-herzogs-lead-ahead-of-election-reveals-israels-changing-values/article23401074/ |title=Isaac Herzog's lead ahead of election reveals Israel's changing values |author=Patrick Martin |newspaper=The Globe and Mail |date=10 March 2015}}</ref><ref>{{cite news |url=https://www.haaretz.com/opinion/2015-03-12/ty-article/.premium/israelis-vote-for-hope/0000017f-effe-d223-a97f-efff531c0000 |title=Israelis, vote for hope. Vote for Zionist Union |author=Ari Shavit |newspaper=Haaretz |date=12 March 2015}}</ref> the daily ''[[Haaretz]]'',<ref>{{cite news |url=https://www.haaretz.com/opinion/1.646721 |archive-url=https://web.archive.org/web/20150314075442/http://www.haaretz.com/opinion/1.646721 |url-status=dead |archive-date=14 March 2015 |title=A chance to end Netanyahu's rule |newspaper=Haaretz |date=13 March 2015}}</ref> and ''[[The Economist]]''.<ref>{{cite news|url=https://www.economist.com/news/leaders/21646206-prime-ministers-failures-outweigh-his-achievements-israelis-should-back-yitzhak-herzog-bibis |title=Bibi's a bad deal |newspaper=The Economist |date=14 March 2015}}</ref>
+
+====Platform====
+Maintaining its position firmly within the [[Israeli peace camp]], the party pledged to "reignite a process with our Palestinian neighbors based on a regional platform, and foster our unique and special relationship with Washington", but did not specify in greater detail the concessions that would be made by a Zionist Union government, other than saying that the Jordan Valley must be Israel's eastern security border.<ref name=Platforms>{{cite web|last1=Hoffman|first1=Gil|title=Israel politics: Platforms for the politically perplexed|url=https://www.jpost.com/Israel-Elections/Platforms-for-the-politically-perplexed-392386|work=Jerusalem Post|date=28 February 2015 |access-date=16 March 2015}}</ref> The party also pledged "to rescue Israel from its international isolation [by] restor[ing] relations with the US and Europe, and unit[ing] the world in its war against terrorism and aggression".<ref name="Platforms"/>
+
+Much of the party's policy has been focused on economic issues facing Israelis, due in large part to members of the [[2011 Israeli social justice protests]] currently on the party's slate of candidates. The party has pledged "support for 300,000 available apartments, released to the market at the rate of 50,000–60,000 per year, and subsidizing land value in housing, while providing an opportunity for partial ownership through rent payments."<ref name="Platforms"/> The party also plans to "lower the costs of healthcare, education, and basic goods for every family in Israel, allocating NIS 2 billion to create a basic aid package for senior citizens in need and launch a national savings program for children".<ref name="Platforms"/>
+
+===Joint List===
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The Joint List'''<ref>{{cite news|url=https://www.ynetnews.com/articles/0,7340,L-4618281,00.html|title=Arab parties to run as one list in upcoming elections|work=Ynetnews|date=22 January 2015|access-date=27 January 2015|last1=Shaalan |first1=Hassan }}</ref>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Ayman Odeh]]
+| style="width:8px" | 2
+| style= | [[Masud Ghnaim]]
+|-
+| 3
+| [[Jamal Zahalka]]
+| 4
+| [[Ahmad Tibi]]
+|-
+| 5
+| [[Aida Touma-Suleiman]]
+| 6
+| {{nowrap|[[Abd al-Hakim Hajj Yahya]]}}
+|-
+| 7
+| [[Haneen Zoabi]]
+| 8
+| [[Dov Khenin]]
+|-
+| 9
+| [[Taleb Abu Arar]]
+| 10
+| [[Yousef Jabareen]]
+|-
+| 11
+| [[Basel Ghattas]]
+| 12
+| [[Osama Saadi]]<ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Tibi-picks-lawyer-for-second-slot-in-Taal-party-389170|title=Tibi's Ta'al party picks lawyer for second slot|work=Jerusalem Post|date=27 January 2015}}</ref>
+|-
+| 13
+| [[Abdullah Abu Ma'aruf]]
+| 14
+| [[Juma Azbarga]]
+|-
+| 15
+| [[Said al-Harumi]]
+| 16
+| [[Ibrahim Hijazi]]
+|-
+| 17
+| [[Youssef Atauna]]
+| 18
+| [[Wael Younis]]
+|}
+|}
+
+Following the raising of the electoral threshold, [[Balad (political party)|Balad]], [[Hadash]], the southern branch of the [[Islamic Movement in Israel|Islamic Movement]], [[Ta'al]], and the [[United Arab List]] agreed on 22 January 2015 to run on the same list in the election,<ref name=toi22jan /> the first time the major Arab parties had all run on a single list.<ref name=TOI1>[https://www.timesofisrael.com/as-arab-mks-unite-a-new-political-landscape-emerges/ As Arab MKs unite, a new political landscape emerges] Times of Israel, 28 January 2015</ref> One poll suggested that the formation of the alliance, later named the [[Joint List]], could increase turnout amongst Arab voters to 56%, 10% higher than in the 2013 elections.<ref name=TOI1/> However, the more hard-line northern branch of the Islamic Movement opted to boycott the elections, alongside the [[Abnaa el-Balad]] (''Sons of the Village'') movement.<ref>[https://www.jpost.com/Israel-Elections/Tibi-picks-lawyer-for-second-slot-in-Taal-party-389170 Tibi's Ta'al party picks lawyer for second slot] The Jerusalem Post, 27 January 2014</ref>
+
+====Platform====
+Despite the official positions of [[anti-Zionism]] of some of the List's parties, the party's platform on the Middle East peace process tries to stake a moderate position. The Joint List's policy on the peace process "calls for a just peace based on UN resolutions, ending the occupation of all land Israel captured in 1967, dismantling all settlements and the security barrier, releasing all "political prisoners", and forming a Palestinian state with Jerusalem as its capital".<ref name="Platforms"/> Additionally, the party "calls for a just solution to the Palestinian refugee problem, which guarantees a right of return and self-rule for Israeli-Arab citizens on educational, cultural and religious issues".<ref name="Platforms"/> On other foreign policy matters, the party "supports a nuclear-free Israel and Middle East".<ref name="Platforms"/>
+
+Due to the fact that the party is primarily concerned with the interests of [[Israeli Arabs]], the party "calls for full equality in state budgeting for Jewish and Arab municipalities and institutions, as well as affirmative action to help the poor – who are disproportionately Arab".<ref name="Platforms"/> Additionally, the party wants to raise the minimum wage to 60% of the average salary.<ref name="Platforms"/>
+
+===Yesh Atid===
+{{clear}}
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The Yesh Atid list'''<ref>{{cite web|url=https://www.timesofisrael.com/yesh-atids-new-knesset-list-promises-continuity/|title=Yesh Atid's new Knesset list promises continuity|work=Times of Israel|date=25 January 2015}}</ref>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Yair Lapid]]
+| style="width:8px" | 2
+| style= | [[Shai Piron]]
+|-
+| 3
+| [[Yael German]]
+| 4
+| [[Meir Cohen (politician)|Meir Cohen]]
+|-
+| 5
+| [[Yaakov Peri]]
+| 6
+| [[Ofer Shelah]]
+|-
+| 7
+| [[Haim Yellin]]
+| 8
+| [[Yoel Razvozov]]
+|-
+| 9
+| [[Karin Elharar]]
+| 10
+| [[Aliza Lavie]]
+|-
+| 11
+| [[Mickey Levy]]
+| 12
+| [[Elazar Stern]]
+|-
+| 13
+| [[Pnina Tamano-Shata]]
+| 14
+| [[Boaz Toporovsky]]
+|-
+| 15
+| [[Ruth Calderon]]
+| 16
+| [[Yifat Kariv]]
+|-
+| 17
+| [[Dov Lipman]]
+| 18
+| [[Ronen Hoffman]]
+|-
+| 19
+| Zehorit Shorek
+| 20
+| Ofra Finkelstein
+|}
+|}
+
+Hailed as the kingmakers in the 2013 elections, [[Yesh Atid]] and its leader [[Yair Lapid]] have seen their popularity cut in half since joining the government. Elected on a "promise to lower the cost of living and improve the middle class's quality of life, Lapid implemented a string of unpopular austerity measures after being appointed finance minister that, he said, were necessary to counter a government deficit that ran into the tens of billions of shekels".<ref>{{cite web|last1=Winer|first1=Stuart|title=Yair Lapid says sorry, sorta|url=https://www.timesofisrael.com/yair-lapid-says-sorry-sorta/|publisher=The Times of Israel|access-date=26 January 2015}}</ref> Such actions led to Lapid being named the "most disappointing politician of 2013" and giving him the lowest approval ratings of cabinet ministers.<ref>{{cite web|last1=Sharon|first1=Itamar|title=Lapid last among ministers in public approval poll|url=https://www.timesofisrael.com/lapid-ranked-last-in-public-satisfaction-poll/|publisher=The Times of Israel|access-date=26 January 2015}}</ref><ref>{{cite web|last1=Ben Zion|first1=Ilan|title=Lapid most 'disappointing' politician of the year, poll finds|url=https://www.timesofisrael.com/lapid-most-disappointing-politician-of-the-year-poll-finds/|work=The Times of Israel|access-date=26 January 2015}}</ref>
+
+Following the election call, several sitting Yesh Atid MKs announced their intention not to run in the upcoming elections, including [[Rina Frenkel]], [[Adi Koll]], and [[Shimon Solomon]].<ref>{{cite web|last1=Ezra|first1=Hezki|title=Third Yesh Atid MK Quits Politics|date=24 January 2015 |url=https://www.israelnationalnews.com/News/News.aspx/190420#.VMWbjtLF91Y|publisher=Arutz Sheva|access-date=26 January 2015}}</ref> However, the party gained a member from another party, as [[Hatnuah]] MK [[Elazar Stern]] joined Yesh Atid following party leader Tzipi Livni's merger with Labor.
+
+====Platform====
+Yesh Atid's platform on the Middle East peace is firmly in the middle. The party "maintains that Israel was founded as the nation-state of the Jewish people and must remain a state with a Jewish majority, with defensible borders".<ref name=Platforms/> The party suggested that a [[Arab Peace Initiative|multilateral approach involving Israel's neighbors]] would allow for Israel's long-term security as well as a Palestinian state.
+
+On the subject of Iran, the party says Israel cannot allow Iran to become a nuclear threshold state and must do everything to prevent that scenario, in conjunction with the international community if possible, and unilaterally if necessary.
+
+Party leader Yair Lapid served as a finance minister in Netanyahu's government and takes both the support and the blame for the government's fiscal policies. Had the government not fallen, Lapid's 2015 budget "would have increased investment in social services by more than NIS 10 billion without incurring any increase in taxes".<ref name="Platforms"/> The party "believes in a fair economic policy that directs budgetary investments to the middle class and the weakest in society, closing social gaps, while strengthening the market and encouraging growth".<ref name="Platforms"/> The party calls for more spending on health, education, and welfare, as well as encouraging growth and investment in the industry by assisting small and medium businesses and promoting innovation in the market, fighting the black market, and striving to put public funds back in the hands of the public.<ref name="Platforms"/>
+
+===Kulanu===
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The Kulanu list'''<ref>{{cite news|url=https://www.haaretz.com/news/israel-election-2015/1.637206|archive-url=https://web.archive.org/web/20150117090444/http://www.haaretz.com/news/israel-election-2015/1.637206|url-status=dead|archive-date=17 January 2015|title=Israel election updates / Kulanu, Habayit Hayehudi present election lists|work=Haaretz}}</ref>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Moshe Kahlon]]
+| style="width:8px" | 2
+| style= | [[Yoav Galant]]
+|-
+| 3
+| [[Eli Alaluf]]
+| 4
+| [[Michael Oren]]<ref name=haaretz29jan>{{cite web|url=https://www.haaretz.com/news/israel-election-2015/1.639666|archive-url=https://web.archive.org/web/20150129131757/http://www.haaretz.com/news/israel-election-2015/1.639666|url-status=dead|archive-date=29 January 2015|title=Israel election updates / Netanyahu slots Benny Begin as No. 11 on Likud list|publisher=Haaretz|date=29 January 2015}}</ref>
+|-
+| 5
+| [[Rachel Azaria]]
+| 6
+| [[Tali Ploskov]]<ref name=haaretz29jan/>
+|-
+| 7
+| [[Yifat Shasha-Biton]]
+| 8
+| [[Eli Cohen (politician born 1973)|Eli Cohen]]
+|-
+| 9
+| [[Roy Folkman]]
+| 10
+| [[Meirav Ben-Ari]]
+|-
+| 11
+| Shai Babad
+| 12
+| [[Akram Hasson]]
+|-
+|13
+|Tomer Uzan
+|
+|
+|}
+|}
+
+The [[Kulanu]] party was established in November 2014 by former Likud MK [[Moshe Kahlon]] following months of speculation.<ref>{{cite web|url=https://www.timesofisrael.com/popular-ex-likud-minister-launches-new-party/|title=Popular ex-Likud minister launches new party|publisher=Times of Israel|date=3 December 2014}}</ref><ref>{{cite web|url=https://www.timesofisrael.com/ex-likud-minister-kahlon-to-call-his-new-party-kulanu/|title=Ex-Likud minister Kahlon to call his new party Kulanu|publisher=Times of Israel|date=10 December 2014}}</ref>
+
+Kahlon was able to attract some high-profile candidates for the Kulanu party list, including former [[Israeli Ambassador to the United States]] [[Michael Oren]] and Deputy Mayor of Jerusalem [[Rachel Azaria]]. However, one of these candidates, former [[Reshet Aleph]] director and [[Israeli Broadcasting Authority|IBA]] presenter [[Tsega Melaku]], was barred from running in the elections, due to the fact that she did not wait the requisite 100 days between quitting her public sector job and running in a general election.<ref>{{cite web|url=https://www.timesofisrael.com/kulanu-candidate-barred-from-running-in-march-elections/|title=Kulanu candidate barred from running in March elections|publisher=Times of Israel|date=26 January 2015}}</ref>
+
+====Ideology====
+
+Kahlon is known for his support for egalitarian economics and for issues affecting the middle class, although he also maintains a strong working-class appeal. As communications minister, he earned popularity by taking on Israel's wireless cartel and forcing them to lower mobile phone prices by introducing new competitors.<ref name="kingmaker">{{cite news |url=https://apnews.com/98032a48329b42698f72e794dff423ae |title=Ex-Netanyahu ally looks to be Israeli kingmaker |author=Aron Heller |agency=Associated Press |date=3 December 2014 |access-date=27 January 2015 |archive-date=18 June 2018 |archive-url=https://web.archive.org/web/20180618175629/https://apnews.com/98032a48329b42698f72e794dff423ae/israeli-lawmakers-vote-dissolving-parliament |url-status=live }}</ref> His platform aims to break up business monopolies<ref>{{cite news|url=https://www.csmonitor.com/World/Middle-East/2015/0219/Israel-elections-101-Can-country-risk-another-fragile-coalition |title=Israel elections 101: Can country risk another fragile coalition? |author=Joshua Mitnick |publisher=Christian Science Monitor |date=19 February 2015}}</ref> and lower the high cost of living.<ref name="referendum">{{cite news |url=https://apnews.com/df9b8d803d3c4576a45d25b243596891 |title=Israel's election a referendum on Netanyahu |author=Dan Perry |agency=Associated Press |date=4 December 2014 |access-date=27 January 2015 |archive-date=28 January 2015 |archive-url=https://web.archive.org/web/20150128132608/http://bigstory.ap.org/article/df9b8d803d3c4576a45d25b243596891/israels-election-referendum-netanyahu |url-status=live }}</ref> Traditionally known for a hard line on security matters, Kahlon has in more recent times suggested support for territorial compromise for a [[two-state solution]].<ref name="kingmaker"/> He has said he is "a product of the Likud", but that his "worldview is center, slightly leaning to the right".<ref>{{cite news |author=Moran Azulay |url=https://www.ynetnews.com/articles/0,7340,L-4602126,00.html |title=Moshe Kahlon unites faction under 'togetherness' banner |publisher=Ynetnews |date=10 December 2014 |access-date=27 January 2015}}</ref> Within the Likud, he was known to be socially liberal.<ref name="kingmaker"/> [[Ari Shavit]] wrote in January 2015 that Kulanu had the potential to be the true successor to the [[national liberalism]] of [[Ze'ev Jabotinsky]] and [[Menachem Begin]].<ref>{{cite news |url=https://www.haaretz.com/opinion/2015-01-01/ty-article/.premium/longing-for-likud/0000017f-e4d8-d75c-a7ff-fcddb80d0000 |title=Longing for Likud |author=Ari Shavit |newspaper=Haaretz |date=1 January 2015}}</ref> It is not clear with which political bloc his party is naturally allied.<ref name="Two parties">{{cite news |url=https://apnews.com/d95f249387404df8b5eb2161f2b518cc |title=Two Israeli parties join forces against Netanyahu |agency=Associated Press |date=10 December 2014 |access-date=27 January 2015 |archive-date=10 December 2014 |archive-url=https://archive.today/20141210230819/http://bigstory.ap.org/article/d95f249387404df8b5eb2161f2b518cc/two-israeli-parties-join-forces-against-netanyahu |url-status=live }}</ref> Kahlon considers himself a long-standing member of both Israel's "national camp" and its "social camp". While campaigning in 2015, he would not say whether the party would endorse [[Benjamin Netanyahu]] or [[Isaac Herzog]] for prime minister, although Galant, placed second on the party's list, suggested it would prefer Herzog.<ref>{{cite news|url=https://www.timesofisrael.com/kahlon-government-has-failed-should-clear-the-way/ |title=Kahlon: Government has failed, should 'clear the way' |author=Itamar Sharon |publisher=The Times of Israel |date=13 March 2015}}</ref><ref>{{cite news|url=https://www.jpost.com/Israel-Elections/Kahlon-says-he-not-Gallant-will-decide-on-Liberman-alliance-393624 |title=Kahlon says he, not Galant, will decide on Liberman alliance |author=Niv Elis |newspaper=The Jerusalem Post |date=11 March 2015}}</ref>
+
+===The Jewish Home===
+{{clear}}
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+| colspan="2" style="background: #EEE; text-align: center;" | '''[[2015 The Jewish Home leadership election|The Jewish Home leadership election]]'''
+|- style="text-align:center;"
+| style="width:50%;" | <u>'''[[Naftali Bennett|Bennett]]'''</u> || style="text-align:center; width:50%;" | <u>'''Or'''</u>
+|- style="text-align:center;"
+| style="width:50%;" | 90% || style="text-align:center; width:50%;" | 10%
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The Jewish Home list'''<ref>{{cite web|url=https://www.israelnationalnews.com/News/News.aspx/190055#.VLlg5iyGMXg|title=Final Jewish Home List Released|work=Israel National News|date=16 January 2015}}</ref>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Naftali Bennett]]
+| style="width:8px" | 2
+| style= | [[Uri Ariel]]
+|-
+| 3
+| [[Ayelet Shaked]]
+| 4
+| [[Eli Ben-Dahan]]
+|-
+| 5
+| [[Nissan Slomiansky]]
+| 6
+| [[Yinon Magal]]
+|-
+| 7
+| [[Moti Yogev]]
+| 8
+| [[Bezalel Smotrich]]
+|-
+| 9
+| [[Shuli Mualem]]
+| 10
+| [[Avi Wortzman]]
+|-
+| 11
+| [[Nir Orbach]]
+| 12
+| [[Avichai Rontzki]]
+|-
+| 13
+| [[Orit Strook]]
+| 14
+| Anat Roth
+|-
+| 15
+| [[Ronen Shoval]]
+| 16
+| [[Avihai Boaron]]
+|-
+| 17
+| Nahi Eyal
+| 18
+| Moshe Solomon
+|-
+| 19
+| Yehudit Shilat
+| 20
+| Sarah Eliash
+|}
+|}
+[[The Jewish Home]] held its primary elections on 14 January 2015.<ref>{{cite web|url=https://www.israelnationalnews.com/News/News.aspx/189905#.VLV7gsmGMXg|title=Jewish Home Party Primaries Under Threat?|work=Israel National News|date=13 January 2015|access-date=13 January 2015}}</ref> It has agreed to a vote-sharing agreement with Likud.<ref name=TOI2/> [[Tkuma (political party)|Tkuma]] has candidates on the same list as the Jewish Home for the election. It held its primaries on 11 January 2015. Its Knesset members will be placed on the 2nd, 8th, 13th and 17th slots in the joint list.<ref>{{cite web|url=https://www.israelnationalnews.com/News/News.aspx/189802#.VLMf9cmGMXg|title=Smotrich, Struk and Kalfa Elected to Tekuma's Knesset List|publisher=Israel National News|date=12 January 2015}}</ref><ref>{{cite news|url=https://www.timesofisrael.com/jewish-home-faction-tekumah-selects-knesset-candidates/|title=Jewish Home faction Tekumah selects Knesset candidates|author=Lewis, Avi|work=[[The Times of Israel]]|date=12 January 2015|access-date=12 January 2015}}</ref>
+
+Rabbi Shimon Or competed against incumbent party leader Naftali Bennett in 14 January leadership elections.<ref>{{cite web|url=http://www.nrg.co.il/online/1/ART2/669/976.html|title=בנט: "מתקרב היום שאנחנו ננהיג את המדינה"|work=NRG}}</ref>
+
+Minister [[Uri Orbach]] was placed 6th in the list, but he died on 16 February 2015.<ref>[https://www.timesofisrael.com/ex-jewish-home-minister-uri-orbach-dies-at-54/ Ex-Jewish Home minister Uri Orbach dies at 54] Times of Israel, 16 February 2015</ref>
+
+====Platform====
+The Jewish Home is "the only incumbent party in Israel that opposes any type of Palestinian state west of the Jordan River", as well as a [[one-state solution]], which it sees as "infeasible and dangerous".<ref name="Platforms"/> The party instead supports annexing [[West Bank Areas in the Oslo II Accord#Area C|Area C]], and giving Area A and B self-governing autonomy.
+
+The party's economic platform is "committed to increasing competition, breaking up monopolies, and cutting taxes to the middle class whenever possible, because the party believes the government must encourage new ventures by maintaining a business-friendly climate through favorable economic policies and cutting red tape".<ref name="Platforms"/> The party also supports doubling the incentive package given to small businesses, allowing them to borrow up to 85 percent of set-up costs.<ref name="Platforms"/>
+{{Clear}}
+
+===Yisrael Beiteinu===
+
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The Yisrael Beiteinu list'''<ref>{{cite web|url=http://www.israelelection2015.org/candidates#IsraelBeiteinuList|title=Candidates - Elections 2015|work=J Street}}</ref>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Avigdor Lieberman]]
+| style="width:8px" | 2
+| style= | [[Orly Levi|Orly Levi-Abekasis]]
+|-
+| 3
+| [[Sofa Landver]]
+| 4
+| [[Ilan Shohat]]
+|-
+| 5
+| [[Sharon Gal]]
+| 6
+| [[Hamad Amar]]
+|-
+| 7
+| [[Robert Ilatov]]
+| 8
+| [[Oded Forer]]
+|-
+| 9
+| [[Yulia Malinovsky]]
+| 10
+| [[Alex Miller (Israeli politician)|Alex Miller]]
+|-
+| 11
+| [[Shimon Ohayon]]
+| 12
+| [[Leon Litinetski]]
+|}
+|}
+
+[[Yisrael Beiteinu]], who ran in the 2013 elections on a joint party list with Likud, split from the party in July 2014, with analysts suggesting that it was due to policy disagreements between Prime Minister Netanyahu and Yisrael Beitenu leader [[Avigdor Lieberman]], specifically regarding the [[2014 kidnapping and murder of Israeli teenagers]] and the ensuing [[2014 Israel–Gaza conflict|conflict in Gaza]].<ref name="autogenerated1">{{cite web|last1=Butnick|first1=Stephanie|title=Lieberman's Yisrael Beiteinu to Split From Likud|url=http://tabletmag.com/scroll/178246/liebermans-yisrael-beiteinu-to-split-from-likud|publisher=Tablet Magazine|access-date=20 January 2015}}</ref> The party's poll numbers stayed relatively steady after the split from Likud, but began to slide in early 2015.
+
+====Platform====
+Party leader Avigdor Liberman has publicized his own plan for peace with the Palestinians. The [[Lieberman Plan]] is controversial due to its plan for massive population exchanges between Jews and Arabs.
+
+On economic issues, the party pledged a 90% mortgage for the purchase of a first apartment for couples in which both partners work, and served in the army or did national service.<ref name="Platforms"/> Additionally, they suggest that the state should provide after-school activities until 5 p.m. for children aged from six months to six years.<ref name="Platforms"/>
+
+The party would also run on a platform that included [[Capital punishment|death sentences]] for terrorists; in July of the same year a bill was proposed, and sponsored by one of the party's members, to allow a majority of presiding judges to sentence a terrorist to death. By a vote of 94–6 the bill was rejected in its first reading.<ref>{{Cite web|title = Knesset votes down death penalty for terrorists 94-6|url = https://www.jpost.com/Israel-News/Politics-And-Diplomacy/Knesset-votes-down-death-penalty-for-terrorists-94-6-409077|website = The Jerusalem Post| date=15 July 2015 |access-date = 16 July 2015}}</ref>
+
+===United Torah Judaism===
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The [[United Torah Judaism]] list'''<ref>{{cite web|last1=Bernstein|first1=Benjamin|title=Yahadut Hatorah list announced|url=http://israelections.com/2015/01/29/yahadut-hatorah-list-announced/|archive-url=https://web.archive.org/web/20150402125236/http://israelections.com/2015/01/29/yahadut-hatorah-list-announced/|url-status=usurped|archive-date=2 April 2015|website=ISRAELECTIONS|access-date=30 January 2015}}</ref>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Yaakov Litzman]]
+| style="width:8px" | 2
+| style= | [[Moshe Gafni]]
+|-
+| 3
+| [[Meir Porush]]
+| 4
+| [[Uri Maklev]]
+|-
+| 5
+| [[Eliezer Moses]]
+| 6
+| [[Yisrael Eichler]]
+|-
+| 7
+| [[Ya'akov Asher]]
+| 8
+| Eliezer Sorotzkin
+|-
+| 9
+| Shlomo Teitel
+|}
+|}
+
+[[United Torah Judaism]], or Yehadut HaTorah, is an alliance between:
+
+*The [[Degel HaTorah]] ("Banner [of] the [[Torah]]") party that is guided by the [[rabbi]]nic heads (usually the leading [[rosh yeshiva|roshei yeshiva]] ("deans") of the [[Lithuanian Jews|Lithuanian]] [[yeshiva|yeshivot]]) of non-Hasidic [[Haredi Judaism|Haredi]] [[Ashkenazi Jews|Ashkenazi]] [[Jew]]s.
+*The [[Agudat Israel]] ("Union [of] Israel") party that is guided by the followers of [[Hasidic Judaism|Hasidism]] in Israel, and also consisting of [[Ashkenazi Jews]]. The leading members of this party are the followers of the [[Ger (Hasidic dynasty)|Ger]], [[Vizhnitz (Hasidic dynasty)|Vizhnitz]], [[Boston (Hasidic dynasty)|Boston]], and [[Sadigura (Hasidic dynasty)|Sadigura]] Hasidim.<ref name=arutzsheva22dec />
+
+====Platform====
+As a party that caters to Israel's large [[Haredi]] and [[Hasidic]] community, the party's platform reflects this.
+On foreign policy, "the party's guiding principle is that the Land of Israel was given to the Jewish people by God, and belongs to them forever".<ref name="Platforms"/> When faced with practical questions on the conflict, leading rabbis will also consider [[pikuach nefesh]], the Jewish legalistic principle of saving life taking priority over all else.<ref name="Platforms"/> At heart, the party is "committed to true peace in the Middle East, and putting an end to the bloodshed".<ref name="Platforms"/>
+
+The party "demands a solution to the Haredi housing shortage, and will work to change housing policies to enable young couples to comfortably purchase or rent a suitable home".<ref name="Platforms"/> Additionally, the party "insists that state land be allocated free of charge to those eligible for state housing, and will work to construct a program to populate these units with homeless from the Haredi community".<ref name="Platforms"/> On other social issues, the party also wishes to educate Israelis in Jewish values regarding economic stability and managing family economics. The party's economic policy advocates a focus on the private sector and decreasing government involvement in the economy.
+
+===Shas===
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The [[Shas]] list'''<ref name=haaretz29jan/>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Aryeh Deri]]
+| style="width:8px" | 2
+| style= | [[Yitzhak Cohen]]
+|-
+| 3
+| [[Meshulam Nahari]]
+| 4
+| [[Yaakov Margi]]
+|-
+| 5
+| [[David Azoulay]]
+| 6
+| [[Yoav Ben Tzur]]
+|-
+| 7
+| [[Yitzhak Vaknin]]
+| 8
+| [[Avraham Michaeli]]
+|-
+| 9
+| [[Haim Biton]]
+| 10
+| [[Yigal Guetta]]
+|-
+| 11
+| [[Michael Malchieli]]
+| 12
+| Rafi Baranes
+|}
+|}
+
+One of the fiercest rivalries in this campaign has been competition among several different parties for the votes of [[Sephardic]] Haredi Jews. Historically, [[Shas]], a Sephardic Haredi party founded by [[Chief Rabbinate of Israel|Sephardic Chief Rabbi]] [[Ovadia Yosef]] has been the key party among Haredi Sephardic and [[Mizrahi Jews|Mizrahi]] populations. In 1999, Shas leader [[Aryeh Deri]] was convicted of taking $155,000 in bribes while serving as [[Interior Minister of Israel|interior minister]], and given a three-year jail sentence. In 2000, he was replaced by [[Eli Yishai]].<ref>{{cite news|title=In a Divided Israel, Thousands Rally for the Ex-Shas Party Leader as He Goes to Jail|url=https://www.nytimes.com/2000/09/04/world/divided-israel-thousands-rally-for-ex-shas-party-leader-he-goes-jail.html |first=Deborah|last=Sontag|date=4 September 2000|work=The New York Times|access-date=29 January 2015}}</ref><ref>{{cite news|title=Israeli political leader goes to jail after emotional send-off |url=http://archives.cnn.com/2000/WORLD/meast/09/03/shas.jail/ |last=Kessel |first=Jerrold |date=3 September 2000 |publisher=CNN |access-date=10 October 2007 |url-status=dead |archive-url=https://web.archive.org/web/20050327141431/http://archives.cnn.com/2000/WORLD/meast/09/03/shas.jail/ |archive-date=27 March 2005 }}</ref> Yishai led the party for over ten years after Deri's imprisonment, leading the party through Knesset elections until 2013. Deri was released from prison for good behavior in 2002, and remained a popular figure within his constituency.
+
+Between 2011 and 2014, several events occurred that created rifts in the party. In 2011, after years out of the political spotlight, Deri announced an interest in returning to politics. After [[Aryeh Deri]] announced his return to politics, and following a series of highly publicised events that led to an increase in the tensions between the [[Haredi Judaism|Haredi public]] and the non-Haredi public, Shas's popularity began to falter, according to most polls. As a result, Shas chairman [[Eli Yishai]] requested that Aryeh Deri join the party, instead of establishing an independent party.<ref>{{cite news |script-title=he:אלי ישי: "ש"ס היא ביתו הטבעי של אריה דרעי, קורא לו לחזור" |url=http://www.kikarhashabat.co.il/אלי-ישי-שס-היא-ביתו-הטבעי-של-א.html |date=9 January 2012 |access-date=26 October 2012 |language=he}}</ref> Shas spiritual leader [[Ovadia Yosef]] offered Aryeh Deri the 3rd position on the party list, but Deri rejected it at first, and was believed to want to lead the party, start his own party (which according to polls might win as many as 7 seats), or not participate in the election at all.<ref>{{cite web|url=https://www.israelnationalnews.com/News/News.aspx/155260#.T53dCr8a5e4|title=Deri Rejects Rav Ovadia's Offer for #3 Slot|access-date=29 January 2015|date=29 April 2012|publisher=Arutz Sheva}}</ref> On 16 October, a compromise was reached: Shas would not have a formal chairman, but would instead be jointly led by Deri, Yishai, and [[Ministry of Housing and Construction|Housing and Construction Minister]] [[Ariel Atias]].<ref>{{cite news |url=https://www.haaretz.com/2012-10-17/ty-article/.premium/shas-seals-deal-on-joint-leadership/0000017f-e3cc-d9aa-afff-fbdce2ae0000 |title=As Israeli elections near, Shas party seals deal on joint leadership |first=Yair |last=Ettinger |work=Haaretz |date=17 October 2012 |access-date=21 October 2012}}</ref> In May 2013, some months after internal rift following Deri's political comeback, Yishai was ousted and Deri was once again renamed as the leader of the Shas party.<ref>{{cite web|url=http://www.israelhayom.com/site/newsletter_article.php?id=9057|title=Aryeh Deri restored as Shas leader, Eli Yishai is out|work=Israel Hayom|date=3 May 2013}}</ref> [[Ovadia Yosef]], the [[Sephardi]] sage and Shas spiritual leader, said regarding his decision to oust Yishai: "It was a deposit that he held, and now, he can redeem it." Yosef also said he had told Deri at the time of his imprisonment that the position of party leader would be returned to him.<ref>{{cite news|last=Kalman|first=Aaron|url=https://www.timesofisrael.com/i-promised-to-return-deri-to-party-leadership-shas-rabbi-says/|title=I promised Deri he'd return to lead party, Shas rabbi says|newspaper=The Times of Israel|date=5 May 2013|access-date=7 July 2013}}</ref> 2013 also marked the death of [[Ovadia Yosef]], the party's spiritual leader.
+
+In 2014, Yishai created a new party, called [[Yachad (political party)|Yachad]]. On 28 December 2014, a recording was released of Rabbi Yosef, condemning Deri and supporting Yishai in 2008, years before Deri's return to politics.<ref>{{cite web|last1=Soffer|first1=Ari|title=Explosive Tape Shows Rabbi Yosef Slamming 'Evil' Aryeh Deri|date=28 December 2014 |url=https://www.israelnationalnews.com/News/News.aspx/189220#.VKHjRsCA|publisher=Arutz Sheva|access-date=29 December 2014}}</ref> In response to these recordings, Deri tendered his resignation to the party leadership, which they rejected.<ref>{{cite news|last1=Ettinger|first1=Yair|title=Shas rabbis reject Aryeh Deri's resignation request|url=https://www.haaretz.com/news/israel-election-2015/1.634376|archive-url=https://web.archive.org/web/20141230011101/http://www.haaretz.com/news/israel-election-2015/1.634376|url-status=dead|archive-date=30 December 2014|access-date=29 December 2014|work=Haaretz}}</ref>
+
+There were also protests and threats to boycott the election from some Haredi women, upset with the fact that the Haredi parties do not allow women on the ballot.
+
+At the end of the campaign, Yishai sent an open letter to Deri, "calling for peace and unity between the two parties for Election Day and in the coming Knesset, in order to defeat evil decrees against the Torah and against the working class".<ref name=yishderi>{{cite web|last1=Sharon|first1=Jeremy|title=Eli Yishai calls for peace with Deri, Shas leader dismisses plea|url=https://www.jpost.com/Israel-Elections/Eli-Yishai-calls-for-peace-with-Deri-Shas-leader-dismisses-plea-394109|work=Jerusalem Post|date=16 March 2015 |access-date=16 March 2015}}</ref> "Deri dismissed Yishai's missive as hypocritical, and said that he had pleaded for co-operation from Yishai before he quit Shas, but to no avail".<ref name="yishderi"/>
+
+====Platform====
+The party's platform on the peace process is simple. Aryeh Deri has suggested that "there is currently no negotiating partner on the Palestinian side; so, the basis of the next government should be socio-economic".<ref name="Platforms"/> On that subject, Shas' economic plan calls for an increase in the minimum wage to NIS 30 an hour, lowering the value-added tax on basic household items, and requiring 7.5% of every building plan to be devoted to public housing. Shas insist that their housing plan creates [[Mixed-income housing]], rather than segregating rich and poor neighborhoods.<ref name="Platforms"/>
+
+===Meretz===
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The [[Meretz]] list'''<ref name=HA-M/>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+| style= | [[Zehava Gal-On]]
+| style="width:8px" | 2
+| style= | [[Ilan Gilon]]
+|-
+| 3
+| [[Issawi Frej]]
+| 4
+| [[Michal Rozin]]
+|-
+| 5
+| [[Tamar Zandberg]]
+| 6
+| [[Mossi Raz]]
+|-
+| 7
+| [[Gaby Lasky]]
+| 8
+| Avi Dabush
+|-
+| 9
+| [[Avshalom Vilan]]
+| 10
+| Uri Zaki
+|}
+|}
+
+[[Meretz]] held its primaries on 19 January 2015 at a meeting of its 1,000-member central committee in the [[Tel Aviv Convention Center|Tel Aviv Fairgrounds]]. Leader [[Zehava Gal-On]] was re-elected as head of the party, whilst MK [[Nitzan Horowitz]] chose not to stand.<ref name=HA-M>{{cite web|url=https://www.haaretz.com/2015-01-20/ty-article/.premium/meretz-incumbent-mks-top-partys-knesset-slate/0000017f-e5e3-d97e-a37f-f7e7c4230000|title=Meretz primary puts incumbent MKs on top of Knesset slate|publisher=Haaretz|date=26 January 2015}}</ref>
+
+====Platform====
+Meretz remains the most vocal party within the [[Israeli peace camp]]. Leader Zehava Gal-On said that any solution must be based on two states for two peoples, with a border based on pre-1967 lines with agreed-upon land swaps, and include an end to the conflict through a regional solution hinged on the [[Arab Peace Initiative|Arab Peace Plan]].<ref name="Platforms"/> The party sees UN recognition of a Palestinian state as a pathway toward negotiations, and calls for the following immediate steps to be taken: Stopping settlement construction, paying Israeli residents of the West Bank to leave willingly, and removing the naval blockade on the Gaza Strip in a gradual and co-ordinated way.<ref name="Platforms"/>
+
+Meretz is also one of the more left-wing parties in terms of economic policy. The party seeks to create a welfare state with broad-reaching social services that are effectively regulated and monitored.<ref name="Platforms"/> It calls for more support for workers and organized labor, rather than the rich, equalizing society through tax reform, and reducing spending in areas such as settlements and the security budget.
+
+===Yachad and Otzma Yehudit===
+{| style="float: right; margin: 0 0 0.5em 1em; clear:left; width:310px;" class="toccolours"
+|-
+| colspan="2" style="background: #EEE; text-align: center;" | '''The [[Yachad (political party)|Yachad]] list'''<ref>[http://www.bechirot20.gov.il/election/Candidates/Pages/OneListCandidates.aspx?LPF=Search&WebId=6adadc15-e476-480b-9746-04490aedeb0f&ListID=ba72a662-765c-45af-9d48-fb68080956af&ItemID=58&FieldID=ListNickname_GxS_Text Yachad electoral list] Central Elections Committee</ref>
+|-
+| colspan="2" |
+{| style="width:100%; font-size: 8pt"
+|-
+| style="width:8px" | 1
+|[[Eli Yishai]]
+| style="width:8px" | 2
+|[[Yoni Chetboun]]
+|-
+| 3
+| Michael Ayash
+| 4
+| [[Baruch Marzel]]{{efn|name=Marzel|Slot reserved for a member of [[Otzma Yehudit]]}}
+|-
+| 5
+| Sason Treblesi
+| 6
+| Amital Bar-Eli
+|-
+| 7
+| Dudi Shwamenfeld
+| 8
+| Ya'akov Yakir
+|}
+|}
+
+Former Shas MK [[Eli Yishai]] unveiled [[Yachad (political party)|Yachad]] on 15 December 2014.<ref>{{cite web|url=https://www.timesofisrael.com/ex-shas-mk-yishai-called-traitor-as-he-unveils-new-party/|title=Ex-Shas MK Yishai called 'traitor' as he unveils new party|publisher=Times of Israel|date=15 December 2014}}</ref>
+
+The Otzma LeYisrael party, which failed to cross the electoral threshold in the 2013 elections, was rebranded as the [[Otzma Yehudit]] (''Jewish Strength'') party. The leaders of the party announced that they would consider running with breakaway groups from Shas and the Jewish Home, but not with the Jewish Home itself, because they viewed [[Naftali Bennett]] as "insufficiently right-wing".<ref>{{cite web|url=https://www.jpost.com/Israel-News/Politics-And-Diplomacy/Far-right-Jewish-Strength-party-to-run-for-Knesset-384546|title=Far-right Jewish Strength party to run for Knesset|publisher=Jerusalem Post|date=14 December 2014}}</ref>
+
+The two parties came to an agreement on a joint electoral list,<ref name=arutzsheva29jan>{{cite web|url=https://www.israelnationalnews.com/News/News.aspx/190686#.VMp7lSyGMXg|title=Yishai's List Finalizes - With Marzel, But Not Ben-Ari|date=29 January 2015|access-date=29 January 2015|work=Arutz Sheva}}</ref> running under the Yachad name.
+
+====Platform====
+Party chairman Eli Yishai told Jeremy Sharon of ''[[The Jerusalem Post]]'' that he was against giving away any territory from the Land of Israel, and would not agree to any future settlement freeze.<ref name="Platforms"/> The party's economic policy focussed primarily on bridging the gap between rich and poor. Due to Yishai's support within the Haredi community, the party opposed economic sanctions against Haredi draft-dodgers.
+
+===Other participating parties===
+The [[Ale Yarok]] (Green Leaf) party, which supports legalizing marijuana, said that anyone who donated to them would receive marijuana if and when the plant was legalized in Israel. As a result, the party raised over NIS 100,000 as of 13 January. Green Leaf has never won parliamentary seats before; however, there are enough cannabis smokers in Israel that if even a quarter of them vote for Ale Yarok, the party will have a good chance of winning seats.<ref name="autogenerated2">{{cite web|url=https://www.jpost.com/Israel-Elections/Israels-Green-Leaf-party-offers-weed-for-campaign-donations-387638|title=Israel's Green Leaf party offers weed for campaign donations|work=Jerusalem Post|date=13 January 2015}}</ref>
+
+In January, a political party led by Haredi women declared its intention to run in the upcoming elections, a first in the Israeli political system.<ref>{{cite web|url=http://israelections.com/2015/01/19/historical-first-haredi-womens-party-formed/|archive-url=https://web.archive.org/web/20150120043958/http://israelections.com/2015/01/19/historical-first-haredi-womens-party-formed/|url-status=usurped|archive-date=20 January 2015|access-date=20 January 2015|title=Historical first: Haredi women's party formed|date=19 January 2015|work=Israel Elections}}</ref> The party, which is called [[U'Bizchutan]] ("And By Their [female] Merit"), includes Ruth Korian and Noah Erez on its list.<ref>{{cite web|url=http://bechirot.gov.il/election/Candidates/Pages/OneListCandidates.aspx?LPF=Search&WebId=6adadc15-e476-480b-9746-04490aedeb0f&ListID=ba72a662-765c-45af-9d48-fb68080956af&ItemID=42&FieldID=ListNickname_GxS_Text|title=ובזכותן - חרדיות עושות שינוי|work=Central Elections Committee|date=1 February 2015}}</ref> Party leader Ruth Korian asked for protection from the government after she said her 10-year-old daughter was pulled out of class and questioned about party activities.<ref name="auto1">{{cite news|title=Pirates, potheads and pageantry: Parties submit lists for election|url=https://www.jpost.com/Israel-Elections/Pirates-potheads-and-pageantry-Parties-submit-lists-for-election-389301|work=Jerusalem Post|date=28 January 2015}}</ref>
+
+The "We Are All Friends [[Na Nach]]" party, representing [[Breslov (Hasidic dynasty)|Breslover]] [[Hasidic Judaism|Hasidim]], is also running. Because the name of the party in Hebrew is "Kulanu Haverim Na Nach", they objected to the use of the first word by [[Moshe Kahlon]]'s [[Kulanu]] party. Ultimately, however, both parties were allowed to use the name.<ref name="auto1"/>
+
+The [[The Greens (Israel)|Greens party]] renamed itself this election as the "Greens Don't Give A Fuck" party.<ref name="auto2">{{cite news|title=26 parties submit final lists for election|url=https://www.jpost.com/Israel-Elections/26-parties-submit-final-lists-for-election-389493|work=Jerusalem Post|date=30 January 2015}}</ref>
+
+Other parties running again after failing to cross the threshold in the previous election are the [[Pirate Party of Israel|Pirate Party]], [[Or (political party)|Or]], HaTikva LeShinui ("The Hope for Change"), and the Economy Party headed by the Goldstein brothers.<ref name="auto1"/><ref name="auto2"/><ref name="candidate-list"/> [[Atid Ehad]] ran under the name "Protecting Our Children – Stop Feeding Them Porn". Though it submitted a list to the Central Elections Committee,<ref name="candidate-list">{{cite web|url=http://bechirot.gov.il/election/Candidates/Pages/default.aspx|title=רשימות המועמדים לכנסת|publisher=Central Elections Committee|date=1 February 2015}}</ref> the party decided to drop out of the elections and throw its support behind [[The Jewish Home]] when it determined based on polls that it would receive fewer than 30,000 votes.<ref>{{cite news|title=יו"ר מפלגת "מגינים על ילדינו" מסיר את מועמדותו ותומך בבית היהודי|url=https://www.inn.co.il/News/Flash.aspx/480065|work=ערוץ 7|date=11 March 2015}}</ref>
+
+Former [[United Arab List]] MK [[Taleb el-Sana]] founded a party called "The Arab List" after not receiving a slot on the Arab parties' [[Joint List]].<ref name="auto2"/> An alliance of the [[Arab National Party]] headed by [[Muhamad Kanan]] and the [[Arab Democratic Party (Israel)|Arab Democratic Party]] headed by el-Sana, the party submitted a list to the Central Elections Committee, with Kanan in the top spot and not including el-Sana,<ref>[http://www.bechirot20.gov.il/election/Candidates/Pages/OneListCandidates.aspx?LPF=Search&WebId=6adadc15-e476-480b-9746-04490aedeb0f&ListID=ba72a662-765c-45af-9d48-fb68080956af&ItemID=55&FieldID=ListNickname_GxS_Text Arab List list] Central Elections Committee</ref> but decided to drop out of the elections only one week before the polls.<ref>{{cite news|title=המפלגה הערבית הדמוקרטית פרשה מהמירוץ לכנסת|url=https://www.inn.co.il/News/Flash.aspx/479893|work=ערוץ 7|date=10 March 2015}}</ref> However, its ballot papers still appeared in voting booths.
+
+Other parties running for the first time in this election were Democratura, Manhigut Hevratit ("Social Leadership") headed by former [[Moreshet Avot]] head Ilan Meshicha, Nivheret Ha'Am HaZmanit ("The Temporary National Team") headed by former [[Brit Olam]] founder [[Ofer Lifschitz]], Schirut BeKavod ("Making a Living With Honor"), and Perach ("Flower").<ref name="candidate-list" />
+
+===Non-participating parties===
+
+====Kadima====
+After polls showed that [[Kadima]] would be unable to win any seats in 2015 if it competed on its own, there were reports that the Zionist Union was considering adding it to its ticket by reserving the 11th spot for Kadima leader [[Shaul Mofaz]].<ref>{{cite web|url=https://www.haaretz.com/news/israel-election-2015/1.635964|archive-url=https://web.archive.org/web/20150109004416/http://www.haaretz.com/news/israel-election-2015/1.635964|url-status=dead|archive-date=9 January 2015|title=Israel election updates/ Lieberman: Islamic Movement's northern branch should be outlawed|date=8 January 2015|work=Haaretz}}</ref> However, Mofaz rejected these rumors, stating he had no intention of joining the alliance,<ref>{{cite web|url=http://israelections.com/2015/01/19/mofaz-wont-join-labor-yadlin-a-strong-possibilty/|archive-url=https://archive.today/20150120000313/http://israelections.com/2015/01/19/mofaz-wont-join-labor-yadlin-a-strong-possibilty/|url-status=usurped|archive-date=20 January 2015|title=Mofaz won't join Labor, Yadlin a strong {{sic|possi|bilty|nolink=y}} |date=19 January 2015|access-date=19 January 2015}}</ref> and announced that he was retiring from politics in January 2015. He was replaced as party leader by [[Akram Hasson]], the first time a [[Druze]] Israeli had led a Jewish party.<ref name=ArutzSheva27Jan>{{cite web|url=https://www.israelnationalnews.com/News/News.aspx/190589|title=Mofaz Resigns from Politics|work=Arutz Sheva|date=28 January 2015}}</ref> His leadership of the party was short-lived, however, as Hasson shortly quit the party to join the Kulanu list,<ref>{{cite web|url=https://www.israelnationalnews.com/News/News.aspx/190743#.VM4DcC5KbwA|title=Mofaz: My Biggest Mistake Was Joining Netanyahu's Coalition|publisher=Israel National News|date=1 February 2015}}</ref> receiving the 12th slot. Without either of its current MKs, Kadima did not run in the election.<ref name="candidate-list"/>
+
+==Opinion polls==
+{{main|Opinion polling for the 2015 Israeli legislative election}}
+
+==Results==
+The elections resulted in a record number of women (29) being elected to the Knesset.<ref>{{cite news|last1=Hartman|first1=Ben|title=Final Knesset tally bumps female MKs up to 29|url=https://www.jpost.com/Israel-Elections/Final-Knesset-tally-bumps-female-MKs-up-to-29-394550|access-date=22 March 2015|work=Jerusalem Post|date=20 March 2015}}</ref>
+
+{{Election results
+|image=[[File:Israel Knesset 2015.svg]]
+|party1=[[Likud]]|votes1=985408|seats1=30|sc1=+12
+|party2=[[Zionist Union]]|votes2=786313|seats2=24|sc2=+3
+|party3=[[Joint List]]|votes3=446583|seats3=13|sc3=+2
+|party4=[[Yesh Atid]]|votes4=371602|seats4=11|sc4=–8
+|party5=[[Kulanu]]|votes5=315360|seats5=10|sc5=New
+|party6=[[The Jewish Home]]|votes6=283910|seats6=8|sc6=–4
+|party7=[[Shas]]|votes7=241613|seats7=7|sc7=–4
+|party8=[[Yisrael Beiteinu]]|votes8=214906|seats8=6|sc8=–7
+|party9=[[United Torah Judaism]]|votes9=210143|seats9=6|sc9=–1
+|party10=[[Meretz]]|votes10=165529|seats10=5|sc10=–1
+|party11=[[Yachad (political party)|Yachad]]|votes11=125158|seats11=0|sc11=New
+|party12=[[Ale Yarok]]|votes12=47180|seats12=0|sc12=0
+|party13=Arab List ([[Arab Democratic Party (Israel)|Mada]]–[[Arab National Party]])|votes13=4301|seats13=0|sc13=New
+|party14=[[The Greens (Israel)|The Greens]]|votes14=2992|seats14=0|sc14=0
+|party15=We Are All Friends [[Na Nach]]|votes15=2493|seats15=0|sc15=0|color15=#00519C
+|party16=[[U'Bizchutan]]|votes16=1802|seats16=0|sc16=New|color16=#01206C
+|party17=Hope for Change|votes17=1385|seats17=0|sc17=0|color17=#64BA44
+|party18=[[Pirate Party of Israel|Pirate Party]]|votes18=895|seats18=0|sc18=0|color18=black
+|party19=Flower Party|votes19=823|seats19=0|sc19=New|color19=pink
+|party20=[[Brit Olam]]|votes20=761|seats20=0|sc20=0|color20=darkblue
+|party21=[[Or (political party)|Or]]|votes21=502|seats21=0|sc21=0|color21=#FFA301
+|party22=Living with Dignity|votes22=423|seats22=0|sc22=0|color22=lightskyblue
+|party23=Economy Party|votes23=337|seats23=0|sc23=0|color23=blue
+|party24=Democratura|votes24=242|seats24=0|sc24=New|color24=#000088
+|party25=[[Yosef Ba-Gad|Social Leadership]]|votes25=223|seats25=0|sc25=0
+|invalid=43854
+|total_sc=0
+|electorate=5881696
+|source=[https://web.archive.org/web/20150318200737/http://www.votes20.gov.il/ CEC]
+}}
+
+==Aftermath==
+
+===Analysis===
+Although Likud won a plurality of 30 seats, the election did not result in a rightward drift, as much of Likud's success came at the expense of more nationalist parties. In fact, by some counts (particularly if the centrist Kulanu is considered aligned with the left-leaning bloc), the left picked up seats.<ref>Jodi Rudoren [https://www.nytimes.com/2015/03/24/world/middleeast/israel-benjamin-netanyahu-next-steps.html Prime Minister Benjamin Netanyahu's Likely Next Steps (Q&A)], ''New York Times'' (23 March 2015)</ref> [[Bernard Avishai]] called it a "compromised victory" for Likud, using [[David Horovitz]]'s terminology to point out that Netanyahu had "desperately cannibalized" other parties in his ideological camp.<ref>Bernard Avishai, [https://www.newyorker.com/news/news-desk/netanyahus-compromised-victory Netanyahu's Compromised Victory], New Yorker, 18 March 2015</ref><ref>David Horovitz, [https://www.timesofisrael.com/king-bibi-and-his-divided-people/ King Bibi and his divided people], Times of Israel, 18 March 2015</ref> Nevertheless, Likud's lead put Netanyahu in a comfortable position to attract potential partners, including nationalist and religious parties, into a coalition with less ideological divisions than his last government, given the unlikely return of the center-left Yesh Atid and Hatnuah factions to the coalition, the departure of many extremists within Likud, and the diminished size of other right-wing parties.<ref name=Win>Jodi Rudoren, [https://www.nytimes.com/2015/03/19/world/middleeast/netanyahu-israel-election-government.html Win in Israel Sets Netanyahu on Path to Rebuild and Redefine Government], ''New York Times'' (18 March 2015)</ref><ref>Jeremy Ashkenas, [https://www.nytimes.com/interactive/2015/03/19/world/middleeast/netanyahu-likud-election-knesset-coalition.html In Netanyahu's Next Knesset, a More Compatible Coalition], New York Times, 19 March 2015</ref> The 20th Knesset saw fewer settlers (and supporters of settlements outside the major blocs), fewer Orthodox lawmakers, a record number of women, more supporters of progressive streams of Judaism, and more Arabs.<ref name=Win/><ref>Judy Maltz, [https://www.haaretz.com/2015-03-18/ty-article/.premium/more-women-and-arabs-fewer-orthodox-in-next-knesset/0000017f-e363-d9aa-afff-fb7bc3e80000 More women and Arabs, fewer Orthodox in next Knesset], Haaretz, 18 March 2015</ref><ref>Judy Maltz, [https://www.haaretz.com/2015-03-25/ty-article/.premium/new-mks-who-fight-for-jewish-pluralism/0000017f-dbe3-df9c-a17f-fffb159f0000 Among new Knesset faces, some staunch advocates of Jewish pluralism], Haaretz, 25 March 2015</ref>
+
+Despite his electoral victory, coalition building proved very difficult for Netanyahu.<ref>Aron Heller, [https://apnews.com/de0dcb13fdf44a208648ac8089b71400 Despite victory, Israeli leader struggling to form coalition], Associated Press, 19 April 2015</ref>
+
+===Reactions===
+Two days after the election, [[President of the United States|U.S. President]] [[Barack Obama]] called Netanyahu to congratulate him on his victory.<ref>The Associated Press (19 March 2015) - [https://www.cbc.ca/news/world/benjamin-netanyahu-receives-congratulatory-call-from-barack-obama-1.3001689 "Benjamin Netanyahu Receives Congratulatory Call From Barack Obama"]. ''CBC News''. Retrieved 20 March 2015.</ref> During the call, Obama said that the United States would "re-assess" aspects of its relationship with Israel.<ref name=reassess>Diamond, Jeremy (20 March 2015) - [https://www.cnn.com/2015/03/19/politics/netanyahu-palestinian-two-state-solution/ "Obama to 'Reassess' Israel Relationship"]. ''CNN''. Retrieved 20 March 2015.</ref><ref>Spetalnick, Matt (19 March 2015) - [https://www.reuters.com/article/us-israel-election-netanyahu-idUSKBN0MF2JV20150319 "Obama Tells Netanyahu U.S. to 'Reassess' Policy On Israel, Mideast Diplomacy"]. ''Reuters''. Retrieved 20 March 2015.</ref> This came after Netanyahu said some controversial statements about the [[two-state solution]] during his re-election campaign.<ref name=reassess/><ref>Rudoren, Jodi & Shear, Michael (19 March 2015) - [https://www.nytimes.com/2015/03/20/world/middleeast/israel-netanyahu-elections-palestinian-state.html?_r=0 "Israel's Netanyahu Re-Opens Door to Palestinian State, But White House Is Unimpressed"]. ''The New York Times''. Retrieved 20 March 2015.</ref> A possible effect of the election has been described as the worsening of an already "poisonous" relationship between Obama and Netanyahu.<ref>Cooper, Helene & Shear, Michael (18 March 2015) - [https://www.nytimes.com/2015/03/19/world/middleeast/netanyahu-obama-israel-election.html "Obama May Find It Impossible to Mend Frayed Ties to Netanyahu"]. ''The New York Times''. Retrieved 20 March 2015.</ref><ref>Dan Perry (18 March 2015), [AP ANALYSIS: Israel likely headed toward conflict, isolation], Associated Press</ref> According to [[Jeffrey Goldberg]], American Jewish leaders were "uniformly, and deeply, anxious" about Israel's future in the wake of the victory by Netanyahu,<ref>[https://www.timesofisrael.com/jeffrey-goldberg-pm-has-weeks-to-prove-he-supports-two-state-solution/ Jeffrey Goldberg: PM has 'weeks' to prove he supports two-state solution], Times of Israel (21 March 2015)</ref> whose election tactics also put off many American Jews and pro-Israel groups.<ref>Laurie Goodstein, [https://www.nytimes.com/2015/03/21/us/netanyahu-tactics-anger-many-us-jews-deepening-a-divide.html?hp&action=click&pgtype=Homepage&module=first-column-region&region=top-news&WT.nav=top-news Netanyahu Tactics Anger Many U.S. Jews, Deepening a Divide], ''New York Times'' (20 March 2015)</ref><ref>Rachel Zoll, [https://apnews.com/57d46390e6e34a11940d8f92ebcb9764 Post-election, a widening US Jewish split over Israel] Associated Press (19 March 2015)</ref><ref>Debra Nussbaum Cohen, [https://www.haaretz.com/jewish/2015-03-20/ty-article/.premium/u-s-jews-warn-of-increased-alienation-from-israel/0000017f-e260-d7b2-a77f-e367f19a0000 Netanyahu election may increase American Jewish alienation from Israel, leaders here warn], ''Haaretz'' (20 March 2015)</ref>
+
+Many prominent Palestinians rejoiced at the news, believing it would give them increased legitimacy and Israel decreased credibility in the international arena and among its own allies.<ref>Diaa Hadid, [https://www.nytimes.com/2015/03/19/world/middleeast/palestinian-leaders-see-validation-of-their-statehood-effort.html Palestinian Leaders See Validation of Their Statehood Effort], ''New York Times'' (18 March 2015)</ref><ref>Yousef Munayyer, [https://www.nytimes.com/2015/03/19/opinion/netanyahus-win-is-good-for-palestine.html Netanyahu's Win Is Good for Palestine] ''New York Times'' (18 March 2015)</ref><ref>Christa Case Bryant, [https://www.csmonitor.com/World/Middle-East/2015/0319/For-Palestinians-a-silver-lining-in-Netanyahu-s-remarks-on-statehood-video For Palestinians, a silver lining in Netanyahu's remarks on statehood (+video)], ''Christian Science Monitor'' (19 March 2015)</ref> Similarly, [[Thomas Friedman]] observed: "From Iran's point of view, it makes fantastic TV on Al Jazeera, and all the European networks; it undermines Israel's legitimacy with the young generation on college campuses around the globe; and it keeps the whole world much more focused on Israeli civil rights abuses against Palestinians, rather than the massive civil rights abuses perpetrated by the Iranian regime against its own people. It is stunning how much Bibi's actions serve Tehran's strategic interests."<ref>Thomas L. Friedman, [https://www.nytimes.com/2015/03/19/opinion/thomas-friedman-bibi-will-make-history.html Netanyahu Will Make History], ''New York Times'' (18 March 2015)</ref>
+
+Iran's foreign ministry said on Wednesday it saw no difference between Israel's political parties and called them all aggressors. Iran's foreign ministry spokeswoman Marizeh Afkham told reporters at a weekly news conference in Tehran: "For us, there is no difference between the Zionist regime's political parties. They are all aggressors in nature."<ref>{{cite web|author=Mehr |url=https://news.yahoo.com/iran-says-no-difference-israeli-parties-aggressors-mehr-111738795.html |title=Iran says no difference between Israeli parties, all aggressors: Mehr - Yahoo News |publisher=News.yahoo.com |date=18 March 2015 |access-date=31 March 2015}}</ref>
+
+Indian prime minister [[Narendra Modi]] congratulated Prime Minister Netanyahu following the Likud party's success in the elections, in a post on Modi's Twitter account reading, "Mazel tov, my friend Bibi @Netanyahu..."<ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Indian-PM-Modi-congratulates-Netanyahu-in-Hebrew-394363 |title=Indian PM Modi congratulates Benjamin Netanyahu in Hebrew - Israel Elections - Jerusalem Post |publisher=Jpost.com |date=18 March 2015 |access-date=31 March 2015}}</ref>
+
+British Prime Minister [[David Cameron]] congratulated Benjamin Netanyahu on his Likud Party's success in the Israeli elections. In a message on Twitter, Mr. Cameron said: "Congratulations to Netanyahu on election result. As one of Israel's firmest friends, UK looks forward to working with new government."<ref>{{Cite web |date=19 March 2015 |title=World leaders congratulate Netanyahu on election win |url=https://www.israelhayom.co.il/article/267815 |access-date=30 August 2025 |website=www.israelhayom.co.il}}</ref>
+
+Canadian prime minister [[Stephen Harper]] also tweeted congratulations: "I congratulate PM Netanyahu on his election results. We look fwd to working w/ the gov't once formed. Israel has no greater friend than Cda."<ref>{{cite web|url=https://twitter.com/pmharper/status/578199633891078145 |title=Stephen Harper on Twitter: "I congratulate PM Netanyahu on his election results. We look fwd to working w/ the gov't once formed. Israel has no greater friend than Cda." |publisher=Twitter.com |date=18 March 2015 |access-date=31 March 2015}}</ref>
+
+==Government formation==
+{{Main|Thirty-fourth government of Israel}}
+Following the elections, the leaders of parties with seats in the Knesset gave their suggestions to President [[Reuven Rivlin]] as to which party leader should be given the task of forming a coalition. Kulanu, the Jewish Home, Yisrael Beiteinu, Shas and United Torah Judaism all joined the Likud in suggesting the incumbent prime minister Netanyahu, giving him the support of 67 of the 120 seats. The Zionist Union and Meretz both suggested Zionist Union leader Isaac Herzog, giving him a total of 29 seats. Yesh Atid and the Joint List both chose to abstain and not suggest any party leader.<ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Rivlin-continues-consultations-with-party-representatives-to-form-coalition-394780|title=Rivlin to task Netanyahu with forming coalition after PM wins 67 recommendations|author=Greer Fay Cashman, JPost.com Staff|work=The Jerusalem Post|date=23 March 2015 }}</ref> These suggestions do not define who will, and will not, end up in a coalition: In Israel's [[2013 Israeli legislative election#Government formation|2013 election]], [[Hatnuah]] did not suggest Netanyahu and joined his government, while the ultra-Orthodox parties Shas and United Torah Judaism both suggested Netanyahu, but did not join his coalition.
+{|class="wikitable"
+|+
+!Party
+!Party Leader
+!Seats
+!Recommended
+|-
+|[[Likud]]
+|[[Benjamin Netanyahu]]
+|30
+|[[Benjamin Netanyahu]]
+|-
+|[[Zionist Union]]
+|[[Isaac Herzog]]
+|24
+|[[Isaac Herzog]]
+|-
+|[[Joint List]]
+|[[Ayman Odeh]]
+|13
+|No one
+|-
+|[[Yesh Atid]]
+|[[Yair Lapid]]
+|11
+|No one
+|-
+|[[Kulanu]]
+|[[Moshe Kahlon]]
+|10
+|[[Benjamin Netanyahu]]
+|-
+|[[The Jewish Home]]
+|[[Naftali Bennett]]
+|8
+|[[Benjamin Netanyahu]]
+|-
+|[[Shas]]
+|[[Aryeh Deri]]
+|7
+|[[Benjamin Netanyahu]]
+|-
+|[[Yisrael Beiteinu]]
+|[[Avigdor Lieberman]]
+|6
+|[[Benjamin Netanyahu]]
+|-
+|[[United Torah Judaism|UTJ]]
+|[[Yaakov Litzman]]
+|6
+|[[Benjamin Netanyahu]]
+|-
+|[[Meretz]]
+|[[Zehava Gal-On]]
+|5
+|[[Isaac Herzog]]
+|-
+|
+|
+|
+|
+|-
+|
+|
+|67
+|[[Benjamin Netanyahu]]
+|-
+|
+|
+|29
+|[[Isaac Herzog]]
+|-
+|
+|
+|24
+|No one
+|}
+
+Rivlin encouraged a [[National unity government|unity government]] between Likud and the Zionist Union,<ref name="Jerusalem Post 2">{{cite web|last1=Hoffman|first1=Gil|title=Rivlin to encourage, but not force, unity government|url=https://www.jpost.com/Israel-Elections/Rivlin-to-encourage-but-not-force-unity-government-393937|access-date=18 March 2015|work=Jerusalem Post|date=15 March 2015}}</ref> but Isaac Herzog reiterated that unity government "never was, and never will be".<ref>{{cite web|title=Herzog denies report he met with PM for unity talks|url=https://www.timesofisrael.com/herzog-denies-report-he-met-with-pm-for-unity-talks/|access-date=6 May 2015|work=Times of Israel|date=13 April 2015}}</ref> Reports shortly after the election had the Kulanu party, led by Moshe Kahlon, in a decisive position to pick the next prime minister. At the time, Kulanu leader Kahlon remained open to forging a coalition with either Netanyahu or Herzog, and stated that he would make his decision "after all the votes are counted".<ref name="NY Times">{{cite news|last1=Zraick|first1=Karen|title=Breakaway Party Leader Stays Mum on Where He'll Throw Support After Israeli Elections|url=https://www.nytimes.com/2015/03/18/world/middleeast/breakaway-party-leader-moshe-kahlon-stays-mum-on-where-hell-throw-support-in-israeli-elections.html|access-date=18 March 2015|date=17 March 2015|work=New York Times}}</ref>
+
+On 25 March, President Reuven Rivlin tasked Netanyahu to form a new government. As there were no coalition partners in place on 20 April, Rivlin granted Netanyahu a two-week extension, until 6 May, to form his coalition.<ref>{{cite news |last=Federman |first=Josef |title=Israeli leader gets 2-week extension to form coalition |date=20 April 2015 |work=Associated Press |url=https://apnews.com/0e79520583914abdb644baf24bdd4357 |url-status=live |archive-url=https://web.archive.org/web/20150518080531/http://bigstory.ap.org/article/0e79520583914abdb644baf24bdd4357/israeli-leader-gets-2-week-extension-form-coalition |archive-date=18 May 2015 }}</ref>
+
+Avigdor Lieberman, the outgoing foreign minister, announced shortly before the 6 May deadline that his Yisrael Beiteinu party would not join a coalition with the Likud.<ref>Jodi Rudoren, [https://www.nytimes.com/2015/05/05/world/middleeast/avigdor-lieberman-israel-foreign-minister.html?hp&action=click&pgtype=Homepage&module=second-column-region&region=top-news&WT.nav=top-news Israeli Foreign Minister Says He Won't Join Netanyahu's New Government] New York Times, 4 May 2015.</ref> Consequently, Netanyahu and his Likud party formed a narrow coalition government including The Jewish Home, United Torah Judaism, Kulanu, and Shas. This coalition commanded a bare majority of 61 seats in the 120-seat Knesset.<ref name=reuters6may/> No candidate was announced to lead the Foreign Ministry. It was believed that Netanyahu was still trying to lure Herzog to lead the post, but Herzog rejected the idea.<ref name=nytimes6may>Jodi Rudoren, [https://www.nytimes.com/2015/05/07/world/middleeast/netanyahu-israel-coalition-government.html?_r=0 Netanyahu Forms an Israeli Government, With Minutes to Spare], New York Times, 6 May 2015</ref> Due to the makeup of the coalition and its slim majority, analysts did not expect the government to last long or achieve much.<ref name=nytimes6may/><ref>{{cite news |last=Federman |first=Josef |title=Israel's Netanyahu completes formation of government |date=6 May 2015 |work=AP |url=https://apnews.com/f70e90fe940249009835a05befb7f3a1 |url-status=live |archive-url=https://web.archive.org/web/20150518080554/http://bigstory.ap.org/article/f70e90fe940249009835a05befb7f3a1/israels-netanyahu-races-form-narrow-coalition-government |archive-date=18 May 2015 }}</ref>
+
+As required by Israel's [[Basic Law: The Government]], Netanyahu informed Rivlin that he had succeeded in forming a coalition just two hours before the deadline.<ref name=reuters6may/> The government was approved by the plenum of the Knesset on 14 May, after a stormy debate, by a vote of 61–59.<ref>{{cite news|last1=Lis|first1=Jonathan|title=Israel's 34th government sworn in after stormy debate|url=https://www.haaretz.com/news/israel/1.656536|archive-url=https://web.archive.org/web/20150517195811/http://www.haaretz.com/news/israel/1.656536|url-status=dead|archive-date=17 May 2015|access-date=3 June 2015|work=Haaretz (online)|date=14 May 2015}}</ref>
+
+==See also==
+*[[List of members of the twentieth Knesset]]
+
+==Notes==
+{{notelist|30em}}
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category}}
+* [http://www.bechirot20.gov.il/election/english/Pages/default.aspx Elections for the 20th Knesset], [[Israeli Central Elections Committee]]
+* [http://mfa.gov.il/MFA/AboutIsrael/State/Democracy/Pages/FAQ_Elections_Israel.aspx FAQ: Elections in Israel] by [[Ministry of Foreign Affairs (Israel)|Israel Ministry of Foreign Affairs]]
+* [https://www.ynetnews.com/home/0,7340,L-11795,00.html Collected news and commentary] at ''Ynetnews''
+* [https://hovavdror.shinyapps.io/DominantParty/ Election results by polling station]
+*
+[https://elections.kaplanopensource.co.il/20/?lang=en Election results by localities]
+
+{{Israeli elections}}
+
+[[Category:2015 Israeli legislative election|*]]
+[[Category:2015 elections in Israel|Legislative]]
+[[Category:Legislative elections in Israel]]
+[[Category:March 2015 in Israel|Legislative]]
+[[Category:2015 elections in Asia|Israel]]

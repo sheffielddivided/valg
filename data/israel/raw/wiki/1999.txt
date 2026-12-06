@@ -1,0 +1,627 @@
+{{short description|none}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox election
+| country = Israel
+| type = presidential
+| election_date = 17 May 1999
+| module = {{Infobox election
+| embed = yes
+| election_name = Prime ministerial election
+| previous_election = 1996 Israeli general election
+| previous_year = 1996
+| next_election = 2001 Israeli prime ministerial election
+| next_year = 2001
+| type = presidential
+| turnout = 78.71%
+
+| image1 = Ehud Barak 1999.jpg
+| candidate1 = '''[[Ehud Barak]]'''
+| party1 = [[One Israel]]
+| popular_vote1 = '''1,791,020'''
+| percentage1 = '''56.08%'''
+
+| image2 = Benjamin Netanyahu 1996.jpg
+| candidate2 = [[Benjamin Netanyahu]]
+| party2 = [[Likud]]
+| popular_vote2 = 1,402,474	
+| percentage2 = 43.92%
+
+| title = [[Prime Minister of Israel|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Benjamin Netanyahu]]
+| before_party = [[Likud]]
+| after_election = [[Ehud Barak]]
+| after_party = [[One Israel]]
+
+| module = {{Infobox legislative election
+| embed = yes
+| election_name = Knesset election
+| outgoing_members = List of members of the fourteenth Knesset
+| elected_members = List of members of the fifteenth Knesset
+| previous_election = [[1996 Israeli general election|1996]]
+| next_election = [[2003 Israeli legislative election|2003]]
+
+| leader1 = [[Ehud Barak]]
+| party1 = [[One Israel]]
+| percentage1 = 20.26
+| last_election1 = 39
+| seats1 = 26
+
+| leader2 = [[Benjamin Netanyahu]]
+| party2 = Likud
+| percentage2 = 14.14
+| last_election2 = 22
+| seats2 = 19
+
+| leader3 = [[Aryeh Deri]]
+| party3 = Shas
+| percentage3 = 13.01
+| last_election3 = 10
+| seats3 = 17
+
+| leader4 = [[Yossi Sarid]]
+| party4 = Meretz
+| percentage4 = 7.66
+| last_election4 = 7
+| seats4 = 10
+
+| leader5 = [[Natan Sharansky]]
+| party5 = Yisrael BaAliyah
+| percentage5 = 5.19
+| last_election5 = 7
+| seats5 = 6
+
+| leader6 = [[Tommy Lapid]]
+| party6 = Shinui
+| percentage6 = 5.07
+| last_election6 = 2
+| seats6 = 6
+
+| leader7 = [[Yitzhak Mordechai]]
+| party7 = [[Centre Party (Israel)|Centre Party]]
+| percentage7 = 5.00
+| last_election7 = new
+| seats7 = 6
+
+| leader8 = [[Yitzhak Levi]]
+| party8 = National Religious Party
+| percentage8 = 4.24
+| last_election8 = 9
+| seats8 = 5
+
+| leader9 = [[Meir Porush]]
+| party9 = United Torah Judaism
+| percentage9 = 3.80
+| last_election9 = 4
+| seats9 = 5
+
+| leader10 = {{nowrap|[[Abdulmalik Dehamshe]]}}
+| party10 = United Arab List
+| percentage10 = 3.47
+| last_election10 = 4
+| seats10 = 5
+
+| leader11 = [[Benny Begin]]
+| party11 = National Union (Israel)
+| percentage11 = 3.03
+| last_election11 = 2
+| seats11 = 4
+
+| leader13 = [[Avigdor Lieberman]]
+| party13 = Yisrael Beiteinu
+| percentage13 = 2.60
+| last_election13 = new
+| seats13 = 4
+
+| leader12 = [[Mohammad Barakeh]]
+| party12 = Hadash
+| percentage12 = 2.63
+| last_election12 = 4
+| seats12 = 3
+
+| leader14 = [[Azmi Bishara]]
+| party14 = [[Balad (political party)|Balad]]–[[Ta'al]]
+| percentage14 = 2.00
+| last_election14 = 1
+| seats14 = 2
+
+| leader15 = [[Amir Peretz]]
+| party15 = [[One Nation (Israel)|One Nation]]
+| percentage15 = 1.94
+| last_election15 = new
+| seats15 = 2
+
+| before_election = [[Dan Tichon]]
+| before_party = [[Likud]]
+| after_election = [[Avraham Burg]]
+| after_party = [[One Israel]]
+| title = [[Speaker of the Knesset]]
+}}}}
+}}
+
+Early general elections for both the prime minister and the [[Knesset]] were held in [[Israel]] on 17 May 1999 following a vote of no confidence in the government; the incumbent Likud Prime Minister [[Benjamin Netanyahu]], ran for re-election.
+
+The elections were only the second time in Israeli history that the prime minister had been directly elected; the first such election [[1996 Israeli prime ministerial election|in 1996]] had been an extremely tight contest between [[Benjamin Netanyahu]] of [[Likud]] and [[Shimon Peres]] of [[Israeli Labor Party|Labor]], with Netanyahu winning by just 29,000 votes.
+
+Labor leader [[Ehud Barak]], promising peace talks  with the Palestinians and [[Israeli occupation of Southern Lebanon (1982–2000)|withdrawal from Lebanon]] by July 2000,<ref>[https://www.theguardian.com/world/2000/nov/29/israel Barak calls early election] ''The Guardian'', 29 November 2000</ref><ref>[https://web.archive.org/web/20101016052629/http://www.adl.org/backgrounders/lebanon_withdrawal.asp Israel's Withdrawal from Lebanon] ADL</ref> was elected prime minister with 56% of the vote.
+
+==Background==
+{{More citations needed section|date=October 2026}}
+In the [[Israeli–Palestinian peace process]], although the Likud government had negotiated the [[Wye River Memorandum]] and it had passed the Knesset overwhelmingly in November 1998, subsequent negotiations with the [[Palestinians]] were going badly. The lack of progress had alienated support for the government on the left, as well as on its right. The left claimed negotiations were moving too slowly, while the more extreme right were unhappy with the contemplated territorial concessions included in the memorandum itself.
+
+The [[Likud]]–[[Gesher (1996 political party)|Gesher]]–[[Tzomet]] alliance had fallen apart, with more members leaving Likud to set up [[Herut – The National Movement]] and the [[Centre Party (Israel)|Centre Party]]. 
+
+Netanyahu's government ended due to difficulties in passing the state budget and in January 1999 passed a bill calling for early elections.<ref name=":0">{{Cite web |title=ISRAEL: parliamentary elections Knesset, 1999 |url=http://archive.ipu.org/parline-e/reports/arc/2155_99.htm |access-date=10 May 2026 |website=archive.ipu.org}}</ref>
+
+[[Ehud Barak]], the leader of the main opposition Labor Party, was Netanyahu's main challenger in this election. Before the elections, [[Ehud Barak]]'s [[Israeli Labor Party|Labor Party]] formed an alliance with [[Gesher (1996 political party)|Gesher]] and [[Meimad]] called [[One Israel]] in the hope that a united front on the centre-left would give them enough seats to form a more stable coalition.<ref name=":0" />
+
+The rising death toll and lack of military victory in Israel's long-running [[South Lebanon conflict (1982–2000)|occupation in south Lebanon]] had soured voter support for the Likud policy.
+
+[[Benny Begin]], [[Michael Kleiner]] and [[David Re'em]] broke away from [[Likud]] over [[Benjamin Netanyahu]]'s acceptance of the [[Wye River Memorandum]] and the [[Protocol Concerning the Redeployment in Hebron|Hebron Agreement]], which had ceded land to the [[Palestinians]]. They formed a new party, [[Herut – The National Movement]], which gained the tacit backing of former PM [[Yitzhak Shamir]].<ref>{{cite news |title=Shamir, Opposing Netanyahu, Takes Further Turn to Right |newspaper=The New York Times |date=25 March 1999 |url=https://www.nytimes.com/1999/03/25/world/shamir-opposing-netanyahu-takes-further-turn-to-right.html |access-date=22 June 2015}}</ref> At the same time, [[Hanan Porat]] and [[Zvi Hendel]] left the [[National Religious Party]] as they accepted these agreements as well, forming the [[Tkuma (political party)|Tkuma]] party. Tkuma and Herut joined the ultranationalist [[Moledet]] to create the [[National Union (Israel)|National Union]].
+
+Tzomet, Likud's other former partner, risked losing much of its voter base to the new alliance and tried to join, but its entry was denied.
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the 14th Knesset.
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 1996 result
+! rowspan="2" |Seats at 1999<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Israeli Labor Party}};"|
+| [[Israeli Labor Party|Labor]] <br> (in [[One Israel]])
+| [[Social democracy]]
+| {{Script/Hebrew|אמת}}
+| [[Ehud Barak]]
+| style="text-align:center;"|26.8%	
+| {{Composition bar|34|120|{{party color|Israeli Labor Party}}}}
+|{{Composition bar|29|120|{{party color|Israeli Labor Party}}}}
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[National liberalism]]<br>[[Conservatism]]
+| {{Script/Hebrew|מחל}}
+| [[Benjamin Netanyahu]]
+| rowspan="3" style="text-align:center;" |25.1%
+| {{Composition bar|24|120|{{party color|Likud}}}}
+| {{Composition bar|19|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Gesher}};"|
+| [[Gesher (1996 political party)|Gesher]] (in One Israel)
+| [[Liberal conservatism]]<br>[[Economic egalitarianism]]
+| -
+| [[David Levy (Israeli politician)|David Levy]]
+|{{Composition bar|5|120|{{party color|Gesher}}}}
+| {{Composition bar|3|120|{{party color|Gesher}}}}
+|-
+| style="background:{{party color|Tzomet}};"|
+| [[Tzomet]]
+| [[Nationalism]]<br>[[Secularism]]
+| -
+|[[Rafael Eitan]]
+|{{Composition bar|3|120|{{party color|Tzomet}}}}
+|{{Composition bar|2|120|{{party color|Tzomet}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]<br>[[Populism]]
+| {{Script/Hebrew|שס}}
+| [[Aryeh Deri]]
+| style="text-align:center;"|8.5%	
+| {{Composition bar|10|120|{{party color|Shas}}}}
+|{{Composition bar|10|120|{{party color|Shas}}}}
+|-
+| style="background:{{party color|National Religious Party}};"|
+| [[National Religious Party|Mafdal]]
+| [[Religious Zionism]]
+| {{Script/Hebrew|ב}}
+| [[Yitzhak Levi]]
+| style="text-align:center;"|7.9%		
+| {{Composition bar|9|120|{{party color|National Religious Party}}}}
+|{{Composition bar|7|120|{{party color|National Religious Party}}}}
+|-
+| style="background:{{party color|Meretz}};"|
+| [[Meretz]]
+| [[Progressivism]]<br>[[Secularism]]
+| {{Script/Hebrew|מרצ}}
+| [[Yossi Sarid]]
+| style="text-align:center;"|7.4%	
+| {{Composition bar|9|120|{{party color|Meretz}}}}
+|{{Composition bar|6|120|{{party color|Meretz}}}}
+|-
+| style="background:{{party color|Yisrael BaAliyah}};"|
+| [[Yisrael BaAliyah]]
+| [[1990s Post-Soviet aliyah|Russian speakers]]' interests
+| {{Script/Hebrew|כן}}
+| [[Natan Sharansky]]
+| style="text-align: center;" |5.7%
+|{{Composition bar|7|120|{{party color|Yisrael BaAliyah}}}}
+|{{Composition bar|5|120|{{party color|Yisrael BaAliyah}}}}
+|-
+| style="background:{{party color|United Torah Judaism}};"|
+| [[United Torah Judaism|UTJ]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Avraham Yosef Shapira]]
+| style="text-align:center;"|3.2%	
+| {{Composition bar|4|120|{{party color|United Torah Judaism}}}}
+|{{Composition bar|4|120|{{party color|United Torah Judaism}}}}
+|-
+| style="background:{{party color|Hadash}};"|
+| [[Hadash]]
+| [[Communism]]<br>[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Tawfiq Ziad]]
+| rowspan="2" style="text-align:center;" |4.2%	
+| {{Composition bar|3|120|{{party color|Hadash}}}}
+|{{Composition bar|3|120|{{party color|Hadash}}}}
+|-
+| style="background:{{party color|Balad (political party)}};" |
+|[[Balad (political party)|Balad]]
+|[[Palestinian nationalism]]
+|{{Script/Hebrew|ד}}
+|[[Azmi Bishara]]
+|{{Composition bar|2|120|{{party color|Balad (political party)}}}}
+|{{Composition bar|2|120|{{party color|Balad (political party)}}}}
+|-
+| style="background:#36B3C4;" |
+| [[Third Way (Israel)|Third Way]]
+| [[Golan Heights]] [[Regionalism (politics)|regionalism]]
+| {{Script/Hebrew|הד}}
+| [[Avigdor Kahalani]]
+| style="text-align:center;" |3.2%
+| {{Composition bar|4|120|#36B3C4}}
+|{{Composition bar|3|120|#36B3C4}}
+|-
+| style="background:#009900;"|
+| [[United Arab List|Ra'am]]-[[Arab Democratic Party (Israel)|Mada]]
+| [[Israeli Arab]] interests
+| {{Script/Hebrew|עם}}
+| [[Abdulwahab Darawshe]]
+| style="text-align:center;"|2.9%	
+| {{Composition bar|4|120|#009900}}
+|{{Composition bar|4|120|#009900}}
+|-
+| style="background:#000080;" |
+| [[Moledet]]<br/>(in [[National Union (Israel)|National Union]])
+| [[Ultranationalism]]
+| {{Script/Hebrew|ט}}
+| [[Rehavam Ze'evi]]
+| style="text-align:center;" |2.4%	
+| {{Composition bar|2|120|#000080}}
+|{{Composition bar|3|120|#000080}}
+|-
+| style="background:{{party color|Center Party (Israel)}};" |
+|[[Center Party (Israel)|Centre Party]]
+|[[Centrism]]
+|{{Script/Hebrew|פה}}
+|[[Yitzhak Mordechai]]
+| style="text-align:center;" | -	
+|''did not exist''
+|{{Composition bar|5|120|{{party color|Center Party (Israel)}}}}
+|-
+| style="background:{{party color|Shinui}};"|
+| [[Shinui]] 
+| [[Secularism]]<br/>[[Liberalism]]
+| {{Script/Hebrew|יש}}
+| [[Tommy Lapid]]
+| style="text-align:center;"| -	
+| ''part of Meretz''{{Efn|Shinui won 2 seats in 1996 as part of Meretz.}}
+|{{Composition bar|3|120|{{party color|Shinui}}}}
+|-
+| style="background:{{party color|National Union (Israel)}};" |
+|[[Herut – The National Movement]]<br/>(in [[National Union (Israel)|National Union]])
+|[[Right-wing populism]]<br/>[[National conservatism]]
+| -
+|[[Benny Begin]]
+| style="text-align:center;" | -	
+|''did not exist''
+|{{Composition bar|3|120|{{party color|National Union (Israel)}}}}
+|-
+| style="background:{{party color|One Nation (Israel)}};" |
+| [[One Nation (Israel)|One Nation]]
+| [[Social democracy]]<br>[[Labourism]]
+| {{Script/Hebrew|ם}}
+| [[Amir Peretz]]
+| style="text-align:center;" | -	
+| ''did not exist''
+|{{Composition bar|3|120|{{party color|One Nation (Israel)}}}}
+|-
+| style="background:{{party color|Religious Zionist Party}};" |
+|[[Tkuma (political party)|Tkuma]]<br/>(in [[National Union (Israel)|National Union]])
+|[[Religious Zionism]]
+|
+|[[Hanan Porat]]
+| style="text-align:center;" | -	
+|''did not exist''
+|{{Composition bar|2|120|{{party color|Religious Zionist Party}}}}
+|-
+| style="background:{{party color|Yisrael Beiteinu}};"|
+|[[Yisrael HaMithadeshet]]<br/>(in [[Yisrael Beiteinu]])
+|[[Russian Jews in Israel|Russian Israeli]] interests
+| -
+|[[Michael Nudelman]]
+| style="text-align:center;" | -	
+|''did not exist''
+|{{Composition bar|2|120|{{party color|Yisrael Beiteinu}}}}
+|-
+| 
+|Independent{{Efn|[[David Zucker (politician)|David Zucker]], who left Meretz, and [[Emanuel Zisman]], who left the Third Way.}}
+| colspan="5" |
+|{{Composition bar|2|120|#CCCCCC}}
+|-
+|}
+
+==Campaign==
+Initially, three other candidates planned to run; these included: [[Benny Begin]] of [[Herut – The National Movement]], running to the right of Likud; [[Azmi Bishara]] of the [[Israeli Arab]] [[Balad (political party)|Balad party]], running to the left of One Israel and the first from that minority to stand for prime minister, and; [[Yitzhak Mordechai]] of the [[Centre Party (Israel)|Centre Party]], running on positions between those of Likud on the right and One Israel on the left.
+
+Over the course of the campaign however, Begin, Bishara and Mordechai all dropped out of the race for prime minister, after it became clear that they could not win, and that their continued presence would cost votes for the major candidates, Barak and Netanyahu, at their respective ends of the political spectrum. The parties these other candidates represented however, continued to run in the concurrent Knesset elections. Mordechai did not withdraw until two days before the election, after he and his party had run a series of advertisements.<ref name="PeretzDoron">{{Cite journal |last=Peretz |first=Don |last2=Doron |first2=Gideon |date=2000 |title=Sectarian Politics and the Peace Process: The 1999 Israel Elections |url=https://www.jstor.org/stable/4329472 |journal=Middle East Journal |volume=54 |issue=2 |pages=259–273 |issn=0026-3141}}</ref>
+
+Two parties, [[Manhigut Yehudit]] and Voice of the Environment, initially signed up to participate in the elections, but withdrew their candidacy before election day.
+
+Both Meretz and Yisrael BaAliyah stressed the need to overtake Shas so that its influence on the next government would be limited. Meretz did this because of Shas's participation in Netanyahu's government, while Yisrael BaAliyah, who was also in that government, was against Shas for obstructing the citizenship process for arrivals of the [[1990s post-Soviet aliyah]]. Yisrael BaAliyah demanded that they be given the Ministry of Interior (which oversees the citizenship process) as a pre-requisite of joining a government coalition, which Ehud Barak fulfilled after becoming prime minister.<ref name="PeretzDoron" /> 
+
+Shas campaigned on resolving economic injustices towards the [[Mizrahi Jews in Israel|Mizrahi community]], and protested the perceived 'excessive rights' given to Soviet migrants.<ref name="PeretzDoron" />
+
+Meretz specifically attacked Shas by saying it would serve Netanyahu's needs whether it be in a left-wing or right-wing coalition, and criticised One Nation, the Greens, the Pnina Rosenblum list and Shinui for being 'one-issue parties' that siphoned off votes that Meretz needed to beat Shas.<ref>{{cite web |title=מי תהיה המפלגה השלישית - מרצ או ש"ס? אתם תחליטו. 
+|url=http://youtube.com/watch?v=E5rTC6GYgZY&t=2867s |access-date=29 December 2025}}</ref> Furthermore, Meretz highlighted the need to reform marriage law and improve the situation of tenants.
+
+Mafdal campaigned on returning 'traditional values' to Israel and attacked Meretz for wanting 'freedom from Judaism'.
+
+Hadash's affiliated newspaper, ''[[Al-Ittihad (Israeli newspaper)|Al-Ittihad]]'', published articles showing outright hostility towards Balad for 'burning' votes in the local elections in Nazareth, causing [[United Arab List|Ra'am]] to gain power.
+These articles made the (incorrect) prediction that Balad had no chance of making it to the next Knesset, pointing out how its predecessor, the [[Progressive List for Peace]] failed to cross the threshold in the [[1992 Israeli legislative election|1992 elections]].<ref>{{cite news |title=I will not burn my vote twice |url=https://www.nli.org.il/en/newspapers/alittihad/1999/05/12/01/article/96.3/?e=01-05-1999-17-05-1999--en-20--1--img-txIN%7CtxTI--------------1 |access-date=18 March 2026 |work=Al-Ittihad |date=12 May 1999}}</ref>
+
+===Endorsements by parties===
+
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Candidate
+!Party
+! colspan="2" |Other parties supporting
+|-
+| rowspan="3" style="color:inherit;background:{{party color|Likud}}" |
+| rowspan="3" |Netanyahu
+| rowspan="3" |Likud
+| width="1" style="color:inherit;background:{{party color|Shas}}" |
+|Shas
+|-
+| width="1" style="color:inherit;background:{{party color|United Torah Judaism}}" |
+|UTJ
+|-
+| width="1" style="color:inherit;background:{{party color|Yisrael Beiteinu}}" |
+|Yisrael Beiteinu
+|-
+| width="1" style="color:inherit;background:{{party color|One Israel}}" |
+|Barak
+|One Israel
+| width="1" style="color:inherit;background:{{party color|Meretz}}" |
+|Meretz
+|}
+
+===Party slogans===
+
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Party or alliance
+!Original slogan<ref name="wq">{{cite web |title=סיסמאות בפוליטיקה הישראלית |url=https://he.wikiquote.org/wiki/%D7%A1%D7%99%D7%A1%D7%9E%D7%90%D7%95%D7%AA_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA |access-date=28 December 2025 |website=Hebrew Wikiquote}}</ref>
+!English translation
+|-
+| width="1" style="color:inherit;background:{{party color|Likud}}" |
+|Likud
+|{{Script/Hebrew|"לא נתפשר על בטחון ישראל - הליכוד, מנהיגות חזקה"}}
+|“We will not compromise on Israel's security - Likud, strong leadership”
+|-
+| width="1" style="color:inherit;background:{{party color|One Israel}}" |
+|One Israel
+|{{Script/Hebrew|"אין שלום אין בטחון – ביבי כשלון"}}
+|"There is no peace, there is no security, Bibi is a failure"
+|-
+| style="color:inherit;background:{{party color|National Religious Party}}" |
+|Mafdal
+|{{Script/Hebrew|"נותנים את הנשמה למדינה"}}
+|"Giving one's soul to the country"
+|-
+| rowspan="2"; style="color:inherit;background:{{party color|Meretz}}" |
+| rowspan="2" |Meretz
+|{{Script/Hebrew|"מרצ - להיות חופשי בארצנו"}}{{efn|This is a direct reference to a line in Israel's national anthem, [[Hatikvah]].}}
+|"Meretz - to be free in our country"
+|-
+|{{Script/Hebrew|"מי תהיה המפלגה השלישית - מרצ או ש"ס? אתם תחליטו"}}
+|"Which party will finish in third — Meretz or Shas? You decide."
+|-
+| style="color:inherit;background:{{party color|United Torah Judaism}}" |
+|UTJ
+|{{Script/Hebrew|"בלי תורה- אין שלום, אין ביטחון"}}
+|"Without a Torah, there is no peace, there is no security"
+|-
+| rowspan="3" style="color:inherit;background:{{party color|Hadash}}" |
+| rowspan="3"|Hadash
+|{{Script/Hebrew|"אתם רואים טוב!"}}
+| rowspan="2"|"You're seeing this correctly!"
+|-
+|{{Script/Arabic|"عندك نظرة!"}}
+|-
+|{{Script/Hebrew|"הכי רחוק מנתניהו"}}
+|"The furthest away from Netanyahu"
+|-
+| style="color:inherit;background:{{party color|Shinui}}" |
+|Shinui
+|{{Script/Hebrew|"יש לפיד לחילונים"}}
+|"There is a torch <nowiki>[</nowiki>[[Tommy Lapid|Lapid]]<nowiki>]</nowiki> for secularists"
+|-
+|rowspan=2 style="color:inherit;background:{{party color|Yisrael BaAliyah}}" |
+|rowspan=2|{{nowrap|Yisrael BaAliyah}}
+|{{lang|ru|"МВД под ШАС контроль? Нет, МВД под наш контроль."}}
+|"The [[Ministry of Interior (Israel)|Ministry of Interior]] under Shas' control? No, the Ministry of Interior under our control.
+|-
+|{{lang|ru|"МВД под наш контроль - и жильё под наш контроль"}}
+|"The [[Ministry of Interior (Israel)|Ministry of Interior]] under our control, and [[Ministry of Housing (Israel)|[the Ministry of] Housing]] under our control [as well].
+|-
+| style="color:inherit;background:{{party color|Center Party (Israel)}}" |
+|Center Party
+|{{Script/Hebrew|"ישראל צריכה מרכז חזק"}}
+|"Israel needs a strong center"
+|-
+| style="color:inherit;background:{{party color|National Union (Israel)}}" |
+|National Union
+|{{Script/Hebrew|"יש עם מי - האיחוד הלאומי"}}
+|"There is someone to rely on - the National Union"
+|-
+| style="color:inherit;background:{{party color|Yisrael Beiteinu}}" |
+|Yisrael Beiteinu
+|{{Script/Hebrew|"ליברמן- מילה זאת מילה"}}
+|"[[Avigdor Lieberman|Lieberman]] - a word is a word"
+|-
+| style="color:inherit;background:{{party color|One Nation (Israel)}}" |
+|One Nation
+|{{Script/Hebrew|"עובדים עם כל הכוח"}}
+|"Working with all our might"
+|-
+| style="color:inherit;background:{{party color|Third Way (Israel)}}" |
+|The Third Way
+|{{Script/Hebrew|"אנחנו כאן בגלל הגולן"}}
+|"We are here because of the Golan Heights"
+|}
+
+==Debates==
+{| class="wikitable" style="font-size:85%; line-height:15px; text-align:center;"
+! rowspan="3" |Date
+! rowspan="3" |Organizer
+! rowspan="3" |Moderator
+! colspan="14" | {{Colors|black|#90FF90|&nbsp;P&nbsp;}} Present &nbsp; {{Colors|black|#CCFFCC|&nbsp;I&nbsp;}} Invitee&nbsp;{{Colors|black|#FFD0D0|&nbsp;N&nbsp;}} Non-invitee&nbsp;
+|-
+! scope="col" style="width:5em;" |[[Likud]]
+! scope="col" style="width:5em;" |[[Center Party (Israel)|Center Party]]
+! rowspan="2" |Refs
+|-
+! style="background:{{party color|Likud}}" |
+! style="background:{{party color|Center Party (Israel)}}" |
+|-
+|
+|Mashal Ham
+|
+| style="background:#90FF90" |'''P'''<br />[[Benjamin Netanyahu]]
+| style="background:#90FF90" |'''P'''<br />[[Yitzhak Mordechai]]
+|<ref>{{cite web | url=https://www.youtube.com/watch?v=MdxWNQqU_Vc | title=ערוץ 2: עימות הבחירות נתניהו-מרדכי, 13.04.1999 | website=[[YouTube]] | date=13 April 2022 }}</ref>
+|}
+
+== Electoral system ==
+The 120 seats in the [[Knesset]] are elected by [[closed list]] [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election was 1.5%. This implied that a party with this total would win 2 seats.
+
+=== Surplus-vote agreements ===
+Two party lists can sign a [[Apparentment#Israel|surplus-vote agreement]] that allows them to compete for leftover seats as though they are running together on the same list. The [[Hagenbach-Bischoff system|Bader–Ofer method]] disproportionately favors larger lists, meaning that such an alliance is more likely to receive leftover seats than both of its comprising lists would be individually. The agreement requires both parties to cross the threshold for the agreement to activate. If the alliance receives leftover seats, the Bader–Ofer calculation is then applied afterwards between the two, to determine how the seats are divided among the two allied lists.<ref>[https://www.knesset.gov.il/lexicon/eng/seats_eng.htm The Distribution of Knesset Seats Among the Lists – the Bader-Offer Method], [[Knesset]] website</ref> The following agreements were signed by parties prior to the election:<ref>{{Cite journal |date=19 May 1999 |title=רשומות - ילקוט הפרסומים |url=https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/ZsbCBsbXt3FH2BHfVd6pZ1xn3BXhkokCdV32f4WZV0Y= |journal=רשומות - ילקוט הפרסומים}}</ref>
+
+{{further|Elections in Israel}}{{further|D'Hondt method}}
+
+* One Israel – Meretz
+* Likud – Mafdal
+* Hadash – Ra'am
+* UTJ – Shas
+* Yisrael BaAliyah – National Union
+* One Nation – Yisrael Beiteinu
+* Pnina Rosenblum – Power for Pensioners
+* Shinui – Greens
+* Centre Party – Third Way
+
+==Results==
+===Prime minister===
+{{Election results
+|cand1=[[Ehud Barak]]|party1=[[One Israel]]|votes1=1791020|color1=#30ABEC
+|cand2=[[Benjamin Netanyahu]]|party2=[[Likud]]|votes2=1402474
+|invalid=179458
+|electorate=4285428
+|source=Nohlen ''et al.''
+}}
+
+===Knesset{{efn|Seat changes for lists formed or split since 1996 are counted from their predecessors' seats: One Israel as a combination of Labor (34) and Gesher (5), Likud (22) without Gesher or Tzomet (5), separate Meretz (7) and Shinui (2), separate Hadash (4) and Balad (1), and National Union succeeding [[Moledet]].}}===
+{{Election results
+|image=[[File:15th Knesset Composition.svg]]
+|party1=[[One Israel]]|votes1=670484|seats1=26|sc1=−13
+|party2=[[Likud]]|votes2=468103|seats2=19|sc2=−3
+|party3=[[Shas]]|votes3=430676|seats3=17|sc3=+7
+|party4=[[Meretz]]|votes4=253525|seats4=10|sc4=+3
+|party5=[[Yisrael BaAliyah]]|votes5=171705|seats5=6|sc5=−1
+|party6=[[Shinui]]|votes6=167748|seats6=6|sc6=+4
+|party7=[[Centre Party (Israel)|Centre Party]]|votes7=165622|seats7=6|sc7=New
+|party8=[[National Religious Party]]|votes8=140307|seats8=5|sc8=−4
+|party9=[[United Torah Judaism]]|votes9=125741|seats9=5|sc9=+1
+|party10=[[United Arab List]]|votes10=114810|seats10=5|sc10=−1
+|party11=[[National Union (Israel)|National Union]]|votes11=100181|seats11=4|sc11=+2
+|party12=[[Hadash]]|votes12=87022|seats12=3|sc12=−1
+|party13=[[Yisrael Beiteinu]]|votes13=86153|seats13=4|sc13=New
+|party14=[[Balad (political party)|Balad]]–[[Ta'al]]|votes14=66103|seats14=2|sc14=+1
+|party15=[[One Nation (Israel)|One Nation]]|votes15=64143|seats15=2|sc15=New
+|party16=[[Pnina Rosenblum]]|votes16=44953|seats16=0|sc16=New
+|party17={{ill|Power for Pensioners|he|כח לגמלאים}}|votes17=37525|seats17=0|sc17=New
+|party18=[[Ale Yarok]]|votes18=34029|seats18=0|sc18=New
+|party19=[[Third Way (Israel)|The Third Way]]|votes19=26290|seats19=0|sc19=–4|color19=#36B3C4
+|party20=[[The Greens (Israel)|Green Party]]|votes20=13292|seats20=0|sc20=New
+|party21=Tikva|votes21=7366|seats21=0|sc21=New
+|party22=Casino Party|votes22=6540|seats22=0|sc22=New
+|party23=[[Lev LaOlim]]|votes23=6311|seats23=0|sc23=New
+|party24=Negev Party|votes24=4324|seats24=0|sc24=New
+|party25=[[Tzomet]]|votes25=4128|seats25=0|sc25=−5
+|party26=[[Natural Law Party#Israel|Natural Law Party]]|votes26=2924|seats26=0|sc26=New
+|party27=Progressive Center Party|votes27=2797|seats27=0|sc27=New
+|party28=[[Da'am Workers Party]]|votes28=2151|seats28=0|sc28=0
+|party29=New Arab Party|votes29=2042|seats29=0|sc29=New
+|party30=[[Justice for All (political party)|Justice for All]]|votes30=1257|seats30=0|sc30=New
+|party31=[[Yosef Ba-Gad|Moreshet Avot]]|votes31=1164|seats31=0|sc31=New
+|invalid=64332
+|total_sc=0
+|electorate=4285428
+|source=[https://en.idi.org.il/israeli-elections-and-parties/elections/1999/ IDI], Nohlen ''et al.''
+}}
+
+Yisrael Beiteinu gained a seat after the vote-sharing process was completed.
+
+==Aftermath==
+Although Barak won the prime ministerial election comfortably, his [[One Israel]] alliance won only 26 seats, meaning he had to form a convoluted coalition with [[Shas]], [[Meretz]], [[Yisrael BaAliyah]], the Centre Party, the [[National Religious Party]] and [[United Torah Judaism]].
+
+When Barak's government collapsed after the start of the [[Second Intifada]] and the [[October 2000 events|October Israeli Arab riots]] in 2000, Barak called new [[2001 Israeli prime ministerial election|elections for prime minister]] in the hope of winning an authoritative mandate. However, he was well-beaten by [[Ariel Sharon]] and subsequently retired from politics.
+
+===15th Knesset===
+{{See also|List of members of the fifteenth Knesset}}
+
+After winning the prime ministerial elections, Ehud Barak formed the [[Twenty-eighth government of Israel|28th government of Israel]] on 6 July 1999. His coalition included One Israel, Shas, Meretz, Yisrael BaAliyah, the Centre Party, the National Religious Party and United Torah Judaism, and initially had 16 ministers, though the number later rose to 24. [[Avraham Burg]] was appointed as [[List of Knesset speakers|Speaker of the Knesset]].
+
+United Torah Judaism left the coalition in September 1999 after a breach of the Sabbath. The government finally collapsed on 10 December 2000 when Barak resigned in the face of the outbreak of the [[Second Intifada]] and the [[October 2000 events|Israeli Arab riots of October]]. Barak called [[2001 Israeli prime ministerial election|new elections for the position of prime minister]], which he lost to [[Ariel Sharon]].
+
+Sharon formed the 29th government on 7 March 2001. He set up a [[national unity government]], including Likud, Labor-Meimad, Shas, the Centre Party, the National Religious Party, United Torah Judaism, Yisrael BaAliyah, and National Union-Yisrael Beiteinu. Sharon's government had 26 ministers, which later rose to 29, necessitating the addition of a small table to the end of the Ministers row in the [[Knesset]].
+
+During the Knesset term, there were several splits, mergers, and defections. The One Israel alliance broke into its constituent parts, [[Israeli Labor Party|Labor]]-[[Meimad]] (25 seats) and [[Gesher (1996 political party)|Gesher]] (2 seats). Five members left the Centre Party, with three forming [[New Way (Israel)|New Way]] and two establishing [[Lev (political party)|Lev]], which immediately merged into Likud. Later, two of the three that set up New Way resigned from the Knesset and were replaced by Centre Party members, whilst the remaining New Way MK joined Labor-Meimad. Two MKs left Yisrael BaAliyah to establish the [[Democratic Choice (Israel)|Democratic Choice]], whilst three MKs left the United Arab List; two established the [[Arab National Party]] and one formed [[National Unity – National Progressive Alliance]]. [[Michael Kleiner]] left the National Union to establish [[Herut – The National Movement]], whilst the National Union became allied to Yisrael Beiteinu. [[Ahmad Tibi]] broke up the Balad–Ta'al alliance and sat in a separate Ta'al faction.
+
+==See also==
+*[[1999 Israeli Labor Party primary]]
+*[[Party lists for the 1999 Israeli general election]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.knesset.gov.il/review/ReviewPage.aspx?kns=15&lng=3 Historical overview of the Fifteenth Knesset] Knesset website {{in lang|en}}
+*[https://www.knesset.gov.il/history/eng/eng_hist15_s.htm Election results] Knesset website
+*[https://www.youtube.com/watch?v=FvAZF6IsEtU Documentary about the election by KAN] [VPN needed with an Israeli IP address]
+
+{{Israeli elections}}
+{{Benjamin Netanyahu}}
+
+[[Category:1999 elections in Israel|Legislative]]
+[[Category:1999 in Israeli politics|Legislative election]]
+[[Category:Legislative elections in Israel]]
+[[Category:Israeli prime ministerial elections]]
+[[Category:May 1999 in Asia|Israeli general election]]
+[[Category:1999 elections in Asia|Israel]]
+[[Category:Prime ministerial elections|Israel 1999]]
+[[Category:Benjamin Netanyahu]]
+[[Category:Ehud Barak]]
+[[Category:Avigdor Lieberman]]

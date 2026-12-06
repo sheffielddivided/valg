@@ -1,0 +1,498 @@
+{{short description|none}}
+{{use dmy dates|date=October 2025}}
+{{Infobox legislative election
+| previous_election = [[1977 Israeli legislative election|1977]]
+| next_election = [[1984 Israeli legislative election|1984]]
+| election_date = 30 June 1981
+| seats_for_election = All 120 seats in the [[Knesset]]
+| outgoing_members = List of members of the ninth Knesset
+| elected_members = List of members of the tenth Knesset
+| majority_seats  = 61
+| turnout = 78.50% ({{decrease}} 0.73[[Percentage point|pp]])
+| country = Israel
+
+| party1 = Likud
+| leader1 = [[Menachem Begin]]
+| seats1 = 48
+| last_election1 = 45
+| percentage1 = 37.11
+
+| party2 = Alignment (Israel)
+| leader2 = [[Shimon Peres]]
+| seats2 = 47
+| last_election2 = 32
+| percentage2 = 36.57
+
+| party3 = National Religious Party
+| leader3 = [[Yosef Burg]]
+| seats3 = 6
+| last_election3 = 12
+| percentage3 = 4.92
+
+| party4 = Agudat Yisrael
+| leader4 = {{nowrap|[[Avraham Yosef Shapira]]}}
+| seats4 = 4
+| last_election4 = 4
+| percentage4 = 3.73
+
+| party5 = Hadash
+| leader5 = [[Meir Vilner]]
+| seats5 = 4
+| last_election5 = 5
+| percentage5 = 3.35
+
+| party6 = Tehiya
+| leader6 = [[Yuval Ne'eman]]
+| seats6 = 3	
+| last_election6 = new
+| percentage6 = 2.31
+
+| party7 = [[Tami (political party)|Tami]]
+| leader7 = [[Aharon Abuhatzira]]
+| color7 = #5294AE
+| seats7 = 3	
+| last_election7 = new
+| percentage7 = 2.30
+
+| party8 = [[Telem (1981 political party)|Telem]]
+| color8 = #825A47
+| leader8 = [[Moshe Dayan]]
+| seats8 = 2
+| last_election8 = new
+| percentage8 = 1.58
+
+| party9 = Shinui
+| leader9 = [[Amnon Rubinstein]]
+| seats9 = 2
+| last_election9 = 7
+| percentage9 = 1.54
+
+| party10 = Ratz (political party)
+| leader10 = [[Shulamit Aloni]]
+| seats10 = 1
+| last_election10 = 1
+| percentage10 =1.44
+
+| title = [[Prime Minister of Israel|Prime Minister]]
+| before_election = [[Menachem Begin]]
+| before_party = [[Likud]]
+| after_election = [[Menachem Begin]]
+| after_party = [[Likud]]
+}}
+
+Legislative elections were held in [[Israel]] on 30 June 1981 to elect the 120 members of the [[Knesset]]. The ruling [[Likud]] won one more seat than the opposition [[Alignment (Israel)|Alignment]], in line with many polls which had predicted a tight race.<ref>{{Cite news|url=https://www.theguardian.com/world/1981/jun/30/israel|title=Labour leads on eve of Israeli poll|last=Silver|first=Eric|date=1981-06-30|work=The Guardian|access-date=2017-04-28|language=en-GB|issn=0261-3077}}</ref> Voter turnout was 78.5%,<ref name=":0">{{Cite web|url=https://www.knesset.gov.il/history/eng/eng_hist10_s.htm|title=Factional and Government Make-Up of the Tenth Knesset}}</ref> with Likud receiving around ten thousand more than the Alignment.<ref name=":0" /> This elections highlighted the polarization in the country.<ref name=":4">{{Cite book|title=The Elections in Israel, 1981|last=Arian|first=Asher|publisher=Ramot Publishing Co|year=1983|location=Israel}}</ref>
+
+==Background==
+Prior to the elections, [[Menachem Begin]]'s government faced instability due to internal conflict amongst coalition partners and international pressures, as well as issues with corruption, and failure to pass legislation.<ref name=":1" /> Discontent with the government was growing, and 40% of people agreed that "the major problems facing the state and the entire political system must be changed and a strong government of leaders and independent of parties should take control".<ref>Hasin, E. (1981). Survey conducted by M. Zemach. January 1981, quoted in "The Israeli Democracy: The Beginning of the End?" ''Monition'' 30:73-75.</ref>
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions at the end of the [[9th Knesset]].<ref>{{Cite web |title=9th Knesset |url=https://main.knesset.gov.il/en/about/history/pages/knessethistory.aspx?kns=9 |access-date=26 December 2025 |website=Knesset}}</ref>
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 1977 result
+! rowspan="2" |Seats at 1981<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[National liberalism]]
+| {{Script/Hebrew|מחל}}
+| [[Menachem Begin]]
+| style="text-align:center;" rowspan=1|33.4%
+| {{Composition bar|43|120|{{party color|Likud}}}}
+| {{Composition bar|40|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Alignment (Israel)}};"|
+| [[Alignment (Israel)|Alignment]]
+| [[Social democracy]]<br>[[Labor Zionism]]
+| {{Script/Hebrew|אמת}}
+| [[Shimon Peres]]
+| style="text-align:center;"|24.6%	
+| {{Composition bar|32|120|{{party color|Alignment (Israel)}}}}
+|{{Composition bar|33|120|{{party color|Alignment (Israel)}}}}
+|-
+| style="background:{{party color|Democratic Movement for Change}};"|
+| [[Democratic Movement (Israel)|Democratic Movement]] 
+| [[Liberalism]]
+|''dissolved''{{efn|The party had 3 MKs at time of dissolution, all of whom sat as independents for the remainder of the term.}}
+| [[Yigael Yadin]]
+| style="text-align:center;" rowspan=4|11.6%{{efn|[[Democratic Movement for Change]]}}	
+| {{Composition bar|15|120|{{party color|Democratic Movement for Change}}}}
+|{{Composition bar|0|120|{{party color|Democratic Movement for Change}}}}
+|-
+| style="background:{{party color|Shinui}};"|
+| [[Shinui]]
+| [[Liberalism]]<br>[[Centrism]]
+| {{Script/Hebrew|הן}}
+| [[Amnon Rubinstein]]
+| {{Composition bar|0|120|{{party color|Shinui}}}}
+|{{Composition bar|5|120|{{party color|Shinui}}}}
+|-
+| style="background:#163F7A;"|
+| [[Ahva (political party)|Ahva]] 
+| [[Liberalism]]
+| ''did not run''
+| [[Shlomo Eliahu]]
+| {{Composition bar|0|120|#163F7A}}
+|{{Composition bar|1|120|#163F7A}}
+|-
+| style="background:#0272A0;"|
+| [[Ya'ad (political party)|Ya'ad]] 
+| [[Liberalism]]
+| {{Script/Hebrew|יט}}
+| [[Assaf Yaguri]]
+| {{Composition bar|0|120|#0272A0}}
+|{{Composition bar|1|120|#0272A0}}
+|-
+| style="background:{{party color|National Religious Party}};"|
+| [[National Religious Party|Mafdal]]
+| [[Religious Zionism]]
+| {{Script/Hebrew|ב}}
+| [[Yosef Burg]]
+| style="text-align:center;"|9.2%		
+| {{Composition bar|12|120|{{party color|National Religious Party}}}}
+|{{Composition bar|12|120|{{party color|National Religious Party}}}}
+|-
+| style="background:{{party color|Hadash}};"|
+| [[Hadash]]
+| [[Communism]]<br>[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Meir Vilner]]
+| style="text-align:center;"|4.6%	
+| {{Composition bar|5|120|{{party color|Hadash}}}}
+|{{Composition bar|5|120|{{party color|Hadash}}}}
+|-
+| style="background:{{party color|Agudat Yisrael}};"|
+| [[Agudat Yisrael]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Yehuda Meir Abramowicz]]
+| style="text-align:center;"|3.3%	
+| {{Composition bar|4|120|{{party color|Agudat Yisrael}}}}
+|{{Composition bar|4|120|{{party color|Agudat Yisrael}}}}
+|-
+| style="background:#825A47;"|
+| [[Telem (1981 political party)|Telem]] 
+| [[Centrism]]
+| {{Script/Hebrew|כן}}
+| [[Moshe Dayan]]
+| style="text-align:center;"|-
+| {{Composition bar|0|120|#825A47}}
+|{{Composition bar|4|120|#825A47}}
+|-
+| style="background:{{party color|Tehiya}};"|
+| [[Tehiya]] 
+| [[Ultranationalism]]<br>[[Revisionist Zionism]]
+| {{Script/Hebrew|ת}}
+| [[Yuval Ne'eman]]<br>[[Geula Cohen]]
+| style="text-align:center;"|-	
+| {{Composition bar|0|120|{{party color|Tehiya}}}}
+|{{Composition bar|2|120|{{party color|Tehiya}}}}
+|-
+| style="background:{{party color|Development and Peace (political party)}};"|
+| [[Development and Peace (political party)|Development and Peace]]
+| [[Right-wing populism]]
+| {{Script/Hebrew|פש}}
+| [[Shmuel Flatto-Sharon]]
+| style="text-align:center;"|2.0%	
+| {{Composition bar|1|120|{{party color|Development and Peace (political party)}}}}
+|{{Composition bar|1|120|{{party color|Development and Peace (political party)}}}}
+|-
+| style="background:{{party color|Shlomtzion (political party)}};"|
+| [[Shlomtzion (political party)|Shlomtzion]]
+| [[Liberal conservatism]]
+| {{Script/Hebrew|כנ}}
+| [[Ariel Sharon]]
+| style="text-align:center;" rowspan=2|1.9%	
+| {{Composition bar|2|120|{{party color|Shlomtzion (political party)}}}}
+|{{Composition bar|0|120|{{party color|Shlomtzion (political party)}}}}
+|-
+| style="background:{{party color|Shlomtzion (political party)}};"|
+| [[One Israel (1980)|One Israel]]
+| [[Liberal conservatism]]
+| {{Script/Hebrew|ט}}
+| [[Yitzhak Yitzhaky (politician born 1936)|Yitzhak Yitzhaky]]
+| {{Composition bar|0|120|{{party color|Shlomtzion (political party)}}}}
+|{{Composition bar|1|120|{{party color|Shlomtzion (political party)}}}}
+|-
+| style="background:{{party color|Left Camp of Israel}};"|
+| [[Left Camp of Israel|Sheli]]
+| [[Socialism]]<br/>[[Israeli–Palestinian peace process|Pacifism]]
+| {{Script/Hebrew|ש}}
+| [[Meir Pa'il]]{{efn|[[Walid Haj Yahia]] was the party's sole MK at the dissolution of the Knesset.}}
+| style="text-align:center;"|1.6%	
+| {{Composition bar|2|120|{{party color|Left Camp of Israel}}}}
+|{{Composition bar|1|120|{{party color|Left Camp of Israel}}}}
+|-
+| style="background:#C61318;"|
+| [[United Arab List (1977)|United Arab List]]
+| [[Arab satellite list]]
+| {{Script/Hebrew|ימ}}
+| [[Seif el-Din el-Zoubi]]
+| style="text-align:center;"|1.4%	
+| {{Composition bar|1|120|#C61318}}
+|{{Composition bar|1|120|#C61318}}
+|-
+| style="background:{{party color|Poalei Agudat Yisrael}};"|
+| [[Poalei Agudat Yisrael]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ד}}
+| [[Kalman Kahana]]
+| style="text-align:center;"|1.3%	
+| {{Composition bar|1|120|{{party color|Poalei Agudat Yisrael}}}}
+|{{Composition bar|1|120|{{party color|Poalei Agudat Yisrael}}}}
+|-
+| style="background:#C80004;"|
+| [[Ratz (political party)|Ratz]]
+| [[Progressivism]]<br>[[Secularism]]
+| {{Script/Hebrew|רצ}}
+| [[Shulamit Aloni]]
+| style="text-align:center;"|1.2%	
+| {{Composition bar|1|120|#C80004}}
+|{{Composition bar|1|120|#C80004}}
+|-
+| style="background:{{party color|Independent Liberals (Israel)}};"|
+| [[Independent Liberals (Israel)|Independent Liberals]] 
+| [[Liberalism]]
+| {{Script/Hebrew|לע}}
+| [[Gideon Hausner]]
+| style="text-align:center;"|1.2%	
+| {{Composition bar|1|120|{{party color|Independent Liberals (Israel)}}}}
+|{{Composition bar|1|120|{{party color|Independent Liberals (Israel)}}}}
+|-
+| style="background:#386195;"|
+| [[Unity Party (Israel)|Unity Party]] 
+| [[Socialism]]<br/>{{nowrap|Equality for [[Mizrahi Jews]]}}
+| {{Script/Hebrew|זה}}
+| [[Saadia Marciano]]
+| style="text-align:center;"|-
+| {{Composition bar|0|120|#386195}}
+|{{Composition bar|2|120|#386195}}
+|-
+| style="background:{{party color|Independent (politician)}};"|
+| [[Independent politician|Independent]] 
+| -
+| -
+| -
+| style="text-align:center;"|-
+| {{Composition bar|0|120|{{party color|Independent (politician)}}}}
+|{{Composition bar|4|120|{{party color|Independent (politician)}}}}
+|}
+
+==Electoral system==
+
+The 120 seats in the Knesset were elected by [[closed list]] [[proportional representation]], with seats allocated using the [[D'Hondt method]]. This led to numerous parties winning seats and multi-party government coalitions.{{citation needed|date=May 2025}}
+
+==Campaign==
+[[File:In preparation for the forthcoming state elections, the Labour Party organized a gathering at the Tzova kibbutz to persuade the population to vote for the Labour Party (FL62925236).jpg|thumb|A rally for the [[Israeli Labor Party|Labor Party]] at the [[Tzova]] [[kibbutz]] leading up to the 1981 elections.]]
+Since 1965 parties had begun abandoning attempts to [[Framing (social sciences)|frame]] moral issues in favor of spreading wider nets to catch a bigger range of voters. Rather than focusing on controversial issues that divided them, parties took to forming clusters that resorted to "emotive catchwords" and the lowest common denominator.<ref name=":1">{{Cite journal|last=Mendilow|first=Jonathan|date=1983|title=Party Clustering in Multi-Party Systems: The Example of Israel (1965-1981)|journal= American Journal of Political Science|volume=27 |issue=1 |pages=64–85|doi=10.2307/2111053 |jstor=2111053 }}</ref> The party clusters had set aside fundamental ideals in order to work together, which meant that infighting amongst the coalitions was inevitable.<ref name=":1" />
+
+[[Menachem Begin]], Likud's most popular candidate, served as a strong factor for the party's resurgence. 41% of the adult Jews responded in favor of seeing Begin as prime minister, with 49% saying Begin would better be able to deal with the country's problems.<ref name=":3">Survey by Dahaf Research Institute, June 1981, N=1237</ref> The Alignment, whose announcement of potential major ministerial appointments failed to include [[Yitzhak Rabin]], left the impression of a power-hungry group of politicians, with animosity between party leaders [[Shimon Peres]] and Rabin.<ref name=":2" />
+
+Public perception of the parties became instrumental in the elections; throughout the campaign the Alignment was seen and painted as the establishment party, considered by 48% of Israeli citizens surveyed to be more old-fashioned, despite its opposition to the government for the four years prior. The Alignment was also seen as self-interested by rather than interested in the good of the people, as well as corrupt. Likud, meanwhile, was seen as slightly stronger (50% as compared with the Alignment's 44%), more honest (57%), and more concerned with the fate of the citizens than that of the party (45%). Likud was able to benefit from having only been created 8 years prior, giving it an image of newness and innocence.<ref name=":2" />
+
+{| class=wikitable style=text-align:center
+!colspan=4|Public perception of the parties<ref>{{Cite journal|last=Arian|first=Asher|date=April 1981|title=Israeli Election Study, 1981|url=http://www.icpsr.umich.edu/icpsrweb/IFSS/studies/2996|journal=Israel Institute of Applied Social Research|access-date=2017-04-29|archive-date=2020-07-25|archive-url=https://web.archive.org/web/20200725024217/https://www.icpsr.umich.edu/icpsrweb/IFSS/studies/2996|url-status=dead}}</ref>
+|-
+!Characteristic
+!Ideal
+!Alignment
+!Likud
+|-
+|align=left|Strong/weak
+|93/92
+|44/33
+|50/33
+|-
+|align=left|Right/left
+|55/13
+|28/40
+|77/7
+|-
+|align=left|Old-fashioned/progressive
+|15/61
+|48/26
+|42/31
+|-
+|align=left|Middle class/working class
+|28/32
+|27/42
+|55/14
+|-
+|align=left|Young/old
+|52/10
+|17/51
+|28/35
+|-
+|align=left|Sephardi/Ashkenazi
+|11/11
+|6/47
+|18/25
+|-
+|align=left|Worries about itself/the citizens
+|3/89
+|43/37
+|31/45
+|-
+|align=left|Inexperienced/experienced
+|4/86
+|4/79
+|45/38
+|-
+|align=left|Honest/corrupt
+|
+|35/39
+|57/18
+|-
+|align=left|Cannot/can be believed
+|
+|36/42
+|32/48
+|-
+|}
+
+=== Ethnic tensions ===
+The 1981 elections also saw a rise in the use of ethnic ideas within the political discourse.<ref name="Hanna Herzog" > Hanna Herzog, 'The Ethnic Lists to the Delegates' Assembly and the Knesset (1920 1977) Ethnic Political Identity?' Unpublished doctoral dissertation, [[Tel Aviv University]], 1981. — Related published work: {{cite journal | last1=Herzog | first1=Hanna | title = Political Factionalism: The Case of Ethnic Lists in Israel | journal = [[The Western Political Quarterly]] | date = June 1986 | volume = 39 | issue = 2 |pages=285–303 |doi=10.2307/448299| jstor=448299 }}</ref> While Likud and the Alignment were both led by Ashkenazi politicians, the Alignment was considered the party of the [[Ashkenazi Jews]], with the [[Sephardi Jews|Sephardic]] vote lost to  Likud. The likelihood of Sephardim voting for Likud and Ashkenazim voting for the Alignment was more pronounced than ever before.<ref name=":5">{{Cite journal|last1=Shamir|first1=Michal|last2=Arian|first2=Asher|title=The ethnic vote in Israel's 1981 elections|journal=Electoral Studies|language=en|volume=1|issue=3|pages=315–331|doi=10.1016/0261-3794(82)90221-9|year=1982}}</ref> However, Likud enjoyed the advantage of still being able to appeal to a significant number of Ashkenazi voters, while also maintaining their Sephardi popularity; in contrast, the Alignment was seen as even less Sephardi than in previous years.<ref name=":5" />
+
+Ethnicity was a key theme in Begin's {{ill|Tchach-Tchachim Speech|he|נאום הצ'חצ'חים}}, in response to the racial slur used by [[Dudu Topaz]].{{sfn|Begin|1981}}<ref name="Tablet 29 June 2018" >{{cite news | title = In Menachem Begin's Rise, Lessons for the #Resistance to Trump | url = https://www.tabletmag.com/sections/news/articles/menachem-begin-lessons-for-resistance-to-trump | work= [[Tablet Magazine]] | date = 29 June 2018 | quote = In 1981, with [Menachem] Begin up for reelection … “They fastened the grenade to their hearts”, Begin said emotionally, “and they pulled the pin. An Ashkenazi Jew? An Iraqi Jew? They were Jews! Brothers! Warriors!” Begin won reelection. }}</ref><ref name="Elad Nachshon" >{{cite web | author = Elad Nachshon | trans-title = The Alliance of Excluded Minorities: Menachem Begin and the Speech of the Tzachachim | script-title = he: ברית המיעוטים המודרים: מנחם בגין ונאום הצ'חצ'חים | url = https://hashiloach.org.il/begins-speech/ | website = השילוח hashiloach.org.il | date = 11 November 2022 |language=he-IL}}</ref>
+He praised pre-state militants from Middle Eastern backgrounds, including one who played a role in the [[King David Hotel bombing]].<ref name="David" />
+The most famous line: "They fastened the grenade to their hearts, and they pulled the pin. An Ashkenazi Jew? An Iraqi Jew? They were Jews! Brothers! Warriors!" referred to two of the [[Olei Hagardom]] who killed themselves in a Jerusalem prison in 1947.<ref name="Tablet 29 June 2018" /><ref name="Brothers" />
+
+=== Conduct ===
+Police noted before election day that "there hasn't been an election campaign in Israel as violent as the present one".<ref> Salpeter, Eliahu. "A Scary Face in the Mirror." ''Haaretz,'' 19 June 1981, p.14. {{verify source| reason = please link an archive, even paywalled is better than nothing |date=May 2025}} </ref> A reason for the violence may have been that this was the first elections in which the public believed both sides had a chance of winning, causing unrest and agitation.<ref>{{Cite journal|last=Lehman-Wilzig|first=Sam|date=1983|title=Thunder Before The Storm: Pre-Election Agitation And Post-Election Turmoil|journal=The Elections in Israel, 1983|pages=207}}</ref>
+
+=== Party slogans ===
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Party or alliance
+!Original slogan<ref>{{cite web |title=סיסמאות בפוליטיקה הישראלית |url=https://he.wikiquote.org/wiki/%D7%A1%D7%99%D7%A1%D7%9E%D7%90%D7%95%D7%AA_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA |access-date=28 December 2025 |website=Hebrew Wikiquote}}</ref><ref>{{cite web |date=1981 |title=Courage in war, Courage for peace: Sheli |url=https://rosetta.nli.org.il/delivery/DeliveryManagerServlet?dps_pid=IE5068184 |access-date=31 December 2025}}</ref>
+!English translation
+|-
+| style="color:inherit;background:{{party color|Likud}}" |
+|Likud
+|{{Script/Hebrew|"הליכוד בדרך הנכונה"}}
+|"Likud is on the right track"
+|-
+| width="1" style="color:inherit;background:{{party color|Alignment (Israel)}}" |
+|Alignment
+|{{Script/Hebrew|"יחד ישראל חזקה"}}
+|"Together Israel is strong"
+|-
+| style="color:inherit;background:{{party color|National Religious Party}}" |
+|Mafdal
+|{{Script/Hebrew|"אני עם הסרוגה"}}
+|"I'm with the knitted <nowiki>[</nowiki>[[kippah]]<nowiki>]</nowiki>"
+|-
+| style="color:inherit;background:{{party color|Hadash}}" |
+|Hadash
+|{{Script/Hebrew|"תן קולך לחד"ש- תן קולך להדברות ולשלום"}}
+|"Cast your vote for Hadash – cast your vote for dialogue and peace"
+|-
+| style="color:inherit;background:{{party color|Tehiya}}" |
+|Tehiya
+|{{Script/Hebrew|"להרים את הדגל בכנסת"}}
+|"Raising the flag in the Knesset
+|-
+| style="color:inherit;background:{{party color|Left Camp of Israel}}" |
+|Sheli
+|{{Script/Hebrew|"אומץ במלחמה - אומץ לשלום!"}}
+|"Courage in war - courage for peace!"
+|-
+| style="color:inherit;background:{{party color|Ratz (political party)}}" |
+|Ratz
+|{{Script/Hebrew|"אני רצ עכשיו"}}
+|"I'm running [Ratz] now"
+|-
+| style="color:inherit;background:#5294AE" |
+|Tami
+|{{Script/Hebrew|"בקומה זקופה!"}}
+|"Stand up straight!"
+|}
+
+==Results==
+[[Asher Arian|Scholars]] attribute the Likud's comeback, from its lowest point six months prior to the 1981 legislative election, to five main factors: incumbency, candidates, images, campaigns, violence, and ethnicity.<ref name=":2">{{Cite book|title=The Elections in Israel, 1981|last=Arian|first=Asher|publisher=Ramot Publishing Co.|year=1983|pages=1–5}}</ref> Likud's role as the ruling party enabled the party to use its [[incumbency advantage]] to increase popularity with policy implementation. The party implemented tax programs that lowered prices for consumers, subsidized oil products at a higher rate than ever before, and used foreign policy that made the Alignment seem unpatriotic if they argued against the moves.<ref name=":2" />
+
+{{Election results
+|image=[[File:Israel Knesset 1981.svg]]
+|party1=[[Likud]]|votes1=718941|seats1=48|sc1=+3
+|party2=[[Alignment (Israel)|Alignment]]|votes2=708536|seats2=47|sc2=+15
+|party3=[[National Religious Party]]|votes3=95232|seats3=6|sc3=−6
+|party4=[[Agudat Yisrael]]|votes4=72312|seats4=4|sc4=0
+|party5=[[Hadash]]|votes5=64918|seats5=4|sc5=−1
+|party6=[[Tehiya]]|votes6=44700|seats6=3|sc6=New
+|party7=[[Tami (political party)|Tami]]|votes7=44466|seats7=3|sc7=New|color7=#5294AE
+|party8=[[Telem (1981 political party)|Telem]]|votes8=30600|seats8=2|sc8=New|color8=#825A47
+|party9=[[Shinui]]|votes9=29837|seats9=2|sc9=–5
+|party10=[[Ratz (political party)|Ratz]]|votes10=27921|seats10=1|sc10=0
+|party12=[[Poalei Agudat Yisrael]]|votes12=17090|seats12=0|sc12=−1
+|party13=[[Independent Liberals (Israel)|Independent Liberals]]|votes13=11764|seats13=0|sc13=−1
+|party14=[[United Arab List (1977)|United Arab List]]|votes14=11590|seats14=0|sc14=−1
+|party15=[[Development and Peace (political party)|Development and Peace]]|votes15=10823|seats15=0|sc15=−1
+|party16=[[Left Camp of Israel]]|votes16=8691|seats16=0|sc16=−2
+|party17=[[Haneh Hadad|Arab Brotherhood List]]|votes17=8304|seats17=0|sc17=New
+|party18=List for Aliyah|votes18=6992|seats18=0|sc18=New
+|party19=[[Kach (political party)|Kach]]|votes19=5128|seats19=0|sc19=0
+|party20=Independence|votes20=4710|seats20=0|sc20=New
+|party21=[[One Israel (1980)|One Israel]]|votes21=3726|seats21=0|sc21=New
+|party22=Arab Citizens' List|votes22=2596|seats22=0|sc22=New
+|party23=Pensioners' List|votes23=2404|seats23=0|sc23=New
+|party24=[[Unity Party (Israel)|Unity Party]]|votes24=1293|seats24=0|sc24=New|color24=#386195
+|party25=[[Ya'ad (political party)|Ya'ad]]|votes25=1228|seats25=0|sc25=New
+|party26=Otzma|votes26=839|seats26=0|sc26=New
+|party27=Tent Movement|votes27=545|seats27=0|sc27=New
+|party28=Abolish Income Tax|votes28=503|seats28=0|sc28=New
+|party29=[[Victor Tayar|Amkha]]|votes29=460|seats29=0|sc29=New
+|party30=Youth Movement|votes30=412|seats30=0|sc30=New
+|party31=Council to Rescue the Homeland|votes31=405|seats31=0|sc31=New
+|party32=Initiative–Independents Movement|votes32=400|seats32=0|sc32=New
+|invalid=17243
+|total_sc=0
+|electorate=2490014
+|source=[https://en.idi.org.il/israeli-elections-and-parties/elections/1981/ IDI], Nohlen ''et al.''
+}}
+
+==Aftermath==
+Menachim Begin (of the Likud) became [[Prime minister|Prime Minister]] and in August 1981 included the [[National Religious Party]], [[Agudat Yisrael]], the Movement for the Heritage of Israel ([[Tami (political party)|Tami]]) and [[Tehiya]] in his coalition to form the [[Nineteenth government of Israel|nineteenth government]].<ref name=":0" /> After Begin resigned for health reasons, [[Yitzhak Shamir]] formed the [[Twentieth government of Israel|twentieth government]] in October 1983, with the same coalition parties.<ref name=":0" />
+
+During the Knesset term, two MKs defected from Likud to the Alignment. [[Haim Drukman]] left the National Religious Party and sat as an independent MK, whilst two other MKs left the National Religious Party and formed [[Gesher – Zionist Religious Centre]] before returning two weeks later. Telem split into [[Ometz (political party)|Ometz]] and the [[Movement for the Renewal of Social Zionism]], whilst Ratz joined the Alignment but then broke away again.{{citation needed|date=May 2025}}
+
+== See also ==
+* [[1980 Israeli Labor Party leadership election]]
+* {{ill|The Tchach-Tchachim Speech|he|נאום הצ'חצ'חים}} – famous speech from the 1981 election.
+* {{ill|Tchach-Tchachim|he|צ'חצ'חים}} – anti-Mizrahi slur from the speech.
+
+== References ==
+=== Notes ===
+{{notelist}}
+=== Citations ===
+{{reflist| refs = 
+<ref name="David" >{{harvnb|Begin|1981}}: {{Langx|he|המפקד הגדול במחוזות היה תימני; עוזי היה ספרדי; גידי, שעשה את הפעולה ההיסטורית של מלון המלך דויד, היה ספרדי; הממונה על כל האסירים בלטרון היה תימני - וכל הבחורים שלנו עמדו דום לפניו. איזו בעיה? אין לנו.||The great commander in the provinces was Yemenite; Uzi was Sephardic; Gidi, who carried out the historic operation at the King David Hotel, was Sephardic; the one in charge of all the prisoners in Latrun was Yemenite - and all our young men stood still before him.}}</ref>
+<ref name="Brothers">{{harvnb|Begin|1981}}: {{Langx|he|פיינשטיין היה ממוצא אירופאי, איך קוראים לזה, אשכנזי; משה ברזני היה ספרדי מעירק. בלילה לאחר שנידונו למוות, והיו צריכים בבוקר־בבוקר להוריד אותם מן התלייה, והרב היה איש זקן, הוא אמד שיבוא להוריד אותם, ולא רצו לפגוע ברב, הם לקחו ללבותיהם רימון יד, לחצו. אשכנזים? עירקים? יהודים. אחים. לוחמים.||Feinstein was of European descent, what do you call it, Ashkenazi; Moshe Barzani was a Sephardic from Iraq. The night after they were sentenced to death, and they had to be taken down from the gallows in the morning, and the rabbi was an old man, he estimated that he would come to take them down, and they didn't want to hurt the rabbi, they took a hand grenade to their hearts, pressed. Ashkenazim? Iraqis? Jews. Brothers. Warriors.}}</ref>
+}}
+=== Sources ===
+* {{cite web| year = 1981 | last1 = Begin | first1 = Menachem | author1-link = Menachem Begin
+| trans-title = Election speech at Malki Yisrael Square (known as the Tchachachim speech) | work = מאגר כתבי מנחם בגין - מרכז מורשת בגין | script-title = he: נאום בחירות בכיכר מלכי ישראל (מוכר כנאום הצ'חצ'חים) 
+| url = https://db.begincenter.org.il/article/%D7%A0%D7%90%D7%95%D7%9D-%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA-%D7%91%D7%9B%D7%99%D7%9B%D7%A8-%D7%9E%D7%9C%D7%9B%D7%99-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%95%D7%9B%D7%A8-%D7%9B%D7%A0%D7%90%D7%95/ 
+| archive-url = https://web.archive.org/web/20210918012833/https://db.begincenter.org.il/article/%D7%A0%D7%90%D7%95%D7%9D-%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA-%D7%91%D7%9B%D7%99%D7%9B%D7%A8-%D7%9E%D7%9C%D7%9B%D7%99-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%95%D7%9B%D7%A8-%D7%9B%D7%A0%D7%90%D7%95/ 
+| archive-date = 2021-09-18 | script-quote = he: <bdi>המפקד הגדול במחוזות היה תימני; עוזי היה ספרדי; גידי, שעשה את הפעולה ההיסטורית של מלון המלך דויד, היה ספרדי; הממונה על כל האסירים בלטרון היה תימני - וכל הבחורים שלנו עמדו דום לפניו. איזו בעיה? אין לנו. כולנו יהודים. כולנו אחים. כולנו לוחמים … יש ביניהם עולי גרדום, אשר עד הרגע האחרון לחייהם שרו את שיר ״התקווה״ והפליאו עולם ומלואו בגבורתם המופתית. והם הלכו לבתי־הסוהר, למחנות ריכוז, הם נלחמו ולא נשברו, הם זעקו בפני השופטים הבריטים את המילים ״אנחנו לא מכירים בלל בשלטונכם - עליכם להסתלק מכאן, מארץ־ישראל״. פיינשטיין היה ממוצא אירופאי, איך קוראים לזה, אשכנזי; משה ברזני היה ספרדי מעירק. בלילה לאחר שנידונו למוות, והיו צריכים בבוקר־בבוקר להוריד אותם מן התלייה, והרב היה איש זקן, הוא אמד שיבוא להוריד אותם, ולא רצו לפגוע ברב, הם לקחו ללבותיהם רימון יד, לחצו. אשכנזים? עירקים? יהודים. אחים. לוחמים.</bdi>
+|language=he-IL}}
+
+== External links ==
+*[https://www.knesset.gov.il/review/ReviewPage.aspx?kns=10&lng=3 Historical overview of the Tenth Knesset] Knesset
+*[https://www.knesset.gov.il/history/eng/eng_hist10_s.htm Factional and Government Make-Up of the Tenth Knesset] Knesset
+
+{{Israeli elections}}
+
+[[Category:1981 elections in Israel|Israeli legislative]]
+[[Category:1981 in Israeli politics|Legislative election]]
+[[Category:Legislative elections in Israel]]
+[[Category:June 1981 in Asia|Israel]]
+[[Category:1981 elections in Asia|Israel]]
+[[Category:Menachem Begin]]
+[[Category:Shimon Peres]]

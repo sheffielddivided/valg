@@ -1,0 +1,891 @@
+{{short description|none}}
+{{pp-extended|small=yes}}
+{{Infobox legislative election
+| previous_election = [[1988 Israeli legislative election|1988]]
+| next_election = [[1996 Israeli general election|1996]]
+| election_date = 23 June 1992
+| outgoing_members = List of members of the twelfth Knesset
+| elected_members = List of members of the thirteenth Knesset
+| country = Israel
+| turnout=77.38%
+
+| party1 = Israeli Labor Party
+| leader1 = [[Yitzhak Rabin]]
+| seats1 = 44
+| last_election1 = 39
+| percentage1 = 34.65
+
+| party2 = Likud
+| leader2 = [[Yitzhak Shamir]]
+| seats2 = 32
+| last_election2 = 40
+| percentage2 = 24.89
+
+| party3 = Meretz
+| leader3 = [[Shulamit Aloni]]
+| seats3 = 12
+| last_election3 = 10
+| percentage3 = 9.58
+
+| party4 = Tzomet
+| leader4 = [[Rafael Eitan]]
+| seats4 = 8
+| last_election4 = 2
+| percentage4 = 6.36
+
+| party5 = National Religious Party
+| leader5 = [[Zevulun Hammer]]
+| seats5 = 6
+| last_election5 = 5
+| percentage5 = 4.95
+
+| party6 = Shas
+| leader6 = [[Aryeh Deri]]
+| seats6 = 6
+| last_election6 = 6
+| percentage6 = 4.94
+
+| party7 = United Torah Judaism
+| leader7 = {{nowrap|[[Avraham Yosef Shapira]]}}
+| seats7 = 4
+| last_election7 = 7
+| percentage7 = 3.29
+
+| party8 = Hadash
+| leader8 = [[Tawfiq Ziad]]
+| seats8 = 3
+| last_election8 = 4
+| percentage8 = 2.39
+
+| party9 = Moledet
+| leader9 = [[Rehavam Ze'evi]]
+| seats9 = 3
+| last_election9 = 2
+| percentage9 = 2.38
+
+| party10 = Arab Democratic Party (Israel)
+| leader10 = [[Abdulwahab Darawshe]]
+| seats10 = 2
+| last_election10 = 1
+| percentage10 = 1.56
+
+| title = [[Prime Minister of Israel|Prime Minister]]
+| before_election = [[Yitzhak Shamir]]
+| before_party = [[Likud]]
+| after_election = [[Yitzhak Rabin]]
+| after_party = [[Israeli Labor Party|Labor Party]]
+}}
+
+Elections for the 13th Knesset were held in [[Israel]] on 23 June 1992. The election resulted in the formation of a [[Israeli Labor Party|Labor]] government, led by [[Yitzhak Rabin]], helped by the failure of several small right wing parties to pass the [[Election threshold|electoral threshold]].<ref>[http://www.jcpa.org/dje/articles/elec92-future.htm "The 1992 Knesset Elections Revisited"] Jerusalem Center for Public Affairs</ref> Voter turnout was 77%.<ref>[[Dieter Nohlen]], Florian Grotz & Christof Hartmann (2001) ''Elections in Asia: A data handbook, Volume I'', p. 128 {{ISBN|0-19-924958-X}}</ref>
+
+==Background==
+The [[First Intifada]], which began in 1987 and impacted the outcome of the [[1988 Israeli legislative election|1988 election]], had not ended by 1992.
+
+In 1990, Labor's [[Shimon Peres]] tried to piece together a left-wing government against the Likud, which was known as [[the dirty trick]]. However, [[Agudat Yisrael]] bailed on the deal, and Peres's plan collapsed. He resigned from Labor leadership, and was replaced with former Prime Minister Yitzhak Rabin.
+
+The breakout of the [[Gulf War]] had major ramifications for Israeli politics. [[1991 Iraqi missile attacks against Israel|Iraqi strikes on Israel]] in early 1991 killed 76 Israelis, and blame was placed onto the Likud for a poor response. While Iraq's leader [[Saddam Hussein]] had hoped Israel would retaliate and get Middle Eastern countries to support Iraq in the war, [[Jordan]] and the [[United States]] convinced Israel not to strike back. This had the effect of making the Likud look weak on defence issues.
+
+The Gulf War also led to the further fragmentation of the left-wing [[Progressive List for Peace]], as its Jewish members left over the party's support for Hussein's regime.
+
+Rabin's Labour became more popular for its strong defence policy, which convinced Prime Minister Yitzhak Shamir to attempt negotiations with the [[Palestine Liberation Organization]] at the [[Madrid Conference of 1991]]. This was unpopular with right-wing voters, many of whom flocked to the radical-right Tzomet party, which withdrew from Shamir's government due to the conference.<ref>{{cite web |url=https://www.knesset.gov.il/review/ReviewPage2.aspx?kns=12&lng=3|title=Twelfth Knesset|publisher=Knesset|access-date=21 June 2015}}</ref>
+
+In October 1991, the electoral threshold was raised from 1% to 1.5%. This was the first reform to the threshold since 1949. Previous proposals to raise it to 4% in the 1950s and the 1960s failed due to the protests of smaller parties.<ref>{{Cite web |title=Knesset Election Law 1991 |url=https://www.knesset.gov.il/maintenance-page-geo |url-status=dead |access-date=2026-04-07 |website=www.knesset.gov.il}}</ref><ref>{{Cite news |date=10 January 1954 |title=General details of Mapai's agreement |url=https://www.nli.org.il/he/newspapers/mar/1954/01/10/01/article/9?&dliv=none&e=-------he-20--1--img-txIN%7ctxTI--------------1 |work=Ma'ariv}}</ref> This time, smaller parties, including Mafdal and [[Tehiya]] were supportive of raising the threshold.
+
+The downfall of the [[Soviet Union]] in December 1991 accelerated the [[1990s post-Soviet aliyah|aliyah of its Jewish population]]. From 1989 to 1991, over 340,000 Soviet Jews moved to Israel. Due to the [[Aliyah]] law, all Jewish immigrants to Israel are granted immediate citizenship and the right to vote. Initial polls predicted they would vote for Likud and other right-wing parties, due to their perceived dislike for socialism.<ref>{{Cite journal |last=Reich |first=Bernard |last2=Dropkin |first2=Noah |last3=Wurmser |first3=Meyrav |date=1993 |title=Soviet Jewish Immigration and the 1992 Israeli Knesset Elections |url=https://www.jstor.org/stable/4328605 |journal=Middle East Journal |volume=47 |issue=3 |pages=464–478 |issn=0026-3141}}</ref> A late 1990 PORI poll showed that 78% of Soviet Israelis surveyed would vote for a right-wing party.<ref>{{Cite web |last=Reich |first=Bernard |date=1991 |title=The Impact of the Soviet Jewish Vote on the Israeli Knesset Election |url=https://apps.dtic.mil/sti/tr/pdf/ADA248185.pdf |archive-url=https://web.archive.org/web/20250202085734/https://apps.dtic.mil/sti/tr/pdf/ADA248185.pdf |archive-date=2025-02-02 |access-date=2026-04-07 |website=apps.dtic.mil}}</ref> However, their votes began to shift away from the right, as they shared the general dissatisfaction for the Likud.
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the [[List of members of the twelfth Knesset|12th Knesset]].
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 1988 result
+! rowspan="2" |Seats at 1992<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[National liberalism]]
+| {{Script/Hebrew|מחל}}
+| [[Yitzhak Shamir]]
+| style="text-align:center;" rowspan=1|31.1%
+| {{Composition bar|40|120|{{party color|Likud}}}}
+| {{Composition bar|38|120|{{party color|Likud}}}}<!---Five Likud MKs defected to form the New Liberal Party; two of them later returned to the Likud. Efraim Gur, a (then-)Alignment MK, defected to form a new faction called Unity for Peace and Immigration on 25 December 1990, which merged into the Likud on 17 May 1992.--->
+|-
+| style="background:{{party color|Israeli Labor Party}};"|
+| [[Israeli Labor Party|Labor]]{{efn|name=Labor|The Israeli Labor Party faction was originally the [[Alignment (Israel)|Alignment]] faction, but by the time of the 1988 elections, the Alignment electoral alliance had no other member parties other than Labor itself. The parliamentary faction was renamed to reflect this on 7 October 1991.}}
+| [[Social democracy]]
+| {{Script/Hebrew|אמת}}
+| [[Yitzhak Rabin]]
+| style="text-align:center;"|30.0%
+| {{Composition bar|39|120|{{party color|Alignment (Israel)}}}}
+|{{Composition bar|38|120|{{party color|Israeli Labor Party}}}}<!---Efraim Gur, a (then-)Alignment MK, defected to form a new faction called [[Unity for Peace and Immigration]] on 25 December 1990, which merged into the Likud on 17 May 1992.--->
+|-
+| style="background:{{party color|Meretz}};"|
+| [[Meretz]]
+| [[Progressivism]]<br />[[Secularism]]
+| —{{efn|name=Meretz symbol|Would use {{Script/Hebrew|מרצ}} as its symbol in the 1992 elections}}
+| [[Shulamit Aloni]]<br />[[Yair Tzaban]]<br />[[Amnon Rubinstein]]
+| style="text-align:center;"|—
+| ''did not exist''{{efn|name=Meretz|On 9 March 1992, [[Ratz (political party)|Ratz]], [[Mapam]], and [[Shinui]] agreed to run on a common list in the 1992 elections. To ensure this, their respective parliamentary factions all merged into one on the same day.}}
+|{{Composition bar|10|120|{{party color|Meretz}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]<br />[[Populism]]
+| {{Script/Hebrew|שס}}
+| [[Aryeh Deri]]
+| style="text-align:center;"|4.7%
+| {{Composition bar|6|120|{{party color|Shas}}}}
+|{{Composition bar|5|120|{{party color|Shas}}}}
+|-
+| style="background:{{party color|Agudat Yisrael}};"|
+| [[Agudat Yisrael]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Moshe Ze'ev Feldman]]
+| style="text-align:center;"|4.5%
+| {{Composition bar|5|120|{{party color|Agudat Yisrael}}}}
+|{{Composition bar|4|120|{{party color|Agudat Yisrael}}}}
+|-
+| style="background:#C80004;"|
+| [[Ratz (political party)|Ratz]]
+| [[Progressivism]]<br />[[Secularism]]
+| {{Script/Hebrew|רצ}}
+| [[Shulamit Aloni]]
+| style="text-align:center;"|4.3%
+| {{Composition bar|5|120|#C80004}}
+|''no longer existed''{{efn|name=Meretz}}
+|-
+| style="background:{{party color|National Religious Party}};"|
+| [[National Religious Party|Mafdal]]
+| [[Religious Zionism]]
+| {{Script/Hebrew|ב}}
+| [[Avner Shaki]]
+| style="text-align:center;"|3.9%
+| {{Composition bar|5|120|{{party color|National Religious Party}}}}
+|{{Composition bar|5|120|{{party color|National Religious Party}}}}
+|-
+| style="background:{{party color|Hadash}};"|
+| [[Hadash]]
+| [[Communism]]<br />[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Meir Vilner]]
+| style="text-align:center;"|3.7%
+| {{Composition bar|4|120|{{party color|Hadash}}}}
+|{{Composition bar|4|120|{{party color|Hadash}}}}
+|-
+| style="background:{{party color|Tehiya}};"|
+| [[Tehiya]]
+| [[Ultranationalism]]<br />[[Revisionist Zionism]]
+| {{Script/Hebrew|ת}}
+| [[Yuval Ne'eman]]<br />[[Geula Cohen]]
+| style="text-align:center;"|3.1%
+| {{Composition bar|3|120|{{party color|Tehiya}}}}
+|{{Composition bar|3|120|{{party color|Tehiya}}}}
+|-
+| style="background:{{party color|Mapam}};"|
+| [[Mapam]]
+| [[Labor Zionism]]<br />[[Democratic socialism]]
+| {{Script/Hebrew|מפם}}
+| [[Yair Tzaban]]
+| style="text-align:center;"|2.5%
+| {{Composition bar|3|120|{{party color|Mapam}}}}
+|''no longer existed''{{efn|name=Meretz}}
+|-
+| style="background:#2FA1CE;"|
+| [[New Liberal Party (Israel)|New Liberal Party]]
+| [[Liberalism]]
+| —{{efn|name=NLP symbol|Would use {{Script/Hebrew|קן}} as its symbol in the 1992 elections}}
+| [[Yitzhak Moda'i]]
+| style="text-align:center;"|—
+| ''did not exist''{{efn|name=NLP|The New Liberal Party was formed on 15 March 1990 by five Likud defectors, formerly members of the [[Liberal Party (Israel)|(old) Liberal Party]], who were dissatisifed with the Likud's transformation from an electoral alliance between [[Herut]] and the Liberal Party into a unitary party. Two of them, [[Yosef Goldberg]] and [[Avraham Sharir]], later defected back to the Likud.}}
+|{{Composition bar|3|120|#2FA1CE}}
+|-
+| style="background:{{party color|Tzomet}};"|
+| [[Tzomet]]
+| [[National conservatism]]<br />[[Agrarianism]]
+| {{Script/Hebrew|ץ}}
+| [[Rafael Eitan]]
+| style="text-align:center;"|2.0%
+| {{Composition bar|2|120|{{party color|Tzomet}}}}
+|{{Composition bar|2|120|{{party color|Tzomet}}}}
+|-
+| style="background:#000080;"|
+| [[Moledet]]
+| [[Ultranationalism]]
+| {{Script/Hebrew|ט}}
+| [[Rehavam Ze'evi]]
+| style="text-align:center;"|1.9%
+| {{Composition bar|2|120|#000080}}
+|{{Composition bar|2|120|#000080}}
+|-
+| style="background:{{party color|Shinui}};"|
+| [[Shinui]] 
+| [[Liberalism]]<br />[[Centrism]]
+| {{Script/Hebrew|הן}}
+| [[Amnon Rubinstein]]
+| style="text-align:center;"|1.7%
+| {{Composition bar|2|120|{{party color|Shinui}}}}
+|''no longer existed''{{efn|name=Meretz}}
+|-
+| style="background:{{party color|Degel HaTorah}};"|
+| [[Degel HaTorah]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|עץ}}
+| [[Avraham Ravitz]]
+| style="text-align:center;"|1.5%
+| {{Composition bar|2|120|{{party color|Degel HaTorah}}}}
+|{{Composition bar|2|120|{{party color|Degel HaTorah}}}}
+|-
+| style="background:#9CB071;"|
+| [[Progressive List for Peace|PLFP]]
+| [[Palestinian nationalism]]<ref name="haidar">{{Cite book |last=Haidar|first=Aziz|title=The Nationalist Progressive Movement|date=2018|publisher=Mada al-Carmel|year=2018|editor-last=Sabbagh-Khoury|editor-first=Areej|series=The Palestinians in Israel Readings in History, Politics and Society|volume=2}}</ref>
+| {{Script/Hebrew|פ}}
+| [[Mohammed Miari]]
+| style="text-align:center;"|1.5%
+| {{Composition bar|1|120|#9CB071}}
+|{{Composition bar|1|120|#9CB071}}
+|-
+| style="background:#009900;"|
+| [[Arab Democratic Party (Israel)|Mada]]
+| [[Arab citizens of Israel|Arab]] interests
+| {{Script/Hebrew|עם}}
+| [[Abdulwahab Darawshe]]
+| style="text-align:center;"|1.2%
+| {{Composition bar|1|120|#009900}}
+|{{Composition bar|1|120|#009900}}
+|-
+| style="background:#000000;"|
+| [[Moria (political party)|Moria]]
+| [[Haredi Judaism|Ultra-Orthodox]] interest
+| —
+| [[Yitzhak Peretz (politician born 1938)|Yitzhak Peretz]]
+| style="text-align:center;"|—
+| ''did not exist''{{efn|name=Moria|Yitzhak Peretz was elected as an MK for Shas, but defected to form his own faction on 25 December 1990. In the 1992 elections, he ran on the Agudat Yisrael list.}}
+|{{Composition bar|1|120|#000000}}
+|-
+| style="background:#E08C35;"|
+| [[Geulat Yisrael]]
+| [[Mizrahi Jews|Mizrahi]] [[Haredi Judaism|ultra-Orthodox]] interest
+| —{{efn|name=Geulat Yisrael symbol|Would use {{Script/Hebrew|קל}} as its symbol in the 1992 elections}}
+| [[Eliezer Mizrahi]]
+| style="text-align:center;"|—
+| ''did not exist''{{efn|name=Geulat Yisrael|Eliezer Mizrahi was elected as an MK for Agudat Yisrael, but defected to form his own faction in 1990.}}
+|{{Composition bar|1|120|#E08C35}}
+|-
+|}
+
+==Campaign period==
+===Campaign slogans===
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Party or alliance
+!Original slogan<ref name=":0">{{cite web |title=סיסמאות בפוליטיקה הישראלית |url=https://he.wikiquote.org/wiki/%D7%A1%D7%99%D7%A1%D7%9E%D7%90%D7%95%D7%AA_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA |access-date=28 December 2025 |website=Hebrew Wikiquote}}</ref>
+!English translation
+|-
+| style="color:inherit;background:{{party color|Likud}}" |
+| Likud
+|{{Script/Hebrew|"הליכוד-זה נכון!"}}
+|"Likud - that's right!"
+|-
+| width="1" style="color:inherit;background:{{party color|Israeli Labor Party}}" |
+|Labor
+|{{Script/Hebrew|"ישראל מחכה לרבין"}}
+|"Israel is waiting for [[Yitzhak Rabin|Rabin]]"
+|-
+| rowspan="2"; style="color:inherit;background:{{party color|Meretz}}" |
+| rowspan="2" |Meretz
+|{{Script/Hebrew|"ממשלה עם מרצ, הכוח לעשות את השינוי."}}
+|"A government with Meretz [energy], the power to make the change <nowiki>[</nowiki>[[Shinui]]<nowiki>]</nowiki>"
+|-
+|{{Script/Hebrew|"צריך מרצ, והרבה."}}
+|"We need Meretz [energy], and a lot of it."
+|-
+| style="color:inherit;background:{{party color|National Religious Party}}" |
+|Mafdal
+|{{Script/Hebrew|"המפד"ל לימינך"}}
+|"Mafdal stands by you [lit. to your right]"
+|-
+| style="color:inherit;background:{{party color|United Torah Judaism}}" |
+|UTJ
+|{{Script/Hebrew|"כולנו עם ג'"}}
+|"We are all with [ballot] [[Gimel]]"
+|-
+| style="color:inherit;background:{{party color|Hadash}}" |
+|Hadash
+|{{Script/Hebrew|"שמאל זה חד"ש"}}
+|"The left is Hadash"
+|-
+| style="color:inherit;background:{{party color|Tzomet}}" |
+|Tzomet
+|{{Script/Hebrew|"ישראל בטוחה בצומת"}}
+|"Israel is safe with Tzomet"
+|-
+| style="color:inherit;background:{{party color|Tehiya}}" |
+|Tehiya
+|{{Script/Hebrew|"התחייה-יש ימין אמין!"}}
+|"Tehiya - there is a reliable right!"
+|}
+
+== Opinion polls ==
+The [[Israel Broadcasting Authority]] separated the parties into two blocs:
+
+* Left-wing:
+** Jewish: Alignment, Meretz (Ratz, Mapam, Shinui)
+** Arab: Hadash, PLP, Mada
+* Right-wing:
+** Secular: Likud, Tehiya, Tzomet, Moledet
+** Religious: UTJ, Shas, Degel HaTorah
+
+=== Seat projections ===
+'''Note:''' Political blocs do not necessarily determine the exact makeup of post-election coalitions. 
+{| class="wikitable sortable" style="text-align:center; font-size:90%"
+! rowspan="4" |Date
+! rowspan="4" |Poll client
+! rowspan="3" |Likud
+! rowspan="3" |Alignment/Labor
+! colspan="3" |Meretz
+! rowspan="3" |Tehiya
+! rowspan="3" |Tzomet
+! rowspan="3" |Moledet
+! rowspan="3" |Hadash
+! rowspan="3" |PLP
+! rowspan="3" |Mada
+! rowspan="3" |Shas
+! rowspan="3" |Mafdal
+! colspan="2" |UTJ
+! rowspan="3" |Others
+! rowspan="4" |Lead
+! rowspan="3" |Left
+! rowspan="3" |Right
+! rowspan="4" |'''Lead'''
+|-
+! style="color:inherit;background:{{party color|Meretz}}" colspan="3" |
+! style="color:inherit;background:{{party color|United Torah Judaism}}" colspan="2" |
+|-
+!Ratz
+! class="sortable" |Mapam
+!Shinui
+! class="sortable" |Agudat Yisrael
+! class="sortable" |Degel
+|-
+! class="sortable" style="color:inherit;background:{{party color|Likud}};" | 
+! class="sortable" style="color:inherit;background:{{party color|Israeli Labor Party}};" |
+! class="sortable" style="color:inherit;background:{{party color|Ratz (political party)}};" |
+! class="sortable" style="color:inherit;background:{{party color|Mapam}};" |
+! class="sortable" style="color:inherit;background:{{party color|Shinui}};" |
+! class="sortable" style="color:inherit;background:{{party color|Tehiya}};" |
+! class="sortable" style="color:inherit;background:{{party color|Tzomet}};" |
+! class="sortable" style="color:inherit;background:{{party color|Moledet}};" |
+! class="sortable" style="color:inherit;background:{{party color|Hadash}};" |
+! class="sortable" style="color:inherit;background:{{party color|Progressive List for Peace}};" |
+! class="sortable" style="color:inherit;background:{{party color|Arab Democratic Party (Israel)}};" |
+! class="sortable" style="color:inherit;background:{{party color|Shas}};" |
+! class="sortable" style="color:inherit;background:{{party color|National Religious Party}};" |
+! class="sortable" style="color:inherit;background:{{party color|Agudat Yisrael}};" |
+! class="sortable" style="color:inherit;background:{{party color|Degel HaTorah}};" |
+! class="sortable" style="color:inherit;background:#999999;" |
+! class="sortable" style="color:inherit;background:{{party color|Israeli Labor Party}};" |
+! class="sortable" style="color:inherit;background:{{party color|Likud}};" |
+|-
+| colspan="2" |Final results
+|32
+|'''44'''
+| colspan="3" |12
+|0
+|8
+|3
+|3
+|0
+|2
+|6
+|6
+| colspan="2" |4
+|0
+!12
+!61
+|59
+|2
+|-
+| colspan="2" |Exit poll on [[Channel 1 (Israel)|Channel 1]]
+|33
+|'''47'''
+| colspan="3" |13
+|0
+|6
+|3
+|2
+|0
+|2
+|5
+|5
+| colspan="2" |4
+|0
+|14
+|'''64'''
+|56
+|8
+|-
+|19 June 1992
+|Hadashot<ref name=":5">{{Cite news |date=19 June 1992 |title=Survey summary table |url=https://www.nli.org.il/en/newspapers/hadashot/1992/06/19/01/article/106/?srpos=36&e=-------en-20--21-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Hadashot}}</ref>
+|38
+|'''40'''
+| colspan="3" |11
+|3
+|5
+|4
+| colspan="3" |6
+|4
+|4
+| colspan="2" |5
+|0
+|2
+|57
+|'''63'''
+|6
+|-
+|14 June 1992
+|Hadashot<ref name=":5" />
+|36
+|'''41'''
+| colspan="3" |11
+|4
+|5
+|4
+| colspan="3" |6
+|4
+|4
+| colspan="2" |4
+|0
+|5
+|58
+|'''62'''
+|4
+|-
+|8 June 1992
+|[[Hadashot]]<ref name=":4">{{Cite news |date=12 June 1992 |title=The pendulum is swinging to the right |url=https://www.nli.org.il/en/newspapers/hadashot/1992/06/12/01/article/92/?srpos=7&e=-------en-20--1--img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Hadashot}}</ref>
+|34
+|'''43'''
+| colspan="3" |11
+| colspan="3" |11
+| colspan="3" |6
+| colspan="4" |15
+|0
+|9
+|'''60'''
+|'''60'''
+|Tie
+|-
+|1 June 1992
+|Hadashot<ref name=":5" />
+|33
+|'''45'''
+| colspan="3" |10
+|4
+|4
+|3
+| colspan="3" |6
+|4
+|5
+| colspan="2" |6
+|0
+|12
+|'''61'''
+|59
+|2
+|-
+|'mid-late' May 1992
+|[[Hadashot]]<ref name=":1">{{Cite news |date=5 June 1992 |title=Polls - the gap is closing |work=Hadashot}}</ref>
+|35
+|'''42'''
+| colspan="3" |9
+|3
+|4
+|5
+| colspan="3" |6
+|4
+|5
+| colspan="2" |7
+|1
+|7
+|57
+|'''62'''
+|5
+|-
+|15 May 1992
+|[[Hadashot]]<ref name=":4" />
+|32
+|'''46'''
+| colspan="3" |9
+| colspan="3" |11
+| colspan="3" |6
+| colspan="4" |14
+|0
+|14
+|'''63'''
+|57
+|6
+|-
+|'early' May 1992
+|Hadashot<ref name=":1" />
+|33
+|'''43'''
+| colspan="3" |9
+|3
+|6
+|3
+| colspan="3" |6
+|5
+|4
+| colspan="2" |7
+|1
+|10
+|58
+|'''61'''
+|3
+|-
+|'late' April 1992
+|Hadashot<ref name=":1" />
+|31
+|'''46'''
+| colspan="3" |9
+|3
+|5
+|4
+| colspan="3" |6
+|5
+|4
+| colspan="2" |6
+|0
+|15
+|'''61'''
+|59
+|2
+|-
+|{{date|February 1992}}
+|[[Hadashot]]<ref name=":2">{{Cite news |date=13 March 1992 |title=Polls |url=https://www.nli.org.il/en/newspapers/hadashot/1992/03/13/01/article/19/?srpos=11&e=-------en-20--1--img-txIN%7CtxTI-%22%D7%99%D7%A9%D7%A8%D7%90%D7%9C+%D7%94%D7%93%D7%9E%D7%95%D7%A7%D7%A8%D7%98%D7%99%D7%AA%22----1992---------1 |work=Hadashot}}</ref>
+|35
+|'''36'''
+| colspan="3" |15
+|4
+|4
+|4
+| colspan="3" |6
+|4
+|5
+|5
+|2
+|0
+|1
+|57
+|'''63'''
+|6
+|-
+|{{date|January 1992}}
+|[[Hadashot]]<ref name=":2" />
+|'''35'''
+|32
+| colspan="3" |15
+|3
+|5
+|5
+| colspan="3" |6
+|5
+|6
+|6
+|2
+|0
+|3
+|53
+|'''67'''
+|14
+|-
+|{{date|November 1991}}
+|[[Hadashot]]<ref name=":2" />
+|'''44'''
+|29
+| colspan="3" |15
+|4
+|4
+|3
+| colspan="3" |6
+|4
+|4
+|6
+|1
+|0
+|15
+|50
+|'''70'''
+|20
+|-
+|4-12 November 1991<ref>{{Cite news |date=14 November 1992 |title=Low public support for the Labor Party |url=https://www.nli.org.il/en/newspapers/mar/1991/11/15/01/article/34/?srpos=1&e=01-11-1991-30-11-1991--en-20--1-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93----1991---------1# |work=Hadashot}}</ref>
+|Smith Research Institute{{Efn|Intentions given in percentages. Only Jewish voters were surveyed, and the calculation of seats assumes the Arab turnout and vote pattern was the same as 1988,<ref>{{Cite web | url=https://www.nli.org.il/he/newspapers/hadashot/1992/06/19/01/article/178/?srpos=10&e=-------he-20--1--img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8+%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA+AND+%D7%9E%D7%A4%22%D7%9D%E2%80%8E-------------1 | title=חדשות, מספר 2529, 19 יוני 1992 | language=he | trans-title=Hadashot, Issue No. 2529, June 19, 1992 | website=www.nli.org.il}}</ref> and that surplus vote agreements were signed between Labor and Ratz-Mapam, with those two constituting an internal surplus agreement, Likud and Tzomet, and Tehiya and Moledet, the latter two being the cases in the election. This calculation assumes that Arab turnout equates to 10% of all votes, as was the case in 1988, and asides from the results indicated in the poll, Hadash would win 5 seats thanks to Arab voters, Labor and the PLP 2 each, and Ratz and Likud 1 each. It also assumes that Mada wins 1.01% of votes and fails to cross the threshold.}}
+|'''41'''
+|26
+|9
+|2
+|N/A
+|3
+|4
+|4
+|''5''
+|''2''
+|''1''
+|N/A
+|N/A
+|N/A
+|N/A
+|''23''
+|14
+|N/A
+|N/A
+|N/A
+|-
+|6 September 1991<ref>{{Cite news |date=6 September 1991 |title=Right rose by 44% |url=https://www.nli.org.il/en/newspapers/hadashot/1991/09/06/01/article/10/?srpos=9&e=-------en-20--1-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%A6%D7%95%D7%9E%D7%AA%E2%80%8E----1991---------1 |work=Hadashot}}</ref>
+|Smith Research Institute
+|'''41'''
+|29
+|9
+|2
+|3
+|4
+|4
+|5
+|N/A
+|N/A
+|N/A
+|N/A
+|N/A
+|N/A
+|N/A
+|''23''
+|12
+|N/A
+|N/A
+|N/A
+|-
+|August 1991
+|[[Hadashot]]<ref name=":2" />
+|'''38'''
+|33
+| colspan="3" |12
+|4
+|4
+|5
+| colspan="3" |6
+|5
+|5
+|6
+|2
+|0
+|5
+|51
+|'''69'''
+|18
+|-
+|31 July 1991
+|Ma'ariv<ref>{{Cite news |date=31 July 1991 |title=Losses for Likud and Labor |url=https://www.nli.org.il/en/newspapers/mar/1991/07/31/01/article/38/?srpos=10&e=-------en-20--1-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%A6%D7%95%D7%9E%D7%AA%E2%80%8E----1991---------1 |work=Ma'ariv}}</ref>
+|'''32'''
+|30
+| colspan="3" |10
+| colspan="3" |11
+|N/A
+|N/A
+|N/A
+| colspan="4" |16
+|9
+|2
+|N/A
+|N/A
+|N/A
+|-
+|{{date|January 1990}}
+|Hadashot<ref name=":3">{{Cite news |date=14 January 1990 |title=Surveys |url=https://www.nli.org.il/en/newspapers/hadashot/1990/01/14/01/article/3/?srpos=3&e=-------en-20--1--img-txIN%7CtxTI-%D7%9C%D7%99%D7%9B%D7%95%D7%93+AND+%D7%A1%D7%A7%D7%A8----1990---------1 |work=Hadashot}}</ref>
+|'''38'''
+|33
+|7
+|4
+|1
+|5
+|3
+|4
+| colspan="3" |6
+|6
+|5
+|6
+|2
+|0
+|5
+|51
+|'''69'''
+|18
+|-
+|{{date|December 1989}}
+|Hadashot<ref name=":3" />
+|'''39'''
+|34
+|7
+|4
+|1
+|5
+|3
+|4
+| colspan="3" |6
+|5
+|5
+|5
+|2
+|0
+|5
+|52
+|'''68'''
+|16
+|-
+|{{date|November 1989}}
+|Hadashot<ref name=":3" />
+|'''40'''
+|32
+|7
+|4
+|1
+|4
+|4
+|5
+| colspan="3" |6
+|5
+|5
+|5
+|2
+|0
+|8
+|50
+|'''70'''
+|20
+|-
+| colspan="2" |Outgoing Knesset
+|38
+|38
+| colspan="3" |10
+|3
+|2
+|2
+|4
+|1
+|1
+|5
+|5
+|4
+|2
+|2
+|0
+|56
+|'''64'''
+|6
+|-
+| colspan="2" |1988 results
+|'''40'''
+|39
+|5
+|3
+|2
+|3
+|2
+|2
+|4
+|1
+|1
+|6
+|5
+|5
+|2
+|0
+|5
+|56
+|'''64'''
+|6
+|}
+
+
+==Results==
+[[File:Yitzhak Rabin (1986) cropped.jpg|thumb|right|The [[Israeli Labor Party|Labor Party]] chairman [[Yitzhak Rabin]]. After winning the 1992 elections, Rabin managed to form the first Labor-led government in 6 years, supported by a coalition with [[Meretz]], a left-wing party, and [[Shas]], a Mizrahi ultra-orthodox religious party.]]
+
+{{Election results
+|image=[[File:Knesset_1992.svg]]
+|party1=[[Israeli Labor Party|Labor Party]]|votes1=906810|seats1=44|sc1=+5
+|party2=[[Likud]]|votes2=651229|seats2=32|sc2=−8
+|party3=[[Meretz]]|votes3=250667|seats3=12|sc3=+2
+|party4=[[Tzomet]]|votes4=166366|seats4=8|sc4=+6
+|party5=[[National Religious Party]]|votes5=129663|seats5=6|sc5=+1
+|party6=[[Shas]]|votes6=129347|seats6=6|sc6=0
+|party7=[[United Torah Judaism]]|votes7=86167|seats7=4|sc7=−3
+|party8=[[Hadash]]|votes8=62546|seats8=3|sc8=−1
+|party9=[[Moledet]]|votes9=62269|seats9=3|sc9=+1
+|party10=[[Arab Democratic Party (Israel)|Arab Democratic Party]]|votes10=40788|seats10=2|sc10=+1
+|party12=[[Tehiya]]|votes12=31957|seats12=0|sc12=−3
+|party13=[[Progressive List for Peace]]|votes13=24181|seats13=0|sc13=−1
+|party14=[[New Liberal Party (Israel)|New Liberal Party]]|votes14=16669|seats14=0|sc14=New|color14=#2FA1CE
+|party15=[[Geulat Yisrael]]|votes15=12851|seats15=0|sc15=New|color15=#E08C35
+|party16=[[Da (political party)|Da]]|votes16=11697|seats16=0|sc16=New
+|party17=Pensioners, Immigrants and Senior Citizens|votes17=8327|seats17=0|sc17=New
+|party18=Movement of Mortgage Victims, the Homeless and Veterans|votes18=5962|seats18=0|sc18=0
+|party19=Pikanti|votes19=3750|seats19=0|sc19=New
+|party20=[[Moshe Levinger|Torah VeAretz]]|votes20=3708|seats20=0|sc20=New
+|party21=On Wheels|votes21=3355|seats21=0|sc21=New
+|party22=[[Women's Party (Israel)|Women's Party]]|votes22=2886|seats22=0|sc22=New
+|party23=[[Charlie Biton|Hatikva]]|color23=orange|votes23=2053|seats23=0|sc23=New
+|party24=[[Natural Law Party of Israel|Natural Law Party]]|color24={{party color|Natural Law Party}}|votes24=1734|seats24=0|sc24=New
+|party25=Tali|votes25=1336|seats25=0|sc25=New
+|party26=Tzipor|votes26=523|seats26=0|sc26=New
+|invalid=21102
+|total_sc=0
+|electorate=3409015
+|source=[https://en.idi.org.il/israeli-elections-and-parties/elections/1992/ IDI], Nohlen ''et al.''
+}}
+
+==Aftermath==
+{{see also|List of members of the thirteenth Knesset}}
+Labor's [[Yitzhak Rabin]] formed the [[Twenty-fifth government of Israel|twenty-fifth government]] on 13 July 1992, including Meretz and Shas in his coalition, which had 17 ministers. Hadash and the Arab Democratic Party also supported the government despite not being coalition members. Shas left the coalition in September 1993, and Yiud joined in January 1995.
+
+Coverage of the election night dubbed Labor's victory another '[[Mahapach]]' ({{langx|he|מהפך}}, {{lit|upheaval}}), a term used to describe the Likud's first victory in [[1977 Israeli legislative election|1977]]. The election marked a new age in Israeli politics in other senses. Political parties that had been mainstays in the Knesset in the 1980s were eliminated and subsequently disappeared. The [[Progressive List for Peace]] suffered a second mass exodus of members after 1992, with some eventually forming the [[Balad (political party)|Balad]] party. [[Tehiya]], who were riding a polling surge in the mid-1980s, blamed its loss on 'personality-driven' parties on the right, with the leader [[Geulah Cohen]] singling out Tehiya's former ally Tzomet.<ref>{{Cite news |date=24 June 1992 |title=MK Neeman: Today we are paying |url=https://www.nli.org.il/en/newspapers/hadashot/1992/06/24/01/article/25/?e=01-01-1992-31-12-1992--en-20--1--img-txIN%7CtxTI-+%D7%9E%D7%A8%D7%A6+%E2%80%8E+AND+%D7%A1%D7%A7%D7%A8-------------1 |work=Hadashot}}</ref> Tehiya would have won a seat if the election threshold was not raised to 1.5%, a policy that the party ironically supported.<ref>{{Cite web |title=Knesset Election Law 1991|url=https://www.knesset.gov.il/maintenance-page-geo|url-status=dead|access-date=2026-04-07|website=www.knesset.gov.il}}</ref> The party disappeared.
+
+Tzomet had a brief period of success, with its leader Rafael "Raful" Eitan claiming he was ready to negotiate with both left and right blocs, due to his party's ideologies of both secularism (which had been Meretz's main campaign point) and nationalism.<ref>{{Cite news |last=Barzilai|first=Amnon|date=24 June 1992|title=Don't rule out a broad coalition|url=https://www.nli.org.il/en/newspapers/hadashot/1992/06/24/01/article/28/?e=23-06-1992-01-07-1992--en-20--1-byDA.rev-img-txIN%7CtxTI--------Arabic%2CHebrew------1|work=Hadashot}}</ref> His image as a veteran was well respected,<ref>{{Cite book |last=Sandler|first=Shmuel|title=Israel at the polls, 1992|date=1995|publisher=Rowman & Littlefield|pages=87-88}}</ref> but the MKs he brought with him were inexperienced and did not follow his party line, with many raising allegations that Raful was behaving 'tyrannically'. By the end of the Knesset term, Tzomet only had two MKs out of its original eight.<ref name="K">{{cite web |url=http://knesset.gov.il/faction/eng/FactionHistoryAll_eng.asp|title=Mergers and Splits Among Parliamentary Groups|publisher=Knesset|access-date=21 June 2015}}</ref>
+
+The Knesset term saw several defections; two MKs left the Labor Party to establish the [[Third Way (Israel)|Third Way]], whilst [[Nava Arad]] also left the party. Two MKs left Likud to establish [[Gesher (1996 political party)|Gesher]], whilst [[Efraim Gur]] also left the party. Three MKs left Tzomet to establish [[Yiud]]; one MK then left Yiud to establish [[Atid (political party)|Atid]]. [[Yosef Azran]] left Shas. One MK left Moledet to establish [[Yamin Yisrael]], whilst [[Yosef Ba-Gad]] also left the party to sit as in independent. United Torah Judaism split into [[Agudat Yisrael]] (two seats) and [[Degel HaTorah]] (two seats), but it would reunify in time for the next election.
+
+Rabin's government advanced the peace process to unprecedented levels; the [[Oslo Accords]] were signed with [[Yasser Arafat]]'s [[Palestine Liberation Organization|PLO]] in 1993 and the [[Israel–Jordan peace treaty]] in 1994. The government's willingness to make peace with [[Syria]] and concede the [[Golan Heights]] led to [[Avigdor Kahalani]] and [[Emanuel Zisman]] leaving the party to form the [[Third Way (Israel)|Third Way]]. 
+
+The government also continued sweeping reforms of the previously socialised economy, which had been set up by Labour's forerunners. Measures were enacted to privatise more public assets and to attract foreign capital. Meanwhile, a new national health insurance was introduced, ending the old [[Histadrut]]-dominated insurance system. Healthcare and education spending were increased.<ref>{{cite web |last=Asa-El |first=Amotz |date=4 November 2015 |title=Yitzhak Rabin's little-known economic legacy |url=http://www.marketwatch.com/story/yitzhak-rabins-little-known-economic-legacy-2015-10-29}}</ref><ref>{{cite news |date=30 August 2015 |title=Be Careful What You Privatize |url=https://www.haaretz.com/opinion/watch-what-you-privatize-1.5392904 |url-status=dead |archive-url=https://web.archive.org/web/20180905215032/https://www.haaretz.com/opinion/watch-what-you-privatize-1.5392904 |archive-date=5 September 2018 |newspaper=Haaretz}}</ref><ref>{{cite news |date=26 September 2001 |title=The Bottom Line / When the Horses Are Far, Far Away |url=https://www.haaretz.com/1.5410499 |url-status=dead |archive-url=https://web.archive.org/web/20180905215037/https://www.haaretz.com/1.5410499 |archive-date=5 September 2018 |newspaper=Haaretz}}</ref><ref>{{cite web |date=23 December 2015 |title=Silicon Israel |url=https://www.city-journal.org/html/silicon-israel-13208.html}}</ref> 
+
+After [[Assassination of Yitzhak Rabin|Rabin's assassination]] on 4 November 1995, [[Shimon Peres]] took over as [[Prime Minister of Israel|Prime Minister]] and formed [[Twenty-sixth government of Israel|a new government]] on 22 November 1995. His coalition was the same as before; Labor, Meretz and Yiud. Peres called [[1996 Israeli legislative election|early elections]] in 1996 in order to seek a mandate to continue the peace process,<ref>[http://www.cnn.com/WORLD/9602/israel_elex/index.html "Memory of Rabin likely to influence Israeli elections"] CNN, 5 February 1996</ref> in which he lost.
+
+==See also==
+*[[Party lists for the 1992 Israeli legislative election]]
+*[[1992 Israeli Labor Party leadership election]]
+*[[1992 Israeli Labor Party primary]]
+*[[1992 Likud leadership election]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.knesset.gov.il/review/ReviewPage.aspx?kns=13&lng=3 Historical overview of the Thirteenth Knesset] Knesset website
+* [https://www.knesset.gov.il/history/eng/eng_hist13_s.htm Election results] Knesset website
+
+{{Israeli elections}}
+
+[[Category:1992 elections in Israel|Israeli legislative]]
+[[Category:1992 in Israeli politics|Legislative election]]
+[[Category:Legislative elections in Israel]]
+[[Category:June 1992 in Asia|Israel]]
+[[Category:1992 elections in Asia|Israel]]
+[[Category:Yitzhak Rabin]]
+[[Category:Yitzhak Shamir]]

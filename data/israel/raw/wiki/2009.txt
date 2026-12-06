@@ -1,0 +1,429 @@
+{{short description|none}}
+{{Use dmy dates|date=November 2020}}
+{{Infobox legislative election
+| previous_election = [[2006 Israeli legislative election|2006]]
+| next_election = [[2013 Israeli legislative election|2013]]
+| election_date = 10 February 2009
+| outgoing_members = List of members of the seventeenth Knesset
+| elected_members = List of members of the eighteenth Knesset
+| seats_for_election = All 120 seats in the [[Knesset]]
+| majority_seats = 61
+| turnout = 64.72% ({{increase}} 1.17[[Percentage point|pp]])
+| country = Israel
+
+| party1 = Kadima
+| leader1 = [[Tzipi Livni]]
+| seats1 = 28
+| last_election1 = 29
+| percentage1 = 22.47
+
+| party2 = [[Likud]]–[[Ahi (political party)|Ahi]]
+| leader2 = [[Benjamin Netanyahu]]
+| seats2 = 27
+| last_election2 = 12
+| percentage2 = 21.61
+
+| party3 = Yisrael Beiteinu
+| leader3 = [[Avigdor Lieberman]]
+| seats3 = 15
+| last_election3 = 11
+| percentage3 = 11.70
+
+| party4 = Israeli Labor Party
+| leader4 = [[Ehud Barak]]
+| seats4 = 13
+| last_election4 = 19
+| percentage4 = 9.93
+
+| party5 = Shas
+| leader5 = [[Eli Yishai]]
+| seats5 = 11
+| last_election5 = 12
+| percentage5 = 8.49
+
+| party6 = United Torah Judaism
+| leader6 = [[Yaakov Litzman]]
+| seats6 = 5
+| last_election6 = 6
+| percentage6 = 4.39
+
+| party7 = [[United Arab List|Ra'am]]–[[Ta'al]]
+| leader7 = [[Ibrahim Sarsur]]
+| seats7 = 4
+| last_election7 = 4
+| percentage7 = 3.38
+
+| party8 = National Union (Israel)
+| leader8 = [[Ya'akov Katz (politician born 1951)|Yaakov Katz]]
+| seats8 = 4
+| last_election8 = 6
+| percentage8 = 3.34
+
+| party9 = Hadash
+| leader9 = {{nowrap|[[Mohammad Barakeh]]}}
+| seats9 = 4
+| last_election9 = 3
+| percentage9 = 3.32
+
+| party10 = Meretz
+| leader10 = [[Haim Oron]]
+| seats10 = 3
+| last_election10 = 5
+| percentage10 = 2.95
+
+| party11 = [[The Jewish Home|Jewish Home]]
+| leader11 = [[Daniel Hershkowitz]]
+| seats11 = 3
+| last_election11 = 3
+| percentage11 = 2.87
+
+| party12 = Balad (political party)
+| leader12 = [[Jamal Zahalka]]
+| seats12 = 3
+| last_election12 = 3
+| percentage12 = 2.48
+
+| title = [[Prime Minister of Israel|Prime Minister]]
+| before_election = [[Ehud Olmert]]
+| before_party = [[Kadima]] ([[Thirty-first government of Israel|31st]])
+| after_election = [[Benjamin Netanyahu]]
+| after_party = [[Likud]] ([[Thirty-second government of Israel|32nd]])
+}}[[File:Israeli Ballot Divider.JPG|thumb|right|150px|A privacy divider to ensure ballot secrecy]]
+
+Legislative elections were held in [[Israel]] on 10 February 2009 to elect the 120 members of the eighteenth [[Knesset]].<ref>{{cite news |author=Mazal Mualem |url=https://www.haaretz.com/news/israel-sets-feburary-10-as-date-for-general-elections-1.256316 |archive-url=https://web.archive.org/web/20120629085733/http://www.haaretz.com/news/israel-sets-feburary-10-as-date-for-general-elections-1.256316 |url-status=dead |archive-date=29 June 2012 |title=Israel sets February 10 as date for general elections |work=[[Haaretz]] |date=2008-10-30 |access-date=2014-09-04}}</ref> These elections became necessary due to the resignation of [[Prime Minister of Israel|Prime Minister]] [[Ehud Olmert]] as leader of the [[Kadima]] party, and the failure of his successor, [[Tzipi Livni]], to form a [[coalition government]]. Had Olmert remained in office or had Livni formed a coalition government, the elections would have been scheduled for 2010 instead.
+
+Although the incumbent prime minister's party, Kadima, won the most seats in the parliament, the [[Likud]] leader [[Benjamin Netanyahu]] was able to form a majority coalition government and become the new prime minister. This was the first election in Israeli history in which the [[Israeli Labor Party]] or its predecessors did not win the most or second-most seats.
+
+==Background==
+On 17 September 2008, [[Kadima]] held [[2008 Kadima leadership election|a leadership election]], which was won by [[Tzipi Livni]]. Following Livni's victory, former party leader [[Ehud Olmert]] (who did not run in the contest) resigned as prime minister. Livni was given six weeks to form a coalition,<ref name=BBC2>{{cite news |url=https://news.bbc.co.uk/1/hi/world/middle_east/7613137.stm |title=Q&A: Israeli elections |work=[[BBC News]] |date=2009-02-02 |access-date=2009-02-09}}</ref> but set a deadline of 26 October for parties to agree to join the new government.
+
+Although the [[Israeli Labor Party|Labor Party]] agreed to join, current coalition member [[Shas]] rejected the opportunity; Livni claimed that it had made "economically and diplomatically illegitimate" demands (including a reluctance to increase child benefits, and rejection of the possible division of [[Jerusalem]] in a deal with the [[Palestinian people|Palestinians]]).<ref name="BBC1">{{cite news |url=https://news.bbc.co.uk/2/hi/middle_east/7691387.stm |title=General election looms for Israel |work=BBC News |date=2008-10-26 |access-date=2009-02-09}}</ref> It was reported that Shas had rejected almost one billion [[Israeli new sheqel|shekels]] in child allowances offered to it as part of the coalition negotiations.<ref name=jpost1>{{cite news |author=Shelly Paz |url=https://www.jpost.com/Israel/Livni-Weve-made-final-offer-to-Shas |title=Livni: We've made final offer to Shas |work=[[The Jerusalem Post]] |date=2008-10-23 |access-date=2014-09-04}}</ref> [[Gil (political party)|Gil]] and [[United Torah Judaism]] had both rejected offers to join, while negotiations with [[Meretz-Yachad]] were still ongoing.<ref>{{cite news |url=https://www.haaretz.com/hasen/spages/1031253.html |title=Livni: I won't sell Israel's future for the prime minister's seat |work=Haaretz |date=2008-10-26 |archive-url=https://web.archive.org/web/20081028062536/http://www.haaretz.com/hasen/spages/1031253.html |archive-date=2008-10-28}}</ref> On 26 October, Livni recommended to [[President of Israel|President]] [[Shimon Peres]] that early elections be held.<ref name=BBC1/>
+
+President Peres had three days to consult on the recommendation, after which there was a period of three weeks in which other [[Knesset]] members could have offered to form an alternative coalition, but no such alternative was brought.<ref name=BBC1/>
+
+The election would have to be held within 90 days after the end of that period.<ref name=BBC2/> Although Kadima submitted a bill to the Knesset on 27 October to call early elections and bypass the three-week period,<ref name=BBC3>{{cite news |url=https://news.bbc.co.uk/2/hi/middle_east/7692611.stm |title=Peres sets Israel polls in train |work=BBC News |date=2008-10-27 |access-date=2009-02-09}}</ref> Peres' announcement to the Knesset that there was no chance of forming a government meant that the full waiting period stood.<ref name=BBC3/> Ehud Olmert was to remain the caretaker prime minister until a new government was formed after the elections.<ref name=BBC2/>
+
+The traditional distinction between the Israeli left and the right had become blurred, with both the voters and the main candidates gravitating toward the center. Israelis, who had always been highly politicized, were switching affiliations more easily. On the Palestinian front, stark differences among the parties still remained. Kadima was committed to continuing talks for a [[two-state solution]]. Labor did not believe that bilateral Israeli–Palestinian negotiations could succeed under the current circumstances, and advocated a more comprehensive, regional approach to peace. [[Likud]] said it would promote an "economic peace" with the Palestinians and also hold political negotiations, although it was not clear about what.<ref>{{cite news |last=Kershner |first=Isabel |author-link=Isabel Kershner |url=https://www.nytimes.com/2009/02/07/world/middleeast/07israel.html |title=Indecision Reigns as Israelis Get Ready to Vote |work=[[The New York Times]] |date=2009-02-07 |access-date=2009-02-09}}</ref><ref>{{cite news |url=http://www.foxnews.com/printer_friendly_wires/2009Feb07/0,4675,MLIsraelElectionThumbnails,00.html |title=A look at top PM candidates in Israel's election |work=Fox News |agency=[[Associated Press]] |date=2009-02-07 |access-date=2014-09-04}}</ref>
+
+==Procedures==
+{{main|Elections in Israel}}
+
+Elections to the Knesset allocate 120 seats by [[party-list proportional representation]], using the [[D'Hondt method]]. The [[election threshold]] for the 2006 election was set at 2% (up from 1.5% in previous elections), which is a little over two seats.
+
+After official results are published, the president delegates the task of forming a government to the member of Knesset with the best chance of assembling a majority coalition (usually the leader of the largest party, but not required). That member has up to 42 days to negotiate with the different parties, and then present the government to the Knesset for a [[Motion of Confidence|vote of confidence]]. Once the government is approved (by a vote of at least 61 members), the leader becomes prime minister.
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the [[17th Knesset]].
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 2006 result
+! rowspan="2" |Seats at 2008<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Kadima}};"|
+| [[Kadima]]
+| [[Liberalism]]
+| {{Script/Hebrew|כן}}
+| [[Tzipi Livni]]
+| style="text-align:center;"|22.02%
+| {{Composition bar|29|120|{{party color|Kadima}}}}
+|{{Composition bar|29|120|{{party color|Kadima}}}}
+|-
+| style="background:{{party color|Israeli Labor Party}};"|
+| [[Israeli Labor Party|Labor]]
+| [[Social democracy]]
+| {{Script/Hebrew|אמת}}
+| [[Ehud Barak]]
+| style="text-align:center;"|15.06%
+| {{Composition bar|19|120|{{party color|Israeli Labor Party}}}}
+|{{Composition bar|19|120|{{party color|Israeli Labor Party}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|שס}}
+| [[Eli Yishai]]
+| style="text-align:center;"|9.53%
+| {{Composition bar|12|120|{{party color|Shas}}}}
+|{{Composition bar|12|120|{{party color|Shas}}}}
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[National liberalism]]
+| {{Script/Hebrew|מחל}}
+| [[Benjamin Netanyahu]]
+| style="text-align:center;"|8.99%
+| {{Composition bar|12|120|{{party color|Likud}}}}
+|{{Composition bar|12|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Yisrael Beiteinu}};"|
+| [[Yisrael Beiteinu]]
+| [[Nationalism]]<br>[[Secularism]]
+| {{Script/Hebrew|ל}}
+| [[Avigdor Lieberman]]
+| style="text-align:center;"|8.99%
+| {{Composition bar|11|120|{{party color|Yisrael Beiteinu}}}}
+|{{Composition bar|11|120|{{party color|Yisrael Beiteinu}}}}
+|-
+| style="background:#01367B;"|
+| [[National Union (Israel)|National Union]]-[[National Religious Party|NRP]]
+| [[Religious Zionism]]<br>[[National conservatism]]
+| {{Script/Hebrew|טב}}
+| [[Ya'akov Katz (politician born 1951)|Yaakov Katz]]
+| style="text-align:center;"|7.14%
+| {{Composition bar|9|120|#01367B}}
+|{{Composition bar|9|120|#01367B}}
+|-
+| style="background:#519C57;"|
+| [[Gil (political party)|Gil]]
+| [[List of pensioners' parties|Pensioners' interests]]
+| {{Script/Hebrew|זך}}
+| [[Rafi Eitan]]
+| style="text-align:center;"|5.92%
+| {{Composition bar|7|120|#519C57}}
+|{{Composition bar|7|120|#519C57}}
+|-
+| style="background:{{party color|United Torah Judaism}};"|
+| [[United Torah Judaism|UTJ]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Yaakov Litzman]]
+| style="text-align:center;"|4.69%
+| {{Composition bar|6|120|{{party color|United Torah Judaism}}}}
+|{{Composition bar|6|120|{{party color|United Torah Judaism}}}}
+|-
+| style="background:{{party color|Meretz}};"|
+| [[Meretz]]
+| [[Progressivism]]<br>[[Secularism]]
+| {{Script/Hebrew|מרצ}}
+| [[Haim Oron]]
+| style="text-align:center;"|3.77%
+| {{Composition bar|5|120|{{party color|Meretz}}}}
+|{{Composition bar|5|120|{{party color|Meretz}}}}
+|-
+| style="background:{{party color|United Arab List}};"|
+| [[United Arab List|Ra'am]]-[[Ta'al]]
+| [[Arab nationalism]]<br>[[Islamism]]
+| {{Script/Hebrew|עם}}
+| [[Ibrahim Sarsur]]
+| style="text-align:center;"|3.02%
+| {{Composition bar|4|120|{{party color|United Arab List}}}}
+|{{Composition bar|4|120|{{party color|United Arab List}}}}
+|-
+| style="background:{{party color|Hadash}};"|
+| [[Hadash]]
+| [[Communism]]<br>[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Mohammad Barakeh]]
+| style="text-align:center;"|2.74%
+| {{Composition bar|3|120|{{party color|Hadash}}}}
+|{{Composition bar|3|120|{{party color|Hadash}}}}
+|-
+| style="background:{{party color|Balad (political party)}};"|
+| [[Balad (political party)|Balad]]
+| [[Palestinian nationalism]]
+| {{Script/Hebrew|ד}}
+| [[Jamal Zahalka]]
+| style="text-align:center;"|2.30%
+| {{Composition bar|3|120|{{party color|Balad (political party)}}}}
+|{{Composition bar|3|120|{{party color|Balad (political party)}}}}
+|-
+|}
+
+==Parties==
+{{Main list|Party lists for the 2009 Israeli legislative election}}
+{{further|2008 The Jewish Home leadership election|2008 Kadima leadership election|2008 Meretz leadership election|2007 Israeli Labor Party leadership election|2007 Likud leadership election}}
+
+By 23 December 2008, a record 43 parties had registered with the parties registrar, compared to 31 for the [[2006 Israeli legislative election|2006 elections]],<ref>{{cite news |author=Shelly Paz |url=https://fr.jpost.com/servlet/Satellite?cid=1229868820492&pagename=JPost/JPArticle/ShowFull |title=Record 43 parties are tentatively registered for February's election |work=The Jerusalem Post |date=2008-12-23 |url-status=dead |access-date=2016-10-29 |archive-date=2016-03-09 |archive-url=https://web.archive.org/web/20160309120911/https://www.highbeam.com/doc/1P1-159562236.html}}</ref> although in the end, only 34 parties submitted a list of candidates,<ref name=INN>{{cite news |first=Maayana |last=Miskin |url=https://www.israelnationalnews.com/News/News.aspx/129127 |title=34 Parties Make Knesset Bid |website=[[Arutz Sheva]] |date=2008-12-30 |access-date=2009-02-09}}</ref> and only 33 ran on election day. On 12 January 2009, [[Balad (political party)|Balad]] and the [[United Arab List]]–[[Ta'al]] alliance were disqualified by the [[Israeli Central Elections Committee|Central Elections Committee]] on the grounds that they failed to recognize Israel as a Jewish state and called for armed conflict against it.<ref>{{cite news |first=Aviad |last=Glickman |url=https://www.ynetnews.com/articles/0,7340,L-3654866,00.html |title=Arab parties disqualified from elections |website=[[Yedioth Ahronoth]] |date=2009-01-12 |access-date=2009-02-09}}</ref> Balad and Ta'al were also disqualified from the [[2003 Israeli legislative election|2003 election]], but won a [[Supreme Court of Israel|Supreme Court]] case which allowed them to run.<ref>{{cite news |url=https://news.bbc.co.uk/2/hi/middle_east/2641227.stm |title=Poll ban on Arab Israelis lifted |work=BBC News |date=2003-01-09 |access-date=2009-02-09}}</ref> On 21 January 2009, the Supreme Court again revoked the ban.<ref>{{cite news |url=https://www.haaretz.com/news/elections/supreme-court-overturns-ban-on-arab-parties-from-national-elections-1.268900 |archive-url=https://web.archive.org/web/20101012060253/http://www.haaretz.com/news/elections/supreme-court-overturns-ban-on-arab-parties-from-national-elections-1.268900 |url-status=dead |archive-date=12 October 2010 |title=Supreme Court revokes ban on Arab parties from national elections |work=Haaretz |date=2009-01-26 |access-date=2009-02-09}}</ref>
+
+===Alliances===
+The [[Israeli Labor Party|Labor]]–[[Meimad]] alliance, in existence since 1999, was ended prior to the elections. Labor ran on its own, and Meimad ran a joint list with the new [[The Green Movement (Israel)|Green Movement]].<ref>{{cite news |author=Ehud Zion Waldoks |url=https://www.jpost.com/Israel/Green-Movement-Meimad-run-together |title=Green Movement, Meimad run together |work=The Jerusalem Post |date=2008-12-18 |access-date=2014-09-04}}</ref>
+
+[[Meretz]] and Tnu'a HaHadasha, a new movement of left-wing activists led by [[Tzali Reshef]], ran a joint list, with Tnua'a HaHadasha representatives getting third, seventh, and eleventh spots on the alliance's list.<ref>{{cite news |author=Shelly Paz |url=https://www.jpost.com/Israel/Hatnua-Hahadasha-Meretz-work-on-combined-list |title=Hatnua Hahadasha, Meretz work on combined list |work=The Jerusalem Post |date=2008-12-18 |access-date=2014-09-04}}</ref>
+
+The anti-[[Israeli West Bank barrier|West Bank barrier]] movement Tarabut was merged into [[Hadash]].<ref>{{cite news |first=Sharon |last=Roffe-Ofir |url=https://www.ynetnews.com/articles/0,7340,L-3637894,00.html |title=Hadash merges with anti-fence movement |website=Yedioth Ahronoth |date=2008-12-18 |access-date=2009-02-09}}</ref>
+
+The religious [[Zionism|Zionist]] [[Ahi (political party)|Ahi]] party, previously part of the National Union alliance, merged into Likud in late December 2008.<ref>{{cite news |author=Gil Hoffman |url=https://www.jpost.com/Israel/Likud-Eitams-party-sign-agreement-to-run-together |title=Likud, Eitam's party sign agreement to run together |work=The Jerusalem Post |date=2008-12-29 |access-date=2014-09-04}}</ref> [[Haredi Judaism|Ultra-Orthodox]] parties [[Agudat Israel]] and [[Degel HaTorah]] agreed to continue their alliance, United Torah Judaism, for the election.<ref>{{cite news |author=Mathew Wagner |url=https://www.jpost.com/Israel/UTJ-decides-to-run-again-as-unified-party |title=UTJ decides to run again as unified party |work=The Jerusalem Post |date=2008-12-29 |access-date=2014-09-04}}</ref>
+
+===New parties===
+Several political parties had been established since the 2006 elections. The first was [[Social Justice (political party)|Social Justice]], founded by billionaire [[Arcadi Gaydamak]] in February 2007 (which in the end did not run in the election), and [[Yisrael Hazaka]] was established by the former Labor member of the Knesset, [[Efraim Sneh]], in May 2008.
+
+After the announcement of elections in late October 2008, the [[Tkuma (political party)|Tkuma]] and [[Moledet]] factions of the [[National Union (Israel)|National Union]] and the [[National Religious Party]] merged into a single party in early November 2008,<ref>{{cite news |first=Jason |last=Koutsoukis |url=https://www.theage.com.au/world/israeli-left-tries-a-new-party-20081117-692l.html |archive-url=https://web.archive.org/web/20091026101809/http://www.theage.com.au/world/israeli-left-tries-a-new-party-20081117-692l.html |url-status=live |archive-date=26 October 2009 |title=Israeli Left Tries a New Party |work=[[The Age]] |date=2008-11-18 |access-date=2009-02-09 |url-access=limited |location=Melbourne}}</ref> which was later named [[The Jewish Home]]. However, the National Union was re-established after the Moledet and Tkuma factions broke away from the party and agreed to an alliance with [[Hatikva (political party)|Hatikva]] headed by [[Aryeh Eldad]] and [[Eretz Yisrael Shelanu]] (Our Land of Israel) headed by Rabbi Sholom Dov Wolpo and [[Baruch Marzel]].<ref name=INN/><ref>{{cite news |first=Efrat |last=Weiss |url=https://www.ynetnews.com/articles/0,7340,L-3638884,00.html |title=Marzel, Rabbi Wolpo to run for Knesset |website=Yedioth Ahronoth |date=2008-12-15 |access-date=2009-02-09}}</ref><ref>{{cite news |author=Matthew Wagner |url=https://www.jpost.com/Israel/Arutz-7-head-to-chair-NU-Habayit-Hayehudi-reshuffles-list |title=Arutz 7 head to chair NU; Habayit Hayehudi reshuffles list |work=The Jerusalem Post |date=2009-12-29 |access-date=2014-09-04}}</ref><ref>{{cite news |author=Abe Selig |url=https://www.jpost.com/Israel/Moledet-breaks-from-newly-formed-Bayit-Hayehudi |title=Moledet breaks from newly formed Bayit Hayehudi |work=The Jerusalem Post |date=2009-12-18 |access-date=2016-10-29}}</ref>
+
+Member of the Knesset [[Abbas Zakour]] left the United Arab List to establish the Arab Centre Party in early December 2008.<ref>{{cite news |first=Sharon |last=Roffe-Ofir |url=https://www.ynetnews.com/articles/0,7340,L-3632929,00.html |title=MK Zkoor launches new Arab party |website=Yedioth Ahronoth |date=2008-12-03 |access-date=2009-02-09}}</ref> However, he later joined the Balad list.<ref>{{cite news |url=https://jta.org/news/article/2009/02/02/1002697/party-lists |title=The party lists for Feb. 10 |website=[[Jewish Telegraphic Agency]] |date=2009-02-02 |access-date=2009-02-23}}</ref>
+
+==Opinion polls==
+{{Main|Opinion polling for the 2009 Israeli legislative election}}
+
+{| class=wikitable style="text-align:center"
+!Source
+!Date
+!Kadima
+!Labor Party
+!Shas
+!Likud
+!Yisrael<br>Beiteinu
+!Jewish<br>Home
+!National<br>Union
+!Gil
+!UTJ
+!Meretz
+!Ra'am–Ta'al
+!Hadash
+!Balad
+!Greens
+|-
+|Election result||10 Feb||  29||  19||  12||  12||  11||colspan=2|  9||  7||  6||  5||  4||  3||  3||  0
+|-
+|colspan=15| 
+|-
+|Dahaf||27 Oct<ref>{{cite news |url=https://www.ynetnews.com/articles/0,7340,L-3613519,00.html |title=Kadima beats Likud in new poll |website=Yedioth Ahronoth |date=2008-10-27 |access-date=2009-02-09}}</ref>
+||  29||  11||  11||  26||  9||colspan=2|  7||  2||  7||  6||colspan=3|  10||  2
+|-
+|Teleseker||27 Oct<ref>{{cite news |author=Tzvi Ben Gedalyahu |url=https://www.israelnationalnews.com/News/News.aspx/128092 |title=Polls: Next Coalition Will Need Nationalist and Religious MKs |website=[[Arutz Sheva]] |date=2008-10-27 |access-date=2009-02-09}}</ref>
+||  31||  11||  8||  29||  11||colspan=2|  7||  0||  4||  5||colspan=3|  11||  3
+|-
+|Gal Hadash||30 Oct<ref>{{cite news|url=http://62.128.57.2/Olive/AM3/Israel/Default.htm?href=ITD/2008/10/30&pageno=3 |archive-url=https://web.archive.org/web/20090216164712/http://62.128.57.2/Olive/AM3/Israel/Default.htm?href=ITD%2F2008%2F10%2F30&pageno=3 |url-status=dead |archive-date=16 February 2009 |title=Tie between the right and the left |work=[[Israel HaYom]] |date=2009-10-30 |access-date=2009-02-09 }}</ref>
+||  30||  13||  10||  31||  8||colspan=2|  6||  0||  5||  5||colspan=3|  10||  2
+|-
+|Gal Hadash||13 Nov<ref>{{cite news |url=http://62.128.57.2/Olive/AM3/Israel/Default.htm?href=ITD%2F2008%2F11%2F13&pageno=1 |archive-url=https://web.archive.org/web/20110530191451/http://62.128.57.2/Olive/AM3/Israel/Default.htm?href=ITD%2F2008%2F11%2F13&pageno=1 |url-status=dead |archive-date=2011-05-30 |title=Likud is Opening a Gap |work=[[Israel HaYom]] |date=2009-11-13 |access-date=2009-02-09}}</ref>
+||  28||  11||  10||  33||  7||colspan=2|  6||  0||  5||  7||colspan=3|  10||  3
+|-
+|Dialog||20 Nov<ref>{{cite news |first=Aaron |last=Lerner |url=https://www.imra.org.il/story.php3?id=41461 |title=3 polls Likud 32-34, Kadima 23-28, Labor 8-10 |website=Independent Media Review Analysis |date=2008-11-20 |access-date=2009-02-09}}</ref>
+||  28||  10||  10||  34||  10||colspan=2|  4||  0||  6||  7||colspan=3|  11||  0
+|-
+|Dahaf||20 Nov<ref>{{cite news |url=https://fr.jpost.com/servlet/Satellite?cid=1226404785627&pagename=JPost/JPArticle/ShowFull |archive-url=https://archive.today/20120529161554/http://fr.jpost.com/servlet/Satellite?cid=1226404785627&pagename=JPost/JPArticle/ShowFull |url-status=dead |archive-date=2012-05-29 |title=Polls show Likud heading to victory in elections |work=The Jerusalem Post |date=2008-11-20 |access-date=2009-02-09}}</ref>
+||  26||  8||  11||  32||  9||colspan=2|  6||  0||  7||  7||colspan=3|  11||  3
+|-
+|Shvakim Panorama||15 Dec<ref>{{cite news|url=http://www.angus-reid.com/polls/view/32419/support_for_likud_soars_before_israeli_ballot |title=Support for Likud Soars Before Israeli Ballot |website=[[Angus Reid Global Monitor]] |date=2008-12-15 |access-date=2009-02-09 |url-status=usurped |archive-url=https://web.archive.org/web/20090217123139/http://www.angus-reid.com/polls/view/32419/support_for_likud_soars_before_israeli_ballot |archive-date=17 February 2009 }}</ref>
+||  20||  14||  12||  34||  11||colspan=2|  4||  0||  7||  6||colspan=3|  9||  0
+|-
+|Teleseker||19 Dec<ref>{{cite news |url=http://www.nrg.co.il/online/1/ART1/827/749.html |script-title=he:סקר מעריב וטלסקר: שוויון בין קדימה לליכוד |trans-title=Ma'ariv and TeleSeker poll: equality between Likud and Kadima |work=[[Maariv]] |language=he |date=2008-12-19 |access-date=2009-02-09}}</ref>
+||  30||  12||  9||  30||  12||colspan=2|  5 ||  0||  5||  7||colspan=3|  10||  0
+|-
+|Dialog||25 Dec<ref>{{cite news |author=Yossi Verter |url=https://www.haaretz.co.il/news/politics/1.1369657 |script-title=he:סקר "הארץ": הליכוד איבד 6 מנדטים בתוך שבועיים |trans-title=''Haaretz'' survey: Likud lost six seats in two weeks |work=Haaretz |language=he |date=2008-12-25 |access-date=2014-09-04}}</ref>
+||  26||  11||  13||  30||  11||colspan=2|  6||  2||  5||  8||  3||  3||  2||  –
+|-
+|Dialog||31 Dec<ref>{{cite news |author=Yehudah Lev Kay |url=https://www.israelnationalnews.com/News/News.aspx/129169 |title=Gaza Operation Boosts Labor, Barak in Latest Poll |website=[[Arutz Sheva]] |date=2009-01-01 |access-date=2009-02-09}}</ref>
+||  27||  16||  9||  32||  11||colspan=2|  3||  –||  5||  7||  4||  4||  2||  –
+|-
+|Reshet Bet||15 Jan<ref>{{cite news |url=http://www.iba.org.il/bet/Doc/DOC453374.pdf |script-title=he:סקר "הכל דיבורים" |trans-title=Survey 'All Talk' |website=[[Kol Yisrael]] |language=Hebrew<!--|date=2009-01-15--> |date=2009-02-09 |access-date=23 January 2009 |archive-url=https://web.archive.org/web/20090205004013/http://www.iba.org.il/bet/Doc/DOC453374.pdf |archive-date=5 February 2009 |url-status=dead}}</ref>
+||  21||  15||  10||  28||  15||  3||  3||  0||  7||  5||  4||  3||  3||  3
+|-
+|Panels||22 Jan<ref>{{cite news |url=https://www.mako.co.il/news/elections-2009/polls/Articles/itemId=5ee7e734f8efe110VgnVCM2000002a0c10acRCRD |script-title=he:סקר: קדימה הולכת אחורה, נתניהו מגדיל את הפער |trans-title=Poll: Kadima going back, Netanyahu increases the gap |website=[[Channel 2 (Israel)|Channel 2]] |language=he |date=2009-01-22 |access-date=2009-02-09}}</ref>
+||  24||  15||  10||  30||  15||  2||  4||  –||  5||  6||  4||  3||  2||  –
+|-
+|Dialog||29 Jan<ref>{{cite news|url=http://www.politico.co.il/article.asp?rId=1042 |script-title=he:סקר "הארץ": אביגדור ליברמן עוקף את העבודה |work=Haaretz |language=he |date=2009-01-29 |access-date=2009-02-09 |url-status=dead |archive-url=https://web.archive.org/web/20090203071519/http://www.politico.co.il/article.asp?rId=1042 |archive-date=3 February 2009 }}</ref>
+||  25||  14||  10||  28||  15||  3||  4||  2||  5||  5||  4||  3||  2||  –
+|-
+|Midgam||3 Feb<ref>{{cite news|url=http://www.politico.co.il/article.asp?rId=1135 |archive-url=https://web.archive.org/web/20090205114059/http://www.politico.co.il/article.asp?rId=1135 |url-status=dead |archive-date=2009-02-05 |script-title=he:שבוע לבחירות: ישראל ביתנו מתחזקת על חשבון הליכוד |work=Haaretz |language=he |date=2009-02-03 |access-date=2009-02-09 }}</ref>
+||  23||  17||  10||  28||  18||  4||  3||  –||  5||  4||  2||  4||  2||  –
+|-
+|Teleseker||4 Feb<ref>{{cite news|url=http://www.politico.co.il/article.asp?rId=1176 |script-title=he:סקר: הפער בין הליכוד לקדימה מצטמצם |work=Haaretz |language=he |date=2009-02-04 |access-date=2009-02-09 |url-status=dead |archive-url=https://web.archive.org/web/20090207044148/http://www.politico.co.il/article.asp?rId=1176 |archive-date=7 February 2009 }}</ref>
+||  23||  17||  10||  27||  17||  3||  4||  –||  5||  6||  4||  4||  0||  –
+|-
+|Shvakim Panorama||5 Feb<ref>{{cite news|url=http://www.politico.co.il/article.asp?rId=1218 |archive-url=https://web.archive.org/web/20090208155236/http://www.politico.co.il/article.asp?rId=1218 |url-status=dead |archive-date=2009-02-08 |script-title=he:סקר חברת "שווקים פנורמה": נתניהו מוביל עם 25 מנדטים לבני מאחור עם 21 |work=Haaretz |language=he |date=2009-02-05 |access-date=2009-02-09 }}</ref>
+||  21||  16||  11||  25||  16||  4||  4||  2||  7||  5||  3||  4||  2||  –
+|-
+|Panels||5 Feb<ref>{{cite news|url=http://www.politico.co.il/article.asp?rId=1235 |archive-url=https://web.archive.org/web/20090208155231/http://www.politico.co.il/article.asp?rId=1235 |url-status=dead |archive-date=2009-02-08 |script-title=he:סקר ערוץ הכנסת: בנימין נתניהו והליכוד בצניחה חופשית |work=Haaretz |language=he |date=2009-02-05 |access-date=2009-02-09 }}</ref>
+||  25||  14||  10||  26||  18||  3||  4||  –||  5||  6||  3||  4||  2||  –
+|-
+|Dahaf||6 Feb<ref>{{cite news |url=https://www.ynetnews.com/articles/0,7340,L-3667688,00.html |title=Likud, Kadima in head-to-head race |website=Yedioth Ahronoth |date=2009-02-06 |access-date=2009-02-09}}</ref>
+|| 23|| 16|| 10|| 25|| 19|| 3|| 4|| –|| 6|| 5|| 4|| 3|| 2|| –
+|-
+|Dialog||6 Feb<ref>{{cite news |author=Mazal Mualem |author2=Yossi Verter |url=https://www.haaretz.co.il/news/politics/1.1244246 |script-title=he:סקר "הארץ": קרב צמוד בין ציפי לבני לבנימין נתניהו |trans-title=''Haaretz'' Survey: tight race between Livni and Benjamin Netanyahu |work=Haaretz |language=he |date=2009-02-06 |access-date=2009-02-09}}</ref>
+|| 25|| 14|| 9|| 27|| 18|| 2|| 4|| –|| 6|| 7|| 3|| 3|| 2|| –
+|}
+
+==Results==
+[[Image:Benjamin Netanyahu portrait.jpg|thumb|right|200px|The [[Likud]] Party chairman [[Benjamin Netanyahu]]. Although the Likud party placed second in the 2009 elections, the [[right-wing]] parties won a majority; thus, Netanyahu managed to form a coalition government after the elections, and thus became the new Prime Minister.]]
+[[Image:Kalpi israel 18.JPG|thumb|right|200px|Ballot papers]]
+
+{{Election results
+|image=[[File:Israel Knesset 2009.svg]]
+|party1=[[Kadima]]|votes1=758032|seats1=28|sc1=−1
+|party2=[[Likud]]|votes2=729054|seats2=27|sc2=+15
+|party3=[[Yisrael Beiteinu]]|votes3=394577|seats3=15|sc3=+4
+|party4=[[Israeli Labor Party|Labor Party]]|votes4=334900|seats4=13|sc4=–6
+|party5=[[Shas]]|votes5=286300|seats5=11|sc5=–1
+|party6=[[United Torah Judaism]]|votes6=147954|seats6=5|sc6=–1
+|party7=[[United Arab List]]–[[Ta'al]]|votes7=113954|seats7=4|sc7=0
+|party8=[[National Union (Israel)|National Union]]|votes8=112570|seats8=4|sc8=0
+|party9=[[Hadash]]|votes9=112130|seats9=4|sc9=+1
+|party10=[[Meretz|New Movement-Meretz]]|votes10=99611|seats10=3|sc10=–2
+|party11=[[The Jewish Home]]|votes11=96765|seats11=3|sc11=0
+|party12=[[Balad (political party)|Balad]]|votes12=83739|seats12=3|sc12=0
+|party13=[[Green Party (Israel)|The Green Movement]]–[[Meimad]]|votes13=27737|seats13=0|sc13=–1
+|party14=[[Dor (political party)|Gil]]|votes14=17571|seats14=0|sc14=–7
+|party15=[[Ale Yarok]]|votes15=13132|seats15=0|sc15=0
+|party16=[[The Greens (Israel)|The Greens]]|votes16=12378|seats16=0|sc16=0
+|party17=[[Yisrael Hazaka]]|votes17=6722|seats17=0|sc17=New
+|party18=Tzabar|votes18=4752|seats18=0|sc18=New
+|party19=[[Koah LeHashpi'a]]|votes19=3696|seats19=0|sc19=New
+|party20=[[Da'am Workers Party]]|votes20=2645|seats20=0|sc20=0
+|party21=[[Yisrael HaMithadeshet]]|votes21=2572|seats21=0|sc21=New
+|party22=[[Holocaust Survivors and Grown-Up Green Leaf Party]]|votes22=2346|seats22=0|sc22=New
+|party23=[[Leader (political party)|Leader]]|votes23=1887|seats23=0|sc23=0
+|party24=[[Tzomet]]|votes24=1520|seats24=0|sc24=0
+|party25=[[Koah HaKesef]]|votes25=1008|seats25=0|sc25=0
+|party26=[[Man's Rights in the Family Party]]|votes26=921|seats26=0|sc26=0
+|party27=[[HaYisraelim]]|votes27=856|seats27=0|sc27=New
+|party28=[[Or (political party)|Or]]|votes28=815|seats28=0|sc28=New
+|party29=[[Ahrayut]]|votes29=802|seats29=0|sc29=New
+|party30=[[Brit Olam]]|votes30=678|seats30=0|sc30=0
+|party31=[[Lev LaOlim]]|votes31=632|seats31=0|sc31=0
+|party32=[[Lazuz (political party)|Lazuz]]|votes32=623|seats32=0|sc32=New
+|party33=[[Lehem]]|votes33=611|seats33=0|sc33=New
+|invalid=43097
+|total_sc=0
+|electorate=5278985
+|source=[http://www.knesset.gov.il/elections18/heb/results/main_Results.aspx Knesset Board of Elections]
+}}
+
+==Government formation==
+[[Image:Tzipi livni - Kadima events.jpg|thumb|right|300px|Former [[Kadima]] party chairwoman [[Tzipi Livni]]. Although Kadima won the most seats in the 2009 elections under her leadership, it became an opposition party.]]
+On 20 February, President Shimon Peres announced that Likud's [[Benjamin Netanyahu]] would be given the task of forming a government.<ref>{{cite news |author=Amy Teibel |url=http://www.foxnews.com/wires/2009Feb20/0,4670,MLIsraelPolitics,00.html |title= Netanyahu urges moderates to join broad government |agency=[[Associated Press]] |work=Fox News |date=2009-02-20 |access-date=2014-09-04}}</ref> This is the first time in which the president had not appointed the head of the largest party for this task, although there had already been several cases in which the Prime Minister was not the head of the largest party. Such a case occurred in the [[1996 Israeli legislative election|1996 elections]], when Netanyahu himself was [[1996 Israeli prime ministerial election|elected Prime Minister by direct vote]], although his Likud party won fewer seats than Shimon Peres's Labor party. Peres's motivation in nominating Netanyahu was likely based upon the judgement that Netanyahu was in a better position numerically to put together a coalition. Likud's potential partners on the political right won more seats than the parties of the centre-left, who would more likely support Kadima.
+
+Labor and Kadima initially stated they would not join a Likud-led government, although both parties scheduled further talks.<ref>{{cite news |url=http://english.people.com.cn/90001/90777/90854/6599200.html |title=Barak: Israel's Labor party heading to opposition |agency=[[Xinhua News Agency]] |work=[[People's Daily]] |date=2009-02-23 |access-date=2009-02-23}}</ref><ref>{{cite news |url=http://www.thefreelibrary.com/Labour+unlikely+to+join+Netanyahu+govt%3A+minister-a01611799170 |title=Labour unlikely to join Netanyahu govt: minister |agency=[[Agence France-Presse]] |website=The Free Library |date=2009-02-23 |access-date=2014-09-04 }}{{Dead link|date=August 2026 |bot=InternetArchiveBot }}</ref><ref>{{cite news |url=http://english.people.com.cn/90001/90777/90854/6599170.html |title=Israel's Livni, Netanyahu agree to more coalition talks |agency=Xinhua News Agency |work=People's Daily |date=2009-02-23 |access-date=2009-02-23}}</ref> Polls at the time showed that the public supported a national unity government between Likud and Kadima, with either Yisrael Beiteinu or Labor as the third senior coalition member.<ref>{{cite news |url=http://english.people.com.cn/90001/90777/90854/6598442.html |title=Poll: Israeli public in favor of unity gov't |agency=Xinhua News Agency |work=People's Daily |date=2009-02-23 |access-date=2009-02-23}}</ref>
+
+On 16 March 2009, Netanyahu signed a coalition agreement with Yisrael Beitenu.<ref>{{cite news |author=Jonathan Ferziger |url=https://www.bloomberg.com/apps/news?pid=newsarchive&sid=ajxrcFhXnIA0&refer=home |title= Likud, Yisrael Beitenu Reach Tentative Coalition Pact |website=Bloomberg |date=16 March 2009 |access-date=4 September 2014}}</ref> Following an extension of the coalition negotiation deadline from 20 March to 3 April 2009, he then signed a coalition agreement with [[Shas]] on 22 March 2009,<ref>{{cite news |author=Yair Ettinger |author2=Shahar Ilan |url=https://www.haaretz.com/print-edition/news/shas-likud-coalition-deal-includes-record-funding-for-yeshivas-boosts-child-allowances-1.272744 |archive-url=https://web.archive.org/web/20101122155152/http://www.haaretz.com/print-edition/news/shas-likud-coalition-deal-includes-record-funding-for-yeshivas-boosts-child-allowances-1.272744 |url-status=dead |archive-date=22 November 2010 |title=Shas-Likud coalition deal includes record funding for yeshivas, boosts child allowances |newspaper=Haaretz |date=24 March 2009 |access-date=4 September 2014}}</ref> and on 24 March 2009, he secured the support of the Labor Party, with Labor's central committee approving the deal by 680 votes to 507.<ref>{{cite news |url=http://www.washingtontimes.com/news/2009/mar/24/israels-labor-votes-to-join-netanyahu-government/?page=all |title=Israel's Labor votes to join Netanyahu government |agency=Associated Press |date=24 March 2009 |access-date=4 September 2014}}</ref> However, large parts of the party remained sceptical, accusing [[Ehud Barak]] of only being interested in his own benefits under the deal.<ref>{{cite news |url=http://www.timesonline.co.uk/tol/news/world/middle_east/article5966884.ece |title=Ehud Barak agrees to join coalition with Benjamin Netanyahu |newspaper=The Times |date=25 March 2009}}{{dead link|date=September 2024|bot=medic}}{{cbignore|bot=medic}}{{subscription required}}</ref> On 25 March, the Jewish Home also joined the coalition.<ref>{{cite news |author=Marcy Oster |url=https://jta.org/news/article/2009/03/25/1003969/habayit-hayehudi-to-join-likud-government |title=HaBayit HaYehuda to join Likud government |website=Jewish Telegraphic Agency |date=25 March 2009 |access-date=4 September 2014 |archive-url=https://web.archive.org/web/20120905044945/http://www.jta.org/news/article/2009/03/25/1003969/habayit-hayehudi-to-join-likud-government |archive-date=5 September 2012 |url-status=dead}}</ref>
+
+On 30 March, in accordance with the Israeli [[Basic Laws of Israel|Basic Law]],<ref>{{cite web |url=https://www.knesset.gov.il/laws/special/eng/basic14_eng.htm |title=Basic Law: the Government (2001) |website=The Knesset |access-date=4 September 2014}} 13(b): "Where the Knesset Member has formed a Government, he shall notify the President of the State and the Speaker of the Knesset to such effect, and the Speaker of the Knesset shall notify the Knesset and set a date for the presentation of the Government to the Knesset within seven days of such notification."</ref> Netanyahu informed Peres and acting [[List of Knesset speakers|Knesset speaker]], [[Michael Eitan]], that he was able to form a government and the Knesset was set to convene on 31 March 2009, in order to vote on the government in a "Vote of Confidence" and to be sworn in thereafter.<ref>{{cite news|url=http://timesofindia.indiatimes.com/World/Netanyahu-government-to-be-sworn-in-on-March-31-/articleshow/4328872.cms |title=Netanyahu government to be sworn in on March 31 |newspaper=Times of India |url-status=dead |archive-url=https://web.archive.org/web/20090402151516/http://timesofindia.indiatimes.com/World/Netanyahu-government-to-be-sworn-in-on-March-31-/articleshow/4328872.cms |archive-date=2 April 2009}}</ref> The country's [[Thirty-second government of Israel|32nd government]] was approved that day by a majority of 69 lawmakers,<ref>{{cite news |url=https://www.ynet.co.il/articles/0,7340,L-3695323,00.html |title=ynet הכנסת אישרה: ממשלת נתניהו יצאה לדרך - חדשות היום |website=Yedioth Ahronoth.co.il |date=1995-06-20 |access-date=2010-06-27}}</ref> with [[United Torah Judaism]] joining the following day, expanding the coalition to 74 MKs.<ref>{{cite news |url=http://english.people.com.cn/90001/90777/90854/6627620.html |title=Israel's ruling coalition expands with another right-wing party |website=Xinhua |date=1 April 2009 |access-date=4 September 2014}}</ref>
+
+===Unity Government 2012===
+[[2012 Kadima leadership election|On 27 March 2012]], the opposition party Kadima held leadership primaries, pitting its leader Tzipi Livni against [[Shaul Mofaz]].<ref name="ynet">{{cite news |url=https://www.ynetnews.com/articles/0,7340,L-4177250,00.html|title=Livni moves up Kadima primary elections to March 27 |date=18 January 2012 |website=[[Yedioth Ahronoth]] |access-date=19 January 2012}}</ref> Mofaz won with 62% of the vote. Livni resigned from the Knesset in May 2012.<ref>{{cite news |url=https://www.bbc.com/news/world-middle-east-17908446 |title=Tzipi Livni resigns as member of Israeli parliament |work=BBC News |date=1 May 2012 |access-date=4 September 2014}}</ref>
+
+Earlier, Netanyahu defeated his rival [[Moshe Feiglin]], winning 77% of the vote in the primaries for the Likud leadership held on 31 January 2012.<ref name="israelhayom">{{cite news |url=http://www.israelhayom.com/site/newsletter_article.php?id=2956 |title=Likud primary results: Netanyahu 77%, Feiglin 23% |date=2 February 2012 |website=Israel Hayom |access-date=8 May 2012}}</ref>
+
+On the eve of 7 May 2012, after weeks of deliberation and rumours, Netanyahu called for an early general national election and proposed 4 September as the election day, a notion which seemed inevitable—but in a dramatic turn of events, that very night, he announced that he had forged a unity government with the Kadima Party, effectively retracting the earlier call for early elections. The next afternoon, Likud and Kadima signed a coalition agreement placing Kadima's 28 Knesset members in the government, with Mofaz appointed as Active Vice Premier (in case of Netanyahu's absence) and Minister Without Portfolio. This agreement bolstered the government to the widest government in Israel's history, with a coalition of 94 seats and an opposition of only 26.<ref name="ynet2">{{cite news |url=https://www.ynetnews.com/articles/0,7340,L-4226248,00.html |title=Netanyahu: Unity government will restore stability |date=8 May 2012 |website=[[Yedioth Ahronoth]] |access-date=8 May 2012}}</ref> However, on 17 July, Kadima voted to pull out of the coalition—which, all the same, retained a majority of seats even without that party. The reduced coalition was now divided between nationalist groups, such as [[Yisrael Beiteinu]], and [[Haredi]] groups, such as [[Shas]], which are on opposite sides of the universal draft issue. This led some commentators to suggest that the coalition's complete break-up was imminent, and that new elections would take place by January 2013.<ref name="kadimaout">{{cite magazine |author=Karl Vick |url=https://world.time.com/2012/07/17/kadimas-departure-leaves-netanyahus-coalition-at-odds-with-itself/|title=Kadima's Departure Leaves Netanyahu's Coalition at Odds with Itself |magazine=Time |date=2012-07-17 |access-date=2014-09-04}}</ref>
+
+==See also==
+*[[List of members of the eighteenth Knesset]]
+*[[2008 Israeli Labor Party primary]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.knesset.gov.il/elections18/heb/home.aspx Knesset site with official results] {{in lang|he}}
+*[http://www.mfa.gov.il/MFA/History/Modern+History/Historic+Events/Elections_in_Israel_February_2009.htm Elections in Israel - February 2009] from the [[Israel Ministry of Foreign Affairs]]
+*[https://news.bbc.co.uk/1/hi/world/middle_east/7877807.stm Where they stand: Israeli election 2009]
+*[http://www.youtube.com/watch?v=g-X3k0UNuhk Documentary about the election by KAN] [VPN needed with an Israeli IP address]
+*
+[https://elections.kaplanopensource.co.il/18/?lang=en Election results by localities]
+;Analysis
+*[https://web.archive.org/web/20090210130448/http://www.time.com/time/world/article/0,8599,1878052,00.html Israel's Elections: Making a Hard Right] By TIM MCGIRK, ''Time'' 8 Feb. 2009
+
+{{Israeli elections}}
+
+[[Category:2009 elections in Israel|Legislative]]
+[[Category:Legislative elections in Israel]]
+[[Category:February 2009 in Israel|Legislative]]
+[[Category:2009 elections in Asia|Israel]]

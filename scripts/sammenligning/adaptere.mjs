@@ -197,6 +197,35 @@ export const ADAPTERE = {
     };
   },
 
+  // ---------------- Midtøsten ----------------
+  376: () => {
+    const D = load("land/israel/data/israel.json");
+    const partier = {};
+    const valg = D.valg.map((e) => {
+      const stemmer = { andre: 0 }, mandater = {};
+      for (const l of e.lister) {
+        if (l.seter > 0 || l.stemmer / e.gyldige >= 0.01) {
+          stemmer[l.id] = l.stemmer;
+          if (l.seter) mandater[l.id] = l.seter;
+          partier[l.id] = { kort: l.navn, farge: D.familier[l.familie]?.farge ?? "#9a9a9a" };
+        } else stemmer.andre += l.stemmer;
+      }
+      return { id: e.id, år: e.år, dato: e.dato, seter: 120, stemmer, mandater, deltakelse: e.deltakelse ?? null };
+    });
+    return {
+      system: { type: "PRC", seter: 120, kretser: 1, metode: "Bader-Ofer (d'Hondt)", sperregrense: 3.25, utjevning: "én landsdekkende krets", effektivTerskel: 3.25, tekst: "Hele landet er én valgkrets med 120 seter. Sperregrense 3,25 % og restmandatavtaler mellom par av lister." },
+      perioder: [
+        { fra: 1949, til: 1949, type: "PRC", tekst: "Én landsdekkende krets, d'Hondt, 1 % sperregrense" },
+        { fra: 1951, til: 1969, type: "PRC", tekst: "Én landsdekkende krets, Hare-kvote og største rest, 1 %" },
+        { fra: 1973, til: 1988, type: "PRC", tekst: "Bader-Ofer (d'Hondt), 1 %" },
+        { fra: 1992, til: 2003, type: "PRC", tekst: "Bader-Ofer, 1,5 %" },
+        { fra: 2006, til: 2013, type: "PRC", tekst: "Bader-Ofer, 2 %" },
+        { fra: 2015, til: null, type: "PRC", tekst: "Bader-Ofer, 3,25 %" },
+      ],
+      partier: { ...partier, andre: { kort: "Andre", farge: "#9a9a9a" } }, andre: ["andre"], valg,
+    };
+  },
+
   // ---------------- Nord-Amerika ----------------
   124: () => {
     const D = load("land/canada/data/canada.json");

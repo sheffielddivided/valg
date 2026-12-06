@@ -1,0 +1,1280 @@
+{{short description|none}}
+{{Infobox legislative election
+| previous_election = [[1984 Israeli legislative election|1984]]
+| next_election = [[1992 Israeli legislative election|1992]]
+| election_date = 1 November 1988
+| outgoing_members = List of members of the eleventh Knesset
+| elected_members = List of members of the twelfth Knesset
+| seats_for_election = All 120 seats in the [[Knesset]]
+| majority_seats = 61
+| turnout = 79.66% ({{gain}} 0.88[[Percentage points|pp]])
+| country = Israel
+
+| party1 = Likud
+| leader1 = [[Yitzhak Shamir]]
+| seats1 = 40
+| last_election1 = 41
+| percentage1 = 31.07
+
+| party2 = Alignment (political party)
+| leader2 = [[Shimon Peres]]
+| seats2 = 39
+| last_election2 = 44
+| percentage2 = 30.02
+
+| party3 = Shas
+| leader3 = [[Yitzhak Peretz (politician born 1938)|Yitzhak Haim Peretz]]
+| seats3 = 6
+| last_election3 = 4
+| percentage3 = 4.72
+
+| party4 = Agudat Yisrael
+| leader4 = [[Moshe Ze'ev Feldman]]
+| seats4 = 5
+| last_election4 = 2
+| percentage4 = 4.50
+
+| party5 = Ratz (political party)
+| leader5 = [[Shulamit Aloni]]
+| seats5 = 5
+| last_election5 = 3
+| percentage5 = 4.27
+
+| party6 = National Religious Party
+| leader6 = [[Avner Hai Shaki]]
+| seats6 = 5
+| last_election6 = 4
+| percentage6 = 3.93
+
+| party7 = Hadash
+| leader7 = [[Meir Vilner]]
+| seats7 = 4
+| last_election7 = 4
+| percentage7 = 3.68
+
+| party8 = Tehiya
+| leader8 = [[Yuval Ne'eman]]
+| seats8 = 3
+| last_election8 = 4
+| percentage8 = 3.10
+
+| party9 = Mapam
+| leader9 = [[Yair Tzaban]]
+| seats9 = 3
+| last_election9 = 6
+| percentage9 = 2.47
+
+| party10 = Tzomet
+| leader10 = [[Rafael Eitan]]
+| seats10 = 2
+| last_election10 = 1
+| percentage10 = 1.99
+
+| party11 = Moledet
+| leader11 = [[Rehavam Ze'evi]]
+| seats11 = 2
+| last_election11 = new
+| percentage11 = 1.93
+
+| party12 = [[Shinui|Centre-Shinui]]
+| leader12 = [[Amnon Rubinstein]]
+| seats12 = 2
+| last_election12 = 3
+| percentage12 = 1.73
+
+| party13 = Degel HaTorah
+| leader13 = [[Avraham Ravitz]]
+| seats13 = 2
+| last_election13 = new
+| percentage13 = 1.50
+
+| party14 = Progressive List for Peace
+| leader14 = [[Mohammed Miari]]
+| seats14 = 1
+| last_election14 = 2
+| percentage14 = 1.48
+
+| party15 = Arab Democratic Party (Israel)
+| leader15 = [[Abdulwahab&nbsp;Darawshe]]
+| seats15 = 1
+| last_election15 = new
+| percentage15 = 1.18
+
+| before_election = [[Yitzhak Shamir]]
+| before_party = [[Likud]]
+| after_election = [[Yitzhak Shamir]]
+| after_party = [[Likud]]
+| title = [[Prime Minister of Israel|Prime Minister]]
+}}
+
+Legislative elections were held in [[Israel]] on 1 November 1988. Voter turnout was 80%.<ref>[[Dieter Nohlen]], Florian Grotz & Christof Hartmann (2001) ''Elections in Asia: A data handbook, Volume I'', p127 {{ISBN|0-19-924958-X}}</ref>
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the [[List of members of the eleventh Knesset|11th Knesset]].
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 1984 result
+! rowspan="2" |Seats at 1988<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Alignment (Israel)}};"|
+| [[Alignment (Israel)|Alignment]]
+| [[Social democracy]]<br>[[Labor Zionism]]
+| {{Script/Hebrew|אמת}}
+| [[Shimon Peres]]
+| style="text-align:center;" rowspan=2|34.9%{{efn|name=B|Mapam had been part of the Alignment since 1969, but the party broke away prior to the 1988 election as a gesture of disapproval of the national unity government with Likud.}}	
+| {{Composition bar|38|120|{{party color|Alignment (Israel)}}}}
+|{{Composition bar|38|120|{{party color|Alignment (Israel)}}}}
+|-
+| style="background:{{party color|Mapam}};"|
+| [[Mapam]]
+| [[Labor Zionism]]<br>[[Democratic socialism]]
+| {{Script/Hebrew|מפם}}
+| [[Yair Tzaban]]
+| {{Composition bar|6|120|{{party color|Mapam}}}}
+|{{Composition bar|5|120|{{party color|Mapam}}}}
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[National liberalism]]
+| {{Script/Hebrew|מחל}}
+| [[Yitzhak Shamir]]
+| style="text-align:center;" rowspan=1|31.9%
+| {{Composition bar|41|120|{{party color|Likud}}}}
+| {{Composition bar|43|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Tehiya}};"|
+| [[Tehiya]]
+| [[Ultranationalism]]<br>[[Revisionist Zionism]]
+| {{Script/Hebrew|ת}}
+| [[Yuval Ne'eman]]<br>[[Rafael Eitan]]
+| style="text-align:center;"|4.0%
+| {{Composition bar|5|120|{{party color|Tehiya}}}}
+|{{Composition bar|4|120|{{party color|Tehiya}}}}
+|-
+| style="background:{{party color|National Religious Party}};"|
+| [[National Religious Party|Mafdal]]
+| [[Religious Zionism]]
+| {{Script/Hebrew|ב}}
+| [[Yosef Burg]]
+| style="text-align:center;"|3.5%		
+| {{Composition bar|4|120|{{party color|National Religious Party}}}}
+|{{Composition bar|5|120|{{party color|National Religious Party}}}}
+|-
+| style="background:{{party color|Hadash}};"|
+| [[Hadash]]
+| [[Communism]]<br>[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Meir Vilner]]
+| style="text-align:center;"|3.4%	
+| {{Composition bar|4|120|{{party color|Hadash}}}}
+|{{Composition bar|5|120|{{party color|Hadash}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]<br>[[Populism]]
+| {{Script/Hebrew|שס}}
+| [[Yitzhak Peretz (politician born 1938)|Yitzhak Peretz]]
+| style="text-align:center;"|3.1%	
+| {{Composition bar|4|120|{{party color|Shas}}}}
+|{{Composition bar|3|120|{{party color|Shas}}}}
+|-
+| style="background:{{party color|Shinui}};"|
+| [[Shinui]] 
+| [[Liberalism]]<br>[[Centrism]]
+| {{Script/Hebrew|הן}}
+| [[Amnon Rubinstein]]
+| style="text-align:center;"|2.7%	
+| {{Composition bar|3|120|{{party color|Shinui}}}}
+|{{Composition bar|4|120|{{party color|Shinui}}}}
+|-
+| style="background:#C80004;"|
+| [[Ratz (political party)|Ratz]]
+| [[Progressivism]]<br>[[Secularism]]
+| {{Script/Hebrew|רצ}}
+| [[Shulamit Aloni]]
+| style="text-align:center;"|2.4%	
+| {{Composition bar|3|120|#C80004}}
+|{{Composition bar|4|120|#C80004}}
+|-
+| style="background:#0000FE;"|
+| [[Yahad (defunct political party)|Yahad]] 
+| [[Centrism]]
+| {{Script/Hebrew|ט}}
+| [[Ezer Weizman]]
+| style="text-align:center;"|2.2%
+| {{Composition bar|3|120|#0000FE}}
+|{{Composition bar|0|120|#0000FE}}
+|-
+| style="background:#9CB071;"|
+| [[Progressive List for Peace|PLP]]
+| [[Israeli–Palestinian peace process|Pacifism]]
+| {{Script/Hebrew|פ}}
+| [[Mohammed Miari]]
+| style="text-align:center;"|1.8%	
+| {{Composition bar|2|120|#9CB071}}
+|{{Composition bar|2|120|#9CB071}}
+|-
+| style="background:{{party color|Agudat Yisrael}};"|
+| [[Agudat Yisrael]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Avraham Yosef Shapira]]
+| style="text-align:center;"|1.7%	
+| {{Composition bar|2|120|{{party color|Agudat Yisrael}}}}
+|{{Composition bar|2|120|{{party color|Agudat Yisrael}}}}
+|-
+| style="background:#2F4F4F;"|
+| [[Morasha]]
+| [[Religious conservatism]]<br>[[Social conservatism]]
+| {{Script/Hebrew|עד}}
+| [[Haim Drukman]]
+| style="text-align:center;"|1.6%	
+| {{Composition bar|2|120|#2F4F4F}}
+|{{Composition bar|1|120|#2F4F4F}}
+|-
+| style="background:{{party color|Tzomet}};"|
+| [[Tzomet]]
+| [[Agrarianism]]<br>[[Zionism]]
+| {{Script/Hebrew|ץ}}
+| [[Rafael Eitan]]
+| style="text-align:center;"|-
+| {{Composition bar|0|120|{{party color|Tzomet}}}}
+|{{Composition bar|1|120|{{party color|Tzomet}}}}
+|-
+| style="background:#5294AE;"|
+| [[Tami (political party)|Tami]]
+| [[Religious Zionism]]<br>[[Economic egalitarianism]]
+| {{Script/Hebrew|ני}}
+| [[Aharon Abuhatzira]]
+| style="text-align:center;"|1.5%		
+| {{Composition bar|1|120|#5294AE}}
+|{{Composition bar|0|120|#5294AE}}
+|-
+| style="background:#FFD700;"|
+| [[Kach and Kahane Chai|Kach]]{{efn|name=kahane|Kach was disqualified from running in the 1988 elections for violation of the amended Basic Law: the Knesset.}}
+| [[Religious Zionism]]<br>[[Kahanism]]
+| {{Script/Hebrew|כך}}
+| [[Meir Kahane]]
+| style="text-align:center;"|1.2%	
+| {{Composition bar|1|120|#FFD700}}
+|{{Composition bar|1|120|#FFD700}}
+|-
+| style="background:{{party color|National List}};"|
+| [[Ometz (political party)|Ometz]]
+| [[National liberalism]]
+| {{Script/Hebrew|יש}}
+| [[Yigal Hurvitz]]
+| style="text-align:center;"|1.2%	
+| {{Composition bar|1|120|{{party color|National List}}}}
+|{{Composition bar|0|120|{{party color|National List}}}}
+|-
+| style="background:#009900;"|
+| [[Arab Democratic Party (Israel)|Mada]]
+| [[Israeli Arab]] interests
+| {{Script/Hebrew|ע}}
+| [[Abdulwahab Darawshe]]
+| style="text-align:center;"|-	
+| {{Composition bar|0|120|#009900}}
+|{{Composition bar|1|120|#009900}}
+|-
+| style="background:#c0c0c0;"|
+| [[Independent politician|Independent]]
+| -
+| -
+| -
+| style="text-align:center;"|-	
+| {{Composition bar|0|120|#c0c0c0}}
+|{{Composition bar|1|120|#c0c0c0}}
+|}
+
+==Campaign==
+{{see also|Party lists for the 1988 Israeli legislative election}}
+
+On 8 October 1988, the Alignment leader [[Shimon Peres]] visited the Likud stronghold [[Beit Shemesh]], near Jerusalem. There, he was greeted by a mob of angry protesters, who called him "Peres [[Yasser Arafat|Arafat]]", a "traitor", and a "maniac", and threw buckets of cold water at him, forcing dozens of police officers being called to guide Peres away from the demonstrators.<ref name=":4">{{Cite news |date=9 October 1988 |title=Beit-Shemesh 88: This time Peres gets a rude awakening! |url=https://www.nli.org.il/en/newspapers/hadashot/1988/10/09/01/article/32/?srpos=21&e=01-01-1984-31-12-1988--en-20--21-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Hadashot}}</ref>
+
+On the same day, Ratz's Yossi Sarid unsuccessfully testified to the Central Elections Committee to block the ultranationalist pro-transfer Moledet party from running, while the Progressive leader Muhammad Miari demanded to disqualify Moledet, Tehiya and Tzomet. This came as the Justice Minister [[Avraham Sharir]] (Likud) tried to get Miari arrested for meeting with [[Yasser Arafat]].<ref name=":4" />
+
+Ratz's surge in the polls caused fear among the right-wing parties. Likud's youth wing handed out letters saying, "If you want a big strong Ratz, but in opposition, vote for Ratz, but if you want a smaller Ratz, but in government, vote for the Alignment."<ref name=":4" />
+
+During the campaign, left-wing parties were in a state of conflict. Mapam and Ratz rejected the possibility of running on a joint list.<ref>{{Cite news |last=Yerushalmi |first=Shalom |date=26 February 1988 |title=Renewed initiative to unite Mapam and Ratz |url=https://www.nli.org.il/he/newspapers/kolhair/1988/02/26/01/article/55/?srpos=24&e=-------he-20--21--img-txIN%7CtxTI-%09+%D7%A8%D7%A6+%D7%9E%D7%A4%D7%9D%E2%80%8E+----1988---------1 |work=Kol Ha'ir |pages=20}}</ref> When Ratz signed a surplus vote agreement with the Alignment, Mapam accused Ratz of wanting to "remove Mapam from the political scene", to which Ratz leader [[Shulamit Aloni]] responded by saying that "Mapam's panic is understandable. It is a spoiled party, rich in assets and jobs, which fears any young, fresh organization without vested economic interests that comes to fight with clean hands." She also highlighted the inevitability of the two parties becoming allies, comparing Mapam to the biblical character [[Saul]] throwing his spear at [[David]].<ref>{{Cite news |last=Verter |first=Yossi |date=17 August 1988 |title=Mapam: Ratz wants to eliminate us |url=https://www.nli.org.il/he/newspapers/hadashot/1988/08/17/01/article/46/?srpos=1&e=-------he-20--1--img-txIN%7CtxTI-%09+%D7%A8%D7%A6+%D7%9E%D7%A4%D7%9D%E2%80%8E+----1988---------1 |work=Hadashot |pages=4}}</ref> Further to the left, there was outright hostility between the Progressive List for Peace and Hadash, resulting in physical altercations between their activists.<ref name="merip">{{Cite web |date=1989-03-09 |title=The Elections, the Peace Camp and the Left - MERIP |url=https://www.merip.org/1989/03/the-elections-the-peace-camp-and-the-left/ |access-date=2025-12-30 |website=Middle East Research and Information Project |language=en}}</ref>
+
+The PLP criticised [[Ratz (political party)|Ratz]] for giving its 'unconditional' support to [[Shimon Peres]]'s bid to become prime minister, while ignoring the fact that Peres was set to appoint [[Yitzhak Rabin]], who the PLP called 'a minister of blood and gore', as Defense Minister. The PLP criticised Ratz, Hadash, [[Mapam]] and [[Shinui]] for not assembling a coherent singular force for peace in the Knesset. The PLP also stated they would not support a Peres-led government if it was not up to their standards.<ref>{{Cite news |title=Advertisement by the Progressive List For Peace |url=https://www.nli.org.il/en/newspapers/kolhair/1988/10/07/01/article/127.1/?srpos=20&e=-------en-20--1--img-txIN%7CtxTI-%D7%97%D7%93%D7%B4%D7%A9+AND+%D7%94%D7%A8%D7%A9%D7%99%D7%9E%D7%94+%D7%94%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%AA+%D7%9C%D7%A9%D7%9C%D7%95%D7%9D----1988---------1 |work=[[Kol Ha'ir]] |pages=57 |language=Hebrew |ref=plp7oct}}</ref>
+
+The [[Jericho bus firebombing]], which killed an Israeli mother and her three children, galvanised voters to force a last-minute swing to the right, just when the Alignment was gaining on the Likud in polls.<ref name="Israeli Election">Meisels, Andrew and Gradstein, Linda (November 1, 1988) [http://articles.sun-sentinel.com/1988-11-01/news/8803040044_1_labor-party-west-bank-israeli "Firebombing Of Bus May Tilt Israeli Election To The Right"] {{Webarchive|url=https://web.archive.org/web/20181007073709/http://articles.sun-sentinel.com/1988-11-01/news/8803040044_1_labor-party-west-bank-israeli|date=October 7, 2018}}, ''Sun Sentinel''</ref><ref>(December 9, 1988) [https://www.nytimes.com/1988/12/09/world/a-year-of-palestinian-revolt.html "A Year of Palestinian Revolt"], ''The New York Times''</ref><ref name="BrinkleyAttackByArabs">{{cite news|last1=Brinkley|first1=Joel|title=Campaign in Israel Eclipsed by Deaths In Attack by Arabs|url=https://www.nytimes.com/1988/11/01/world/campaign-in-israel-eclipsed-by-deaths-in-attack-by-arabs.html|accessdate=May 2, 2017|newspaper=The New York Times|date=November 1, 1988}}</ref><ref name="FrankelFirebombingDeathsStunIsraelis">{{cite news|last1=Frankel|first1=Glenn|title=Firebombing Deaths Stun, Anger Israelis|url=https://www.washingtonpost.com/archive/politics/1988/11/01/firebombing-deaths-stun-anger-israelis/f3ce40d5-d861-4e3f-83b0-91065dc4d695/|accessdate=May 2, 2017|newspaper=The Washington Post|date=November 1, 1988}}</ref>
+
+=== Party slogans ===
+
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Party or alliance
+!Original slogan<ref>{{cite web |title=סיסמאות בפוליטיקה הישראלית |url=https://he.wikiquote.org/wiki/%D7%A1%D7%99%D7%A1%D7%9E%D7%90%D7%95%D7%AA_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA |website=Hebrew Wikiquote |access-date=28 December 2025}}</ref>
+!English translation
+!Refs
+|-
+| style="color:inherit;background:{{party color|Likud}}" |
+| Likud
+| "{{Script/Hebrew|͏͏͏͏͏͏͏͏͏͏͏͏רק הליכוד יכול}}"
+| "Only the Likud can"
+| <ref name="eph88">{{Cite web |title=כרוזים וכרזות בחירות 1988 |url=https://web.nli.org.il/sites/nli/hebrew/collections/treasures/elections/elections_materials/pages/elect_ephemera_1988.aspx |access-date=2025-12-23 |website=web.nli.org.il |language=he-IL}}</ref>
+|-
+| width="1" style="color:inherit;background:{{party color|Alignment (Israel)}}" |
+| Alignment
+| "{{Script/Hebrew|המערך, הדרך לפריצת דרך}}"
+| "The Alignment, the path to a breakthrough"
+| <ref name="eph88"/>
+|-
+| style="color:inherit;background:{{party color|National Religious Party}}" |
+|Mafdal
+|{{Script/Hebrew|"צריך אמונה במדינה"}}
+|"We need faith in the country"
+|
+|-
+| style="color:inherit;background:{{party color|Mapam}}" |
+| Mapam
+| "{{Script/Hebrew|הפעם מפם}}"
+| "This time, Mapam"
+| <ref name="eph88"/>
+|-
+| style="color:inherit;background:{{party color|Hadash}}" |
+| Hadash
+| "{{Script/Hebrew|שתי מדינות לשני העמים}}"
+| "Two states for two peoples"
+| <ref name="eph88"/>
+|-
+| style="color:inherit;background:{{party color|Ratz (political party)}}" |
+| Ratz
+| "{{Script/Hebrew|העובדות מצביעות רצ}}"
+| "The facts point to Ratz"
+| <ref>{{Cite web |title=סיסמת הבחירות העובדות מצביעות רצ ⁨מעריב⁩ 12 אוגוסט 1988 אוסף העיתונות הספרייה הלאומית |url=https://www.nli.org.il/he/newspapers/mar/1988/08/12/01/article/55 |access-date=2025-12-23 |website=www.nli.org.il |language=he}}</ref>
+|-
+| style="color:inherit;background:{{party color|Shinui}}" |
+|Shinui
+|{{Script/Hebrew|"יש פתרון שפוי- המרכז: שינוי!"}}
+|"There is a sensible solution, the centre - Shinui!"
+|
+|-
+| style="color:inherit;background:{{party color|Tehiya}}" |
+|Tehiya
+|"{{Script/Hebrew|זה הזמן להתעורר לתחייה}}"
+|"It's time to wake up to Tehiya [a revival]"
+|
+|-
+| style="color:inherit;background:{{party color|Tzomet}}" |
+|Tzomet
+|"{{Script/Hebrew|כל הדרכים מובילות לצומת}}"
+|"All roads lead to Tzomet [crossroad]"
+|
+|-
+| style="color:inherit;background:{{party color|Moledet}}" |
+|Moledet
+|{{Script/Hebrew|"מולדת יש רק אחת"}}
+|"There is only one homeland"
+|
+|-
+| style="color:inherit;background:{{party color|Degel HaTorah}}" |
+|Degel HaTorah
+|{{Script/Hebrew|"הפעם יש ברירה- דגל התורה"}}
+|"This time there is a choice - Degel HaTorah"
+|
+|}
+
+=== Debates ===
+{| class="wikitable" style="font-size:85%; line-height:15px; text-align:center;"
+! rowspan="3" |Date
+! rowspan="3" |Organizer
+! rowspan="3" |Moderator
+! colspan="14" | {{Colors|black|#90FF90|&nbsp;P&nbsp;}} Present &nbsp; {{Colors|black|#CCFFCC|&nbsp;I&nbsp;}} Invitee&nbsp;{{Colors|black|#FFD0D0|&nbsp;N&nbsp;}} Non-invitee&nbsp;
+|-
+! scope="col" style="width:5em;" |[[Likud]]
+! scope="col" style="width:5em;" |[[Alignment (Israel)|Alignment]]
+! rowspan="2" |Refs
+|-
+! style="background:{{party color|Likud}}" |
+! style="background:{{party color|Alignment (Israel)}}" |
+|-
+|
+|
+|
+| style="background:#90FF90" |'''P'''<br />[[Yitzhak Shamir]]
+| style="background:#90FF90" |'''P'''<br />[[Shimon Peres]]
+|<ref>{{cite web | url=https://www.youtube.com/watch?v=SmgAh-mXzRg | title=עימות בחירות 1988 | website=[[YouTube]] }}</ref>
+|}
+
+=== Surplus-vote agreements ===
+{{further|D'Hondt method}}
+
+Two parties could make a [[Apparentment#Israel|surplus-vote agreement]] so that they were considered to be running on a joint list when leftover seats were distributed. The [[Hagenbach-Bischoff system|Bader–Ofer method]] favors larger lists, meaning that a joint list is more likely to receive leftover seats than each list would individually. If such a joint list were to receive a leftover seat, the Bader–Ofer method would be applied a second time to determine which of the parties that make up the joint list would receive it.<ref>[https://www.knesset.gov.il/lexicon/eng/seats_eng.htm The Distribution of Knesset Seats Among the Lists – the Bader-Offer Method], [[Knesset]] website</ref> The following agreements were signed by parties prior to the election:<ref>{{Cite book |url=https://www.nevo.co.il/law_html/Law10/YALKUT-3588.pdf |title=Publications Notebook 3588 |pages=170 |chapter=Notice regarding communications between the lists of candidates for the Knesset}}</ref>
+
+* Alignment-Ratz
+* Shas-Degel HaTorah
+* Mapam-Shinui
+* Likud-Tehiya
+* The Movement for a Just Society - Yemenite Association in Israel
+
+== Opinion polls ==
+
+The [[Israel Broadcasting Authority]] separated the parties into two blocs:
+* Left-wing:
+** Jewish: Alignment, Ratz, Mapam, Shinui, ''Meimad''
+** Arab: Hadash, PLP, Mada
+* Right-wing: 
+** Secular: Likud, Tehiya, Tzomet, Moledet. [[Hadashot]] also included Kach in this grouping.
+** Religious: Agudat Yisrael, Shas, Degel HaTorah, Mafdal, Morasha (dropped out in August 1988).
+
+Ometz dissolved into Likud, and Yahad ran as part of the Alignment.
+
+Ma'ariv polled Morasha together with Mafdal.<ref name="maariv101988">{{cite news |title=Polls: Likud Leads |url=https://www.nli.org.il/he/newspapers/mar/1988/10/07/01/article/38/?e=-------he-20--1--img-txIN%7CtxTI--------------1 |access-date=18 February 2026 |work=Ma'ariv |date=7 October 1988}}</ref>
+=== Seat projections ===
+'''Note:''' Political blocs do not necessarily determine the exact makeup of post-election coalitions. Hadashot published polls in percentages, which have been approximated into seat totals through the [[D'Hondt method]], assuming surplus-vote agreements stay the same when possible.<ref name=":0">{{Cite web |date=14 October 1988 |title=Survey Results, Likud To Form Government |url=https://www.nli.org.il/he/newspapers/hadashot/1988/10/14/01/article/77 |access-date=2025-12-23 |website=Hadashot |language=he}}</ref>
+
+Some polls gave certain seat totals as a range of numbers, for which the average has been given.
+{| class="wikitable sortable" style="text-align:center; font-size:90%"
+! rowspan="2" |Date
+! rowspan="2" style="text-align:left;" |Poll client
+! class="sortable" style="width:45px;" |Likud
+! class="sortable" style="width:45px;" |Alignment
+! class="sortable" style="width:45px;" |Mapam
+! class="sortable" style="width:45px;" |Tehiya
+! class="sortable" style="width:45px;" |Tzomet
+! class="sortable" style="width:45px;" |Hadash
+! class="sortable" style="width:45px;" |PLP
+! class="sortable" style="width:45px;" |Mada
+! class="sortable" style="width:45px;" |Shinui
+! class="sortable" style="width:45px;" |Ratz
+! class="sortable" style="width:45px;" |Morasha
+! class="sortable" style="width:45px;" |Mafdal
+! class="sortable" style="width:45px;" |Shas
+! class="sortable" style="width:45px;" |Agudat Yisrael
+! class="sortable" style="width:45px;" |Degel
+! class="sortable" style="width:45px;" |Kach
+! class="sortable" style="width:45px;" |Moledet
+!Meimad
+! class="sortable" style="width:45px;" |Others
+! rowspan="2" class="sortable" style="width:45px;" |Lead
+! class="sortable" style="width:45px;" |Left
+! class="sortable" style="width:45px;" |Right
+! rowspan="2" class="sortable" style="width:45px;" |'''Lead'''
+|-
+! class="sortable" style="color:inherit;background:{{party color|Likud}};" |
+! class="sortable" style="color:inherit;background:{{party color|Alignment (Israel)}};" |
+! class="sortable" style="color:inherit;background:{{party color|Mapam}};" |
+! class="sortable" style="color:inherit;background:{{party color|Tehiya}};" |
+! class="sortable" style="color:inherit;background:{{party color|Tzomet}};" |
+! class="sortable" style="color:inherit;background:{{party color|Hadash}};" |
+! class="sortable" style="color:inherit;background:{{party color|Progressive List for Peace}};" |
+! class="sortable" style="color:inherit;background:{{party color|Arab Democratic Party (Israel)}};" |
+! class="sortable" style="color:inherit;background:{{party color|Shinui}};" |
+! class="sortable" style="color:inherit;background:{{party color|Ratz (political party)}};" |
+! class="sortable" style="color:inherit;background:#2F4F4F " |
+! class="sortable" style="color:inherit;background:{{party color|National Religious Party}};" |
+! class="sortable" style="color:inherit;background:{{party color|Shas}};" |
+! class="sortable" style="color:inherit;background:{{party color|Agudat Yisrael}};" |
+! class="sortable" style="color:inherit;background:{{party color|Degel HaTorah}};" |
+! class="sortable" style="color:inherit;background:{{party color|Kach (political party)}};" |
+! class="sortable" style="color:inherit;background:{{party color|Moledet}};" |
+!
+! class="sortable" style="color:inherit;background:#999999;" |
+! class="sortable" style="color:inherit;background:{{party color|Israeli Labor Party}};" |
+! class="sortable" style="color:inherit;background:{{party color|Likud}};" |
+|-
+| colspan="2" |Final results
+! style="background:{{party color|Likud}}; color:#fff;" |'''40'''
+|39
+|3
+|3
+|2
+|4
+|1
+|1
+|2
+|5
+| rowspan="9" |''defunct''
+|5
+|6
+|5
+|2
+| rowspan="7" | ''banned''
+|2
+|0
+|0
+! style="background:{{party color|Likud}}; color:#fff;" |'''1'''
+|50
+! style="background:{{party color|Likud}}; color:#fff;" |'''70'''
+|20
+|-
+|{{date|1 November 1988}}
+|Exit poll on [[Channel 1 (Israel)|Channel 1]]<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=WG_BoZJyZyo |title=1988 Election Broadcast |date=1988-11-01 |last=Broadcasting Authority |first=Israeli |type=Television production |language=Hebrew |access-date=2026-02-18 |via=YouTube}}</ref>
+|'''40'''
+|'''40'''
+|3
+|3
+|2
+|5
+|2
+|0
+|2
+|6
+|5
+|5
+|2
+|1
+|2
+|0
+|0
+|Tie
+|58
+|'''62'''
+|4
+|-
+|{{date|30 October 1988}}
+|Smith Research Center<ref>{{Cite news |date=29 September 1989 |title=The bloody attacks that preceded the elections - the car bomb in southern Lebanon and the Molotov cocktail in Jericho - tipped the scales |url=https://www.nli.org.il/en/newspapers/hadashot/1989/09/29/01/article/95/?srpos=3&e=-------en-20--1--img-txIN%7CtxTI-%D7%9C%D7%99%D7%9B%D7%95%D7%93+AND+%D7%A1%D7%A7%D7%A8----1989---------1 |work=Hadashot}}</ref>
+|40
+|'''41'''
+|3
+|6
+|N/A
+|N/A
+|N/A
+|N/A
+|N/A
+|6
+|N/A
+|5
+|N/A
+|N/A
+|1
+|0
+|N/A
+|1
+|N/A
+|N/A
+|N/A
+|-
+|28 October 1988
+|Tazpit Institute<ref name=":2">{{Cite news |date=28 October 1988 |title=Conflicting predictions in election polls |url=https://www.nli.org.il/en/newspapers/mar/1988/10/28/01/article/12/?srpos=8&e=01-01-1984-31-12-1988--en-20--1-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Ma'ariv}}</ref>
+|40
+|'''43'''
+|2
+|5
+|1
+|6
+| colspan="2" |2
+|2
+|7
+|3
+|3
+|2
+|1
+|1
+|1
+|0
+|3
+|'''63'''
+|57
+|6
+|-
+|28 October 1988
+|[[Modi'in Ezrachi]]<ref name=":2" />
+|43
+|33
+|3
+|8
+|2
+| colspan="3" |8
+|1
+|8
+|5
+|4
+|2
+|1
+|1
+|1
+|0
+|10
+|55
+|65
+|10
+|-
+|28 October 1988
+|Israel Research Institute<ref name=":2" />
+|40
+|'''42'''
+|2
+|7
+|1.5
+|4
+| colspan="2" |3.5
+|1
+|6
+|3.5
+|4
+|2
+|1.5
+|1.5
+|1.5
+|0
+|2
+|60
+|60
+|Tie
+|-
+|21 October 1988
+|Israel Research Institute<ref name=":3">{{Cite news |date=21 October 1988 |title=Percentage of undecided voters dropped; tie between voters |url=https://www.nli.org.il/en/newspapers/mar/1988/10/21/01/article/8/?srpos=14&e=01-01-1984-31-12-1988--en-20--1-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Ma'ariv}}</ref>
+|40
+|'''42'''
+|2
+|7
+|1
+| colspan="3" |6
+|1.5
+|6.5
+|3.5
+|3.5
+|2
+|1.5
+|N/A
+|0.5
+|1.5{{Efn|[[Gil (political party)|Pensioners]] - 1.5}}
+|2
+|58.5
+|'''60'''
+|1.5
+|-
+|20 October 1988
+|[[Modi'in Ezrachi]]<ref name=":3" />
+|'''40'''
+|33
+|3
+|7
+|2
+| colspan="3" |8
+|1
+|9
+|5
+|3
+|2
+|1
+|5
+|N/A
+|N/A
+|0
+|7
+|54
+|'''66'''
+|12
+|-
+|6-10 October 1988
+|[[Hadashot]]<ref>{{Cite news |date=14 October 1988 |title=Survey |url=https://www.nli.org.il/en/newspapers/hadashot/1988/10/14/01/article/4/?srpos=16&e=01-01-1984-31-12-1988--en-20--1-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Hadashot}}</ref>
+|38
+|'''44'''
+|2
+|6
+|1
+|4
+|2
+|2
+|2
+|7
+|5
+|2
+| colspan="2" |2
+|1
+|1
+|1
+|0
+|6
+|'''63'''
+|57
+|6
+|-
+| colspan="2" |4 October 1988
+| colspan="23" |The Central Elections Committee forbids Kach from running in the election
+|-
+|2-8 October 1988<ref name=":0" />
+|[[Hadashot]]
+|'''41'''
+|38
+|2
+|7
+|3
+| colspan="3" |6
+|2
+|4
+| rowspan="5" |''defunct''
+| colspan="4" |10
+|6
+|N/A
+|N/A
+|N/A
+|3
+|52
+|'''68'''
+|16
+|-
+|{{date|October 1988}}<ref name="maariv101988" />
+|[[Maariv (newspaper)|Maariv]]
+|'''41'''
+|34
+|2
+|7
+|2
+| colspan="3" |8
+|1
+|8
+|4
+|3
+|3
+|N/A
+|6
+|N/A
+|1
+|N/A
+|7
+|54
+|66
+|12
+|-
+|26 August-8 October 1988<ref name=":0" />
+|[[Hadashot]]
+|'''39'''
+|37
+|2
+|7
+|3
+| colspan="3" |7
+|2
+|7
+| colspan="4" |8
+|8
+|0
+|N/A
+|0
+|'''2'''
+|55
+|'''65'''
+|10
+|-
+|23 September 1988<ref name=":1">{{Cite news |date=23 September 1988 |title=Survey |url=https://www.nli.org.il/en/newspapers/hadashot/1988/09/23/01/article/9/?srpos=24&e=-------en-20--21-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93----1988---------1 |work=Hadashot}}</ref>
+|Hadashot
+|'''43'''
+|39
+|2
+|6
+|1
+|4
+|2
+|1
+|2
+|6
+|6
+|3
+|2
+|N/A
+|2
+|N/A
+|1
+|0
+|'''4'''
+|'''61'''
+|59
+|2
+|-
+|August-5 September 1988<ref>{{Cite news |last=Kristal |first=Hanan |date=6 September 1988 |title=Alignment - 46 Likud - 36 |url=https://www.nli.org.il/en/newspapers/hadashot/1988/09/06/01/article/8/?srpos=2&e=-------en-20--1--img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Hadashot}}</ref>
+|Hadashot
+|36
+|'''46'''
+|2
+|4
+|3
+| colspan="2" |7
+|N/A
+|2
+|7
+|4
+|3
+|2
+|N/A
+|2
+|1
+|1
+|0
+|'''10'''
+|'''63'''
+|57
+|6
+|-
+|May-October 1988<ref name=":0" />
+|[[Hadashot]]
+|'''39'''
+|'''39'''
+|2
+|8
+|3
+| colspan="3" |7
+|1
+|8
+| colspan="5" |9
+|4
+|N/A
+|N/A
+|0
+|Tie
+|57
+|'''63'''
+|6
+|-
+|{{date|August 1988}}<ref name="maariv101988" />
+|[[Maariv (newspaper)|Maariv]]
+|'''42'''
+|34
+|2
+|7
+|1
+| colspan="3" |7
+|2
+|6
+| colspan="2" |5
+|4
+|3
+|N/A
+|7
+|N/A
+|N/A
+|0
+|8
+|51
+|69
+|18
+|-
+|{{date|July 1988}}<ref name="maariv101988" />
+|[[Maariv (newspaper)|Maariv]]
+|'''41'''
+|35
+|2
+|7
+|3
+| colspan="3" |7
+|2
+|7
+| colspan="2" |4
+|3
+|3
+|N/A
+|6
+|N/A
+|N/A
+|0
+|6
+|53
+|'''67'''
+|14
+|-
+|June 1988<ref name=":1" />
+|Hadashot
+|40
+|'''45'''
+|1
+|7
+|1
+|4
+|2
+|N/A
+|2
+|5
+|N/A
+|5
+|3
+|3
+|N/A
+|2
+|N/A
+|N/A
+|0
+|5
+|59
+|'''61'''
+|2
+|-
+|March 1988<ref name=":1" />
+|Hadashot
+|'''44'''
+|41
+|1
+|6
+|1
+|4
+|2
+|N/A
+|2
+|6
+|N/A
+|5
+|4
+|2
+|N/A
+|2
+|N/A
+|N/A
+|0
+|3
+|56
+|'''64'''
+|8
+|-
+| colspan="2" |15 February 1988
+| colspan="23" |[[Abdulwahab Darawshe]] leaves the Alignment to establish the [[Arab Democratic Party (Israel)|Arab Democratic Party]] (Mada)
+|-
+|January 1988<ref name=":1" />
+|Hadashot
+|38
+|'''44'''
+|1
+|5
+|1
+|4
+|2
+| rowspan="2" |''not founded''
+|2
+|6
+|N/A
+|6
+|5
+|3
+|N/A
+|4
+|N/A
+|N/A
+|0
+|'''6'''
+|59
+|'''61'''
+|2
+|-
+|25 December 1987<ref>{{Cite news |date=25 December 1987 |title=Survey |url=https://www.nli.org.il/en/newspapers/hadashot/1987/12/25/01/article/8/?srpos=43&e=01-01-1984-31-12-1988--en-20--41-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Hadashot}}</ref>
+|Hadashot
+|37
+|'''46'''
+|1
+|6
+|N/A
+| colspan="2" |6
+|3
+|5
+|N/A
+|5
+|5
+|2
+|''not founded''
+|2
+|''not founded''
+|''not founded''
+|0
+|11
+|'''61'''
+|59
+|2
+|-
+| colspan="2" |December 1987
+| colspan="23" |Tzomet splits from Tehiya and becomes an independent party again
+|-
+|June 1987<ref>{{Cite news |date=3 July 1987 |title=Moderate rise for Likud and moderate decline for Alignment |url=https://www.nli.org.il/en/newspapers/mar/1987/07/03/01/article/45/?srpos=51&e=01-01-1984-31-12-1988--en-20--41-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Ma'ariv}}</ref>
+|Ma'ariv
+|36
+|'''46'''
+|2
+| colspan="2" |8
+| colspan="2" |6
+| rowspan="4" |''not founded''
+|2
+|5
+|N/A
+|4
+|4
+|2
+| rowspan="4" |''not founded''
+|5
+| rowspan="4" |''not founded''
+| rowspan="4" |''not founded''
+|0
+|10
+|'''61'''
+|59
+|2
+|-
+|March 1987<ref>{{Cite news |date=21 April 1987 |title=Big parties won't benefit from elections now |url=https://www.nli.org.il/en/newspapers/mar/1987/04/21/01/article/19/?srpos=52&e=01-01-1984-31-12-1988--en-20--41-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Ma'ariv}}</ref>
+|Ma'ariv
+|35
+|'''48'''
+|2
+| colspan="2" |7
+| colspan="2" |6
+|2
+|4
+|N/A
+|6
+|4
+|2
+|4
+|0
+|13
+|'''62'''
+|58
+|4
+|-
+|27 January 1987<ref name=":5">{{Cite news |date=27 January 1987 |title=The gap between the Alignment and Likud has narrowed; Tehiya has established itself as the third largest party |url=https://www.nli.org.il/en/newspapers/mar/1987/01/27/01/article/13/?srpos=55&e=01-01-1984-31-12-1988--en-20--41-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Ma'ariv}}</ref>
+|Ma'ariv
+|34
+|'''53'''
+|2
+| colspan="2" |6
+| colspan="2" |6
+|3
+|5
+|N/A
+|4
+|4
+|1
+|2
+|0
+|19
+|'''67'''
+|53
+|14
+|-
+|July 1986<ref name=":5" />
+|Ma'ariv
+|32
+|'''51'''
+|2
+| colspan="2" |9
+| colspan="2" |6
+|2
+|6
+|1
+|4
+|3
+|2
+|2
+|0
+|19
+|'''67'''
+|53
+|14
+|-
+| colspan="2" |June 1986
+| colspan="23" |Tzomet folds into Tehiya
+|-
+|28 February 1986<ref name=":6">{{Cite news |title=The Alignment maintains its strength and a major decline for Kahane |url=https://www.nli.org.il/en/newspapers/mar/1986/02/28/01/article/12/?srpos=59&e=01-01-1984-31-12-1988--en-20--41-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Ma'ariv}}</ref>
+|Ma'ariv
+|30
+|'''55'''
+|2
+| colspan="2" |7
+| colspan="2" |6
+| rowspan="4" |''not founded''
+|1
+|5
+|1
+|4
+|4
+|2
+| rowspan="4" |''not founded''
+|2
+| rowspan="4" |''not founded''
+| rowspan="4" |''not founded''
+|0
+|25
+|'''69'''
+|51
+|18
+|-
+|November 1985<ref name=":6" />
+|Ma'ariv
+|32
+|'''53'''
+|1
+| colspan="2" |8
+| colspan="2" |6
+|2
+|4
+|1
+|3
+|3
+|2
+|5
+|0
+|21
+|'''66'''
+|54
+|12
+|-
+|September 1985<ref name=":6" />
+|Ma'ariv
+|30
+|'''51'''
+|1
+| colspan="2" |8
+| colspan="2" |6
+|1
+|7
+|1
+|3
+|3
+|2
+|7
+|0
+|21
+|'''66'''
+|54
+|12
+|-
+|9 August 1985<ref>{{Cite news |date=9 August 1985 |title=Polll |url=https://www.nli.org.il/en/newspapers/hadashot/1985/08/09/01/article/2/?srpos=62&e=01-01-1984-31-12-1988--en-20--61-byDA.rev-img-txIN%7CtxTI-%D7%A1%D7%A7%D7%A8++AND+%D7%9C%D7%99%D7%9B%D7%95%D7%93-------------1 |work=Hadashot}}</ref>
+|Hadashot
+|33
+|'''51'''
+|1
+| colspan="2" |6
+|6{{Efn|Unknown if figure includes Progressives}}
+|N/A
+|2
+|4
+|1
+|4
+|2
+|2
+|5.5
+|2.5{{Efn|Tami - 1}}
+|18
+|'''64'''
+|54.5
+|9.5
+|-
+| colspan="2" |11 June 1985
+| colspan="23" |[[HaBonim train-bus collision]], 22 (mostly children) killed, Shas blames the victims for violating [[Shabbat]], leading to public outrage<ref>{{Cite news |date=30 June 1985 |title=This disaster, for what? |url=https://www.nli.org.il/en/newspapers/hadashot/1985/06/30/01/article/59/?srpos=5&e=-------en-20-hadashot-1-byDA.rev-img-txIN%7CtxTI-%D7%A4%D7%A8%D7%A5++AND+%D7%94%D7%91%D7%95%D7%A0%D7%99%D7%9D----1985---------1 |work=Hadashot}}</ref>
+|-
+| colspan="2" |1 June 1985
+| colspan="23" |[[1985 Israel Economic Stabilization Plan]] introduced
+|-
+| colspan="2" |23 September 1984
+| colspan="23" |Mapam leaves the Alignment
+|-
+| colspan="2" |Outgoing Knesset
+|'''42'''
+|''38''{{Efn|All 6 Mapam MKs left the Alignment in 1984, and afterwards 1 MK each defected to Shinui, Ratz and Mada. Yahad's 3 MKs joined the Alignment.}}
+|5
+|4
+|1
+|5
+|2
+|1
+|4
+|4
+|1
+|5
+|3
+|2
+| rowspan="2" |''not founded''
+|1
+| rowspan="2" |''not founded''
+| rowspan="2" |''not founded''
+|1
+|1
+|57
+|'''63'''
+|6
+|-
+| colspan="2" |1984 results
+|''42''{{Efn|Including Ometz}}
+| colspan="2" |'''''47''{{Efn|With Yahad. Mapam won 6 seats in the Knesset in 1984, as part of the Alignment.}}'''
+| colspan="2" |5
+|4
+|2
+|''not founded''
+|3
+|3
+|2
+|4
+|4
+|2
+| 0 |1
+|1{{Efn|Tami}}
+|'''''5'''''
+|57
+|'''63'''
+|6
+|}
+
+== Results ==
+{{Election results
+|image=[[File:Knesset 1988.svg]]
+|party1=[[Likud]]|votes1=709305|seats1=40|sc1=−1
+|party2=[[Alignment (Israel)|Alignment]]|votes2=685363|seats2=39|sc2=−5
+|party3=[[Shas]]|votes3=107709|seats3=6|sc3=+2
+|party4=[[Agudat Yisrael]]|votes4=102714|seats4=5|sc4=+3
+|party5=[[Ratz (political party)|Ratz]]|votes5=97513|seats5=5|sc5=+2
+|party6=[[National Religious Party]]|votes6=89720|seats6=5|sc6=+1
+|party7=[[Hadash]]|votes7=84032|seats7=4|sc7=0
+|party8=[[Tehiya]]|votes8=70730|seats8=3|sc8=−2
+|party9=[[Mapam]]|votes9=56345|seats9=3|sc9=New
+|party10=[[Tzomet]]|votes10=45489|seats10=2|sc10=New
+|party11=[[Moledet]]|votes11=44174|seats11=2|sc11=New
+|party12=[[Shinui]]|votes12=39538|seats12=2|sc12=−1
+|party13=[[Degel HaTorah]]|votes13=34279|seats13=2|sc13=New
+|party14=[[Progressive List for Peace]]|votes14=33695|seats14=1|sc14=−1
+|party15=[[Arab Democratic Party (Israel)|Arab Democratic Party]]|votes15=27012|seats15=1|sc15=New
+|party17=Pensioners|votes17=16674|seats17=0|sc17=New
+|party18=[[Meimad]]|votes18=15783|seats18=0|sc18=New
+|party19=Derekh Aretz|votes19=4253|seats19=0|sc19=New
+|party20=LeOrr Movement|votes20=4182|seats20=0|sc20=New
+|party21=[[Rafael Suissa|Movement for Social Justice]]|votes21=3222|seats21=0|sc21=New
+|party22=[[Shimon Ben-Shlomo|Yishai – Tribal Israel Together]]|votes22=2947|seats22=0|sc22=New
+|party23=[[Ra'anan Naim|Movement for Moshavim]]|votes23=2838|seats23=0|sc23=New
+|party24=[[Moshe Dwek|Tarshish]]|votes24=1654|seats24=0|sc24=New
+|party25=Silent Power|votes25=1579|seats25=0|sc25=New
+|party26=Movement for Discharged Soldiers|votes26=1018|seats26=0|sc26=New
+|party27=[[Yemenite Association]]|votes27=909|seats27=0|sc27=New
+|party28=[[Victor Tayar|Unity]]|votes28=446|seats28=0|sc28=0
+|invalid=22444
+|total_sc=0
+|electorate=2894267
+|source=[https://en.idi.org.il/israeli-elections-and-parties/elections/1988/ IDI], Nohlen ''et al.''
+}}
+
+Political observers noted that if Hadash and the Progressive List for Peace had made a surplus vote agreement, the latter would have won a surplus seat, which was ultimately won by the Shas-Degel surplus agreement.<ref name="merip"/>
+
+==Aftermath==
+{{see also|List of members of the twelfth Knesset}}
+Likud's [[Yitzhak Shamir]] formed the [[Twenty-third government of Israel|twenty-third government]] on 22 December 1988, including the Alignment, the National Religious Party, Shas, Agudat Yisrael and Degel HaTorah in his coalition, with 25 ministers.
+
+In 1990 [[Shimon Peres]] tried to form an Alignment-led coalition in a move that became known as "[[The dirty trick (Israel)|the dirty trick]]", but failed to win sufficient support. Eventually Shamir formed the [[Twenty-fourth government of Israel|twenty-fourth government]] on 11 June 1990, with a coalition encompassing Likud, the National Religious Party, Shas, Agudat Yisrael, Degel HaTorah, the New Liberal Party, Tehiya, Tzomet, Moledet, Unity for Peace and Immigration and Geulat Yisrael. Tehiya, Tzomet and Moledet all left the coalition in late 1991/early 1992 in protest at Shamir's participation in the [[Madrid Conference of 1991|Madrid Conference]].
+
+Several defections occurred during the Knesset term; five members of Likud left to form the Party for the Advancement of the Zionist Idea. After two of them returned, the party was renamed the [[New Liberal Party (Israel)|New Liberal Party]]. [[Yitzhak Peretz (politician born 1938)|Yitzhak Peretz]] left Shas and established [[Moria (political party)|Moria]]. [[Eliezer Mizrahi]] left Agudat Yisrael and established [[Geulat Yisrael]]. [[Efraim Gur]] left the Alignment to establish [[Unity for Peace and Immigration]], which later merged into Likud.
+
+The Twelfth Knesset saw the rise of the ultra-orthodox religious parties as a significant force in Israeli politics, and as a crucial "swing" element which could determine which of the large two secular parties (Likud, Alignment) would get to form the coalition government. Ratz, Mapam, and Shinui merged into [[Meretz]], while [[Black Panthers (Israel)|Black Panthers]] broke away from Hadash.
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.knesset.gov.il/review/ReviewPage.aspx?kns=12&lng=3 Historical overview of the Twelfth Knesset] Knesset website {{in lang|en}}
+*[https://www.knesset.gov.il/history/eng/eng_hist12_s.htm Election results] Knesset website	
+
+{{Israeli elections}}
+
+[[Category:1988 elections in Israel|Israeli legislative]]
+[[Category:1988 in Israeli politics|Legislative election]]
+[[Category:Legislative elections in Israel]]
+[[Category:November 1988 in Asia]]
+[[Category:1988 elections in Asia|Israel]]
+[[Category:Shimon Peres]]
+[[Category:Yitzhak Shamir]]

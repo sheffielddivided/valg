@@ -1,0 +1,871 @@
+{{Short description|none}}
+{{pp-semi-indef|small=yes}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox legislative election
+| country = Israel
+| previous_election = [[2021 Israeli legislative election|2021]]
+| next_election = [[2026 Israeli legislative election|2026]]
+| opinion_polls = Opinion polling for the 2022 Israeli legislative election
+| election_date = 1 November 2022
+| outgoing_members = List of members of the twenty-fourth Knesset
+| elected_members = List of members of the twenty-fifth Knesset
+| seats_for_election = All 120 seats in the [[Knesset]]
+| majority_seats = 61
+| turnout = 70.63% ({{increase}} 3.19[[Percentage point|pp]])
+| party1 = Likud
+| leader1 = [[Benjamin Netanyahu]]
+| percentage1 = 23.41
+| seats1 = 32
+| last_election1 = 30
+| party2 = Yesh Atid
+| leader2 = [[Yair Lapid]]
+| percentage2 = 17.78
+| seats2 = 24
+| last_election2 = 17
+| party3 = [[Religious Zionist Party|RZP]]–<wbr>[[Otzma Yehudit|Otzma]]
+| leader3 = [[Bezalel Smotrich]]
+| percentage3 = 10.84
+| seats3 = 14
+| last_election3 = 6
+| party4 = National Unity (Israel)
+| leader4 = [[Benny Gantz]]
+| percentage4 = 9.08
+| seats4 = 12
+| last_election4 = 14
+| party5 = Shas
+| leader5 = [[Aryeh Deri]]
+| percentage5 = 8.25
+| seats5 = 11
+| last_election5 = 9
+| party6 = United Torah Judaism
+| leader6 = [[Yitzhak Goldknopf]]
+| percentage6 = 5.88
+| seats6 = 7
+| last_election6 = 7
+| party7 = Yisrael Beiteinu
+| leader7 = [[Avigdor Lieberman]]
+| percentage7 = 4.48
+| seats7 = 6
+| last_election7 = 7
+| party8 = Ra'am
+| leader8 = [[Mansour Abbas]]
+| percentage8 = 4.07
+| seats8 = 5
+| last_election8 = 4
+| party9 = [[Hadash–Ta'al]]
+| leader9 = [[Ayman Odeh]]
+| percentage9 = 3.75
+| seats9 = 5
+| last_election9 = 5
+| party10 = Israeli Labor Party
+| leader10 = [[Merav Michaeli]]
+| percentage10 = 3.69
+| seats10 = 4
+| last_election10 = 7
+| map_image = 2022 Israeli legislative election (results by district, bloc and vote percentage).svg
+| map_caption = Results by [[Districts of Israel|district]] and bloc
+| title = [[Prime Minister of Israel|Prime Minister]]
+| before_election = [[Yair Lapid]]
+| before_party = [[Yesh Atid]] ([[Thirty-sixth government of Israel|36th]])
+| after_election = [[Benjamin Netanyahu]]
+| after_party = [[Likud]] ([[Thirty-seventh government of Israel|37th]])
+}}
+
+Legislative elections were held in [[Israel]] on 1 November 2022 to elect the 120 [[members of the 25th Knesset]]. The results saw the right-wing [[national camp]] of former prime minister [[Benjamin Netanyahu]] win a [[parliamentary majority]], amid losses for left-wing and Arab parties, as well as gains by the [[Far-right politics in Israel|far-right]].<ref>{{cite web |last=Ravid |first=Barak |date=2 November 2022 |title=The rise of Israel's extreme right |url=https://www.axios.com/2022/11/02/israel-election-extreme-far-right-rise-netanyahu-victory |access-date=3 November 2022 |website=Axios}}</ref><ref name="Haaretz results">{{cite news |date=3 November 2022 |title=Israel Election Final Results: Netanyahu, Jewish Far Right Win Power, Fiasco for Left |work=[[Haaretz]] |url=https://www.haaretz.com/israel-news/elections/2022-11-03/ty-article/israel-election-final-results-netanyahu-jewish-far-right-win-power-fiasco-for-left/00000184-3e80-daf1-abc4-7f9a53f40000 |access-date=3 November 2022}}</ref><ref>{{cite news |last=Kingsley |first=Patrick |title=Lapid Concedes in Israel, Paving Way for Netanyahu's Return to Power |url=https://www.nytimes.com/2022/11/03/world/middleeast/israel-netanyahu-election.html |newspaper=[[The New York Times]] |date=3 November 2022 |access-date=3 November 2022 |issn=0362-4331}}</ref>
+
+After the [[2021 Israeli legislative election|2021 elections]], the next elections had been scheduled for no later than 11 November 2025 according to the four-year term limit set by [[Basic Law: The Government]]. The [[thirty-sixth government of Israel|thirty-sixth government]], a [[national unity government]] formed between eight political parties following the 2021 elections, held the narrowest possible majority (61 seats) in the 120-member [[Knesset]]. In April 2022, MK [[Idit Silman]] left the governing coalition, leaving it without a majority.<ref>{{cite news |last=Ben Zion |first=Ilan |date=6 April 2022 |title=Israel government loses majority as religious lawmaker quits |website=[[Associated Press]] |url=https://apnews.com/article/benjamin-netanyahu-naftali-bennett-israel-middle-east-elections-83be724fedc54b895ce401d1553db705 |access-date=6 April 2022}}</ref>
+
+On 20 June 2022, following several legislative defeats for the government in the Knesset, prime minister [[Naftali Bennett]] and alternate prime minister [[Yair Lapid]] announced the introduction of a bill to dissolve the [[24th Knesset]],<ref name="Keller-Lynn 2022">{{cite news |first=Carrie|last=Keller-Lynn |date=20 June 2022 |title=Bennett announces coalition's demise, new elections: 'We did our utmost to continue' |work=[[The Times of Israel]] |url=https://www.timesofisrael.com/bennett-we-made-a-tough-decision-but-it-was-the-best-for-the-country/ |access-date=3 July 2022}}</ref> which was approved on 30 June.<ref name="election" />  Simultaneously, in accordance with the [[rotation government]] agreement that was part of the 2021 coalition deal, Lapid became prime minister and led a [[caretaker government]] until a new government took office.<ref>{{cite news|first=Tia|last=Goldenberg|url=https://apnews.com/75154625bf8b378730ec5f32ecb1538f|title=Israel's caretaker PM Lapid holds first Cabinet meeting|work=Associated Press News|date=3 July 2022|access-date=9 July 2022}}</ref><ref name="election">{{cite web | last=Keller-Lynn | first=Carrie |title=Knesset disbands, sets elections for November 1; Lapid to become PM at midnight | website=The Times of Israel | date=30 June 2022 | url=https://www.timesofisrael.com/knesset-disbands-sets-elections-for-november-1-lapid-to-become-pm-at-midnight/}}</ref>
+
+Within the context of the [[2018–2022 Israeli political crisis]], this was the fifth Knesset election in nearly four years, as no party had been able to form a stable coalition since 2019.<ref>{{cite web |last=Sagalyn|first=Dan|date=31 October 2022 |title=Israel holds fifth election in four years as Netanyahu attempts to regain power |url=https://www.pbs.org/newshour/show/israel-holds-fifth-election-in-four-years-as-netanyahu-attempts-to-regain-power |access-date=4 November 2022 |website=PBS NewsHour}}</ref><ref>{{cite news |last1=Alsaafin |first1=Linah |last2=Najjar |first2=Farah |title=Israel election updates: Netanyahu set for comeback – Exit polls |url=https://www.aljazeera.com/news/liveblog/2022/11/1/israelis-head-to-the-polls-for-fifth-time-live-news |access-date=4 November 2022 |publisher=Al Jazeera English}}</ref> A total of 40 parties registered to run for these elections, although only twelve to fourteen parties were projected to cross the 3.25% [[electoral threshold]] to win seats under the [[closed list]], [[proportional representation]] electoral system. Ten parties succeeded in crossing the threshold.<ref name="Haaretz results"/><ref>{{cite news |url=https://www.timesofisrael.com/what-happens-next-netanyahu-expected-to-be-tasked-with-forming-government-next-week/|title=What happens next: Netanyahu expected to be tasked with forming government next week|last=Tress|first=Luke|work=The Times of Israel|date=3 November 2022|access-date=6 November 2022}}</ref> On 21 December, Netanyahu announced that he had succeeded in forming a coalition government consisting of 64 MKs.<ref>{{cite news |url=https://www.cbsnews.com/news/israels-benjamin-netanyahu-says-he-has-agreed-a-new-coalition/|title=Israel seems closer to its most right-wing government yet as Netanyahu says he's formed a new coalition|work=CBS News|date=22 December 2022|access-date=25 December 2022}}</ref> The [[thirty-seventh government of Israel|thirty-seventh government]] was sworn in on 29 December.<ref name="BBCswearing"/>
+
+== Background ==
+{{further|2018–2022 Israeli political crisis|Thirty-sixth government of Israel}}
+The extended period of political deadlock that led up to the election was the result of four inconclusive elections ([[April 2019 Israeli legislative election|April 2019]], [[September 2019 Israeli legislative election|September 2019]], [[2020 Israeli legislative election|2020]], and [[2021 Israeli legislative election|2021]]). In April and September 2019, neither incumbent [[Prime Minister of Israel]], [[Benjamin Netanyahu]], nor leader of the main opposition party [[Blue and White (political alliance)|Blue and White]], [[Benny Gantz]], was able to muster a 61-seat governing majority, leading to fresh elections.<ref>{{cite web |date=24 April 2019|title=בחירות 2019 (אפריל) |trans-title=2019 Election (April) |url=https://www.idi.org.il/policy/parties-and-elections/elections/2019-2/ |access-date=21 June 2022 |website=[[Israel Democracy Institute]] |language=he}}</ref><ref>{{cite web |date=22 January 2020|title=בחירות 2019 (ספטמבר) |trans-title=2019 Election (September) |url=https://www.idi.org.il/policy/parties-and-elections/elections/2019-september/ |access-date=21 June 2022 |website=[[Israel Democracy Institute]] |language=he}}</ref> In March 2020, these resulted in the formation of a [[unity government]], the [[thirty-fifth government of Israel]], between Netanyahu and Gantz,<ref>{{cite web |date=25 March 2020|title=בחירות 2020 |trans-title=2020 Election |url=https://www.idi.org.il/policy/parties-and-elections/elections/2020-1/ |access-date=21 June 2022 |website=[[Israel Democracy Institute]] |language=he}}</ref> which collapsed in December following a budgetary dispute, leading to another election in March 2021.<ref>{{cite web |last=Wootliff |first=Raoul |title=Israel calls 4th election in 2 years as Netanyahu-Gantz coalition collapses |url=https://www.timesofisrael.com/israel-calls-4th-election-in-2-years-as-netanyahu-gantz-coalition-collapses/ |access-date=23 December 2020 |website=[[The Times of Israel]]|date=23 December 2020}}</ref><ref>{{cite web |date=10 April 2021|title=בחירות 2021 |trans-title=2021 Election |url=https://www.idi.org.il/policy/parties-and-elections/elections/2021-1/ |access-date=21 June 2022 |website=[[Israel Democracy Institute]] |language=he}}</ref> The 2021 election led to the formation of another unity government between eight political parties that opposed Netanyahu, with [[Yamina]] leader [[Naftali Bennett]] becoming Prime Minister and [[Yesh Atid]] leader [[Yair Lapid]] becoming [[Alternate Prime Minister of Israel|Alternate Prime Minister]].<ref>{{cite news |date=13 June 2021 |title=על חודו של קול: ממשלת בנט-לפיד אושרה בכנסת |language=he |work=Ynet |url=https://www.ynet.co.il/news/article/S1FY9jmj00 |access-date=2 June 2022}}</ref><ref>{{cite news |date=11 June 2021|title=ממשלת השינוי הורכבה: כל מפלגות הקואליציה חתמו על ההסכמים |work=Haaretz|language=he |url=https://www.haaretz.co.il/news/politi/2021-06-11/ty-article/.premium/0000017f-f4de-d460-afff-fffe6c650000 |access-date=2 June 2022}}</ref> Bennett and Lapid agreed to rotate their positions after two years, with Lapid becoming the prime minister and Bennett becoming the alternate prime minister.<ref>{{cite web |date=5 April 2021|title=Lapid says he made offer to Bennett to be PM first in rotation |url=https://www.timesofisrael.com/liveblog_entry/lapid-says-he-made-offer-to-bennett-to-be-pm-first-in-rotation/ |access-date=1 June 2022 |website=[[The Times of Israel]] }}</ref>
+
+Upon the government's formation in June 2021, it held 61 seats in the [[Knesset]], consisting of all members of the coalition parties besides Yamina's [[Amichai Chikli]].<ref>{{cite web |date=7 May 2022|title=בקואליציה של 60 כל ח"כ הופך למלך |url=https://www.israelhayom.co.il/news/politics/article/10687797 |access-date=21 June 2022 |website=[[Israel Hayom]]}}</ref><ref>{{cite web |title=Lapid finalizes coalition deals with all parties in incoming 'change government' |url=https://www.timesofisrael.com/lapid-inks-formal-coalition-deals-with-raam-yisrael-beytenu/ |access-date=21 June 2022 |website=[[The Times of Israel]]|date=11 June 2021}}</ref><ref>{{cite web |date=29 June 2021|title=נוסחת עמיחי שיקלי: כך יראו יחסים העבודה עם הקואליציה |trans-title=Amichai Chikli Formula: how his working relationship with the coalition will look |url=https://www.srugim.co.il/575959-%d7%a0%d7%95%d7%a1%d7%97%d7%aa-%d7%a9%d7%99%d7%a7%d7%9c%d7%99-%d7%9b%d7%9a-%d7%99%d7%a8%d7%90%d7%95-%d7%94%d7%99%d7%97%d7%a1%d7%99%d7%9d-%d7%a2%d7%9d-%d7%94%d7%a7%d7%95%d7%90%d7%9c%d7%99%d7%a6%d7%99 |access-date=21 June 2022 |website=Srugim |language=he}}</ref> On 6 April 2022, Yamina Member of the Knesset (MK) [[Idit Silman]] resigned from the coalition, causing the governing coalition to lose its majority in the Knesset.<ref>{{cite web |last=Ravid |first=Barak |date=6 April 2022 |title=Israeli government on brink of collapse after key lawmaker quits coalition |url=https://www.axios.com/israeli-government-coalition-collapse-21df1f2e-3f52-4369-b426-31d9a995d2bc.html |access-date=6 April 2022 |website=Axios}}</ref> Silman cited a decision from [[Ministry of Health (Israel)|Minister of Health]], [[Nitzan Horowitz]], to enforce a court ruling allowing hospital visitors to enter with ''[[chametz]]'' ([[leavened bread]]) during [[Passover]], which is forbidden under [[Jewish law]],<ref>{{cite web |date=6 April 2022 |title=Silman: What bothered me is a minister said to abide by High Court |url=https://www.jpost.com/israel-news/article-703408 |access-date=6 April 2022 |work=The Jerusalem Post}}</ref> and other religion-related actions of the coalition.<ref>{{cite web |date=3 May 2022 |title=Edith Silman In An interview with Amit Segal: We Received a Caressing Hug From The Media Investigation Against Shmulik Silman In News 13 |url=https://news.middleeast-24.com/news/179356.html |access-date=11 May 2022 |website=Middle East 24 News English }}</ref> On 19 May, [[Meretz]] MK [[Ghaida Rinawie Zoabi]] resigned from the coalition, alleging that the government had adopted a hardline stance on the [[Israeli–Palestinian conflict]] and related issues, and lowering its number of seats in the Knesset to a minority of 59.<ref>{{cite web|url=https://www.timesofisrael.com/meretz-mk-rinawie-zoabi-quits-coalition-putting-it-in-minority/|title=Meretz MK Rinawie Zoabi quits coalition, putting it in minority|work=[[The Times of Israel]]|date=19 May 2022|last1=Boxerman|first1=Aaron|last2=Keller-Lynn|first2=Carrie|access-date=6 November 2022}}</ref> She rejoined the coalition three days later.<ref>{{cite web|url=https://www.jpost.com/breaking-news/article-707350|title=Political crisis over, Rinawie Zoabi returns to government|work=[[The Jerusalem Post]]|date=22 May 2022|last=Hoffman|first= Gil|access-date=6 November 2022}}</ref> On 7 June, she joined the opposition in voting down a bill that would have renewed the application of [[Israeli law in the West Bank settlements]], which was set to expire in July.<ref>{{cite web |date=11 June 2022|title=סער יגיש את חוק יו"ש לממשלה; גורמים בקואליציה: "לא יעלה במליאה השבוע" |url=https://www.maariv.co.il/news/politics/Article-924234 |access-date=21 June 2022 |website=Maariv|language=he}}</ref> The bill was supported by the government.<ref>{{cite web |date=12 June 2022|title=תקנות יו"ש אושרו בממשלה פה אחד; סער: "חיוני שיועברו כדי למנוע תוהו ובוהו" |url=https://www.maariv.co.il/news/politics/Article-924377 |access-date=21 June 2022 |website=Maariv|language=he}}</ref> On 13 June, Yamina MK [[Nir Orbach]] left the coalition, arguing that left-wing members of the coalition were holding it hostage.<ref>{{cite web |title=Yamina MK Nir Orbach quits coalition; PM admits it could collapse 'in a week or two' |url=https://www.timesofisrael.com/yamina-mk-nir-orbach-quits-coalition-dropping-ruling-bloc-into-minority/ |access-date=21 June 2022 |website=The Times of Israel |date=13 June 2022}}</ref>
+
+On 20 June, Bennett and Lapid announced the introduction of a bill to dissolve the Knesset in a joint statement, stating that Lapid would become the interim prime minister following the dissolution.<ref name="Keller-Lynn" /> The dissolution of the Knesset automatically delayed the expiration date of the ordinances until 90 days after the formation of the next government.<ref>{{cite web |date=20 June 2022|title=בגלל תקנות יו"ש: הסיבה לפיזור הכנסת |url=https://www.srugim.co.il/684010-%d7%91%d7%92%d7%9c%d7%9c-%d7%aa%d7%a7%d7%a0%d7%95%d7%aa-%d7%99%d7%95%d7%a9-%d7%94%d7%a1%d7%99%d7%91%d7%94-%d7%9c%d7%a4%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%9b%d7%a0%d7%a1%d7%aa |access-date=21 June 2022 |website=Srugim |language=he}}</ref><ref name=JP>{{cite web | title=Israel heading to elections, Knesset to disband, Lapid to become PM | website= The Jerusalem Post|first=Gil|last=Hoffman|date=20 June 2022 | url=https://www.jpost.com/breaking-news/article-709909 | access-date=21 June 2022}}</ref> The bill to dissolve the Knesset passed its [[first reading]] on 28 June.<ref>{{cite web|url=https://www.israelnationalnews.com/news/355641|title=Bill dissolving the Knesset passes first reading |work=[[Arutz Sheva]]|date=28 June 2022|access-date=27 June 2022|first=Hezki|last=Baruch}}</ref> The bill passed its third reading on 29 June and the date for elections was set for 1 November 2022.<ref>{{Cite news |last=Azulai |first=Moran |date=30 June 2022 |title=הכנסת פוזרה סופית: בחירות ב-1 בנובמבר, לפיד יהפוך בחצות לרה"מ ה-14 |language=he |trans-title=The Knesset has officially dissolved: Elections on 1 November, Lapid will become 14th prime minister at midnight |work=Ynet |url=https://www.ynet.co.il/news/article/bj7jhtqq5 |access-date=30 June 2022}}</ref> Bennett opted to retire from politics and not seek reelection; he resigned as the leader of Yamina on 29 June, and was succeeded by [[Ayelet Shaked]].<ref>{{cite news|url=https://www.timesofisrael.com/bennett-announces-he-will-not-run-in-next-election-i-will-remain-a-loyal-soldier/|newspaper=[[The Times of Israel]] |title=Bennett announces he won't run in next elections, hands Yamina leadership to Shaked|first=Jeremy|last=Sharon|date=29 June 2022|access-date=6 November 2022}}</ref>
+
+On 30 June, in accordance with the coalition agreement, Lapid succeeded Bennett as the [[caretaker prime minister]].<ref>{{cite web | last=Spiro | first=Amy |title=Yair Lapid takes over as Israel's 14th prime minister| website=[[The Times of Israel]] | date=1 July 2022 | url=https://www.timesofisrael.com/yair-lapid-takes-over-as-israels-14th-prime-minister/|access-date=22 July 2022}}</ref>
+
+== Campaign ==
+[[File:Isaac Herzog in Jerusalem, November 2022 (GPOHZ0 0654).jpg|thumb|President [[Isaac Herzog]] and his wife [[Michal Herzog]] voting in the election]]
+On 10 July, Blue and White and [[New Hope (Israel)|New Hope]] formed a joint list, known as Blue and White – The New Hope, excluding [[Derekh Eretz (political faction)|Derekh Eretz]] that ran as part of New Hope in 2021.<ref>{{cite news |last1=Azulai|first1=Moran|last2=Karni|first2=Yuval|date=10 July 2022 |title=In political partnership Gantz, Sa'ar aim for unity government |website=[[Ynet]] |language=he|url=https://www.ynetnews.com/article/nozaf2n25 |access-date=10 July 2022}}</ref><ref>{{cite news |date=10 July 2022 |title=Blue and White, New Hope announce union, will run as joint slate in November vote |url=https://www.timesofisrael.com/blue-and-white-new-hope-confirm-new-union-will-run-as-joint-slate-in-november-vote/ |access-date=29 October 2022 |work=The Times of Israel}}</ref> On 14 August, the list was joined by former [[Israel Defense Forces]]'s [[Chief of the General Staff (Israel)|Chief of the General Staff]], [[Gadi Eizenkot]], as well as Yamina MKs [[Matan Kahana]] and [[Shirly Pinto]], and was subsequently renamed the [[National Unity (Israel)|National Unity Party]].<ref>{{cite news |last=Keller-Lynn |first=Carrie |title=Ex-IDF chief Eisenkot, former Yamina minister Kahana join Gantz-led 'National Camp' |url=https://www.timesofisrael.com/ex-military-chief-eisenkot-enters-politics-will-run-with-gantz-led-national-camp/ |access-date=14 August 2022 |work=[[The Times of Israel]] }}</ref><ref>{{cite web |date=22 August 2022 |title=ח"כ שירלי פינטו תרוץ ברשימת המחנה הממלכתי |url=https://www.israelhayom.co.il/news/politics/article/12990648 |access-date=31 October 2022 |website=Israel Hayom|language=he}}</ref>
+
+On 27 July, Yamina formed a joint list with Derekh Eretz, known as Zionist Spirit.<ref>{{cite news |last=Breuer |first=Eliav |date=27 July 2022 |title=Israel Elections: Shaked, Hendel announce joint run as 'Zionist Spirit' |work=[[The Jerusalem Post]] |url=https://www.jpost.com/breaking-news/article-713265 |access-date=27 July 2022}}</ref> The alliance dissolved on 11 September.<ref>{{cite news |date=11 September 2022 |title=Zionist Spirit's Shaked, Hendel end their short-lived political partnership |work=[[The Times of Israel]] |url=https://www.timesofisrael.com/zionist-spirits-shaked-hendel-end-their-short-lived-political-partnership/ |access-date=11 September 2022}}</ref> On 13 September, Yamina announced a joint run with [[The Jewish Home]].<ref>{{cite web |date=13 September 2022|title=ההסכם נחתם: איילת שקד תרוץ עם הבית היהודי |url=https://13tv.co.il/item/news/politics/politics/shaked-brodny-903263693/ |access-date=31 October 2022 |website=13tv.co.il |language=he}}</ref> That day, Derekh Eretz withdrew from the race.<ref>{{cite news |last=Keller-Lynn |first=Carrie |date=13 September 2022 |title=Minister Hendel bows out of Knesset race, days after Zionist Spirit breakup |url=https://www.timesofisrael.com/minister-hendel-bows-out-of-knesset-race-days-after-zionist-spirit-breakup/ |access-date=15 September 2022 |work=[[The Times of Israel]]}}</ref>
+
+On 14 September, the [[Religious Zionist Party]], [[Noam (political party)|Noam]] and [[Otzma Yehudit]] submitted a single list.<ref>{{cite web|url=https://www.timesofisrael.com/national-unity-religious-zionism-and-yisrael-beytenu-submit-final-candidate-lists/|title=National Unity, Religious Zionism and Yisrael Beytenu submit final candidate lists|work=[[The Times of Israel]]|date=14 September 2022|access-date=19 November 2022|author=Carrie Keller-Lynn}}</ref>
+
+On 15 September, several minutes before the [[party list]] submission deadline, the [[Joint List]] dissolved, with [[Balad (political party)|Balad]] and [[Hadash–Ta'al]] submitting two separate lists.<ref>{{cite news |last1=Azulai |first1=Moran| last2=Goldischt |first2=Haim |last3=Halabi |first3=Einav|date=15 September 2022 |title=המהלך שעשוי לחרוץ את גורל הבחירות: הרשימה המשותפת התפלגה |language=he |work=Ynet |url=https://www.ynet.co.il/news/election2022/article/h1hin1111zo |access-date=31 October 2022}}</ref>
+
+In August, Israel launched [[Operation Breaking Dawn]], resulting in clashes between Israeli forces and Palestinian groups.<ref>{{cite news |last1=Berg |first1=Raffi|last2=Knell |first2=Yolande |date=5 August 2022 |title=Gaza: Palestinian militant killed as Israel strikes after threats |work=BBC News |url=https://www.bbc.com/news/world-middle-east-62440155 |access-date=5 August 2022}}</ref> The operation was supported by members of the opposition, including Netanyahu,<ref>{{cite news |last=Eichner |first=Itamar |date=7 August 2022 |title=נתניהו הגיע לעדכון ביטחוני אצל לפיד: "נותן גיבוי מלא, נתתי כמה עצות" |work=Ynet |language=he|url=https://www.ynet.co.il/news/article/rjjwskpac |access-date=31 October 2022}}</ref> [[Religious Zionist Party]] leader [[Bezalel Smotrich]], and [[Shas]] leader [[Aryeh Deri]].<ref>{{cite news |last1=Azulay |first1=Moran |last2=Halabi |first2=Einav |date=5 August 2022 |title=באופוזיציה מגבים את צה"ל וקוראים: "לפיד, תקוף בעוצמה". במשותפת ביקרו: "דם תמורת קולות" |language=he |work=Ynet |url=https://www.ynet.co.il/news/article/h1kzzc565 |access-date=31 October 2022}}</ref>
+
+==Timeline==
+* 1 September — Deadline for submitting an application for registration of a new party to the Registrar of Parties for the purpose of running in this election<ref name="Timeline">{{cite web |date=3 July 2022 |title=Announcement by the Register of Parties regarding shortening deadlines and changing procedures for the elections to the Twenty-fifth Knesset |url=https://www.gov.il/he/departments/news/news-03-07-22 |publisher=Israeli Government|language=he|access-date=3 November 2022}}</ref>
+* 11 September — Publication of the final list of parties running<ref name="Timeline"/>
+* 14–15 September — Date of submission of the lists of candidates to the Election Committee<ref name="Timeline"/>
+* 22 September — Deadline for filing a petition requesting disqualification of a list or candidate from running<ref name="Timeline"/>
+* 18 October — Beginning of television and radio advertising window<ref name="Timeline"/>
+* 1 November — Election date<ref name="Timeline"/>
+* 9 November — Deadline for the publication of the final election results<ref name="Timeline"/>
+* 15 November – 25th Knesset sworn in<ref>{{cite news|url=https://www.timesofisrael.com/bennett-announces-resignation-hopes-incoming-government-will-act-responsibly/|title=Bennett announces resignation, hopes incoming government 'will act responsibly'|work=[[The Times of Israel]]|date=3 November 2022|access-date=3 November 2022|author=[[Staff writer]]}}</ref>
+
+== Electoral system ==
+{{further|Elections in Israel}}
+The 120 seats in the [[Knesset]] are elected by [[closed list]], [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election is 3.25%.<ref>{{cite news|title=With Bader-Ofer method, not every ballot counts|url=https://www.jpost.com/Israel-Elections/With-Bader-Ofer-method-not-every-ballot-counts-394027|work=[[The Jerusalem Post]]|date=16 March 2014|last=Harkov|first=Lahav|access-date=4 November 2022}}</ref> In the [[Israeli-occupied territories]], only settlers have the [[right to vote]].<ref>{{cite journal|last1=Berda|first1=Yael|last2=Mann|first2=Itamar|date=28 April 2022|title=Voting as a Vehicle for Self-Determination in Palestine and Israel |url=https://texaslawreview.org/voting-as-a-vehicle-for-self-determination-in-palestine-and-israel/|access-date=6 November 2022|journal=Texas Law Review|volume=100|issue=5}}</ref><ref>{{cite news |last=Estrin|first=Daniel|date=2 November 2022|title=With most votes now counted, Netanyahu seems poised to return as Israel's leader |publisher=NPR |url=https://www.npr.org/2022/11/02/1133516979/israel-election-results-netanyahu |archive-url=https://web.archive.org/web/20221102211401/https://www.npr.org/2022/11/02/1133516979/israel-election-results-netanyahu|archive-date=2 November 2022|access-date=4 November 2022}}</ref>
+
+=== Surplus-vote agreements ===
+{{see also|D'Hondt method}}
+Two parties could sign a [[Apparentment#Israel|surplus-vote agreement]] that allowed them to compete for leftover seats as if they were running together on the same list, a system known as apparentment. The [[Bader–Ofer method]] slightly favours larger lists, meaning that alliances are more likely to receive leftover seats than parties would be individually. If the alliance were to receive leftover seats, the Bader–Ofer calculation would be applied privately to determine how the seats are divided among the two allied lists.<ref>{{cite web|url=https://www.knesset.gov.il/lexicon/eng/seats_eng.htm|title=The Distribution of Knesset Seats Among the Lists—the Bader-Offer Method|publisher=Knesset|access-date=4 November 2022}}</ref>
+
+The following parties signed surplus vote-sharing agreements for the 2022 election:
+* [[Israeli Labor Party|Labor]] and [[Meretz]]<ref>{{cite news| author=Carrie Keller-Lynn|title=Meretz, Labor parties sign surplus-vote agreement |url=https://www.timesofisrael.com/liveblog_entry/meretz-labor-parties-sign-surplus-vote-agreement/|work=[[The Times of Israel]] |date=3 October 2022|access-date=12 November 2022}}</ref>
+* [[Likud]] and [[Religious Zionist Party]]<ref name=toi22oct>{{cite web|title=Arab parties fail to sign vote share deals, giving Netanyahu bloc edge in elections|url=https://www.timesofisrael.com/arab-parties-fail-to-sign-vote-share-deals-giving-netanyahu-bloc-edge-in-election/|date=22 October 2022|access-date=22 October 2022|work=[[The Times of Israel]]|author=Michael Horovitz}}</ref>
+* [[National Unity (Israel)|National Unity Party]] and [[Yesh Atid]]<ref>{{cite web |last1=Keller-Lynn |first1=Carrie |title=Yesh Atid, National Unity ink surplus vote-sharing deal|url=https://www.timesofisrael.com/liveblog_entry/yesh-atid-national-unity-ink-surplus-vote-sharing-deal/ |website=[[The Times of Israel]] |access-date=21 August 2022|date=21 August 2022}}</ref>
+* [[Shas]] and [[United Torah Judaism]]<ref name=toi22oct/>
+* [[Pirate Party of Israel]] and Yesh Kivun<ref>{{cite web |title=הודעה לעיתונות - הודעה בדבר התקשרויות בין רשימות מועמדים, כפי שהוגשו לוועדת הבחירות המרכזית לכנסת ה-25 |url=https://www.gov.il/BlobFolder/news/dover41/he/press-releases_dover41.pdf |publisher=Central elections Committee |access-date=31 October 2022 |language=Hebrew |date=25 October 2022}}</ref>
+
+== Political parties ==
+{{see also|List of political parties in Israel}}
+
+=== Factions before the election ===
+{{main list|List of members of the twenty-fourth Knesset}}
+The table below lists the parliamentary factions represented in the 24th Knesset.
+
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Primary demographic
+! rowspan="2"| Leader
+! colspan="2"| 2021 result
+! rowspan="2"| At dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[Conservatism]]
+| align=center|{{Script/Hebrew|מחל}}
+| –
+| {{nowrap|[[Benjamin Netanyahu]]}}
+| style="text-align:center;"|24.19%
+| {{Composition bar|30|120|{{party color|Likud}}}}
+| {{Composition bar|29|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Yesh Atid}};"|
+| [[Yesh Atid]]
+| [[Liberalism]]
+| style="text-align:center;" | {{Script/Hebrew|פה}}
+| –
+| [[Yair Lapid]]
+| style="text-align:center;"|13.93%
+| {{Composition bar|17|120|{{party color|Yesh Atid}}}}
+| {{Composition bar|17|120|{{party color|Yesh Atid}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]<br />[[Right-wing populism]]
+| align=center|{{Script/Hebrew|שס}}
+| [[Sephardic Jews|Sephardi]] and [[Mizrahi Jews|Mizrahi]] Jews
+| [[Aryeh Deri]]
+| style="text-align:center;"|7.17%
+| {{Composition bar|9|120|{{party color|Shas}}}}
+| {{Composition bar|9|120|{{party color|Shas}}}}
+|-
+| style="background:{{party color|Blue and White (political alliance)}};"|
+| [[Blue and White (political alliance)|Blue and White]]
+| [[Liberalism]]
+| style="text-align:center;"|{{Script/Hebrew|כן}}
+| –
+| [[Benny Gantz]]
+| style="text-align:center;"|6.63%
+| {{Composition bar|8|120|{{party color|Blue and White (political alliance)}}}}
+| {{Composition bar|8|120|{{party color|Blue and White (political alliance)}}}}
+|-
+| style="background:{{party color|Yamina}};"|
+| [[Yamina]]
+| [[National conservatism]]
+| style="text-align:center;"| {{Script/Hebrew|ב}}
+| –
+| [[Ayelet Shaked]]
+| style="text-align:center;"|6.21%
+| {{Composition bar|7|120|{{party color|Yamina}}}}
+| {{Composition bar|6|120|{{party color|Yamina}}}}
+|-
+| style="background:{{party color|Israeli Labor Party}};"|
+| [[Israeli Labor Party|Labor]]
+| [[Social democracy]]
+| style="text-align:center;" | {{Script/Hebrew|אמת}}
+| –
+| [[Merav Michaeli]]
+| style="text-align:center;" |6.09%
+| {{Composition bar|7|120|{{party color|Israeli Labor Party}}}}
+| {{Composition bar|7|120|{{party color|Israeli Labor Party}}}}
+|-
+| style="background:{{party color|United Torah Judaism}};"|
+| [[United Torah Judaism]]
+| [[Religious conservatism]]
+| style="text-align:center;"|{{Script/Hebrew|ג}}
+| [[Ashkenazi Jews|Ashkenazi]] [[Haredi Judaism|Haredim]]
+| [[Moshe Gafni]]
+| style="text-align:center;"|5.63%
+| {{Composition bar|7|120|{{party color|United Torah Judaism}}}}
+| {{Composition bar|7|120|{{party color|United Torah Judaism}}}}
+|-
+| style="background:{{party color|Yisrael Beiteinu}};"|
+| [[Yisrael Beiteinu]]
+| [[Right-wing nationalism]]<br />[[Secularism]]
+| style="text-align:center;"|{{Script/Hebrew|ל}}
+| [[1990s Post-Soviet aliyah|Russian-speakers]]
+| [[Avigdor Lieberman]]
+| style="text-align:center;"|5.63%
+| {{Composition bar|7|120|{{party color|Yisrael Beiteinu}}}}
+| {{Composition bar|7|120|{{party color|Yisrael Beiteinu}}}}
+|-
+| style="background:{{party color|Religious Zionist Party}};"|
+| [[Religious Zionist Party|Religious Zionism]]
+| [[Religious Zionism]]
+| style="text-align:center;" rowspan=2| {{Script/Hebrew|ט}}
+| [[Israeli settlement|Israeli settlers]]<br />[[Modern Orthodox Judaism|Modern Orthodox]] and [[Hardal]] Jews
+| [[Bezalel Smotrich]]
+| style="text-align:center;" rowspan=2|5.12%
+| {{Composition bar|5|120|{{party color|Religious Zionist Party}}}}
+| {{Composition bar|6|120|{{party color|Religious Zionist Party}}}}
+|-
+| style="background:{{party color|Otzma Yehudit}};"|
+|[[Otzma Yehudit]]
+|[[Kahanism]]
+|
+|[[Itamar Ben-Gvir]]
+|{{Composition bar|1|120|{{party color|Otzma Yehudit}}}}
+|{{Composition bar|1|120|{{party color|Otzma Yehudit}}}}
+|-
+| style="background:{{party color|Joint List}};"|
+| [[Joint List]]
+| [[Progressivism]]<br />[[Ethnic party|Minority interests]]
+| style="text-align:center;"|{{Script/Hebrew|ודעם}}
+| [[Arab citizens of Israel|Israeli Arabs]]
+| [[Ayman Odeh]]
+| style="text-align:center;" |4.82%
+| {{Composition bar|6|120|{{party color|Joint List}}}}
+| {{Composition bar|6|120|{{party color|Joint List}}}}
+|-
+| style="background:{{party color|New Hope (Israel)}};"|
+| [[New Hope (Israel)|New Hope]]
+| [[National liberalism]]
+| style="text-align:center;"|{{Script/Hebrew|ת}}
+| –
+| [[Gideon Sa'ar]]
+|style="text-align:center;" |4.74%
+| {{Composition bar|6|120|{{party color|New Hope (Israel)}}}}
+| {{Composition bar|6|120|{{party color|New Hope (Israel)}}}}
+|-
+| style="background:{{party color|Meretz}};"|
+| [[Meretz]]
+| [[Progressivism]]
+| style="text-align:center;"|{{Script/Hebrew|מרצ}}
+| –
+| [[Nitzan Horowitz]]
+| style="text-align:center;" |4.59%
+| {{Composition bar|6|120|{{party color|Meretz}}}}
+| {{Composition bar|6|120|{{party color|Meretz}}}}
+|-
+| style="background:{{party color|Ra'am}};"|
+| [[Ra'am]]
+| [[Islamism]]
+| style="text-align:center;"|{{Script/Hebrew|עם}}
+| [[Arab citizens of Israel|Israeli Arab]] and [[Sunni Muslims]]<br/>[[Negev Bedouin]]
+| [[Mansour Abbas]]
+| style="text-align:center;" |3.79%
+| {{Composition bar|4|120|{{party color|Ra'am}}}}
+| {{Composition bar|4|120|{{party color|Ra'am}}}}
+|-
+|style="background:{{party color|Independent (politician)}}"|
+|Independent<!-- Do not change to Gesher as the party is not recognised as a Knesset faction-->
+|
+| –
+| –
+|[[Amichai Chikli]]
+| colspan="2" |{{Center|''N/A''}}
+|{{Composition bar|1|120|{{party color|Independent (politician)}}}}
+|}
+
+=== Retiring incumbents ===
+The table below lists all members of the Knesset (MK) who did not stand for re-election.{{efn|This section includes individuals elected to the Knesset who resigned under the [[Norwegian Law (Israel)|Norwegian Law]]. They are sorted by party and by the year in which their consecutive term as a [[member of the Knesset]], including resignations under the Norwegian Law, began.}}
+
+{| class="wikitable sortable" style="font-size: 95%;"
+|-
+! colspan="2" |Party
+!Name
+!Year first elected
+|-
+! rowspan="1" style="background-color: {{party color|Joint List}}" |
+||[[Joint List]]
+|[[Osama Saadi]]<ref>{{cite web |date=3 September 2022 |title=Joint List MK says he won't run in upcoming Knesset elections |url=https://www.timesofisrael.com/joint-list-mk-says-he-wont-run-in-upcoming-knesset-elections/ |website=[[The Times of Israel]] |access-date=3 September 2022}}</ref>
+|[[April 2019 Israeli legislative election|2019]]
+|-
+! rowspan="1" style="background-color: {{party color|Likud}}" |
+||[[Likud]]
+|[[Yuval Steinitz]]<ref name="Haaretz5July">{{cite web |first=Noa|last=Shpigel |date=5 July 2022 |title=Two Longtime Israeli Lawmakers Say They're Quitting Politics |url=https://www.haaretz.com/israel-news/elections/2022-07-05/ty-article/.premium/two-longtime-israeli-lawmakers-say-theyre-quitting-politics/00000181-cf8c-d982-abb3-efafd6860000 |work=[[Haaretz]] |access-date=6 July 2022}}</ref>
+|1999<ref>{{Cite news |last=Azulai |first=Moran |date=5 July 2022 |title=שטייניץ פורש מהפוליטיקה: "מגיע לי ולמשפחתי לנשום קצת אוויר נקי" |language=he |trans-title=Steinitz Retires from Politics: 'I and my family deserve to breathe some fresh air' |work=Ynet |url=https://www.ynet.co.il/news/article/rk7whuwjc |access-date=7 July 2022}}</ref>{{efn|While the [[1999 Israeli general election]] took place on 17 May, Steinitz assumed office several months later following Netanyahu's resignation from the Knesset.}}
+|-
+! rowspan="3" style="background-color: {{party color|Meretz}}" |
+| rowspan="3" |[[Meretz]]
+|[[Issawi Frej]]<ref name="Haaretz5July" />
+|[[2021 Israeli legislative election|2021]]
+|-
+|[[Ghaida Rinawie Zoabi]]<ref>{{cite web|url=https://www.jpost.com/breaking-news/article-709987|title=MKs Ghanaim and Zoabi will not run for the next Knesset - report|work=[[The Jerusalem Post]]|date=21 June 2022|access-date=29 July 2022}}</ref>
+|[[2021 Israeli legislative election|2021]]
+|-
+|[[Tamar Zandberg]]<ref>{{Cite news |title='I Decided to Take a Break': Israeli Minister Zandberg Won't Run for Parliament |trans-title=Member of the Knesset Tamar Zandberg |url=https://www.haaretz.com/israel-news/2022-07-15/ty-article/.premium/i-decided-to-take-a-break-israeli-minister-zandberg-wont-run-for-knesset/00000182-0180-d084-a9ee-5b9b28ae0000 |access-date=18 July 2022 |website=[[Haaretz]]}}</ref>
+|[[2013 Israeli legislative election|2013]]
+|-
+! rowspan="4" style="background-color: {{party color|New Hope (Israel)}}" |
+| rowspan="4" |[[New Hope (Israel)|New Hope]]
+|[[Benny Begin]]<ref>{{cite web |date=28 July 2022 |title=MK Benny Begin, son of first Likud PM, leaves politics|url=https://www.timesofisrael.com/mk-benny-begin-son-of-first-likud-pm-leaves-politics/ |website=[[The Times of Israel]] |access-date=28 July 2022}}</ref>
+|[[2021 Israeli legislative election|2021]]
+|-
+|[[Meir Yitzhak Halevi]]<ref>{{cite web |last=Segal |first=Amit |date=1 September 2022 |title="למרות מיקומו הריאלי": סגן השרה מאיר יצחק הלוי הודיע על פרישה |trans-title=despite his practical position - Deputy Minister Meir Yitzhak Halevi announces retirement |url=https://www.mako.co.il/news-politics/2022_q3/Article-ab303ee9ca9f281027.htm |access-date=1 September 2022 |website=N12}}</ref>
+|[[2021 Israeli legislative election|2021]]
+|-
+|[[Yoaz Hendel]]<ref>{{cite web |title=Communications Minister Yoaz Hendel announces he'll not run in elections |url=https://www.jpost.com/breaking-news/article-717061 |access-date=13 September 2022 |website=[[The Jerusalem Post]] |date=13 September 2022 |language=en-US}}</ref>
+|[[September 2019 Israeli legislative election|2019]]
+|-
+|[[Zvi Hauser]]<ref>{{Cite news |last=Cohen |first=Shirit Avitan |date=13 September 2022 |title=אחרי הפרידה משקד: השר הנדל פורש מהמירוץ לבחירות הקרובות |work=Globes |url=https://www.globes.co.il/news/article.aspx?did=1001424372 |access-date=13 September 2022}}</ref>
+|[[September 2019 Israeli legislative election|2019]]
+|-
+! style="background:#15793d;"|
+|[[Ra'am]]
+|[[Mazen Ghnaim]]<ref>{{cite web |date=21 June 2022 |title=Rebel coalition MK Ghanaim says he won't run in upcoming Knesset election |url=https://www.timesofisrael.com/liveblog_entry/rebel-coalition-mk-ghanaim-says-he-wont-run-in-upcoming-knesset-election/ |work=[[The Times of Israel]] |access-date=6 July 2022}}</ref>
+|[[2021 Israeli legislative election|2021]]
+|-
+! rowspan="1" style="background-color: {{party color|United Torah Judaism}}" |
+|[[United Torah Judaism]]
+|[[Yaakov Litzman]]<ref>{{cite web | url=https://www.timesofisrael.com/haredi-mk-yaakov-litzman-says-he-will-not-run-for-knesset-again/ | title=Haredi MK Yaakov Litzman says he will not run for Knesset again | website=[[The Times of Israel]]|date=26 December 2021|access-date=9 October 2022}}</ref>
+|[[1999 Israeli general election|1999]]
+|-
+! rowspan="2" style="background:#3799b2;"|
+| rowspan="2" |[[Yamina]]
+|[[Naftali Bennett]]<ref>{{cite web |date=29 June 2022 |title=Israel's Knesset Set to Dissolve; Bennett Says He Will Not Seek Reelection |url=https://www.voanews.com/a/israel-s-knesset-set-to-dissolve-bennett-says-he-will-not-seek-reelection-/6639163.html |website=[[Voice of America]] |access-date=6 July 2022}}</ref>
+|[[September 2019 Israeli legislative election|2019]]
+|-
+|[[Nir Orbach]]<ref>{{cite web|url=https://www.timesofisrael.com/yamina-mk-nir-orbach-quits-politics-urges-israeli-right-to-wake-up/|title=Yamina MK Nir Orbach quits politics, urges Israeli right to 'wake up'|author=|website=[[The Times of Israel]]|date=15 September 2022|access-date=15 September 2022}}</ref>
+|[[2021 Israeli legislative election|2021]]
+|-
+! rowspan="2" style="background-color: {{party color|Yesh Atid}}" |
+| rowspan="2" |[[Yesh Atid]]
+|[[Nira Shpak]]<ref>{{cite web|url=https://www.jpost.com/breaking-news/article-716844|title=Yesh Atid MK Nira Shpak to leave Knesset, run in local elections|work=[[The Jerusalem Post]]|date=10 September 2022|access-date=12 September 2022}}</ref>
+|[[2021 Israeli legislative election|2021]]
+|-
+|[[Inbar Bezek]]<ref>{{cite web |title=שתי ח"כיות מיש עתיד הודיעו על פרישה |url=https://www.srugim.co.il/710590-%d7%a9%d7%aa%d7%99-%d7%97%d7%9b%d7%99%d7%95%d7%aa-%d7%9e%d7%99%d7%a9-%d7%a2%d7%aa%d7%99%d7%93-%d7%94%d7%95%d7%93%d7%99%d7%a2%d7%95-%d7%a2%d7%9c-%d7%a4%d7%a8%d7%99%d7%a9%d7%94 |access-date=20 September 2022 |website=סרוגים |language=he}}</ref>
+|[[2021 Israeli legislative election|2021]]
+|}
+
+=== Contesting parties ===
+{{main list|Party lists for the 2022 Israeli legislative election}}
+<!--- Only parties with articles! --->
+[[File:פתקי בחירות בקלפי בגבעת נשר בבחירות לכנסת ה-25.jpg|thumb|Ballot papers in the election]]
+Forty parties initially submitted lists to participate in the elections, however, one party withdrew, leaving 39 parties.<ref>{{cite web | last1=Keller-Lynn | first1=Carrie | last2=Gur | first2=Haviv Rettig | last3=Schneider | first3=Tal | last4=Magid | first4=Jacob | title=Fifth time's a charm? ToI's guide to the 39 parties vying for your vote, again | website=The Times of Israel | date=26 October 2022 | url=https://www.timesofisrael.com/fifth-times-a-charm-tois-guide-to-the-39-parties-vying-for-your-vote-again/}}</ref> Among these, were the following:
+
+{{div col|colwidth=15em}}
+* [[Ale Yarok]]<ref>{{Cite tweet|user=IsraelexLive|number=1570472158954135552|title=Next up: Green Leaf, a pro-marijuana party that has a long and storied history but has never made it into the Knesset. They didn't run last time.|access-date=17 September 2022|date=15 September 2022}}</ref>
+*[[Balad (political party)|Balad]]<ref>{{cite web |author=[[Staff writer]]|title=High Court overturns election bans for Arab Balad party and ex-Yamina MK Chikli|url=https://www.timesofisrael.com/high-court-overturns-election-bans-for-arab-balad-party-and-ex-yamina-mk-chikli/ |access-date=9 October 2022|date=9 October 2022|work=[[The Times of Israel]]}}</ref>
+*[[Abir Kara#Biography|Economic Freedom Party]]<ref>{{cite web |last=Baruch |first=Hezki |date=4 September 2022 |title=Former Yamina MK registers candidates for new Economic Freedom party|url=https://www.timesofisrael.com/liveblog_entry/former-yamina-mk-registers-candidates-for-new-economic-freedom-party/|website=[[The Times of Israel]] |access-date=15 September 2022}}</ref>
+*Fiery Youth<ref>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/20-year-old-protest-candidate-known-for-tiktok-videos-files-her-partys-knesset-slate/|title=20-year-old protest candidate known for TikTok videos files her party's Knesset slate|date=15 September 2022|access-date=15 September 2022|first=Carrie|last=Keller-Lynn|work=[[The Times of Israel]]}}</ref>
+*[[Free Democratic Israel]]<ref>{{Cite news |date=14 September 2022 |title=Party registration opens at Knesset ahead of November 1 election |language=en |website=[[The Times of Israel]] |url=https://www.timesofisrael.com/liveblog_entry/party-registration-opens-at-knesset-ahead-of-november-1-election/|access-date=14 September 2022}}</ref>
+*[[Ihud Bnei HaBrit]]<ref>{{cite web | url=https://ch10.co.il/news/767598/#.Yz4xo3bMKDY | title=החלה הגשת הרשימות לכנסת ה-25: תסתיים מחר ב-22:00 • שידור חי | date=14 September 2022|website=ch10.co.il|language=he }}</ref>
+*[[Hadash–Ta'al]]<ref name=elsept15>{{cite web |last=Keller-Lynn |first=Carrie |title=Arab-led Joint List splits into 2 factions, shuffling political deck at last minute|url=https://www.timesofisrael.com/arab-led-joint-list-splits-into-2-factions-shuffling-political-deck-at-last-minute/ |access-date=15 September 2022|work=[[The Times of Israel]]}}</ref>
+*[[Israeli Labor Party|Labor]]<ref>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/labor-files-electoral-slate-closing-door-on-possible-joint-run-with-meretz/|title=Labor files electoral slate, closing door on possible joint run with Meretz|date=15 September 2022|access-date=15 September 2022|first=Carrie|last=Keller-Lynn|work=[[The Times of Israel]]}}</ref>
+*[[Likud]]<ref>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/likud-no-2-files-electoral-slate-needles-shaked-but-stops-short-of-urging-her-to-quit/|title=Likud No. 2 files electoral slate, needles Shaked but stops short of urging her to quit|first=Carrie|last=Keller-Lynn|website=[[The Times of Israel]]|date=15 September 2022|access-date=15 September 2022}}</ref>
+*[[Meretz]]<ref name=elsept15/>
+*[[National Unity (Israel)|National Unity]]<ref name=toi14sept>{{cite web |last=Keller-Lynn |first=Carrie |title=National Unity, Religious Zionism and Yisrael Beytenu submit final candidate lists|url=https://www.timesofisrael.com/national-unity-religious-zionism-and-yisrael-beytenu-submit-final-candidate-lists/ |access-date=14 September 2022|website=[[The Times of Israel]] |language=en-US|date=14 September 2022}}</ref>
+*[[New Economic Party]]<ref name=tjp14sept>{{cite web |last=Breuer |first=Eliav |title=Israel Elections: Parties hand in Knesset lists before deadline|url=https://www.jpost.com/israel-elections/article-717152 |access-date=14 September 2022|website=[[The Jerusalem Post]]|date=14 September 2022}}</ref>
+*[[Pirate Party of Israel|Pirate Party]]<ref>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/colorful-pirate-party-registers-to-run-in-upcoming-election/|title=Colorful Pirate Party registers to run in upcoming election|date=14 September 2022|access-date=14 September 2022|first=Carrie|last=Keller-Lynn|work=[[The Times of Israel]]}}</ref>
+*[[Religious Zionist Party|Religious Zionism]]<ref name=toi14sept/>
+*[[Shas]]<ref name=electsept15 />
+*[[The Jewish Home]]<ref>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/shaked-led-jewish-home-files-candidates-for-november-1-vote-day-after-merger-deal/|title=Shaked-led Jewish Home files candidates for November 1 vote, day after merger deal|work=[[The Times of Israel]]|date=15 September 2022|first=Carrie|last=Keller-Lynn}}</ref>
+*[[Ra'am]]<ref>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/mansour-abbas-vows-to-continue-political-partnership-as-raam-submits-electoral-list/|title=Mansour Abbas vows to continue 'political partnership' as Ra'am submits electoral list|date=15 September 2022|access-date=15 September 2022|first=Carrie|last=Keller-Lynn|work=[[The Times of Israel]]}}</ref>
+*[[United Torah Judaism]]<ref name=electsept15>{{cite web |last=Breuer |first=Eliav |title=Israel Elections: Joint List falls apart, Balad to run separately|date=15 September 2022 |url=https://www.jpost.com/israel-elections/article-717268 |access-date=15 September 2022}}</ref>
+*[[Yesh Atid]]<ref>{{cite web |last=Keller-Lynn |first=Carrie |title=Yesh Atid files electoral slate, signaling end of Labor-Meretz unity push |url=https://www.timesofisrael.com/liveblog_entry/yesh-atid-files-electoral-slate-signaling-end-of-labor-meretz-unity-push/ |access-date=15 September 2022|date=15 September 2022 |website=[[The Times of Israel]] |language=en-US}}</ref>
+*[[Yisrael Beiteinu]]<ref name=toi14sept/>
+{{div col end}}
+
+===Did not run===
+*[[Derekh Eretz (political faction)|Derekh Eretz]] dropped out of the race on 13 September 2022.<ref name="DE">{{Cite news |date=13 September 2022 |title=Minister Hendel bows out of Knesset race, days after Zionist Spirit breakup |url= https://www.timesofisrael.com/minister-hendel-bows-out-of-knesset-race-days-after-zionist-spirit-breakup/ |access-date=13 September 2022 |website=[[The Times of Israel]] |language=en}}</ref>
+
+==Leadership elections and primaries==
+[[Leadership election]]s were held by some parties to determine party leadership ahead of the election. [[Partisan primary|Primary election]]s were held by some parties in advance of the national election to determine the composition of their [[party list]].
+
+===Balad===
+[[Balad (political party)|Balad]] party leader [[Sami Abu Shehadeh]] gained another term as party leader in a vote held by party members on 6 August.<ref>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/mk-sami-abu-shehadeh-retains-role-as-balad-faction-leader/|title=MK Sami Abu Shehadeh retains role as Balad faction leader|work=[[The Times of Israel]]|date=6 August 2022|access-date=6 August 2022|first=Carrie|last=Keller-Lynn}}</ref>
+
+===Hadash===
+[[Hadash]] held its party primary on 13 August. Party head [[Ayman Odeh]] was re-elected.<ref>{{cite web|url=https://www.jpost.com/breaking-news/article-714635|title=Israel Elections: Hadash re-elects Odeh as head, Touma-Sliman and Cassif|work=[[The Jerusalem Post]]|date=13 August 2022|access-date=13 August 2022}}</ref>
+
+===Labor===
+{{main|2022 Israeli Labor Party leadership election}}
+The leadership election for the [[Israeli Labor Party]] was held on 18 July, where party leader [[Merav Michaeli]] defeated party secretary general Eran Hermoni in a historic consecutive win by a party leader.<ref>{{cite web|url=https://www.timesofisrael.com/michaeli-clinches-second-elected-term-as-labor-leader-a-first-in-partys-history/|title=Michaeli clinches second elected term as Labor leader, a first in party's history|first=Carrie|last=Keller-Lynn|work=[[The Times of Israel]]|date=18 July 2022|access-date=18 July 2022}}</ref>
+
+The [[Israeli Labor Party primaries]] took place on 9 August.<ref>{{cite web |title=Labor primaries: Younger MKs take top spots; Barlev and Shai likely out |url=https://www.timesofisrael.com/young-guard-grab-top-spots-in-labor-primary-barlev-and-shai-seemingly-ousted/|website=[[The Times of Israel]] |access-date=10 August 2022|date=9 August 2022|first=Carrie|last=Keller-Lynn}}</ref>
+
+===Likud===
+[[Benjamin Netanyahu]] did not face a challenge for the party leadership.<ref name=Keller-Lynn>{{cite web|url=https://www.timesofisrael.com/as-likud-primaries-near-final-date-and-procedures-still-in-the-air/|title=As Likud primaries near, final date and procedures still in the air|date=5 July 2022|access-date=16 July 2022|work=[[The Times of Israel]]|first=Carrie|last=Keller-Lynn}}</ref> Likud MK [[Yuli Edelstein]], a former health minister and [[speaker of the Knesset]], had initially stated an intent to challenge Netanyahu in 2021 but announced in late June 2022 that he would not do so.<ref name=Keller-Lynn/><ref name=EdelsteinDrops>{{cite web|url=https://www.timesofisrael.com/edelstein-steps-back-from-vow-to-challenge-netanyahu-for-likud-leadership/|title=Edelstein, who said Netanyahu can't win, abandons Likud leadership challenge|work=[[The Times of Israel]]|date=23 June 2022}}</ref> Netanyahu last faced an internal leadership challenge in 2019, when he defeated [[Gideon Sa'ar]] by a large margin; Sa'ar then left the Likud in 2020 to form [[New Hope (Israel)|New Hope]].<ref name=EdelsteinDrops/> The planned leadership election was cancelled on 19 July, as no one besides Netanyahu contested it.<ref>{{cite web|url=https://www.timesofisrael.com/netanyahu-cements-likud-chairmanship-as-leadership-primary-formally-nixed/|title=Unchallenged Netanyahu cements Likud chairmanship; leadership primary formally nixed|date=19 July 2022|access-date=19 July 2022|work=[[The Times of Israel]]|first=Carrie|last=Keller-Lynn}}</ref>
+
+Likud is one of several Israeli parties that allows its membership to determine a portion of the party's [[electoral list]].<ref name=Keller-Lynn/> The Likud's electoral list is composed of candidates selected by four methods: national primary elections, regional representatives (chosen from 10 regions), slots set aside for minorities, and slots filled by the party leader (Netanyahu).<ref name=DruzeRage>{{cite web|url=https://www.jpost.com/breaking-news/article-711738|title=Druze rage at Likud moves minority slot to #44 on list|work=[[The Jerusalem Post]]|first=Eliav|last=Breuer|date=11 July 2022|access-date=12 July 2022}}</ref> The primaries took place on 10 August.<ref>{{cite web|url=https://www.jpost.com/israel-elections/article-714431|title=Likud primaries: Who is number 1? Which MKs are out and where is Miri Regev?|work=[[The Jerusalem Post]]|date=12 August 2022|first=Eliav|last=Breuer}}</ref> Contenders included Netanyahu's economic advisor [[Avi Simhon]],<ref>{{cite web|url=https://www.timesofisrael.com/netanyahu-economic-adviser-to-run-in-likud-primaries/|title=Netanyahu's economic adviser to run in Likud primaries|work=[[The Times of Israel]]|date=3 July 2022|access-date=3 July 2022|first=David|last=Rosenberg}}</ref> [[far-right]] former MK [[Moshe Feiglin]], and former MK [[Ayoob Kara]].<ref>{{cite web|url=https://www.timesofisrael.com/far-right-ex-mk-feiglin-dips-feet-back-into-likud-after-failed-bid-to-go-solo/|title=Far-right ex-MK Feiglin dips feet back into Likud after failed solo Knesset run|work=[[The Times of Israel]]|date=3 July 2022|access-date=3 July 2022}}</ref> A Likud party committee moved the minority slot to a low position on the party list (No. 44), making it unlikely that the candidate selected to fill the slot would be elected.<ref name=DruzeRage/> This move angered the [[Druze]], including Likud MK [[Fateen Mulla]], who currently fills the Likud minority seat.<ref name=DruzeRage/>
+
+===Meretz===
+{{main|2022 Meretz leadership election}}
+[[Yair Golan]] announced on 6 July that he would run in the [[Meretz]] leadership  election and challenge incumbent [[Nitzan Horowitz]].<ref>{{cite web|url=https://www.timesofisrael.com/meretz-leadership-in-play-as-golan-enters-race-against-horowitz/|title=Meretz leadership in play as Golan enters race against Horowitz|work=[[The Times of Israel]]|date=6 July 2022|access-date=6 July 2022|first=Carrie|last=Keller-Lynn}}</ref> Horowitz announced on 12 July that he would not run in the leadership election.<ref>{{cite web|url=https://www.jpost.com/breaking-news/article-711867|title=Nitzan Horowitz to step down as Meretz head|work=[[The Jerusalem Post]]|date=12 July 2022|access-date=12 July 2022|first=Eliav|last=Breuer}}</ref> Former party leader [[Zehava Gal-On]] announced on 19 July that she will also run.<ref>{{cite web|url=https://www.jpost.com/breaking-news/article-712539|title=Zehava Galon announces candidacy for Meretz primaries|work=[[The Jerusalem Post]]|date=19 July 2022|access-date=19 July 2022}}</ref>
+
+The election committee of the party selected 23 August as the date for the party primary and the leadership primary.<ref>{{cite web|url=https://www.israelnationalnews.com/flashes/581805|title=Meretz primaries set for August 23|work=[[Arutz Sheva]]|date=14 July 2022|access-date=15 July 2022}}</ref> Gal-On defeated Golan, returning to her former position as Meretz leader.<ref>{{cite web|url=https://www.timesofisrael.com/galon-clinches-meretz-leadership-race-returning-to-lead-left-wing-party/|title=Galon wins Meretz leadership race, returning to head left-wing party after 3 years|work=[[The Times of Israel]]|date=23 August 2022|access-date=23 August 2022|first=Carrie|last=Keller-Lynn}}</ref>
+
+===Ra'am===
+[[Mansour Abbas]] was approved for another term as the party leader of [[Ra'am]] on 6 August.<ref>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/mansour-abbas-secures-another-term-leading-raam/|title=Mansour Abbas secures another term leading Ra'am|work=[[The Times of Israel]]|date=6 August 2022|access-date=6 August 2022|first=Carrie|last=Keller-Lynn}}</ref>
+
+===Religious Zionist===
+The [[Religious Zionist Party]] held its primaries digitally on 23 August.<ref>{{cite web|url=https://www.timesofisrael.com/religious-zionism-primary-keeps-sitting-mks-at-top-of-knesset-slate/|title=Religious Zionism primary keeps sitting MKs at top of Knesset slate|work=[[The Times of Israel]]|date=23 August 2022|access-date=23 August 2022|first=Carrie|last=Keller-Lynn}}</ref> The candidate deadline was 2 August.<ref>{{cite news |first=Carrie|last=Keller-Lynn |date=29 July 2022 |title='We have no home': Undecided former Yamina voters wait for least worst option |work=[[The Times of Israel]] |url=https://www.timesofisrael.com/we-have-no-home-undecided-former-yamina-voters-wait-for-least-worst-option/|access-date=29 July 2022}}</ref>
+
+===Ta'al===
+[[Ta'al]] held its party primary on 27 August.<ref name=as18jul>{{cite web|url=https://www.israelnationalnews.com/news/356687|title=Tibi's party to remain part of Joint List|work=[[Arutz Sheva]]|date=18 July 2022|access-date=17 July 2022|author=Dalit Halevi}}</ref> Party leader [[Ahmad Tibi]] was re-elected.<ref>{{Cite news |title=אוסאמה סעדי משך את מועמדותו והבחירות הפנימיות בתע"ל הסתיימו ללא הכרעה |language=he |work=Haaretz |url=https://www.haaretz.co.il/news/politi/2022-09-03/ty-article/.premium/00000183-0310-de92-a7d7-5b5dc93a0000 |access-date=31 October 2022}}</ref>
+
+== Opinion polls ==
+{{main|Opinion polling for the 2022 Israeli legislative election}}
+This graph shows the polling trends from the [[2021 Israeli legislative election]] until the next election day using a 4-poll [[moving average]]. Scenario polls are not included here. For parties not crossing the [[electoral threshold]] (currently 3.25%) in any given poll, the number of seats is calculated as a percentage of the 120 total seats.
+
+{{wide image|Opinion polls Israel 2022.svg|1000px||100%}}
+[[Local regression]] of polls conducted
+
+==Debates==
+{| class="wikitable" style="font-size:85%; line-height:15px; text-align:center;"
+! rowspan="3" |Date
+! rowspan="3" |Organizer
+! rowspan="3" |Moderator
+! colspan="14" | {{Colors|black|#90FF90|&nbsp;P&nbsp;}} Present &nbsp; {{Colors|black|#CCFFCC|&nbsp;I&nbsp;}} Invitee&nbsp;{{Colors|black|#FFD0D0|&nbsp;N&nbsp;}} Non-invitee&nbsp;
+|-
+! scope="col" style="width:5em;" |[[Likud]]
+! scope="col" style="width:5em;" |[[Yesh Atid]]
+! scope="col" style="width:5em;" |[[Shas]]
+! scope="col" style="width:5em;" |[[Blue and White (political alliance)|Blue & White]]
+! scope="col" style="width:5em;" |[[Yamina]]
+! scope="col" style="width:5em;" |[[Israeli Labor Party|Labor]]
+! scope="col" style="width:5em;" |[[United Torah Judaism|UTJ]]
+! scope="col" style="width:5em;" |[[Yisrael Beiteinu]]
+! scope="col" style="width:5em;" |[[Religious Zionist]]
+! scope="col" style="width:5em;" |[[Joint List]]
+! scope="col" style="width:5em;" |[[New Hope (Israel)|New Hope]]
+! scope="col" style="width:5em;" |[[Meretz]]
+! scope="col" style="width:5em;" |[[Ra'am]]
+! rowspan="2" |Refs
+|-
+! style="background:{{party color|Likud}}" |
+! style="background:{{party color|Yesh Atid}}" |
+! style="background:{{party color|Shas}}" |
+! style="background:{{party color|Blue and White (political alliance)}}" |
+! style="background:{{party color|Yamina}}" |
+! style="background:{{party color|Israeli Labor Party}}" |
+! style="background:{{party color|United Torah Judaism}}" |
+! style="background:{{party color|Yisrael Beiteinu}}" |
+! style="background:{{party color|Religious Zionist Party}}" |
+! style="background:{{party color|Joint List}}" |
+! style="background:{{party color|New Hope (Israel)}}" |
+! style="background:{{party color|Meretz}}" |
+! style="background:{{party color|Ra'am}}" |
+|-
+|3 October 2022
+|''Yad LeOlim''
+|[[Dov Lipman]]
+| style="background:#90FF90" |'''P'''<br />[[Nir Barkat]]
+| style="background:#90FF90" |'''P'''<br />[[Merav Ben-Ari]]
+| style="background:#FFD0D0" |'''N'''
+| style="background:#90FF90" |'''P'''<br />[[Ruth Wasserman Lande]]
+| style="background:#FFD0D0" |'''N'''
+| style="background:#90FF90" |'''P'''<br />[[Gilad Kariv]]
+| style="background:#FFD0D0" |'''N'''
+| style="background:#90FF90" |'''P'''<br />[[Yossi Shain]]
+| style="background:#90FF90" |'''P'''<br />[[Simcha Rothman]]
+| style="background:#FFD0D0" |'''N'''
+| style="background:#FFD0D0" |'''N'''
+| style="background:#90FF90" |'''P'''<br />[[Mossi Raz]]
+| style="background:#FFD0D0" |'''N'''
+|<ref>{{cite web | url=https://www.youtube.com/watch?v=52TnJ45gtv8 | title=2022 Israeli Election Debate in English (Hosted by Yad l'Olim) | website=[[YouTube]] | date=3 October 2022 }}</ref>
+|}
+
+== Results ==
+[[File:2022 Israel Election Results by Coalition.svg|thumb|upright=0.9|25th Knesset election result map of winning coalition,{{efn|Netanyahu coalition is composed of Likud, Religious Zionist Party, Shas, and United Torah Judaism; the incumbent governing coalition is composed of Yesh Atid, National Unity, Yisrael Beiteinu, Ra'am, Israeli Labor Party, and Meretz.}} by regional election committee:
+{{legend|#122c52|Netanyahu coalition—70–80%}}
+{{legend|#1e4882|Netanyahu coalition—60–70%}}
+{{legend|#4c82c4|Netanyahu coalition—50–60%}}
+{{legend|#89afe2|Netanyahu coalition—40–50%}}
+{{legend|#ff8487|Governing coalition—40–50%}}
+{{legend|#ff454c|Governing coalition—50–60%}}
+{{legend|#d00a12|Governing coalition—60–70%}}
+]]
+[[File:Winning party by Locality in the 2022 Israeli legislative election (English).png|thumb|25th Knesset election result map of winning party, by locality]]
+[[File:Political profiling of the statistical areas in the elections to the 25th Knesset.jpg|thumb|The map shows statistical areas with consolidated support for a particular political tendency and leading parties.<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>]]
+
+The official body administering the elections, the [[Central Elections Committee|Central Election Committee]] for the 25th Knesset, released the final official results of the elections on 9 November and the chairman of the committee, Supreme Court Justice [[Yitzhak Amit]], presented them to the President Herzog.<ref name="gov.il">{{cite web |title=President Herzog receives the official results of the elections to the Twenty-Fifth Knesset|date=9 November 2022|website=gov.il | url=https://www.gov.il/en/departments/news/president-herzog-receives-official-results-of-elections-to-the-25th-knesset-9-nov-2022}}</ref>
+
+The official results showed that of 6,788,804 total eligible voters, 4,794,593 cast their ballots, representing a 70.63% turnout rate. 0.62% were declared invalid or spoiled. The detailed breakdown of results is as follows:<ref>{{cite web | title=תוצאות ארציות |trans-title=National Results| website=Central Election Committee for the 25th Knesset|url=https://votes25.bechirot.gov.il/ | language=he}}</ref>
+
+{{Election results
+| image  = [[File: November 2022 Knesset.svg]]
+| party1 = [[Likud]]
+| votes1 = 1115336
+| seats1 = 32
+| sc1    = +2
+
+| party2 = [[Yesh Atid]]
+| votes2 = 847435
+| seats2 = 24
+| sc2 = +7
+
+| party3 = [[Religious Zionist Party|Religious Zionism]]-[[Otzma Yehudit]]
+| votes3 = 516470
+| seats3 = 14
+| sc3 = +8
+
+| party4 = [[National Unity (Israel)|National Unity]]
+| votes4 = 432482
+| seats4 = 12
+| sc4 = –2
+
+| party5 = [[Shas]]
+| votes5 = 392964
+| seats5 = 11
+| sc5 = +2
+
+| party6 = [[United Torah Judaism]]
+| votes6 = 280194
+| seats6 =7
+| sc6 = 0
+
+| party7 = [[Yisrael Beiteinu]]
+| votes7 = 213687
+| seats7 = 6
+| sc7 = –1
+
+| party8 = [[Ra'am]]
+| votes8 = 194047
+| seats8 = 5
+| sc8 = +1
+
+| party9 = [[Hadash–Ta'al]]
+| votes9 = 178735
+| seats9 = 5
+| sc9 = 0
+
+| party10 = [[Israeli Labor Party]]
+| votes10 = 175992
+| seats10 = 4
+| sc10 = –3
+
+| party11 = [[Meretz]]
+| color11 = #23e164
+| votes11 = 150793
+| seats11 = 0
+| sc11 = –6
+
+|party12=[[Balad (political party)|Balad]]|votes12=138617 |seats12=0|sc12=–1
+|party13=[[The Jewish Home]]|votes13=56775|seats13=0|sc13=–7
+|party14=[[Abir Kara|Economic Freedom]]|color14=#3D7FCA|votes14=15801|seats14=0|sc14=New
+|party15=With Courage for You|color15=#F8993F|votes15=14694|seats15=0|sc15=New
+|party16=[[New Economic Party]]|color16=#FEB414|votes16=13920|seats16=0|sc16=0
+|party17=Fiery Youth|color17=#FF0000|votes17=8800|seats17=0|sc17=New
+|party18=[[Pirate Party of Israel|Pirate Party]]|votes18=1728|seats18=0|sc18=0
+|party19=Voice of the Environment and the Living|color19=#59E059|votes19=1618|seats19=0|sc19=New
+|party20=[[Ale Yarok]]–Islamic Family|color20=#799A00|votes20=1524|seats20=0|sc20=New
+|party21=Nativ|color21=#19204C|votes21=1354|seats21=0|sc21=New
+|party22=Every Vote Counts|color22=lightskyblue|votes22=1292|seats22=0|sc22=New
+|party23=There's a Direction|color23=#E8F48C|votes23=1215|seats23=0|sc23=New
+|party24=[[Free Democratic Israel]]|color24=#5FA5BF|votes24=1157|seats24=0|sc24=New
+|party25=New Order|color25=#00FFF0|votes25=1078|seats25=0|sc25=0
+|party26=The New Independents|color26=#AAAAAA|votes26=1020|seats26=0|sc26=New
+|party27={{ill|Social Leadership|he|מנהיגות חברתית (מפלגה)}}|color27=#bdb76b|votes27=988|seats27=0|sc27=0
+|party28=30/40|color28=#B10277|votes28=939|seats28=0|sc28=New
+|party29=Me and You|color29=#101B68|votes29=746|seats29=0|sc29=0
+|party30=Dawn Social Power|color30=#FFF700|votes30=430|seats30=0|sc30=New
+|party31=Jewish Heart|color31=#0001FC|votes31=415|seats31=0|sc31=0
+|party32=[[Bible Bloc Party|Bible Bloc]]|color32=#205FD0|votes32=411|seats32=0|sc32=0
+|party33=Respect for Humanity|color33=#ED0963|votes33=350|seats33=0|sc33=New
+|party34=Us|color34=#AE002E|votes34=334|seats34=0|sc34=0
+|party35=[[Tzomet]]|votes35=292|seats35=0|sc35=0
+|party36=Order of the Hour|color36=#AE002E|votes36=262|seats36=0|sc36=New
+|party37=Shama|color37=#6FA4E8|votes37=255|seats37=0|sc37=0
+|party38=[[Ihud Bnei HaBrit|Common Alliance]]|color38=#C6A973|votes38=234|seats38=0|sc38=0
+|party39=Kama|color39=#aeda91|votes39=205|seats39=0|sc39=New
+|party40=[[Koah Lehashpi'a]]|color40=#7B3F00|votes40=153|seats40=0|sc40=New
+|total_sc=0
+|invalid=29851
+|electorate=6788804
+|source=[https://votes25.bechirot.gov.il/ CEC]
+}}
+
+===Coalition results by district===
+{| class="wikitable"
+!District
+!Right-wing{{efn|Consisting of [[Likud]], [[Religious Zionist Party]]/[[Otzma Yehudit]], [[Shas]], and [[United Torah Judaism|UTJ]].}}
+!Center-left{{efn|Consisting of [[Yesh Atid]], [[National Unity (Israel)|National Unity]], [[Yisrael Beiteinu]], [[Israeli Labor Party|Labor]], and [[Meretz]].}}
+!Arab parties{{efn|Consisting of [[Ra'am]], [[Hadash-Ta'al]], and [[Balad (political party)|Balad]].}}
+!Other parties
+!Total votes<ref>{{cite web |author=<!-- not stated --> |date= 1 November 2022|title= The true results of the elections for the 25th Knesset|url= https://votes25.bechirot.gov.il/|website= |location= Israel|publisher= Central Elections Committee|access-date= 7 July 2026}}</ref>
+|-
+| [[Central District (Israel)|Central]]
+| align="center"| '''545,900'''
+| align="center"| 531,824
+| align="center"| 70,400
+| align="center"| 34,537
+| align="center"| 1,182,751
+|-
+| [[Haifa District|Haifa]]
+| align="center"| 195,696
+| align="center"| '''222,510'''
+| align="center"| 74,172
+| align="center"| 12,293
+| align="center"| 504,671
+|-
+| [[Jerusalem District|Jerusalem]]
+| align="center"| '''268,662'''
+| align="center"| 76,033
+| align="center"| 9,135
+| align="center"| 9,973
+| align="center"| 363,803
+|-
+| [[Judea and Samaria Area|Judea and Samaria]]
+| align="center"| '''164,167'''
+| align="center"| 26,156
+| align="center"| 95
+| align="center"| 9,444
+| align="center"| 199,862
+|-
+| [[Northern District (Israel)|Northern]]
+| align="center"| 205,279
+| align="center"| 191,125
+| align="center"| '''252,129'''
+| align="center"| 14,080
+| align="center"| 663,413
+|-
+| [[Southern District (Israel)|Southern]]
+| align="center"| '''358,752'''
+| align="center"| 170,080
+| align="center"| 70,814
+| align="center"| 13,047
+| align="center"| 612,693
+|-
+| [[Tel Aviv District|Tel Aviv]]
+| align="center"| 339,124
+| align="center"| '''411,340'''
+| align="center"| 11,498
+| align="center"| 16,873
+| align="center"| 778,835
+|-
+| “Double envelope” voting{{efn|For voters outside of their registered precinct, mostly soldiers but also police officers, hospital workers, and prisoners.<ref>{{cite web |author=<!-- not stated --> |date= 22 September 2026|title= Voting with Outer (Double) Envelopes|url= https://www.gov.il/en/pages/election-about-info?chapterIndex=3|website= The Central Elections Committee|location= Israel|publisher= Central Elections Committee|access-date= 21 October 2026}}</ref><ref>{{cite web |author=Emanuel Fabian |date= 21 October 2026|title= Israeli soldiers cast election ballots at bases, outposts and beyond borders|url= https://www.timesofisrael.com/israeli-soldiers-cast-election-ballots-at-bases-outposts-and-beyond-borders/|website= |location= Israel|publisher= [[The Times of Israel]]|access-date=21 October 2026}}</ref>}}
+| align="center"| '''227,194'''
+| align="center"| 190,521
+| align="center"| 23,156
+| align="center"| 17,743
+| align="center"| 458,714
+|-
+| Total
+| align="center"| '''2,304,964'''
+| align="center"| 1,820,390
+| align="center"| 511,399
+| align="center"| 127,990
+| align="center"| 4,764,742
+|}
+
+=== Members of the Knesset who lost their seats ===
+{| class="wikitable sortable" style="font-size: 95%;"
+|-
+! colspan="2" |Party
+!Name
+!Year first elected
+|-
+! rowspan="1" style="background-color: {{party color|Balad (political party)}}" |
+||[[Balad (political party)|Balad]]
+|[[Sami Abu Shehadeh]]<ref name=":0">{{Cite news |last=Fox |first=Nina |date=3 November 2022 |title=שרים מכהנים, ח"כים שזגזגו: הנציגים שלא יחזרו לכנסת |language=he |work=Ynet |url=https://www.ynet.co.il/news/election2022/article/bjuyozbss |access-date=20 November 2022}}</ref>
+|[[April 2019 Israeli legislative election|2019]]
+|-
+! rowspan="1" style="background-color:#3D7FCA |
+|[[Abir Kara|Economic Freedom Party]]
+|[[Abir Kara]]<ref name=":1">{{Cite web |title=הרשימה המלאה: השרים והח"כים שנשארו מחוץ לכנסת |url=https://www.bhol.co.il/news/1458736 |access-date=20 November 2022 |website=בחדרי חרדים |date=20 July 2016 |language=he}}</ref>
+|[[2021 Israeli legislative election|2021]]
+|-
+! rowspan="2" style="background-color: {{party color|The Jewish Home}}" |
+| rowspan="2" |[[The Jewish Home]]
+|[[Yomtob Kalfon]]<ref name=":1" />
+|2021
+|-
+|[[Orna Starkmann]]<ref name=":0" />
+|2022
+|-
+! rowspan="3" style="background-color: {{party color|Israeli Labor Party}}" |
+| rowspan="3" |[[Israeli Labor Party]]
+|[[Ram Shefa]]<ref name=":0" />
+|2019
+|-
+|[[Emilie Moatti]]<ref name=":0" />
+|2021
+|-
+|[[Ibtisam Mara'ana]]<ref name=":0" />
+|2021
+|-
+! rowspan="5" style="background-color: {{party color|Likud}}" |
+| rowspan="5" |[[Likud]]
+|[[Eti Atiya]]<ref name=":0" />
+|2019
+|-
+|[[Keti Shitrit]]<ref name=":0" />
+|2019
+|-
+|[[Tzachi Hanegbi]]<ref name=":1" />
+|[[1988 Israeli legislative election|1988]]
+|-
+|[[Keren Barak]]<ref name=":0" />
+|2019
+|-
+|[[Orly Levy-Abekasis]]<ref name=":0" />
+|[[2009 Israeli legislative election|2009]]
+|-
+! rowspan="6" style="background-color: {{party color|Meretz}}" |
+| rowspan="6" |[[Meretz]]
+|[[Mossi Raz]]<ref name=":0" />
+|2021
+|-
+|[[Michal Rozin]]<ref name=":0" />
+|2021
+|-
+|[[Ali Salalha]]<ref name=":0" />
+|2021
+|-
+|[[Yair Golan]]<ref name=":0" />
+|2019
+|-
+|[[Gaby Lasky]]<ref name=":0" />
+|2021
+|-
+|[[Nitzan Horowitz]]<ref name=":0" />
+|2019
+|-
+|-
+! rowspan="7" style="background-color: {{party color|National Unity (Israel)}}" |
+| rowspan="7" |[[National Unity (Israel)|National Unity Party]]
+|[[Michel Buskila]]<ref name=":1" />
+|2022
+|-
+|[[Eitan Ginzburg]]<ref name=":0" />
+|2019
+|-
+|[[Yael Ron Ben-Moshe]]<ref name=":0" />
+|2020
+|-
+|[[Mufid Mari]]<ref name=":0" />
+|2021
+|-
+|[[Ruth Wasserman Lande]]<ref name=":0" />
+|2021
+|-
+|[[Shirly Pinto]]<ref name=":1" />
+|2021
+|-
+|[[Alon Tal]]<ref name=":0" />
+|2021
+|-
+! rowspan="1" style="background-color: {{party color|United Torah Judaism}}" |
+| rowspan="1" |[[United Torah Judaism]]
+|[[Yitzhak Pindrus]]<ref name=":1" />
+|2021
+|-
+! rowspan="5" style="background-color: {{party color|Yisrael Beiteinu}}" |
+| rowspan="5" |[[Yisrael Beiteinu]]
+|[[Alex Kushnir]]<ref name=":0" />
+|2019
+|-
+|[[Yossi Shain]]<ref name=":0" />
+|2019
+|-
+|[[Limor Magen Telem]]<ref name=":1" />
+|2021
+|-
+|[[Elina Bardach-Yalov]]<ref name=":0" />
+|2021
+|-
+|[[Sharon Roffe Ofir]]<ref name=":0" />
+|2021
+|}
+<gallery>
+File:Likud (ha'Likud) electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Likud Party in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:Yesh Atid electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Yesh Atid Party in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:Religious Zionism-Otzma Yehudit (ha'Tzionut ha'Datit-Otzma Yehudit) electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Religious Zionism-Otzma Yehudit joint list in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:National Unity (ha'Machane ha'Mamlakhti) electoral support in the elections to the 25th Knesset.jpg|Electoral support for the National Unity Party in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:Shas electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Shas Party in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:United Torah Judaism (Yahadut ha'Tora) electoral support in the elections to the 25th Knesset.jpg|Electoral support for the United Torah Judaism alliance in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:Yisrael Beitenu electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Yisrael Beiteinu Party in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:Ra'am electoral support in the elections to the 25th Knesset.jpg|Electoral support for Ra'am in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:Hadash-Ta'al electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Hadash-Ta'al  joint list in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:Israel Labor Party (haAvoda) electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Israel Labor Party in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:Meretz electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Meretz party in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:Balad electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Balad party in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+File:The Jewish Home (ha'Bait ha'Yehudi) electoral support in the elections to the 25th Knesset.jpg|Electoral support for the Jewish Home Party in the elections to the 25th Knesset<ref name="The 25th Knesset elections, Results by polling station">{{cite web|url=https://media25.bechirot.gov.il/files/expb.csv|title="25th Knesset elections, Results by polling station"|publisher=The 25th Knesset Central Elections Committee (Israel)}}</ref>
+</gallery>
+
+== Aftermath ==
+{{see also|List of members of the twenty-fifth Knesset}}
+[[File:Isaac Herzog in the Knesset, November 2022 (KBG GPO175541 2).jpeg|thumb|The swearing-in ceremony of the members of the newly elected 25th Knesset, 15 November 2022.]]
+With 86% of the vote counted, the right-wing bloc led by [[Benjamin Netanyahu]], known in Israel as the [[national camp]], was forecast to win a majority of seats at 65, while both leftist [[Meretz]] and [[Balad (political party)|Balad]] parties were under the [[electoral threshold]].<ref>{{cite news |last=Bachner |first=Michael |date=2 November 2022 |title=With 86% of votes tallied, Netanyahu headed for decisive comeback victory |work=[[The Times of Israel]] |url=https://www.timesofisrael.com/with-85-of-votes-tallied-netanyahu-on-verge-of-breaking-deadlock-regaining-power/ |access-date=6 November 2022}}</ref> As all the votes were counted, they remained under the threshold;<ref name="IEF">{{cite news |date=2 November 2022 |title=Israel election: Final results announced for election 2022 |work=[[The Jerusalem Post]]|url=https://www.jpost.com/israel-elections/live-updates-721259 |access-date=6 November 2022 }}</ref> far-right parties saw a surge in their vote share.<ref name="IEF" /><ref>{{cite news |last=Berg |first=Raffi |date=1 November 2022 |title=Netanyahu set for comeback with far right's help |work=[[BBC News]]|url=https://www.bbc.com/news/world-middle-east-63459824 |access-date=6 November 2022}}</ref> In terms of votes, both blocs were neck-and-neck, with the [[anti-Netanyahu bloc]] achieving 49.5% but not gaining enough seats due to Meretz and Balad narrowly missing the electoral threshold,<ref>{{cite news |last=Tibon|first=Amir|date=2 November 2022|title=The Two Left-wing Politicians Who Crowned Netanyahu |work=Haaretz |url=https://www.haaretz.com/israel-news/haaretz-today/2022-11-02/ty-article/.highlight/the-two-left-wing-politicians-who-crowned-netanyahu/00000184-393e-d52c-a1cf-f9ff6eec0000 |access-date=4 November 2022}}</ref> as 289,000 anti-Netanyahu votes went wasted in terms of seats share.<ref>{{cite news |last=Sharon |first=Jeremy |date=3 November 2022 |title=Netanyahu won 8-seat majority over his opponents despite near-parity in raw votes |work=[[The Times of Israel]] |url=https://www.timesofisrael.com/netanyahu-won-8-seat-majority-over-his-opponents-despite-near-parity-in-raw-votes/ |access-date=6 November 2022}}</ref> Orly Ades, head of Israel's election panel [[Central Elections Committee]], said Netanyahu's party [[Likud]] tried to undermine voting supervision, and described their actions as "something we've never seen before".<ref>{{cite news |last=Maanit |first=Chen |date=3 November 2022 |title=Election Panel Says Likud Sought to Undermine Supervision of Voting on Election Night |work=[[Haaretz]] |url=https://www.haaretz.com/israel-news/2022-11-03/ty-article/.premium/election-panel-says-likud-sought-to-undermine-supervision-of-voting-on-election-night/00000184-3e4d-de59-a5f4-bf7fd53f0000 |access-date=6 November 2022}}</ref>
+
+Netanyahu's bloc went on to win 64 seats, while the coalition led by the incumbent prime minister [[Yair Lapid]] won 51 seats.<ref>{{cite news |last=Fitoussi |first=Olivier |date=3 November 2022 |title=Israel election: Final results show Netanyahu bloc at 64 seats |work=[[i24NEWS]] |publisher= |url=https://www.i24news.tv/en/news/israeli-elections/1667497728-israel-election-final-results-show-netanyahu-bloc-at-64-seats |access-date=6 November 2022}}</ref> In addition to Meretz and Balad, the right-wing party [[The Jewish Home]] also failed to cross the electoral threshold.<ref name="Haaretz results"/> The new majority was variously described as the most right-wing government in Israeli history,<ref>{{cite news |last1=Kershner |first1=Isabel |last2=Kingsley |first2=Patrick |date=1 November 2022 |title=Israel Election: Exit Polls Show Netanyahu With Edge in Israel's Election |newspaper=The New York Times |url=https://www.nytimes.com/live/2022/11/01/world/israel-election |access-date=6 November 2022 |issn=0362-4331}}</ref> as well as its most religious government.<ref>{{cite news |last=Maltz |first=Judy |date=3 November 2022 |title=Will Israel Become a Theocracy? Religious Parties Are Election's Biggest Winners |work=[[Haaretz]] |url=https://www.haaretz.com/israel-news/elections/2022-11-03/ty-article/.highlight/will-israel-become-a-theocracy-religious-parties-are-elections-biggest-winners/00000184-3db9-dc3c-a1ac-bfbb83b40000 |access-date=6 November 2022}}</ref><ref>{{cite news |last=Gross |first=Judah Ari |date=4 November 2022 |title=Israel poised to have its most religious government; experts say no theocracy yet |work=[[The Times of Israel]] |url=https://www.timesofisrael.com/with-85-of-votes-tallied-netanyahu-on-verge-of-breaking-deadlock-regaining-power/ |access-date=6 November 2022}}</ref>
+
+Lapid conceded to Netanyahu,<ref>{{cite news |last=Raice |first=Shayndi |date=3 November 2022|title=Benjamin Netanyahu Wins Another Shot at Leading Israel as Lapid Concedes |url=https://www.wsj.com/articles/israels-benjamin-netanyahu-edges-closer-to-election-win-11667470853 |access-date=4 November 2022 |work=The Wall Street Journal}}</ref> and congratulated him,<ref>{{cite web |last=Ravid |first=Barak |date=3 November 2022 |title=Israel's Lapid congratulates Netanyahu on election win|url=https://www.axios.com/2022/11/01/israeli-elections-early-exit-polls-show-netanyahus-bloc-winning-narrow-majority |access-date=3 November 2022 |website=Axios}}</ref> wishing him luck "for the sake of the Israeli people".<ref>{{cite news |date=3 November 2022|title=Final results give Likud bloc 64 seats; ADL: Far right will hurt Israel globally |url=https://www.timesofisrael.com/liveblog-november-03-2022/ |access-date=3 November 2022 |work=The Times of Israel }}</ref> Netanyahu received congratulatory messages from leaders around the world, including those of Canada, France, Hungary, India, Italy, Jordan, Sudan, Ukraine, the United Arab Emirates, the United States, and the United Kingdom, among others.<ref>{{cite web | title=International congratulations start coming in for Netanyahu | website= The Jerusalem Post| date=3 November 2022 | url=https://www.jpost.com/israel-news/article-721417}}</ref><ref>{{cite web | title=Biden calls Netanyahu to congratulate him on his election victory | website= The Jerusalem Post| date=7 November 2022 | url=https://www.jpost.com/breaking-news/article-721707}}</ref><ref>{{cite web |title=World leaders congratulate Netanyahu on his election victory|website=Israel National News |date=10 November 2022 | url=https://www.israelnationalnews.com/news/362624}}</ref><ref>{{cite web | title=Jordanian king, Sudanese military ruler congratulate Netanyahu on election win | website=The Times of Israel | date=14 November 2022 | url=https://www.timesofisrael.com/jordanian-king-sudanese-military-ruler-congratulate-netanyahu-on-election-win/}}</ref>
+
+On 15 November, the swearing-in ceremony for the newly elected [[List of members of the twenty-fifth Knesset|members of the 25th Knesset]] was held during the opening session. The incoming Knesset includes 29 female lawmakers, 7 less than the last Knesset, and 28 new parliamentarians. The vote to appoint a new [[List of Knesset speakers|Speaker of the Knesset]], which is usually conducted at the opening session, and the swearing in of cabinet members were postponed since ongoing coalition negotiations had not yet resulted in agreement on these positions.<ref>{{cite web | website=Israel HaYom | date=15 November 2022 | title=Israel to swear in 25th Knesset ahead of Netanyahu's 6th term as PM|last1= Ettinger|first1= Amir|last2= Shlezinger|first2= Yehuda| url=https://www.israelhayom.com/2022/11/15/Israel-to-swear-in-25th-parliament-inaugurating-netanyahus-6th-term-as-prime-minister/}}</ref><ref>{{cite web | last=Bachner | first=Michael | title=As 25th Knesset sworn in, president urges MKs to end 'addiction' to toxic discourse | website=The Times of Israel | date=20 November 2022 | url=https://www.timesofisrael.com/as-25th-knesset-sworn-in-president-urges-mks-to-end-addiction-to-toxic-discourse/}}</ref><ref>{{Cite web |last= Reich |first=Eleanor H.|title=Israel swears in new parliament, most right-wing in history |url=https://apnews.com/article/middle-east-religion-israel-benjamin-netanyahu-347e906749a862ffcf905ee0056e068f |access-date=15 November 2022 |work=Associated Press |date=15 November 2022 |language=en-US}}</ref>
+
+The vote to replace incumbent Knesset speaker [[Mickey Levy]] was scheduled for 13 December, after Likud and its allies secured the necessary number of signatures for it.<ref>{{cite news|date=12 December 2022|author=Carrie Keller-Lynn|title=Key vote on Knesset speaker pushed to Tuesday after Lapid camp threatens filibuster|url=https://www.timesofisrael.com/key-vote-on-knesset-speaker-pushed-to-tuesday-after-lapid-camp-threatens-filibuster/|access-date=12 December 2022|work=The Times of Israel}}</ref> [[Yariv Levin]] of Likud was elected as a temporary  speaker by 64 votes, while his opponents [[Meirav Ben-Ari]] of Yesh Atid and [[Ayman Odeh]] of Hadash got 45 and five votes respectively.<ref>{{cite news|date=13 December 2022|author=Abdelraouf Arnaout|title=Israeli lawmakers elect interim Knesset speaker|url=https://www.aa.com.tr/en/middle-east/israeli-lawmakers-elect-interim-knesset-speaker/2762642|access-date=14 December 2022|work=Anadolu Agency}}</ref> He resigned on 29 December and [[Amir Ohana]] of Likud was elected as the speaker by 63 votes.<ref>{{cite news|date=29 December 2022|author=Carrie Keller-Lynn|url=https://www.timesofisrael.com/likuds-amir-ohana-becomes-israels-first-openly-gay-knesset-speaker/|title=Likud's Amir Ohana becomes Israel's first openly gay Knesset speaker|access-date=29 December 2022|work=Times of Israel}}</ref>
+
+=== Government formation ===
+{{main|Thirty-seventh government of Israel}}
+
+[[File:Israeli legislative election, November 2022 (KBG GPO1 4).jpeg|thumb|President Herzog consulting with MKs [[Orit Strook]], [[Ohad Tal]] and [[Moshe Solomon]] ahead of nominating a prime minister-designate, 10 November 2022.]]
+[[File:Isaac Herzog assigned the task of forming a government to Benjamin Netanyahu MK, November 2022 (KBG GPO3232).jpg|thumb|President Herzog assigns the task of forming a new government to Likud leader, Benjamin Netanyahu, 13 November 2022.]]
+
+On 3 November 2022 Netanyahu told his aide [[Yariv Levin]] to begin informal coalition talks with allied parties after 97% of the vote was counted.<ref>{{cite news|date=3 November 2022|title=With 97% of votes tallied, Netanyahu launches government talks|url=https://www.ynetnews.com/article/ojd1zycgk|access-date=6 November 2022|work=Ynet}}</ref>
+
+Netanyahu himself started holding talks on 6 November. He first met with [[Moshe Gafni]], the leader of the [[Degel HaTorah]] faction of [[United Torah Judaism]], and then with [[Yitzhak Goldknopf]], the leader of the United Torah Judaism alliance and its [[Agudat Yisrael]] faction. Meanwhile, the [[Religious Zionist Party]] leader [[Bezalel Smotrich]] and the leader of its [[Otzma Yehudit]] faction [[Itamar Ben-Gvir]] pledged that they would not enter the coalition without the other faction. Gafni later met with Smotrich for coalition talks.<ref name="Spiro 2022">{{cite news|last=Spiro|first=Amy|date=6 November 2022|title=As Netanyahu begins coalition talks, Smotrich and Ben Gvir vow to remain united|url=https://www.timesofisrael.com/as-netanyahu-begins-coalition-talks-smotrich-and-ben-gvir-vow-to-remain-united/|access-date=6 November 2022|work=The Times of Israel}}</ref> Smotrich then met with Netanyahu. On 7 November, Netanyahu met with Ben-Gvir.<ref>{{cite news|date=7 November 2022|title=Ben Gvir after talks, 1st picture with Netanyahu: 'Full right' coalition on its way|url=https://www.timesofisrael.com/ben-gvir-sits-with-netanyahu-for-post-election-coalition-talks-first-joint-photo/|access-date=8 November 2022|work=The Times of Israel}}</ref> A major demand from the UTJ was that the Knesset be allowed to [[Override clause (Israel)|override]] the rulings of the Supreme Court.<ref>{{cite news|date=8 November 2022|title=UTJ insisting no government without High Court override commitment first — reports|url=https://www.timesofisrael.com/utj-insisting-no-government-without-high-court-override-commitment-first-reports/|access-date=12 November 2022|work=The Times of Israel}}</ref> Netanyahu met with the [[Noam (political party)|Noam]] faction leader and its sole MK [[Avi Maoz]] on 8 November.<ref>{{cite news|date=8 November 2022|last=Breuer|first=Eliav|title=Anti-LGBTQ+ MK Avi Maoz, Netanyahu meet ahead of coalition negotiations|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-721784|access-date=9 November 2022|work=The Jerusalem Post}}</ref>
+
+President [[Isaac Herzog]] began consultations with heads of all political parties on 9 November after the election results were certified.<ref>{{cite news|date=9 November 2022|title=Israel's Election Results Certified, President Begins Consultations|url=https://themedialine.org/headlines/israels-election-results-certified-president-begins-consultations/|access-date=9 November 2022|work=The Media Line}}</ref> [[Shas]] met with Likud for coalition talks on 10 November.<ref>{{cite news|date=10 November 2022|last=Breuer|first=Eliav|title=Shas, Likud meet for coalition negotiation talks|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-722022|access-date=12 November 2022|work=The Jerusalem Post}}</ref> By 11 November, Netanyahu had secured recommendations from 64 MKs, which constituted a majority.<ref name="mandate">{{cite news|date=11 November 2022|title=Netanyahu to be mandated to form new Israeli government|url=https://www.aljazeera.com/news/2022/11/11/netanyahu-mandated-to-form-new-israeli-government|access-date=13 November 2022|work=Al Jazeera English}}</ref> He was given the mandate to form the thirty-seventh government of Israel by President Herzog on 13 November.<ref>{{cite news|first=Dov|last=Lieber|date=13 November 2022|title=Israeli President Hands Mandate to Benjamin Netanyahu to Form Government|url=https://www.wsj.com/articles/israeli-president-hands-mandate-to-benjamin-netanyahu-to-form-government-11668337197|access-date=13 November 2022|work=The Wall Street Journal}}</ref> Otzma Yehudit and Noam officially split from Religious Zionism on 20 November as per a pre-election agreement.<ref>{{cite news|date=20 November 2022|title=Separating from Religious Zionism, Otzma Yehudit and Noam now independent parties|url=https://www.timesofisrael.com/separating-from-religious-zionism-otzma-yehudit-and-noam-now-independent-factions/|last1=Keller-Lynn|first1=Carrie|access-date=20 November 2022|work=The Times of Israel}}</ref>
+
+Likud signed a coalition agreement with Otzma Yehudit on 25 November,<ref>{{cite news|date=25 November 2022|title=Ben Gvir to get newly created role of national security minister in deal with Likud|url=https://www.timesofisrael.com/likud-said-to-make-progress-in-coalition-talks-with-otzma-yehudit-shas/|access-date=25 November 2022|work=The Times of Israel}}</ref><ref>{{cite news|date=25 November 2022|title=אחרי ההסכם: מי יכהן כשר ומי יו"ר ועדה? כל הפרטים|url=https://www.srugim.co.il/734646-%D7%90%D7%97%D7%A8%D7%99-%D7%94%D7%94%D7%A1%D7%9B%D7%9D-%D7%9E%D7%99-%D7%99%D7%9B%D7%94%D7%9F-%D7%9B%D7%A9%D7%A8-%D7%95%D7%9E%D7%99-%D7%99%D7%95%D7%A8-%D7%95%D7%A2%D7%93%D7%94-%D7%9B%D7%9C-%D7%94|access-date=25 November 2022|work=Srugim|first=Guy|last=Ezra|language=Hebrew}}</ref><ref>{{cite news|date=25 November 2022|title=Gantz blasts Netanyahu for making Ben Gvir 'the real PM' with expanded security role|url=https://www.timesofisrael.com/gantz-blasts-netanyahu-for-making-ben-gvir-the-real-pm-with-expanded-security-role/|access-date=27 November 2022|work=The Times of Israel}}</ref> with Noam on 27 November,<ref>{{cite news|author=Carrie Keller-Lynn|date=27 November 2022|title=Netanyahu puts extremist homophobic politician in charge of Israel's Jewish identity|url=https://www.timesofisrael.com/netanyahu-puts-extremist-homophobic-politician-in-charge-of-israels-jewish-identity/|access-date=27 November 2022|work=The Times of Israel}}</ref> the Religious Zionist Party on 1 December,<ref>{{cite news|author=Carrie Keller-Lynn|date=1 December 2022|title=Netanyahu gives Smotrich broad powers over settlements, Palestinian construction|url=https://www.timesofisrael.com/netanyahu-gives-smotrich-broad-powers-over-settlements-palestinian-construction/|access-date=3 December 2022|work=[[The Times of Israel]]}}</ref><ref>{{cite news|author=Elia Breur|date=1 December 2022|title=Smotrich gets finance ministry, authority over West Bank in coalition deal|url=https://www.jpost.com/breaking-news/article-723877|access-date=4 December 2022|work=[[The Jerusalem Post]]}}</ref> United Torah Judaism on 6 December,<ref>{{cite news|date=6 December 2022|title=As Netanyahu's coalition deadline nears, Likud signs interim deal with UTJ|url=https://www.timesofisrael.com/as-netanyahu-closes-in-on-coalition-deadline-likud-signs-interim-deal-with-utj/|access-date=8 December 2022|work=The Times of Israel}}</ref><ref>{{cite news|date=8 December 2022|title=Israel's incoming government will be a bureaucratic puzzle - Analysis|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-724358|author=Eliav Breuer|access-date=8 December 2022|work=The Jerusalem Post}}</ref> and with Shas on 8 December.<ref>{{cite news|date=8 December 2022|title=Likud inks deal with Shas, finishes doling out government posts to coalition allies|url=https://www.timesofisrael.com/inking-deal-with-shas-likud-finishes-divvying-out-govt-posts-to-coalition-partners/|access-date=8 December 2022|work=The Times of Israel}}</ref>
+
+Netanyahu asked Herzog for a 14-day extension after the agreement with Shas in order to finalise the roles his allied parties would play.<ref>{{cite news|date=8 December 2022|title=Netanyahu secures parliament majority, seeks more time to form government|url=https://www.reuters.com/world/middle-east/israels-netanyahu-secures-parliament-majority-closer-forming-government-2022-12-08/|author=Henriette Chacar|access-date=8 December 2022|work=Reuters}}</ref> Herzog on 9 December extended the deadline to 21 December.<ref>{{cite news|date=9 December 2022|title=Israeli President grants Netanyahu 10-day extension to form government|url=https://www.thenationalnews.com/mena/2022/12/09/israeli-president-grants-netanyahu-10-day-extension-to-form-government/|access-date=9 December 2022|work=The National}}</ref> On that date, Netanyahu informed Herzog that he had succeeded in forming a coalition.<ref>{{Cite web |last=Keller-Lynn |first=Carrie |title='I've done it': Netanyahu announces his 6th government, Israel's most hardline ever |url=https://www.timesofisrael.com/netanyahu-announces-his-sixth-government-israels-most-hardline-yet/ |date=21 December 2022 |access-date=22 December 2022 |work=The Times of Israel}}</ref> The coalition government was sworn in on 29 December.<ref name="BBCswearing">{{Cite web |last1=Knell |first1=Yollande |last2=Gritten |first2=David |title=Netanyahu's hard-line new government takes office in Israel |url=https://www.bbc.com/news/world-middle-east-64115141 |date=29 December 2022 |access-date=29 December 2022 |work=BBC}}</ref>
+
+===Satisfaction with results===
+At the end of November and the beginning of December, the [[Israel Democracy Institute]] polled Israelis on their satisfaction with the results of the election. 43% were found to be satisfied, 52% unsatisfied, and 5% were undecided.<ref>{{cite web |author=Tamar Hermann, Or Anabi |title=Supreme Court Should Retain Power – Survey |url=https://en.idi.org.il/articles/46635 |publisher=Israeli Democracy Institute |access-date=14 January 2024 |date=6 December 2022}}</ref>
+
+== See also ==
+* [[2022 in Israel]]
+* [[List of elections in 2022]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+==External links==
+{{Commons}}
+* [https://www.gov.il/en/departments/units/25-election-commitee/govil-landing-page Elections for the 25th Knesset] at the Israeli [[Central Elections Committee]]
+* [https://news.google.com/topics/CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ1T0RWMllqRXhZaElDWlc0b0FBUAE News and commentary] at [[Google News]]
+* [https://elections.kaplanopensource.co.il/2022/ynet 2022 election winners by locality and neighbourhood]
+* [https://quantitatively.club/wp-content/uploads/2022/11/Elections-25-map1.html 2022 election results by polling station]
+* [[Patrick Kingsley (journalist)|Patrick Kingsley]]. [https://www.nytimes.com/2022/11/05/world/middleeast/israel-election-far-right.html Far Right’s Rise in Israel Driven by Anxiety and Fear], 5 November 2022. Archived at the [[Wayback Machine]]: [https://web.archive.org/web/20221231214843/https://www.nytimes.com/2022/11/05/world/middleeast/israel-election-far-right.html Far Right’s Rise in Israel Driven by Anxiety and Fear] 
+* Shapira, Assaf. [https://en.idi.org.il/articles/47485 Vote-Sharing Agreements]. [[Israel Democracy Institute]], 30 October 2022
+
+{{Israeli elections}}
+{{Portal bar|Israel|Modern history|Politics}}
+
+[[Category:2022 elections in Israel|legislative]]
+[[Category:Legislative elections in Israel]]
+[[Category:November 2022 in Israel|Legislative]]

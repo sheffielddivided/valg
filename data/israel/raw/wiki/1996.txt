@@ -1,0 +1,539 @@
+{{short description|none}}
+{{Infobox election
+| country = Israel
+| previous_election = 1992 Israeli legislative election
+| previous_year = 1992
+| election_date = 29 May 1996
+| next_election = 1999 Israeli general election
+| next_year = 1999
+| module = {{Infobox election
+| embed = yes
+| election_name = Prime ministerial election
+| image1 = Benjamin Netanyahu 1996 (cropped).jpg
+| candidate1 = '''[[Benjamin Netanyahu]]'''
+| party1 = Likud
+| popular_vote1 = '''1,501,023'''
+| percentage1 = '''50.50%'''
+
+| image2 = Meeting between PM Peres with newly elected PM Nethanyahu, 1996 Dan Hadani Archive II.jpg
+| candidate2 = [[Shimon Peres]]
+| party2 = Israeli Labor Party
+| popular_vote2 = 1,471,566
+| percentage2 = 49.50%
+
+| title = [[Prime Minister of Israel|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Shimon Peres]]
+| before_party = [[Israeli Labor Party|Labor Party]]
+| after_election = [[Benjamin Netanyahu]]
+| after_party = [[Likud]]
+
+| module = {{Infobox legislative election
+| embed = yes
+| election_name = Knesset election
+| outgoing_members = List of members of the thirteenth Knesset
+| elected_members = List of members of the fourteenth Knesset
+
+| leader1 = [[Shimon Peres]]
+| party1 = Israeli Labor Party
+| percentage1 = 26.83
+| last_election1 = 44
+| seats1 = 34
+
+| leader2 = [[Benjamin Netanyahu]]
+| party2 = {{nowrap|[[Likud]]–[[Gesher (1996 political party)|Gesher]]–[[Tzomet]]}}
+| color2 = {{party color|Likud}}
+| percentage2 = 25.14
+| last_election2 = 40
+| seats2 = 32
+
+| leader3 = [[Aryeh Deri]]
+| party3 = Shas
+| percentage3 = 8.51
+| last_election3 = 6
+| seats3 = 10
+
+| leader4 = [[Zevulun Hammer]]
+| party4 = National Religious Party 
+| percentage4 = 7.87
+| last_election4 = 6
+| seats4 = 9
+
+| leader5 = [[Yossi Sarid]]
+| party5 = Meretz
+| percentage5 = 7.41
+| last_election5 = 12
+| seats5 = 9
+
+| leader6 = [[Natan Sharansky]]
+| party6 = Yisrael BaAliyah
+| percentage6 = 5.73
+| last_election6 = new
+| seats6 = 7
+
+| leader7 = [[Hashem Mahameed]]
+| party7 = [[Hadash]]–[[Balad (political party)|Balad]]
+| percentage7 = 4.24
+| last_election7 = 3
+| seats7 = 5
+
+| leader8 = [[Meir Porush]]
+| party8 = United Torah Judaism
+| percentage8 = 3.23
+| last_election8 = 4
+| seats8 = 4
+
+| leader9 = [[Avigdor Kahalani]]
+| party9 = [[Third Way (Israel)|Third Way]]
+| color9 = #36B3C4
+| percentage9 = 3.16
+| last_election9 = new
+| seats9 = 4
+
+| leader10 = {{nowrap|[[Abdulmalik Dehamshe]]}}
+| party10 = [[United Arab List|Ra'am]]–[[Arab Democratic Party (Israel)|Mada]]
+| percentage10 = 2.93
+| last_election10 = 2
+| seats10 = 4
+
+| leader11 = [[Rehavam Ze'evi]]
+| party11 = Moledet
+| percentage11 = 2.36
+| last_election11 = 3
+| seats11 = 2
+
+| before_election = [[Shevah Weiss]]
+| before_party = Israeli Labor Party
+| after_election = [[Dan Tichon]]
+| after_party = Likud
+| title = [[Speaker of the Knesset]]
+}}}}}}
+
+General elections were held in [[Israel]] on 29 May 1996. For the first time, the [[Prime Minister of Israel|prime minister]] was elected on a separate ballot from the remaining members of the [[Knesset]].
+
+The elections for prime minister resulted in a surprise victory for [[Benjamin Netanyahu]], by a margin of 29,457 votes, less than 1% of the total number of votes cast, and much smaller than the number of spoiled votes. This came after the initial exit polls had predicted a [[Shimon Peres]] win,<ref>[https://www.pbs.org/newshour/bb/middle_east/netanyahu2_election_5-30.html At the Crossroads] {{Webarchive|url=https://web.archive.org/web/20121107233551/http://www.pbs.org/newshour/bb/middle_east/netanyahu2_election_5-30.html |date=2012-11-07 }} PBS, 30 May 1996</ref> spawning the phrase "went to sleep with Peres, woke up with Netanyahu".<ref>{{Cite web |title=ראש הממשלה נתניהו. זוכרים? |url=http://www.nrg.co.il/online/1/ART/977/618.html |access-date=2022-11-06 |website=Maariv nrg}}</ref> Although Peres lost the prime ministerial vote – his fourth and last defeat as Labor leader – Labor emerged as the largest party in the Knesset, winning two more seats than the [[Likud]]–[[Gesher (1996 political party)|Gesher]]–[[Tzomet]] alliance.
+
+==Background==
+===Peace process===
+{{main|Oslo Accords|Israel–Jordan peace treaty}}
+[[Image:Bill Clinton, Yitzhak Rabin, Yasser Arafat at the White House 1993-09-13.jpg|thumb|230px|Yitzhak Rabin, [[Bill Clinton]], and [[Yasser Arafat]] during the [[Oslo Accords]] on 13 September 1993]]
+
+On 13 September 1993, Israel and the [[Palestine Liberation Organization]] (PLO) signed the [[Oslo Accords]] (a Declaration of Principles)<ref>[http://www.us-israel.org/jsource/Peace/dop.html Declaration of Principles on Interim Self-Government Arrangements] {{webarchive|url=https://web.archive.org/web/20170302173924/http://www.us-israel.org/jsource/Peace/dop.html |date=2017-03-02 }} Jewish Virtual Library</ref> on the South Lawn of the [[White House]]. The principles established objectives relating to a transfer of authority from Israel to an interim Palestinian authority, as a prelude to a final treaty establishing a Palestinian state.
+
+On 25 July 1994, Jordan and Israel signed the [[Israel–Jordan peace treaty|Washington Declaration]], which formally ended the [[war|state of war]] that had existed between them since 1948 and on 26 October the [[Israel–Jordan peace treaty]], witnessed by U.S. President [[Bill Clinton]].<ref>[http://www.mfa.gov.il/MFA/Peace%20Process/Guide%20to%20the%20Peace%20Process/Main%20Points%20of%20Israel-Jordan%20Peace%20Treaty Main Points of Israel-Jordan Peace Treaty October 26, 1994] Israeli Ministry of Foreign Affairs</ref><ref>[http://www.kinghussein.gov.jo/peacetreaty.html Treaty of Peace between The Hashemite Kingdom of Jordan and The State of Israel] King Hussein website</ref>
+
+Prime Minister [[Yitzhak Rabin]] and PLO Chairman [[Yasser Arafat]] signed the [[Interim Agreement on the West Bank and the Gaza Strip|Israeli–Palestinian Interim Agreement]] on the West Bank and the Gaza Strip on 28 September 1995, in Washington. The agreement allowed the PLO leadership to relocate to the West Bank and Gaza Strip and granted autonomy to the Palestinians with talks to follow regarding final status. In return the Palestinians promised to abstain from use of terror and changed the [[Palestinian National Covenant]], which had called for the expulsion of all Jews who migrated after 1917 and the elimination of Israel.<ref>{{Cite web |url=http://www.mideastweb.org/plocha.htm |title=accessed January 2010 |access-date=2012-01-30 |archive-date=2015-10-07 |archive-url=https://web.archive.org/web/20151007042351/http://www.mideastweb.org/plocha.htm |url-status=dead }}</ref>
+
+===Assassination of Yitzhak Rabin===
+{{main|Assassination of Yitzhak Rabin}}
+
+On 4 November 1995, at the end of a rally in support of the Oslo agreements held in the center of Tel Aviv, Prime Minister Rabin was assassinated. The murderer, [[Yigal Amir]], a right-wing Jewish radical, was a law student at the [[Bar-Ilan University]] who fanatically opposed the Prime Minister's peace initiative, particularly the signing of the Oslo Accords. The assassination of Rabin was a shock to the Israeli public. Approximately 80 heads of state attended Rabin's funeral in Jerusalem.
+
+===Palestinian terror campaign between February–March 1996===
+{{main|Jaffa Road bus bombings|Dizengoff Center suicide bombing}}
+
+===South Lebanon conflict===
+{{main|South Lebanon conflict (1982–2000)||Operation Grapes of Wrath}}
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the 13th Knesset.
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 1992 result
+! rowspan="2" |Seats at 1996<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Israeli Labor Party}};"|
+| [[Israeli Labor Party|Labor]]
+| [[Social democracy]]
+| {{Script/Hebrew|אמת}}
+| [[Shimon Peres]]
+| style="text-align:center;"|34.7%	
+| {{Composition bar|44|120|{{party color|Israeli Labor Party}}}}
+|{{Composition bar|42|120|{{party color|Israeli Labor Party}}}}
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[National liberalism]]<br>[[Conservatism]]
+| {{Script/Hebrew|מחל}}
+| [[Benjamin Netanyahu]]
+| style="text-align:center;" rowspan=1|24.9%
+| {{Composition bar|32|120|{{party color|Likud}}}}
+| {{Composition bar|30|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Meretz}};"|
+| [[Meretz]]
+| [[Progressivism]]<br>[[Secularism]]
+| {{Script/Hebrew|מרצ}}
+| [[Yossi Sarid]]
+| style="text-align:center;"|9.6%	
+| {{Composition bar|12|120|{{party color|Meretz}}}}
+|{{Composition bar|12|120|{{party color|Meretz}}}}
+|-
+| style="background:{{party color|Tzomet}};"|
+| [[Tzomet]]
+| [[National conservatism]]<br>[[Secularism]]
+| {{Script/Hebrew|ץ}}
+| [[Rafael Eitan]]
+| style="text-align:center;"|6.4%
+| {{Composition bar|8|120|{{party color|Tzomet}}}}
+|{{Composition bar|5|120|{{party color|Tzomet}}}}
+|-
+| style="background:{{party color|National Religious Party}};"|
+| [[National Religious Party|Mafdal]]
+| [[Religious Zionism]]
+| {{Script/Hebrew|ב}}
+| [[Zvulun Hammer]]
+| style="text-align:center;"|5.0%		
+| {{Composition bar|6|120|{{party color|National Religious Party}}}}
+|{{Composition bar|6|120|{{party color|National Religious Party}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]<br>[[Populism]]
+| {{Script/Hebrew|שס}}
+| [[Aryeh Deri]]
+| style="text-align:center;"|4.9%	
+| {{Composition bar|6|120|{{party color|Shas}}}}
+|{{Composition bar|5|120|{{party color|Shas}}}}
+|-
+| style="background:{{party color|United Torah Judaism}};"|
+| [[United Torah Judaism|UTJ]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Avraham Yosef Shapira]]
+| style="text-align:center;"|3.3%	
+| {{Composition bar|4|120|{{party color|United Torah Judaism}}}}
+|{{Composition bar|4|120|{{party color|United Torah Judaism}}}}
+|-
+| style="background:{{party color|Hadash}};"|
+| [[Hadash]]
+| [[Communism]]<br>[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Tawfiq Ziad]]
+| style="text-align:center;"|2.4%	
+| {{Composition bar|3|120|{{party color|Hadash}}}}
+|{{Composition bar|3|120|{{party color|Hadash}}}}
+|-
+| style="background:#000080;"|
+| [[Moledet]]
+| [[Ultranationalism]]
+| {{Script/Hebrew|ט}}
+| [[Rehavam Ze'evi]]
+| style="text-align:center;"|2.4%	
+| {{Composition bar|3|120|#000080}}
+|{{Composition bar|1|120|#000080}}
+|-
+| style="background:#009900;"|
+| [[Arab Democratic Party (Israel)|Mada]]
+| [[Israeli Arab]] interests
+| {{Script/Hebrew|עם}}
+| [[Abdulwahab Darawshe]]
+| style="text-align:center;"|1.6%	
+| {{Composition bar|2|120|#009900}}
+|{{Composition bar|2|120|#009900}}
+|-
+| style="background:#36B3C4;"|
+| [[Third Way (Israel)|Third Way]]
+| [[Golan Heights]] [[Regionalism (politics)|regionalism]]
+| {{Script/Hebrew|הד}}
+| [[Avigdor Kahalani]]
+| style="text-align:center;"|-	
+| {{Composition bar|0|120|#36B3C4}}
+|{{Composition bar|2|120|#36B3C4}}
+|-
+| style="background:{{party color|Gesher}};"|
+| [[Gesher (1996 political party)|Gesher]]
+| [[Liberal conservatism]]<br>[[Economic egalitarianism]]
+| -
+| [[David Levy (Israeli politician)|David Levy]]
+| style="text-align:center;" rowspan=1|-
+| {{Composition bar|0|120|{{party color|Gesher}}}}
+| {{Composition bar|2|120|{{party color|Gesher}}}}
+|-
+| style="background:#ddddEE;"|
+| [[Atid (political party)|Atid]]
+| [[Liberalism]]
+| -
+| [[Alex Goldfarb (politician)|Alex Goldfarb]]
+| style="text-align:center;" rowspan=1|-
+| {{Composition bar|0|120|#ddddEE}}
+| {{Composition bar|2|120|#ddddEE}}
+|-
+| style="background:#49A1D8;"|
+|[[Yiud]]
+|[[Liberalism]]
+| -
+|[[Gonen Segev]]
+| style="text-align: center;" |
+|{{Composition bar|0|120|#49A1D8}}
+|{{Composition bar|1|120|#49A1D8}}
+|-
+| style="background:#bba104;"|
+|[[Yamin Yisrael]]
+|[[Ultranationalism]]
+|  
+|[[Shaul Gutman]]
+| style="text-align: center;" |
+|{{Composition bar|0|120|#bba104}}
+|{{Composition bar|1|120|#bba104}}
+|-
+| -
+|Independent{{Efn|[[Efraim Gur]], who left the Likud, [[Yosef Azran]], who left Shas, and [[Yosef Ba-Gad]], who left Moledet.}}
+| colspan="5" |
+|{{Composition bar|3|120|#CCCCCC}}
+|}
+
+==Campaign==
+[[File:Israeli general election posters, 1996 Dan Hadani Archive.jpg|thumb|Election posters for Likud and the Labor Party]]
+After taking over from [[Yitzhak Rabin]], following [[Assassination of Yitzhak Rabin|his assassination]], Peres decided to call early elections, in order to give the government a mandate to advance the [[Israeli–Palestinian peace process|peace process]].<ref>[http://www.cnn.com/WORLD/9602/israel_elex/02-11/index.html Israeli elections will test support for peace] CNN, 11 February 1996</ref>
+
+King [[Hussein of Jordan]]'s popularity in Israel had peaked after the [[Israel-Jordan peace treaty]] was signed, and he was expected to express support for a candidate.<ref>{{cite book| last = Shlaim | first = Avi | author-link = Avi Shlaim | title = Lion of Jordan: The Life of King Hussein in War and Peace | date = 2009 | publisher = Vintage Books | isbn = 978-1400078288 | url = https://books.google.com/books?id=JtrCoUf7wCsC |pages=547–560}}</ref> Hussein initially remained neutral, but later expressed support for Netanyahu.{{sfn|Shlaim|2009|pp=547–560}} [[Efraim Halevy]], then head of the Israeli intelligence agency ([[Mossad]]), said that Hussein had preferred Netanyahu over Peres, as he had deeply mistrusted the latter.<ref>{{cite book |last=Halevy |first=Efraim |url=https://books.google.com/books?id=DHnwcb9pr3UC |title=Man in the Shadows: Inside the Middle East Crisis with a Man Who Led the Mossad |publisher=St. Martin's Publishing Group |year=2007 |isbn=9781429904988 |page=89}}</ref>
+
+During the campaign, US president [[Bill Clinton]] attempted to influence the results of the election in favor of Peres, saying that, "I tried to do it in a way that didn't overtly involve me", because Peres was "more supportive of the peace process".<ref>{{Cite web|url=https://www.timesofisrael.com/bill-clinton-admits-he-tried-to-help-peres-beat-netanyahu-in-1996-elections/|title = Bill Clinton admits he tried to help Peres beat Netanyahu in 1996 elections| website=[[The Times of Israel]] }}</ref>
+
+Netanyahu's campaign was helped by [[Australia]]n mining magnate [[Joseph Gutnick]], who donated over $1 million to Likud.
+
+Nevertheless, Labor and Peres were comfortably ahead in the polls early in 1996, holding a lead of 20%. However, the country was hit by a spate of suicide attacks by [[Hamas]], including the [[Jerusalem bus 18 massacres]] and other attacks in [[Ashkelon]] and the [[Dizengoff Center]], which killed 59 people and severely damaged Peres' election chances.<ref>[http://www.cnn.com/WORLD/9605/28/israel.impact/index.html Suicide bombings scar Peres' political ambitions] CNN, May 28, 1996</ref> Polls taken in mid-May showed Peres ahead by just 4-6%,<ref>[http://www.cnn.com/WORLD/pivotal.elections/1996/israel/candidates.html Pivotal Elections: Candidates] CNN, 1996</ref> whilst two days before the election, his lead was down to 2%.<ref name="CNN">[http://www.cnn.com/WORLD/9605/28/israel.voting/index.html Israeli election is a dead heat] CNN, 28 May 1996</ref>
+
+Several leading [[Haredi Judaism|Haredi]] ("ultra-Orthodox") rabbis, including [[Elazar Shach]], called on their followers to vote for Netanyahu,<ref>[http://www.cnn.com/WORLD/9605/27/israel.reax/index.html Israeli race for prime minister narrows] CNN, 27 May 1996</ref> whilst [[Leah Rabin]], Yitzhak's widow, called on Israelis to vote for Peres, so that her husband's death "would not be in vain".<ref>[http://www.cnn.com/WORLD/9605/29/israel.leah.rabin/index.html Rabin's widow tells Israelis: Vote for Peres] CNN, 30 May 1996</ref> Netanyahu also warned that a Peres victory would lead to the division of [[Jerusalem]] in a final peace deal with the [[Palestinian Authority|Palestinians]].
+
+Labor warned that Netanyahu's desire to continue [[Israeli settlement|settlements]] and 'annex 2 million Palestinians' to Israel would 'disrupt' the country's peace. Aside from their criticism of the peace process, Likud and their allies attacked Labor for their 'excessive' social spending.
+
+Meretz, while supporting Peres, warned that a vote for the Labor Party would lead to a coalition with Mafdal, the Third Way, Shas and the UTJ, defeating hope for a secular government. This came after Meretz and Shas's bitter disputes as partners within the [[Twenty-fifth government of Israel|1992-95]] government, which led to the then-leader of Meretz [[Shulamit Aloni]] being dismissed from her post as Minister of Education.<ref>{{Cite web |last=Beilin |first=Yossi |date=2014-01-27 |title=Remembering Shulamit Aloni: The Barefoot Girl of Israeli Politics |url=https://forward.com/news/191621/remembering-shulamit-aloni-the-barefoot-girl-of-i/ |access-date=2026-10-23 |website=The Forward |language=en}}</ref>
+
+Despite the [[national trauma]] which the assassination of Rabin caused, and although many blamed at the time the leaders of Israel's political right for the incitement that preceded the assassination, due to the series of suicide bombings carried out in Israel, and the [[Operation Grapes of Wrath|failed military operation "Grapes of Wrath"]] conducted in Lebanon that caused many Lebanese civilian casualties, a significant change occurred in the position of the Israeli voters, which eventually resulted in 50.5 percent of voters supporting Netanyahu on election day. A significant number of Israeli Arabs boycotted the elections amidst rising Lebanese casualties, which became an advantage for Netanyahu, as the vast majority of Arabs would have supported Peres, but declined to vote. In addition, the intense campaign conducted by Netanyahu, in contrast to Peres's campaign, as well as the support Netanyahu received at the last moment from the [[Chabad]] movement, and other Haredim who wanted to ensure that Labor's staunchly secularist coalition partner, Meretz, would not return to government, tilted the outcome in Netanyahu's favour.<ref name=":1" />
+
+=== Endorsements by parties ===
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Candidate
+!Party
+! colspan="2" |Other parties supporting<ref name=":0" /><ref name=":1">{{Cite web |title=MERIA: Israel Under Netanyahu |url=https://ciaotest.cc.columbia.edu/olj/meria/meria97_peters.html |access-date=2026-02-19 |website=ciaotest.cc.columbia.edu}}</ref>
+|-
+|  rowspan="7" style="color:inherit;background:{{party color|Likud}}" |
+| rowspan="7" |Netanyahu
+| rowspan="7" |Likud
+|-
+| width="1" style="color:inherit;background:{{party color|Gesher}}" |
+|Gesher
+|-
+| width="1" style="color:inherit;background:{{party color|National Religious Party}}" |
+|Mafdal
+|-
+| width="1" style="color:inherit;background:{{party color|Moledet}}" |
+|Moledet
+|-
+| width="1" style="color:inherit;background:{{party color|Third Way (Israel)}}" |
+|Third Way
+|-
+| width="1" style="color:inherit;background:{{party color|Tzomet}}" |
+|Tzomet
+|-
+| width="1" style="color:inherit;background:{{party color|United Torah Judaism}}" |
+|UTJ
+|-
+| width="1" style="color:inherit;background:{{party color|Israeli Labor Party}}" |
+|Peres
+|Labor
+| width="1" style="color:inherit;background:{{party color|Meretz}}" |
+|Meretz
+|-
+| colspan="3" |''neither''
+| width="1" style="color:inherit;background:{{party color|Shas}}" |
+|Shas
+|}
+
+=== Prime minister candidate slogans ===
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Candidate
+!Original slogan<ref name=":0">{{cite web |title=סיסמאות בפוליטיקה הישראלית |url=https://he.wikiquote.org/wiki/%D7%A1%D7%99%D7%A1%D7%9E%D7%90%D7%95%D7%AA_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA |access-date=28 December 2025 |website=Hebrew Wikiquote}}</ref>
+!English translation
+|-
+| style="color:inherit;background:{{party color|Likud}}" |
+|Netanyahu
+|{{Script/Hebrew|"נתניהו - עושים שלום בטוח"}}
+|"Netanyahu, building a secure peace"
+|-
+| width="1" style="color:inherit;background:{{party color|Israeli Labor Party}}" |
+|Peres
+|{{Script/Hebrew|"ישראל חזקה עם פרס"}}
+|"Israel is strong with Peres"
+|}
+
+=== Party slogans ===
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! colspan="2" style="text-align:left;" |Party or alliance
+!Original slogan<ref name=":0" />
+!English translation
+|-
+| width="1" style="color:inherit;background:{{party color|Israeli Labor Party}}" |
+|Labor
+|{{Script/Hebrew|"ישראל גדולה עליך, ביבי"}}
+|"Israel is bigger than you, Bibi"
+|-
+| rowspan="2"; style="color:inherit;background:{{party color|Meretz}}" |
+| rowspan="2" |Meretz
+|{{Script/Hebrew|"תנו למרצ לעלות!"}}
+|"Let Meretz rise!"
+|-
+|{{Script/Hebrew|"פתק אחד פרס, פתק אחד מרצ"}}
+|"One ballot for Peres, one ballot for Meretz"
+|-
+| style="color:inherit;background:{{party color|National Religious Party}}" |
+|Mafdal
+|{{Script/Hebrew|"ציונות עם נשמה."}}
+|"Zionism with a soul."
+|-
+| style="color:inherit;background:{{party color|United Torah Judaism}}" |
+|UTJ
+|{{Script/Hebrew|"ישראל צריכה גב חזק"}}
+|"Israel needs strong leadership"
+|-
+| rowspan="2"; style="color:inherit;background:{{party color|Hadash}}" |
+| rowspan="2" |Hadash–Balad
+|{{Script/Hebrew|"עובדים לשלום ולשוויון"}}
+|"Working for peace and equality"
+|-
+|{{Script/Hebrew|"שלום זה חד"ש, שוויון זה חד"ש"}}
+|"Peace is Hadash, equality is Hadash"
+|-
+| style="color:inherit;background:{{party color|Moledet}}" |
+|Moledet
+|{{Script/Hebrew|"רק מולדת בימין"}}
+|"Only a homeland [Moledet] on the right"
+|-
+| style="color:inherit;background:{{party color|Third Way (Israel)}}" |
+|Third Way
+|{{Script/Hebrew|"נפגשים במרכז"}}
+|"Meet in the middle [<nowiki/>[[Centrism|centre]]]"
+|}
+
+==Debates==
+{| class="wikitable" style="font-size:85%; line-height:15px; text-align:center;"
+! rowspan="3" |Date
+! rowspan="3" |Organizer
+! rowspan="3" |Moderator
+! colspan="14" | {{Colors|black|#90FF90|&nbsp;P&nbsp;}} Present &nbsp; {{Colors|black|#CCFFCC|&nbsp;I&nbsp;}} Invitee&nbsp;{{Colors|black|#FFD0D0|&nbsp;N&nbsp;}} Non-invitee&nbsp;
+|-
+! scope="col" style="width:5em;" |[[Likud]]
+! scope="col" style="width:5em;" |[[Israeli Labor Party|Labor]]
+! rowspan="2" |Refs
+|-
+! style="background:{{party color|Likud}}" |
+! style="background:{{party color|Israeli Labor Party}}" |
+|-
+|
+|
+|
+| style="background:#90FF90" |'''P'''<br />[[Benjamin Netanyahu]]
+| style="background:#90FF90" |'''P'''<br />[[Shimon Peres]]
+|<ref>{{cite web | url=https://www.youtube.com/watch?v=_g3F4UmFPV0 | title=ערוץ 2: עימות הבחירות פרס-נתניהו, 26.05.1996 | via=[[YouTube]] }}</ref>
+|}
+
+==Results==
+===Prime minister===
+{{Election results
+|cand1=[[Benjamin Netanyahu]]|party1=[[Likud]]|votes1=1501023
+|cand2=[[Shimon Peres]]|party2=[[Israeli Labor Party|Labor Party]]|votes2=1471566
+|invalid=148681
+|electorate=3933250
+|source=Nohlen ''et al.''<ref name=DN/>
+}}
+
+Netanyahu's win was bolstered by large support from the Religious Zionist and Haredi ("ultra-Orthodox") community, 91.2% of whom voted for him. Peres on the other hand, gained overwhelming support from the country's [[Arab citizens of Israel|Arab community]], 97.5% of which backed him.<ref>{{cite web |url=http://www.cnn.com/WORLD/9605/29/israel.elex.8pm/index.html |title=Razor-close race awaits absentee count |author=<!--Staff writer(s); no by-line.--> |date=31 May 1996 |publisher=[[CNN]] |access-date=5 October 2013| archive-url=https://web.archive.org/web/20070813054634/http://www2.cnn.com/WORLD/9605/29/israel.elex.8pm/index.html| archive-date=13 August 2007}}</ref>
+
+===Knesset===
+{{Election results
+|image=[[File:14th Knesset Composition.svg]]
+|party1=[[Israeli Labor Party|Labor Party]]|votes1=818741|seats1=34|sc1=−10
+|party2=[[Likud]]–[[Gesher (1996 political party)|Gesher]]–[[Tzomet]]|votes2=767401|seats2=32|sc2=−8
+|party3=[[Shas]]|votes3=259796|seats3=10|sc3=+4
+|party4=[[National Religious Party]]|votes4=240271|seats4=9|sc4=+3
+|party5=[[Meretz]]|votes5=226275|seats5=9|sc5=−3
+|party6=[[Yisrael BaAliyah]]|votes6=174994|seats6=7|sc6=New
+|party7=[[Hadash]]–[[Balad (political party)|Balad]]|votes7=129455|seats7=5|sc7=+2
+|party8=[[United Torah Judaism]]|votes8=98657|seats8=4|sc8=0
+|party9=[[Third Way (Israel)|Third Way]]|votes9=96474|seats9=4|sc9=New|color9=#36B3C4
+|party10=[[United Arab List|Ra'am]]–[[Arab Democratic Party (Israel)|Mada]]|votes10=89514|seats10=4|sc10=+2
+|party11=[[Moledet]]|votes11=72002|seats11=2|sc11=−1
+|party13=[[Unity for Peace and Immigration|Unity for the Defence of New Immigrants]]|votes13=22741|seats13=0|sc13=New
+|party14=[[Dor (political party)|Gil]]|votes14=14935|seats14=0|sc14=New
+|party15=[[Progressive List for Peace#1988 election and collapse|Progressive Confederation]]|votes15=13983|seats15=0|sc15=New
+|party16=[[Yosef Azran|Telem Emuna]]|votes16=12737|seats16=0|sc16=New
+|party17=[[Koah HaKesef|Settlement Party]]|votes17=5533|seats17=0|sc17=New
+|party18=[[Yamin Yisrael]]|votes18=2845|seats18=0|sc18=New
+|party19=[[Man's Rights in the Family Party]]|votes19=2338|seats19=0|sc19=New
+|party20=[[Ta'al]]|votes20=2087|seats20=0|sc20=New
+|party21=[[Da'am Workers Party]]|votes21=1351|seats21=0|sc21=New
+|invalid=67702
+|total_sc=0
+|electorate=3933250
+|source=[https://bechirot22.bechirot.gov.il/election/about/Documents/yalkut_4414.pdf CEC], Nohlen ''et al.''<ref name=DN>[[Dieter Nohlen]], Florian Grotz & Christof Hartmann (2001) ''Elections in Asia: A data handbook, Volume I'' {{ISBN|0-19-924958-X}}</ref>
+}}
+
+==Reactions==
+*[[James Baker]], [[United States Secretary of State|Secretary of State]] for former [[U.S. President]] [[George H. W. Bush]], worried that Netanyahu's hard-line coalition partners would be able to boss him around and prevent him from advancing the peace process, even though the Israeli people want the peace process to continue.<ref name="timebibiwin1996">{{cite news|url=http://www.time.com/time/subscriber/article/0,33009,984668-1,00.html |archive-url=https://archive.today/20130204171009/http://www.time.com/time/subscriber/article/0,33009,984668-1,00.html |url-status=dead |archive-date=February 4, 2013 |title=Across The Spectrum |work=Time |date=1996-06-10 |access-date=2012-09-21}}</ref>
+*[[Warren Christopher]], Secretary of State for U.S. President Bill Clinton, said that "President Clinton and [he] look forward to having a good working relationship with [Netanyahu]", and that it appeared "that Mr. Netanyahu was committed to pursuing the peace process".<ref name="bubbabibiwin1996">{{cite web |last=Clifford |first=Timothy |date=1996-06-01 |title=Bubba Asks Bibi To Come & Visit |url=https://www.nydailynews.com/1996/06/01/bubba-asks-bibi-to-come-visit/ |access-date=2012-09-21 |url-access=limited |work=New York Daily News}}{{cbignore|bot=medic}}</ref>
+*U.S. President [[Bill Clinton]] called Netanyahu and congratulated him on his election victory. Clinton also told Arab countries not to "pre-judge" the new Netanyahu government. Clinton invited Netanyahu to visit the [[White House]], and "[Clinton] affirmed the continued support of the United States for the people of Israel in their quest for peace with security" in a White House statement. The White House decided to consider Netanyahu's election win as a positive, despite the fact that Clinton supported Netanyahu's opponent Shimon Peres in this election.<ref name="bubbabibiwin1996" />
+*[[Bob Dole]], the [[1996 United States Presidential election|1996]] [[1996 Republican Party presidential primaries|Republican presidential nominee]], "said [that] he could "work with [Netanyahu]" and that he was confident "that Netanyahu was "committed to peace""<ref name="bubbabibiwin1996" />
+*[[David Grossman]], Israeli author, said that "Netanyahu's election shows that at least half of the people are not really mature enough for the peace process", since while "[t]hey want peace", "they're not willing to make the concessions it takes".<ref name="timebibiwin1996" />
+*[[Yossi Klein Halevi]], senior writer for ''[[The Jerusalem Report]]'', warned Netanyahu against implementing a right-wing agenda and attempting to stop the peace process since Israel at that time was very divided and polarized, and most Israeli voters still supported the peace process.<ref name="timebibiwin1996" />
+*[[Michael Lerner (rabbi)|Michael Lerner]], editor and publisher of [[Tikkun (magazine)|''Tikkun'']], speculated that "[Netanyahu's election victory is] going to undermine the peace process severely", and that while Netanyahu will claim that he supports the peace process, he will "subtly underm[ine it]" whenever he will be able to.<ref name="timebibiwin1996" />
+*[[Norman Podhoretz]], editor of [[Commentary (magazine)|''Commentary'']] magazine, said that he didn't think that Netanyahu would be able to stop the peace process completely, but that he expected the [[Palestinian Authority]] to have a civil war with [[Hamas]] after the establishment of a [[Palestinian state]], which would then be used by [[Syria]] and other hostile Arab states to intervene in Palestine and start a new war with Israel, in order "to make one last effort to wipe the Jewish state off the map".<ref name="timebibiwin1996" />
+*[[Leah Rabin]], widow of assassinated Israeli Prime Minister [[Yitzhak Rabin]], said that it is "very difficult to say what will be in the future", but that she "think[s] Netanyahu will try [to continue the peace process]" despite objections from hard-liners in his party.<ref name="timebibiwin1996" />
+*[[Nadav Safran]], [[professor emeritus]] at [[Harvard University]], said that Netanyahu would take a much harder line with Syria and the Palestinians in negotiations, and that he would also attempt to slow down the peace process. He said that Netanyahu's hard-line positions could start another armed conflict with the Palestinians if Netanyahu did not show more flexibility in his positions later on.<ref name="timebibiwin1996" />
+*[[Elie Wiesel]], writer and [[Holocaust survivors|Holocaust survivor]], said that he "[didn't] think that [the impact of the elections on the peace process] will change much", since "[Netanyahu] has already said he will respect the achievements in negotiations", and since the peace process is irreversible. He also pointed out that while Netanyahu talked tough, so did [[Menachem Begin]] 20 years before that, and Begin ultimately signed a [[Egypt–Israel peace treaty|peace treaty with Egypt]] a few years after he was elected.<ref name="timebibiwin1996" />
+
+==Aftermath==
+[[File:The day after the Israeli general election, 1996 Dan Hadani Archive.jpg|thumb|Likud supporters celebrate the election results outside [[Hilton Tel Aviv]]]]
+Despite winning the election for prime minister, Netanyahu's Likud (in an alliance with [[Gesher (1996 political party)|Gesher]] and [[Tzomet]]) lost the Knesset elections to Labour, winning only 32 seats compared to Labour's 34.
+
+The objective of strengthening the position of prime minister by having separate elections was also a failure, as the election saw both major parties lose around ten seats compared to the [[1992 Israeli legislative election|1992 election]] (Likud held only 24 of the 32 seats it won in its alliance) as many gave their Knesset votes to smaller parties; Labour received 818,570 votes to Peres' 1.47 million, (56%), whilst the Likud–Gesher–Tzomet alliance managed even less—767,178 compared to 1.50 million for Netanyahu (51%).
+
+With only 32 seats, the Likud–Gesher–Tzomet alliance was, at the time, the smallest faction to lead a government in Israeli political history (the previous low had been [[Mapai]]'s 40 seats in the [[1955 Israeli legislative election|1955 election]]; since then, the [[2006 Israeli legislative election|2006 elections]] saw Kadima emerge as the largest party with just 29 seats, and the 2009 election was won by Kadima with 28 seats, but Likud with 27 formed the government). This meant Netanyahu had to form a coalition with several smaller parties, including the National Religious Party, Yisrael BaAliyah the [[Third Way (Israel)|Third Way]] and the two ultra-orthodox parties [[Shas]] and [[United Torah Judaism]] whose financial policies (generous child benefits and state funding for religious activities) were in direct opposition to his capitalistic outlook.
+
+Netanyahu faced several issues; the left argued the peace process was advancing too slowly, but signing the [[Protocol Concerning the Redeployment in Hebron|Hebron Agreement]] and the [[Wye River Memorandum]] also caused him problems with the right-wing. Gesher broke away from the alliance with Likud and left the government coalition in January 1998. Netanyahu was forced to call early elections in 1999 due to problems passing the state budget.
+
+===14th Knesset===
+{{See also|List of members of the fourteenth Knesset}}
+
+During the Knesset term several new parties were created by defecting MKs. Three MKs left the Labor Party to establish [[One Nation (Israel)|One Nation]]; Two MKs from the Labor Party and four from Likud left to form the [[Centre Party (Israel)|Centre Party]] ([[Eliezer Sandberg]] later broke away from the Centre Party and formed [[HaTzeirim]] before joining Shinui, a new party created by [[Avraham Poraz]] after he left [[Meretz]]); three other Likud MKs left to establish [[Herut – The National Movement]]; three members of Gesher and two members of Tzomet also left alliance. Two MKs left the National Religious Party to establish [[Tkuma (political party)|Tkuma]]; two MKs left Yisrael BaAliyah to establish [[Aliyah (political party)|Aliyah]]; and [[Moshe Peled (politician)|Moshe Peled]] broke away from Tzomet and formed [[Mekhora (political party)|Mekhora]] before joining Moledet.
+
+In 1999, [[David Zucker (politician)|David Zucker]] left [[Meretz]] and [[Emanuel Zisman]] left the Third Way to sit as independents.
+
+Prior to the 1999 elections, [[Balad (political party)|Balad]] left its alliance with [[Hadash]] and [[United Torah Judaism]] split into [[Agudat Yisrael]] (three seats) and [[Degel HaTorah]] (one seat)
+
+==See also==
+*[[1996 Israeli Labor Party primary]]
+*[[Party lists for the 1996 Israeli general election|Party lists for the 1999 Israeli general election]]
+
+== Notes ==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.knesset.gov.il/review/ReviewPage.aspx?kns=14&lng=3 Historical overview of the Fourteenth Knesset] Knesset website
+*[https://www.knesset.gov.il/history/eng/eng_hist14_s.htm Election results] Knesset website
+*{{cite book |title=Israel at the Polls, 1996 |first1=Daniel Judah |last1=Elazar |first2=Shmuel |last2=Sandler |publisher=Psychology Press |year=1998 |isbn=9780714648644 |url=https://books.google.com/books?id=jsxlOdlCDZEC }}
+
+{{Israeli elections}}
+{{Benjamin Netanyahu}}
+
+[[Category:1996 elections in Israel|General]]
+[[Category:Legislative elections in Israel]]
+[[Category:Prime ministerial elections]]
+[[Category:Israeli prime ministerial elections|Israel 1996]]
+[[Category:May 1996 in Asia|Israel]]
+[[Category:1996 elections in Asia|Israel]]
+[[Category:Shimon Peres]]
+[[Category:Benjamin Netanyahu]]
+[[Category:David Levy (Israeli politician)]]

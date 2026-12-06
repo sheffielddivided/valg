@@ -1,0 +1,226 @@
+{{short description|none}}
+{{Use dmy dates|date=February 2022}}
+{{Infobox legislative election
+| previous_election  = [[1944 Assembly of Representatives election|1944]]
+| next_election = [[1951 Israeli legislative election|1951]]
+| election_date = 25 January 1949
+| turnout = 86.88%
+| country = Israel
+| elected_members = List of members of the first Knesset
+| first_election = yes
+
+| party1 = Mapai
+| leader1 = [[David Ben-Gurion]]
+| seats1 = 46
+| percentage1 = 35.72
+
+| party2 = Mapam
+| leader2 = [[Yitzhak Tabenkin]]
+| seats2 = 19
+| percentage2 = 14.73
+
+| party3 = United Religious Front
+| leader3 = [[Yehuda Leib Maimon]]
+| seats3 = 16
+| percentage3 = 12.19
+
+| party4 = Herut
+| leader4 = [[Menachem Begin]]
+| seats4 = 14
+| percentage4 = 11.45
+
+| party5 = General Zionists
+| leader5 = [[Israel Rokach]]
+| seats5 = 7
+| percentage5 = 5.21
+
+| party6 = Progressive Party (Israel)
+| leader6 = [[Pinchas Rosen]]
+| seats6 = 5
+| percentage6 = 4.09
+
+| party7 = Sephardim and Oriental Communities
+| leader7 = {{nowrap|[[Bechor-Shalom Sheetrit]]}}
+| seats7 = 4
+| percentage7 = 3.52
+
+| party8 = Maki (historical political party)
+| leader8 = [[Shmuel Mikunis]]
+| seats8 = 4
+| percentage8 = 3.48
+
+| party9 = Democratic List of Nazareth
+| leader9 = [[Seif el-Din el-Zoubi]]
+| seats9 = 2
+| percentage9 = 1.70
+
+| party10 = Fighters' List
+| leader10 = [[Nathan Yellin-Mor]]
+| seats10 = 1
+| percentage10 = 1.23
+
+| party11 = Women's International Zionist Organization
+| leader11 = [[Rachel Cohen-Kagan]]
+| seats11 = 1
+| percentage11 = 1.19
+
+| party12 = Yemenite Association
+| leader12 = [[Zecharia Glosca]]
+| seats12 = 1
+| percentage12 = 1.01
+
+| title = [[Prime Minister of Israel|Prime Minister]]
+| before_election = [[David Ben-Gurion]]
+| before_party = [[Mapai]]
+| after_election = [[David Ben-Gurion]]
+| after_party = [[Mapai]]
+}}
+[[File:BG 1949.jpg|thumb|right|250px|[[David Ben-Gurion]] campaigning for [[Mapai]] before the election of the Israeli Constituent Assembly, 20 January 1949]]
+[[File:Tel Aviv-Yafo (997008136427405171).jpg|thumb|325x325px|[[Mapai]] posters comparing [[Herut]] leader [[Menachem Begin]] to Italian fascist dictator [[Benito Mussolini]].]] 
+[[File:Israel elections posters1949.jpg|thumb|Israeli election posters, 1949]]
+
+Constituent Assembly elections were held in newly independent [[Israel]] on 25 January 1949. Voter turnout was 86.9%.<ref>[[Dieter Nohlen]], Florian Grotz & Christof Hartmann (2001) ''Elections in Asia: A data handbook, Volume I'', p123 {{ISBN|0-19-924958-X}}</ref> Two days after its first meeting on 14 February 1949, legislators voted to change the name of the body to the [[Knesset]] (Hebrew: כנסת, translated as ''Assembly''). It is known today as the First Knesset.
+
+==Background==
+[[File:VOTING IN NAZARETH ON ELECTION DAY.jpg|thumb|Voting in Nazareth 1949]]
+During the establishment of the state of Israel in May 1948, Israel's national institutions were established, which ruled the new state. These bodies were not elected bodies in the pure sense, and their members originated from the management of the [[Jewish Agency for Israel|Jewish agency]] and from the management of the [[Jewish National Council]].{{citation needed|date=February 2022}}
+
+The [[Israeli Declaration of Independence]] stated that:
+{{blockquote|We declare that, with effect from the moment of the termination of the Mandate being tonight, the eve of Sabbath, the 6th Iyar, 5708 (15th May, 1948), until the establishment of the elected, regular authorities of the State in accordance with the Constitution which shall be adopted by the Elected Constituent Assembly not later than the 1st October 1948, the People's Council shall act as a Provisional Council of State, and its executive organ, the People's Administration, shall be the Provisional Government of the Jewish State, to be called "Israel".<ref>[https://www.mfa.gov.il/mfa/foreignpolicy/peace/guide/pages/declaration%20of%20establishment%20of%20state%20of%20israel.aspx Declaration of Establishment of State of Israel] Israel Ministry of Foreign Affairs</ref>}}
+
+However, the elections were not held before the designated date due to the [[1948 Arab–Israeli War|ongoing war]] and were cancelled twice, while no constitution was ever adopted. The elections were eventually held on 25 January 1949.
+
+==Preparations for the elections==
+These were the first nationwide elections held in Israel and required the creation of an electoral register. A population census was conducted on 8 November 1948, partly to establish the electoral register and issue residents with identification documents. A seven-hour curfew was imposed so that enumerators could record residents at their homes.<ref>{{cite web |title=The Census – Historical Perspective |url=https://www.cbs.gov.il/en/Surveys/Pages/The-Census-Historical-Perspective.aspx |website=Israel Central Bureau of Statistics |access-date=28 August 2026}}</ref>
+
+On 5 November 1948 the Provisional State Council determined that the Constituent Assembly would have 120 members. The election used nationwide proportional representation, based on the system previously used for elections to the [[Assembly of Representatives (Mandatory Palestine)|Assembly of Representatives]] of the Jewish community in Mandatory Palestine. No statutory electoral threshold applied, although the method used to allocate the 120 seats produced a natural threshold of approximately 0.83 per cent of the valid vote.<ref>{{cite report |title=The National Electoral Threshold: A Comparative Review Across Countries and over Time |url=https://main.knesset.gov.il/EN/activity/mmm/The%20NationalElectoralThreshold.pdf |publisher=Knesset Research and Information Center |date=2019 |page=13 |access-date=28 August 2026}}</ref>
+
+Approximately 1,000 polling stations were established.
+
+==Contesting parties==
+A total of 21 parties registered to contest the elections.
+
+{| class=wikitable
+!Party or alliance
+!Head of list
+!Ballot letter
+|-
+|[[Democratic List of Nazareth]]||[[Seif el-Din el-Zoubi]]||align=center|{{Script/Hebrew|'''יד'''}}
+|-
+|[[Fighters' List]]||[[Nathan Yellin-Mor]]||align=center|{{Script/Hebrew|'''טו'''}}
+|-
+|[[Daniel Auster#Biography|For Jerusalem List]]||[[Daniel Auster]]||align=center|{{Script/Hebrew|'''ט'''}}
+|-
+|[[General Zionists]]||[[Israel Rokach]]||align=center|{{Script/Hebrew|'''צ'''}}
+|-
+|[[Herut]]||[[Menachem Begin]]||align=center|{{Script/Hebrew|'''ח'''}}
+|-
+|[[Hatzohar|Jabotinsky Movement – Brit Hatzohar]]||[[Aryeh Altman]]||align=center|{{Script/Hebrew|'''ג'''}}
+|-
+|[[Maki (historical political party)|Maki]]||[[Shmuel Mikunis]]||align=center|{{Script/Hebrew|'''ק'''}}
+|-
+|[[Mapai]]||[[David Ben Gurion]]||align=center|{{Script/Hebrew|'''א'''}}
+|-
+|[[Mapam]]||[[Yitzhak Tabenkin]]||align=center|{{Script/Hebrew|'''מ'''}}
+|-
+|[[Progressive Party (Israel)|Progressive Party]]||[[Pinchas Rosen]]||align=center|{{Script/Hebrew|'''פ	'''}}
+|-
+|[[Popular Arab Bloc]]||George Nasser||align=center|{{Script/Hebrew|'''ת	'''}}
+|-
+|[[Sephardim and Oriental Communities]]||[[Bechor-Shalom Sheetrit]]||align=center|{{Script/Hebrew|'''ס'''}}
+|-
+|Traditional Judaism List||Mordechai Boxbaum||align=center|{{Script/Hebrew|'''יט'''}}
+|-
+|[[Eliyahu Kitov#Political career|Haredi List]]||[[Eliyahu Kitov]]||align=center|{{Script/Hebrew|'''יח'''}}
+|-
+|[[Yeshayahu Leibowitz#Views and opinions|United List of Religious Workers]]||[[Yeshayahu Leibowitz]]||align=center|{{Script/Hebrew|'''ש'''}}
+|-
+|[[United Religious Front]]||[[Haim Moshe Shapira]]||align=center|{{Script/Hebrew|'''ב'''}}
+|-
+|[[Women's International Zionist Organization|WIZO]]||[[Rachel Cohen-Kagan]]||align=center|{{Script/Hebrew|'''נ'''}}
+|-
+|Workers Bloc||'Abd al-Rahman al-Husseini||align=center|{{Script/Hebrew|'''יא'''}}
+|-
+|[[Tova Sanhadray#Political career|Working and Religious Women]]||[[Tova Sanhadray]]||align=center|{{Script/Hebrew|'''פד'''}}
+|-
+|[[Yemenite Association]]||[[Zecharia Glosca]]||align=center|{{Script/Hebrew|'''ל'''}}
+|-
+|[[Yitzhak Gruenbaum|Yitzhak Gruenbaum List]]||[[Yitzhak Gruenbaum]]||align=center|{{Script/Hebrew|'''יג'''}}
+|-
+|}
+[[File:Consistuent Assembly 1949.jpg|thumb|[[Yosef Sprinzak]] speaking at the first meeting of the Constituent Assembly.]]
+
+==Results==
+{{Election results
+|image=[[File:Israeli Constituent Assembly (1st Knesset) Composition.svg]]
+|party1=[[Mapai]]|votes1=155274|seats1=46
+|party2=[[Mapam]]|votes2=64018|seats2=19
+|party3=[[United Religious Front]]|votes3=52982|seats3=16
+|party4=[[Herut]]|votes4=49782|seats4=14
+|party5=[[General Zionists]]|votes5=22661|seats5=7
+|party6=[[Progressive Party (Israel)|Progressive Party]]|votes6=17786|seats6=5
+|party7=[[Sephardim and Oriental Communities]]|votes7=15287|seats7=4
+|party8=[[Maki (historical political party)|Maki]]|votes8=15148|seats8=4
+|party9=[[Democratic List of Nazareth]]|votes9=7387|seats9=2
+|party10=[[Fighters' List]]|votes10=5363|seats10=1
+|party11=[[Women's International Zionist Organization]]|votes11=5173|seats11=1
+|party12=[[Yemenite Association]]|votes12=4399|seats12=1
+|party14=Workers Bloc|color14=#BC4840|votes14=3214|seats14=0
+|party15=[[Hatzohar|Jabotinsky Movement – Brit HaTzohar]]|votes15=2892|seats15=0
+|party16=Haredi List|color16=#1F1B18|votes16=2835|seats16=0
+|party17=[[Popular Arab Bloc]]|color17=#A84F43|votes17=2812|seats17=0
+|party18=[[Tova Sanhadray|Working and Religious Women]]|color18=#343C60|votes18=2796|seats18=0
+|party19=[[Yitzhak Gruenbaum]] List|color19=#2A91B7|votes19=2514|seats19=0
+|party20=United List of Religious Workers|color20=#5B4E4C|votes20=1280|seats20=0
+|party21=For Jerusalem|color21=#35849E|votes21=842|seats21=0
+|party22=Traditional Judaism List|color22=#000000|votes22=239|seats22=0
+|invalid=5411
+|electorate=506567
+|source=Nohlen ''et al''., [https://bechirot23.bechirot.gov.il/election/about/Documents/er-049.pdf Central Election Commission]
+}}
+
+==Aftermath==
+On 19 May 1948, the Provisional Assembly confirmed [[Hebrew]] and [[Arabic]] as the official [[languages of Israel]], removing English as an official language. The Constituent Assembly convened in February 1949.
+
+During the Knesset term [[Eliezer Preminger]] left Maki and re-established the [[Hebrew Communists]] before joining Mapam, while [[Ari Jabotinsky]] and [[Hillel Kook]], both associated with the [[Hillel Kook#Bergson Group|Bergson Group]] in the United States, broke away from Herut; they were not recognised as a separate party by the speaker.
+
+The painter, [[Yitzhak Frenkel]] was commissioned to paint a monumental work (8x6 meters) of the 120 members of the first Knesset, Israel's [[Chaim Weizmann|President]] and [[David Ben-Gurion|Prime Minister]]  other dignitaries. Following the death of [[David Remez]] and the swearing in of the second Knesset the work was halted and the space allocated to the paintings removed. Frenkel was subsequently forced to abandon the project.<ref>{{Cite news |date=1949 |title=To one painter is expected the throwing out of his artwork |work=[[Yedioth Ahronoth]] |pages=31 |language=hebrew}}</ref><ref>{{Cite news |last=Rendler |first=Michael Moshe |date=1949 |title=הישיבה הראשונה של הכנסת במכחולו של האמן פרנקל |trans-title=The First Seating Of the Knesset in the artist, Frenkel's brush |language=Hebrew}}</ref>
+
+===First government===
+{{main|First government of Israel}}
+[[File:BGElect49.jpg|thumb|Ben Gurion casting his vote for the Israeli Constituent Assembly]]
+The first government was formed on 8 March 1949 with [[David Ben-Gurion]] as Prime Minister. His Mapai party formed a coalition with the United Religious Front, the Progressive Party, the Sephardim and Oriental Communities and the Democratic List of Nazareth, and there were 12 ministers. [[Yosef Sprinzak]] of Mapai was appointed as the speaker.
+
+On 16 February 1949, the First Knesset elected [[Chaim Weizmann]] as the first (largely ceremonial) [[President of Israel]].  It also passed an educational law in 1949 which introduced compulsory schooling for all children between the ages of 5 and 14.<ref>''The Challenge Of Israel'' by Misha Louvish. Publisher: Jerusalem Israel Univ Press; 1st Edition (1968). ASIN B000OKO5U2.</ref> On 5 July 1950, it passed the [[Law of Return]].
+
+The trend of political instability in Israel was started when Ben-Gurion resigned on 15 October 1950 over disagreements with the United Religious Front on education in the new immigrant camps and the religious education system, as well as demands that the Supply and Rationing Ministry be closed and a businessman appointed as Minister for Trade and Industry.
+[[File:Tel Aviv-Yafo (997008136817905171).jpg|thumb|The First Knesset when it resided temporarily in the Kesem Movie Theatre in Tel Aviv.]]
+[[File:Oude Knesset (parlementsgebouw) van de staat Israël, Bestanddeelnr 255-2240.jpg|thumb|Frumin House, the first official building of the Israeli Knesset]]
+
+===Second government===
+{{main|Second government of Israel}}
+Ben-Gurion formed a second government on 1 November 1950 with the same coalition partners as previously, though there was a slight reshuffle in his cabinet; [[David Remez]] moved from the Transportation ministry to Education, replacing [[Zalman Shazar]] (who was left out of the new cabinet), whilst [[Dov Yosef]] replaced Remez as Minister of Transportation. [[Ya'akov Geri]] was appointed Minister of Trade and Industry despite not being a Member of the Knesset. There was also a new Deputy Minister in the Transportation ministry.
+
+The door was opened for the [[1951 Israeli legislative election|elections for the second knesset]] when the government resigned on 14 February 1951 after the Knesset had rejected the Minister of Education and Culture's proposals on the registration of schoolchildren.
+
+==See also==
+*[[List of members of the first Knesset]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.knesset.gov.il/review/ReviewPage.aspx?kns=1&lng=3 Historical overview of the First Knesset] Knesset website {{in lang|en}}
+*[https://www.knesset.gov.il/history/eng/eng_hist1_s.htm Factional and Government Make-Up of the First Knesset] Knesset website {{in lang|en}}
+
+{{Israeli elections}}
+
+[[Category:1949 elections in Israel|Legislative]]
+[[Category:1949 in Israeli politics|Legislative election]]
+[[Category:Legislative elections in Israel]]
+[[Category:January 1949 in Asia|Israel]]
+[[Category:1949 elections in Asia|Israel]]
+[[Category:1st Knesset (1949–1951)]]
+[[Category:David Ben-Gurion]]
+[[Category:Menachem Begin]]
+[[Category:Constituent assembly elections in Asia]]

@@ -1,0 +1,317 @@
+{{short description|none}}
+{{Use Oxford spelling|date=February 2012}}
+{{Infobox legislative election
+| previous_election = [[1973 Israeli legislative election|1973]]
+| next_election = [[1981 Israeli legislative election|1981]]
+| election_date = 17 May 1977
+| outgoing_members = List of members of the eighth Knesset
+| elected_members = List of members of the ninth Knesset
+| seats_for_election = All 120 seats in the [[Knesset]]
+| majority_seats = 61
+| turnout = 79.23% ({{increase}} 0.65[[Percentage point|pp]])
+| country = Israel
+
+| party1 = Likud
+| leader1 = [[Menachem Begin]]
+| seats1 = 43
+| last_election1 = 39
+| percentage1 = 33.41
+
+| party2 = Alignment (Israel)
+| leader2 = [[Shimon Peres]]
+| seats2 = 32
+| last_election2 = 51
+| percentage2 = 24.60
+
+| party3 = Democratic Movement for Change
+| leader3 = [[Yigael Yadin]]
+| seats3 = 15
+| last_election3 = new
+| percentage3 = 11.57
+
+| party4 = National Religious Party
+| leader4 = [[Yosef Burg]]
+| seats4 = 12
+| last_election4 = 10
+| percentage4 = 9.20
+
+| party5 = Hadash
+| leader5 = [[Meir Vilner]]
+| seats5 = 5
+| last_election5 = 4
+| percentage5 = 4.58
+
+| party6 = Agudat Yisrael
+| leader6 = {{nowrap|[[Yehuda Meir Abramowicz]]}}
+| seats6 = 4
+| last_election6 = 2
+| percentage6 = 3.36
+
+| party7 = Development and Peace (political party)
+| leader7 = [[Shmuel Flatto-Sharon]]
+| seats7 = 1
+| last_election7 = new
+| percentage7 = 2.01
+
+| party8 = Shlomtzion (political party)
+| leader8 = [[Ariel Sharon]]
+| seats8 = 2
+| last_election8 = new
+| percentage8 = 1.94
+
+| party9 = Left Camp of Israel
+| leader9 = [[Aryeh Eliav]]
+| seats9 = 2
+| last_election9 = 1
+| percentage9 = 1.56
+
+| party10 = United Arab List (1977)
+| leader10 = [[Seif el-Din el-Zoubi]]
+| seats10 = 1
+| last_election10 = 3
+| percentage10 = 1.38
+
+| party11 = Poalei Agudat Yisrael
+| leader11 = [[Kalman Kahana]]
+| seats11 = 1
+| last_election11 = 2
+| percentage11 = 1.35
+
+| party12 = Ratz (political party)
+| leader12 = [[Shulamit Aloni]]
+| seats12 = 1
+| last_election12 = 3
+| percentage12 = 1.18
+
+| party13 = Independent Liberals (Israel)
+| leader13 = [[Gideon Hausner]]
+| seats13 = 1
+| last_election13 = 4
+| percentage13 = 1.17
+
+| before_election = [[Yitzhak Rabin]]
+| before_party = Alignment (Israel)
+| after_election = [[Menachem Begin]]
+| after_party = Likud
+| title = [[Prime Minister of Israel|Prime Minister]]
+}}
+
+Legislative elections were held in Israel on 17 May 1977 to elect the ninth [[Knesset]]. For the first time in Israeli political history, the right wing, led by [[Likud]], won a plurality of seats, ending almost 30 years of rule by the left-wing [[Alignment (political party)|Alignment]] and its predecessor, [[Mapai]]. The dramatic shift in Israeli politics caused by the outcome led to it becoming known as [[Mahapach|"the upheaval"]] ([[Hebrew language|Hebrew]]: המהפך, ''HaMahapakh''), a phrase coined by TV anchor [[Haim Yavin]] when he announced the election results live on television with the words "Ladies and gentlemen—an upheaval!" (Hebrew: !גבירותי ורבותי—מהפך, ''Gvirotai veRabotai—Mahapakh!''). The election saw the beginning of a period lasting almost two decades where the left- and right-wing blocs held roughly equal numbers of seats in the Knesset.
+
+Voter turnout was 79%.<ref>[[Dieter Nohlen]], Florian Grotz & Christof Hartmann (2001) ''Elections in Asia: A Data Handbook, Volume I'', p126 {{ISBN|0-19-924958-X}}</ref>
+
+==Background==
+The Alignment was re-elected in [[1973 Israeli legislative election|December 1973]], following the [[Yom Kippur War]], but continued in-fighting and [[Agranat Commission|investigation]] into Israel's preparedness led to the resignations of [[Prime Minister of Israel|Prime Minister]] [[Golda Meir]] and [[Defense Minister of Israel|Minister of Defense]], [[Moshe Dayan]] the following April. This led to a power struggle between former [[Chief of General Staff (Israel)|Chief of Staff]] and Ambassador to the United States [[Yitzhak Rabin]] and [[Ministry of Transport and Road Safety|Transportation Minister]] [[Shimon Peres]]. Rabin was elected by the party by a small margin; it was felt that the Labor Party (the major faction of the Alignment) needed a candidate untouched by the disastrous war. Rabin formed a new government on 3 June 1974, and presided uneasily over a quarrelsome coalition, with Shimon Peres as Defense Minister; their bitter feud dates from this period.<ref>[http://www.fpri.org/peacefacts/023.199511.sicherman.rabinappreciation.html Yitzhak Rabin: An Appreciation] {{webarchive|url=https://web.archive.org/web/20080909204606/http://www.fpri.org/peacefacts/023.199511.sicherman.rabinappreciation.html |date=2008-09-09}} Foreign Policy Research Institute</ref>
+
+During the mid-1970s, American Secretary of State [[Henry Kissinger]] sought to progress a peace deal between Israel and the Arab countries. The [[Sinai Interim Agreement]] was signed on 4 September 1975 following a threatened [[Gerald Ford#Middle East|'reassessment']] of the United States' regional policy and its relations with Israel. Rabin notes it was "an innocent-sounding term that heralded one of the worst periods in American–Israeli relations".<ref>Yitzhak Rabin, ''[[The Rabin Memoirs]]'', {{ISBN|0-520-20766-1}}, p261</ref> Despite progress on the Egyptian front, settlement activity in the [[West Bank]] increased with support from Peres and some [[National Religious Party]] members.
+
+General strikes and protests on 30 March 1976 turned violent. Six unarmed demonstrators were killed by the IDF and police.<ref name=Jpost>[http://fr.jpost.com/servlet/Satellite?pagename=JPost/JPArticle/ShowFull&cid=1143498766991 Israel's Arabs to Mark Land Day] ''The Jerusalem Post'', 30 March 2006</ref> At least 100 Arabs were wounded and many others jailed.<ref>[https://news.bbc.co.uk/2/hi/middle_east/1250290.stm Remembering Land Day] BBC News, 30 March 2001</ref> The event is commemorated annually as [[Land Day]].  Despite Arab MKs being brought into the government as Deputy Ministers for the first time in the early 1970s, support for the traditional Arab political parties such as [[Progress and Development]] and the [[Arab List for Bedouins and Villagers]], which were aligned with Mapai and the Alignment, was on the wane, as they were replaced by independent Arab parties, such as the [[United Arab List (1977)|United Arab List]] formed in 1977 by former members of Alignment-allied parties.
+
+Inflation had been an issue for the government since the start of the 1970s, and worsened after the [[1973 oil crisis|oil crisis]] that followed the [[Yom Kippur War]]. To try and cope with the issue, Rabin's government had devalued the [[Israeli pound|pound]] by around 50% during its term in office.
+
+Several corruption scandals also affected the government. The [[Yadlin affair]] of 1976 involved [[Asher Yadlin]], a major fundraiser for the [[Israeli Labor Party|Labor Party]] (the major faction of the Alignment) and head of the ''[[Clalit|Kupat Holim]]'' health-insurance program,<ref name="time">{{cite magazine|title=Cabinet Fratricide|magazine=[[Time (magazine)|Time]]
+|access-date=2007-12-28|date=November 8, 1976|url=http://www.time.com/time/magazine/article/0,9171,918489,00.html?promoid=googlep|archive-url=https://web.archive.org/web/20121022015430/http://www.time.com/time/magazine/article/0,9171,918489,00.html?promoid=googlep|url-status=dead|archive-date=October 22, 2012}}</ref> who in September that year was about to be appointed Governor of the [[Bank of Israel]]. However, after Yadlin was detained by police, on 24 October the cabinet decided to appoint Arnon Gafni instead. In mid-December Yadlin was charged with taking bribes totalling [[Israeli pound|IL]]280,000, as well as other offences, and was remanded in custody until his trial.<ref name="knesset">{{cite web|title=History of the Eighth Knesset |publisher=The [[Knesset]]|access-date=2007-12-28|url=https://www.knesset.gov.il/history/eng/eng_hist8.htm}}</ref> On 14 March 1977, Yadlin pleaded guilty to some of the charges, involving bribes totalling IL124,000, but claimed that he had handed over IL80,000 of the money to Labor Party funds, adding that he had raised "millions" for the party. The judge did not accept his claim and sentenced him to five years' imprisonment and a fine of IL250,000.
+
+The Yadlin affair also brought [[Housing and Construction Minister of Israel|Minister of Housing]] [[Avraham Ofer]] to the police's attention. In November 1976, [[Yigal Laviv]], a correspondent of the weekly [[HaOlam HaZeh]] who had also been involved in airing the charges against Yadlin, gave the police information on 30 different matters raising suspicions of offences committed by Ofer, including allegations of embezzlement in Shikun Ovdim funds in favour of the party. The police examined Laviv's charges, but came to the conclusion toward the end of the year that they were not substantiated, leading Ofer to expect that an official statement clearing him would soon be made. However, Attorney General [[Aharon Barak]] decided to prosecute. On 31 December, however, a witness in the Yadlin affair sent the police a statement which raised more questions for investigation, and various rumours were published about possible charges. On 2 January, Rabin and Justice Minister [[Haim Yosef Zadok]] assured Ofer that everything possible would be done to expedite the inquiry.<ref name=karlikow>{{Cite web|last=Karlikow |first=Abraham |title=Israel N |access-date=2007-12-28 |url=http://ajcarchives.org/AJC_DATA/Files/1978_12_IsraelArab.pdf |url-status=dead |archive-url=https://web.archive.org/web/20100613125506/http://ajcarchives.org/AJC_DATA/Files/1978_12_IsraelArab.pdf |archive-date=June 13, 2010}}</ref> On 3 January 1977 his body was found in his car on a [[Tel Aviv]] beach. In a suicide note Ofer said he was innocent, but did not have the strength "to bear any more". He was reported to have been particularly depressed by the lack of support from his political associates.<ref name=karlikow/>
+
+Towards the end of 1976, Rabin's coalition with the [[National Religious Party]] suffered a crisis: a motion of no confidence had been brought by [[Agudat Yisrael]] over a breach of the [[Shabbat|Sabbath]] on an Israeli Air Force base, when four [[F-15 Eagle|F-15]] jets were delivered from the US, and the NRP had abstained from the vote. Rabin dissolved his government on 22 December 1976 and decided on new elections, which were to be held in May 1977.
+
+==Parliament factions==
+{{main list|List of political parties in Israel}}
+The table below lists the parliamentary factions represented in the [[8th Knesset]].
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Leader
+! colspan="2"| 1973 result
+! rowspan="2" |Seats at 1976<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Alignment (Israel)}};"|
+| [[Alignment (Israel)|Alignment]]
+| [[Social Democracy|Social democracy]]<br>[[Labor Zionism]]
+| {{Script/Hebrew|אמת}}
+| [[Shimon Peres]]
+| style="text-align:center;"|39.6%
+| {{Composition bar|51|120|{{party color|Alignment (Israel)}}}}
+|{{Composition bar|51|120|{{party color|Alignment (Israel)}}}}
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud|Likud - Gahal, National List, Free Centre]]
+| [[National liberalism]]
+| {{Script/Hebrew|חל טעם}}
+| [[Menachem Begin]]
+| style="text-align:center;" rowspan=1|30.2%
+| {{Composition bar|39|120|{{party color|Likud}}}}
+| {{Composition bar|32|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|National Religious Party}};"|
+| [[National Religious Party|Mafdal]]
+| [[Religious Zionism]]
+| {{Script/Hebrew|ב}}
+| [[Yosef Burg]]
+| style="text-align:center;"|8.3%
+| {{Composition bar|10|120|{{party color|National Religious Party}}}}
+|{{Composition bar|10|120|{{party color|National Religious Party}}}}
+|-
+| style="background:{{party color|Agudat Yisrael}};"|
+| [[Agudat Yisrael]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Yehuda Meir Abramowicz]]
+| style="text-align:center;"rowspan=2|3.8%{{efn|name=A|Agudat Yisrael and PAI ran as a joint list called [[Religious Torah Front]].}}
+| {{Composition bar|3|120|{{party color|Agudat Yisrael}}}}
+|{{Composition bar|3|120|{{party color|Agudat Yisrael}}}}
+|-
+| style="background:{{party color|Poalei Agudat Yisrael}};"|
+| [[Poalei Agudat Yisrael]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ד}}
+| [[Kalman Kahana]]
+| {{Composition bar|2|120|{{party color|Poalei Agudat Yisrael}}}}
+|{{Composition bar|2|120|{{party color|Poalei Agudat Yisrael}}}}
+|-
+| style="background:{{party color|Independent Liberals (Israel)}};"|
+| [[Independent Liberals (Israel)|Independent Liberals]] 
+| [[Liberalism]]
+| {{Script/Hebrew|לע}}
+| [[Moshe Kol]]
+| style="text-align:center;"|3.6%
+| {{Composition bar|4|120|{{party color|Independent Liberals (Israel)}}}}
+|{{Composition bar|4|120|{{party color|Independent Liberals (Israel)}}}}
+|-
+| style="background:{{party color|Maki (political party)}};"|
+| [[Maki (political party)|Rakah]]
+| [[Communism]]<br>[[Socialism]]
+| {{Script/Hebrew|ו}}
+| [[Meir Vilner]]
+| style="text-align:center;"|3.4%
+| {{Composition bar|4|120|{{party color|Maki (political party)}}}}
+|{{Composition bar|4|120|{{party color|Maki (political party)}}}}
+|-
+| style="background:#C80004;"|
+| [[Ratz (political party)|Ratz]]
+| [[Progressivism]]<br>[[Secularism]]
+| {{Script/Hebrew|רצ}}
+| [[Shulamit Aloni]]
+| style="text-align:center;"|2.2%
+| {{Composition bar|3|120|#C80004}}
+|{{Composition bar|3|120|#C80004}}
+|-
+| style="background:#C61318;"|
+| [[Progress and Development]]
+| [[Arab satellite list]]
+| {{Script/Hebrew|רא}}
+| [[Seif el-Din el-Zoubi]]
+| style="text-align:center;"|1.4%
+| {{Composition bar|2|120|#C61318}}
+|{{Composition bar|2|120|#C61318}}
+|-
+| style="background:{{party color|Moked}};"|
+| [[Moked]]
+| [[Socialism]]
+| {{Script/Hebrew|קנ}}
+| [[Meir Pa'il]]
+| style="text-align:center;"|1.4%
+| {{Composition bar|1|120|{{party color|Moked}}}}
+|{{Composition bar|1|120|{{party color|Moked}}}}
+|-
+| style="background:#C61318;"|
+| [[Arab List for Bedouin and Villagers]]
+| [[Arab satellite list]]
+| {{Script/Hebrew|עא}}
+| [[Hamad Abu Rabia]]
+| style="text-align:center;"|1.0%
+| {{Composition bar|1|120|#C61318}}
+|{{Composition bar|1|120|#C61318}}
+|-
+|}
+
+==Party preparations==
+
+===Alignment===
+Internal elections were held in the Labor Party on 23 February 1977, in which Rabin beat Peres by 1,445 votes to 1,404. However, on 15 March [[Haaretz]] reported that Rabin and his wife, [[Leah Rabin|Leah]], held a US Dollar bank account, then illegal under Israeli law. Although Leah claimed responsibility, the [[Dollar Account affair]], as it became known, resulted in Rabin's resignation from head of the Alignment list on 8 April, and his replacement as head of the Alignment list by Peres.
+
+===Likud===
+Although polls suggested that Likud may win a historic victory, party leader [[Menachem Begin]] suffered a heart attack shortly before the election, and did not participate in the campaign. The Likud campaign leading up to the election had centred on Begin's personality. Demonized by the Alignment as totalitarian and extremist, his self-portrayal as a humble and pious leader struck a chord with many who felt abandoned by the ruling party's ideology, particularly the predominantly [[Mizrahi Jews|Mizrahi]] working class living in urban neighbourhoods and peripheral towns.
+
+===Dash===
+On 2 November 1976, former Chief of Staff [[Yigael Yadin]] announced the formation of a new party to be called Democrats - Change, later renamed the [[Democratic Movement for Change]], known by its Hebrew acronym, ''Dash''. It consisted of several liberal movements (including [[Shinui]]), together with numerous public figures, including [[Amnon Rubinstein]], [[Shmuel Tamir]], [[Meir Amit]], [[Meir Zorea]] and several other business leaders and academics, as well as some Israeli Arabs.
+
+Within a few weeks the party had 37,000 members, and it became the first party to hold [[Partisan primary|primary election]]s to choose its Knesset list.
+
+===New parties===
+The [[Left Camp of Israel]] was formed before the elections by the merger of [[Meri (political party)|Meri]], [[Moked]], the [[Independent Socialist Faction]] and some members of the [[Israeli Black Panthers|Black Panthers]]. The United Arab List had been formed by former members of the Alignment-allied Arab parties.
+
+Businessman [[Shmuel Flatto-Sharon]] formed [[Development and Peace (political party)|his own list]] (named after himself). Barely speaking Hebrew, Flatto-Sharon was hoping to be elected to the Knesset to avoid extradition to France, where he had been charged with embezzling $60 million.<ref>{{cite news |title=Israel Court Orders Candidate To Begin a Bribery Jail Term |work=[[The New York Times]] |date=June 28, 1984 |url=https://www.nytimes.com/1984/06/28/world/israel-court-orders-candidate-to-begin-a-bribery-jail-term.html}}</ref> The list ran on [[right-wing populism]] (he was a supporter of the [[Gush Emunim]] settlement movement) and promises to provide apartments to young voters. Ultimately the list won enough votes for two seats, but only took one due to Flatto-Sharon being the only candidate on the party's list. [[Ariel Sharon]], who had left Likud in 1975 to serve as an advisor to Rabin, formed a new party [[Shlomtzion (political party)|Shlomtzion]], whilst [[Marcia Freedman]], formerly a [[Ratz (political party)|Ratz]] MK had formed the [[Women's Party (Israel)|Women's Party]].
+
+==Results==
+The Flatto-Sharon list won enough votes for two seats, but [[Underhang seat|only had one candidate]]. Its second seat was reallocated to the National Religious Party instead.
+{{Election results
+|image=[[File:1977 Israeli legislative Election.svg]]
+|party1=[[Likud]]|votes1=583968|seats1=43|sc1=+4
+|party2=[[Alignment (Israel)|Alignment]]|votes2=430023|seats2=32|sc2=−19
+|party3=[[Democratic Movement for Change]]|votes3=202265|seats3=15|sc3=New
+|party4=[[National Religious Party]]|votes4=160787|seats4=12|sc4=+2
+|party5=[[Hadash]]|votes5=80118|seats5=5|sc5=+1
+|party6=[[Agudat Yisrael]]|votes6=58652|seats6=4|sc6=+1
+|party7=[[Development and Peace (political party)|Flatto-Sharon]]|votes7=35049|seats7=1|sc7=New
+|party8=[[Shlomtzion (political party)|Shlomtzion]]|votes8=33947|seats8=2|sc8=New
+|party9=[[Left Camp of Israel]]|votes9=27281|seats9=2|sc9=+1
+|party10=[[United Arab List (1977)|United Arab List]]|votes10=24185|seats10=1|sc10=−1
+|party11=[[Poalei Agudat Yisrael]]|votes11=23571|seats11=1|sc11=−1
+|party12=[[Ratz (political party)|Ratz]]|votes12=20621|seats12=1|sc12=−2
+|party13=[[Independent Liberals (Israel)|Independent Liberals]]|votes13=20384|seats13=1|sc13=−3
+|party15=[[Movement for the Renewal of Social Zionism]]|votes15=14516|seats15=0|sc15=New
+|party16=Beit Yisrael|votes16=9505|seats16=0|sc16=New
+|party17=Arab Reform Movement|votes17=5695|seats17=0|sc17=New
+|party18=[[Women's Party (Israel)|Women's Party]]|votes18=5674|seats18=0|sc18=New
+|party19=[[Kach (political party)|Kach]]|votes19=4396|seats19=0|sc19=0
+|party20=Hofesh|votes20=2498|seats20=0|sc20=New
+|party21=New Generation|votes21=1802|seats21=0|sc21=New
+|party22=Zionist Panthers|votes22=1798|seats22=0|sc22=New
+|party23=Do Kiyum BeTzedek|votes23=1085|seats23=0|sc23=New
+|invalid=23906
+|total_sc=0
+|electorate=2236293
+|source=[https://en.idi.org.il/israeli-elections-and-parties/elections/1977/ IDI], Nohlen ''et al.''
+}}
+
+==Aftermath==
+{{main|Eighteenth government of Israel}}
+[[File:1977 Israeli legislative election Dan Hadani Archive III.jpg|thumb|[[Menachem Begin]] shortly after the news that Likud had won the most seats]]
+
+Likud's Menachem Begin formed the country's [[Eighteenth government of Israel|eighteenth government]] on 20 June 1977; the coalition initially included the [[National Religious Party]], [[Agudat Yisrael]] and [[Shlomtzion (political party)|Shlomtzion]], which soon merged into Likud. This ended the historic alliance between religious parties and the previously dominant left-wing bloc, and initiated a period of alliance between religious parties and the right-wing bloc (later known as [[National camp]]). The cabinet also included [[Moshe Dayan]], formerly of the Alignment, as Foreign Minister; this resulted in Dayan's expulsion from the Labor party and he formed the short-lived [[Telem (political party)|Telem]] party.
+
+Begin kept four ministerial portfolios empty (Communications, Justice, Labour and Social Welfare and Transportation), hoping to persuade Dash to join the government. This was achieved on 24 October, with Yadin being appointed [[Deputy leaders of Israel|Deputy Prime Minister]]. However, the coalition commanded a majority without the votes of Dash members, and the party collapsed after less than a year, splitting into three factions on 14 September 1978; seven MKs founded [[Shinui]], seven founded the [[Democratic Movement (Israel)|Democratic Movement]] and [[Assaf Yaguri]] founded [[Ya'ad (political party)|Ya'ad]]. The Democratic Movement later split up when three MKs founded [[Ahva (political party)|Ahva]] and [[Yigael Yadin]], [[Binyamin Halevi]], [[Mordechai Elgrably]] and [[Shmuel Tamir]] left to sit as independents, while [[Zeidan Atashi]] and [[David Golomb]] defected from Shinui to the Alignment. Two Ahva MKs later left the faction; Shafik Assad to join Telem and [[Akiva Nof]] to join Likud.
+
+The [[Camp David Accords]] and the [[Egypt–Israel peace treaty]] which resulted in an Israeli withdrawal from [[Sinai Peninsula|Sinai]] led to [[Tehiya]] and [[One Israel (1980)|One Israel]] breaking away from Likud. Begin relied on opposition votes to pass the treaty in the Knesset as several party members, including future Prime Ministers Ariel Sharon and [[Yitzhak Shamir]] objected to it and abstained from voting.  Three Likud MKs broke away to form [[Ometz (political party)|Rafi – National List]]; one later returned, while the other two joined Moshe Dayan's new Telem party. Other defections included [[Saadia Marciano]] leaving the Left Camp of Israel and formed the [[Unity Party (Israel)|Unity Party]] with independent MK, Mordechai Elgrably and Yosef Tamir defecting from Likud to Shinui, before sitting as an independent.
+
+During the Knesset term, United Arab List MK [[Hamad Abu Rabia]] was assassinated by the sons of party rival [[Jabr Moade]] after Abu Rabia allegedly refused to give up his seat as had been decided in a rotation agreement. Despite his sons' actions, Moade replaced Abu Rabia in the Knesset.
+
+==See also==
+*[[List of members of the ninth Knesset]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.knesset.gov.il/review/ReviewPage.aspx?kns=9&lng=3 Historical overview of the Ninth Knesset] Knesset website {{in lang|en}}
+*[https://www.knesset.gov.il/history/eng/eng_hist9_s.htm Factional and Government Make-Up of the Ninth Knesset] Knesset website {{in lang|en}}
+
+{{Israeli elections}}
+
+[[Category:1977 elections in Israel|Legislative]]
+[[Category:Legislative elections in Israel]]
+[[Category:May 1977 in Asia|Israel]]
+[[Category:Menachem Begin]]
+[[Category:1977 elections in Asia|Israel]]
+[[Category:Shimon Peres]]
+[[Category:Ariel Sharon]]

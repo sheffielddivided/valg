@@ -1,0 +1,351 @@
+{{short description|none}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox legislative election
+| country = Israel
+| previous_election = [[September 2019 Israeli legislative election|Sept&nbsp;2019]]
+| next_election = [[2021 Israeli legislative election|2021]]
+| election_date = 2 March 2020
+| seats_for_election = All 120 seats in the [[Knesset]]
+| majority_seats = 61
+| turnout = 71.52% ({{increase}}1.69[[Percentage point|pp]])
+| outgoing_members = List of members of the twenty-second Knesset
+| elected_members = List of members of the twenty-third Knesset
+
+| party1 = Likud
+| leader1 = {{nowrap|[[Benjamin Netanyahu]]}}
+| percentage1 = 29.46
+| seats1 = 36
+| last_election1 = 32
+
+| party2 = Blue and White (political alliance)
+| leader2 = [[Benny Gantz]]
+| percentage2 = 26.59
+| seats2 = 33
+| last_election2 = 33
+
+| party3 = Joint List
+| leader3 = [[Ayman Odeh]]
+| percentage3 = 12.67
+| seats3 = 15
+| last_election3 = 13
+
+| party4 = Shas
+| leader4 = [[Aryeh Deri]]
+| percentage4 = 7.69
+| seats4 = 9
+
+| last_election4 = 9
+
+| party5 = United Torah Judaism
+| leader5 = [[Yaakov Litzman]]
+| percentage5 = 5.98
+| seats5 = 7 
+| last_election5 = 7
+
+| party6 = Labor-Gesher-Meretz
+| leader6 = [[Amir Peretz]]
+| percentage6 = 5.83
+| seats6 = 7
+| last_election6 = 10<!--Labor, Gesher, Meretz and Yair Goland held 10 seats in the last Knesset. The Green Party (1 seat) did not run with them in this election-->
+
+| party7 = Yisrael Beiteinu
+| leader7 = [[Avigdor Lieberman]]
+| percentage7 = 5.74
+| seats7 = 7
+| last_election7 = 8
+
+| party8 = Yamina
+| leader8 = [[Naftali Bennett]]
+| percentage8 = 5.24
+| seats8 = 6
+| last_election8 = 7
+| color8 = #CAD93B
+
+| title = [[Prime Minister of Israel|Prime Minister]]
+| before_election = [[Benjamin Netanyahu]]
+| before_party = [[Likud]] ([[caretaker government|caretaker]])
+| after_election = [[Benjamin Netanyahu]]
+| after_party = [[Likud]] ([[Thirty-fifth government of Israel|35th]])
+}}
+
+Legislative elections were held in [[Israel]] on 2 March 2020 to elect [[List of members of the twenty-third Knesset|members of the twenty-third]] [[Knesset]].<ref>{{cite news |title= Israel to Hold Unprecedented Third Election in a Year After Knesset Dissolves|url= https://www.haaretz.com/israel-news/elections/2019-12-12/ty-article/.premium/knesset-dissolves-as-political-impasse-thrusts-israel-into-3rd-election-in-year/0000017f-e555-df2c-a1ff-ff5501380000 |date=12 December 2019|author=Jonathan Lis|work=[[Haaretz]]}}</ref> The result was initially a stalemate, which was resolved when [[Likud]] and [[Blue and White (political alliance)|Blue & White]] reached a coalition agreement. Under the terms of the agreement, the premiership would [[Rotation government|rotate]] between [[Benjamin Netanyahu]] and [[Benny Gantz]], with Gantz given the new position of [[Alternate Prime Minister]] until November 2021.<ref>{{cite news |url=https://www.washingtonpost.com/world/middle_east/after-three-elections-and-political-deadlock-israel-finally-swears-in-new-government/2020/05/17/ba25e752-9807-11ea-87a3-22d324235636_story.html |title=After three elections and political deadlock, Israel finally swears in new government |first=Ruth |last=Eglash |newspaper=Washington Post |date=17 May 2020 |access-date=20 May 2020}}</ref> These elections followed the continued [[2018–2022 Israeli political crisis|political deadlock]] after the [[April 2019 Israeli legislative election|April]] and [[September 2019 Israeli legislative election|September 2019 Knesset elections]].
+
+==Background==
+{{main|2018–2022 Israeli political crisis}}
+{{further|Thirty-fourth government of Israel|September 2019 Israeli legislative election|List of members of the twenty-second Knesset}}
+The extended period of political deadlock that led up to the election was the result of close races in April and September 2019 that left both incumbent [[Prime Minister of Israel|Prime Minister]] [[Benjamin Netanyahu]] and opposition favorite [[Benny Gantz]] unable to muster a 61-seat governing majority, in [[coalition government|coalition]] with their respective blocs of smaller, ideologically allied parties.
+
+As a result, Netanyahu and Gantz agreed in principle that the only solution was a [[national unity government]] between Netanyahu's [[Likud]] and Gantz's [[Blue and White (political alliance)|Blue and White]] parties.<ref>{{cite news |title=Gantz urges Rivlin to help ensure Israel does not go to third election |url=https://www.timesofisrael.com/gantz-urges-rivlin-to-help-ensure-israel-does-not-go-to-third-election/ |work=[[The Times of Israel]]|access-date=18 September 2019|date=19 September 2019}}</ref> However, substantial disagreements over the terms of such a government prevented one from being formed, as Netanyahu demanded the inclusion of his allied right-wing, religious parties, and Gantz refused to cooperate with a Netanyahu-led Likud as long as he was [[investigations involving Benjamin Netanyahu|under indictment for alleged bribery and fraud]].
+
+Orly Adas, director of the [[Central Elections Committee (Israel)|Central Elections Committee]], cautioned that she lacked the necessary funding and staff to conduct a third election,<ref name="TOI-LegAdviser" /> and [[President of Israel|President]] [[Reuven Rivlin]] stressed his desire to avoid calling one, repeatedly expressing his dismay at the failure to form a unity government. Nevertheless, as required by the Basic Law, he initiated on 21 November 2019 a 21-day period in which any [[List of members of the twenty-second Knesset|member of the Knesset]] (MK) who received the support of 60 of their fellow lawmakers was allowed to try to form a government. After no MKs succeeded at this task by 11 December, Rivlin was forced to call the new election.<ref>{{cite web |title=Rivlin hands over mandate, begs MKs to prevent third election|url=https://www.jpost.com/Israel-News/Rivlin-Edelstein-beg-MKs-to-prevent-third-election-608584|website=[[The Jerusalem Post]]|language=en |date=21 November 2019|access-date=21 November 2019|author=Gil Hoffman}}</ref>
+
+== Electoral system ==
+
+{{further|Elections in Israel}}
+
+The 120 seats in the [[Knesset]] are elected by [[closed list]] [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election is 3.25%. In most cases, this implies a minimum party size of four seats, but it is mathematically possible for a party to pass the electoral threshold and have only three seats (since 3.25% of 120 members = 3.9 members).<ref>{{cite news|title=With Bader-Ofer method, not every ballot counts|url=https://www.jpost.com/Israel-Elections/With-Bader-Ofer-method-not-every-ballot-counts-394027|work=[[The Jerusalem Post]]|date=16 March 2014}}</ref>
+
+=== Surplus-vote agreements ===
+
+{{further|D'Hondt method}}
+
+Two parties can sign a [[Apparentment#Israel|surplus-vote agreement]] that allows them to compete for leftover seats |as though they are running together on the same list. The [[Hagenbach-Bischoff system|Bader–Ofer method]] disproportionately favors larger lists, meaning that such an alliance is more likely to receive leftover seats than both of its comprising lists would be individually. If the alliance receives leftover seats, the Bader–Ofer calculation is then applied privately, to determine how the seats are divided among the two allied lists.<ref>[https://www.knesset.gov.il/lexicon/eng/seats_eng.htm The Distribution of Knesset Seats Among the Lists—the Bader-Offer Method], [[Knesset]] website</ref>
+The following agreements were signed by parties prior to the election:
+* [[Likud]] and [[Yamina (political alliance)|Yamina]]<ref name=Surplus>{{cite web|url= https://m.jpost.com/Israel-News/Politics-And-Diplomacy/Vote-sharing-deals-leave-Liberman-out-in-the-cold-617367|title=Vote sharing deals leave Liberman out in the cold|date=12 February 2020|author=Gil Hoffman|work=[[The Jerusalem Post]]|access-date=8 March 2020}}</ref>
+* [[Blue and White (political alliance)|Blue and White]] and [[Labor-Gesher-Meretz]]<ref name=Surplus/>
+*[[United Torah Judaism]] and [[Shas]]<ref name=Surplus/>
+
+==Date==
+With the deadline to form a government ending at 11 December at midnight, elections called 90 days later should have been held on 10 March. However, as that date would have conflicted with the Jewish holiday of [[Purim]], the election would have to be held either one week earlier on 3 March, or one week later on 17 March.<ref>{{cite web |title=Marching to Another Election|url=https://www.jpost.com/Israel-Elections/Marching-to-another-election-608637|website=[[The Jerusalem Post]]|language=en |date=21 November 2019|access-date=23 November 2019|author=Lahav Harkov}}</ref><ref name="TOI-LegAdviser">{{cite web |title=Knesset legal adviser says March 3 set as date for possible 3rd elections|url=https://www.timesofisrael.com/knesset-legal-adviser-says-march-3-set-as-date-for-possible-3rd-elections/|website=[[The Times of Israel]]|language=en |date=6 December 2019|access-date=6 December 2019}}</ref> A Knesset bill was required to be passed to allow the election date to be moved up to earlier in March.<ref>{{cite web |title=Gantz vows to beat Netanyahu if there are elections|url=https://www.jpost.com/Israel-News/Gantz-vows-to-beat-Netanyahu-if-there-are-elections-610097|website=[[The Jerusalem Post]]|language=en |date=6 December 2019|access-date=6 December 2019|author=Gil Hoffman}}</ref> The date of 3 March conflicted with Israeli memorial day, so Likud pushed for an election date of 16 March, while Blue and White wanted an election held on 2 March.<ref>{{cite web |title=Likud, Blue and White spar over election date|url=https://www.jpost.com/Israel-Elections/Likud-Blue-and-White-spar-over-election-date-610278|website=[[The Jerusalem Post]]|language=en |date=8 December 2019|access-date=8 December 2019|author=Gil Hoffman}}</ref> The two parties agreed to hold elections on 2 March 2020, and the required Knesset votes took place on 11 and 12 December to ratify 2 March.<ref>{{cite web|url=https://www.timesofisrael.com/israel-calls-another-election-for-march-the-third-in-a-year/|title=Israel calls another election for March 2, the third in a year|work=[[The Times of Israel]]|access-date=11 December 2019|date=12 December 2019}}</ref>
+
+== Campaign ==
+===Likud===
+{{see|2019 Likud leadership election}}
+
+== Parties ==
+{{main list|Party lists for the 2020 Israeli legislative election}}
+{{see also|List of political parties in Israel}}
+
+=== Parliamentary factions ===
+At the end of the [[List of members of the twenty-second Knesset|22nd Knesset]], there were ten factions in parliament.
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Primary demographic
+! rowspan="2"| Leader
+! colspan="2"| September 2019 result
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Blue and White (political alliance)}};"|
+| [[Blue and White (political alliance)|Blue and White]]
+| [[Liberalism]]
+| {{Script/Hebrew|פה}}
+| –
+| [[Benny Gantz]]
+| style="text-align:center;"|25.94%
+| {{Composition bar|33|120|{{party color|Blue and White (political alliance)}}}}
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[Conservatism]]<br />[[National liberalism]]
+| {{Script/Hebrew|מחל}}
+| –
+| [[Benjamin Netanyahu]]
+| style="text-align:center;"|25.1%
+| {{Composition bar|32|120|{{party color|Likud}}}}
+|-
+|style="background:{{party color|Joint List}};"|
+| [[Joint List]]
+| [[Big tent]]<br>[[Political parties of minorities|Minority interests]]
+| {{Script/Hebrew|ודעם}}
+| [[Arab citizens of Israel|Israeli Arabs]]
+| [[Ayman Odeh]]
+| style="text-align:center;" |10.6%
+| {{Composition bar|13|120|{{party color|Joint List}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|שס}}
+| [[Sephardic Jews|Sephardi]] and<br>[[Mizrahi Jews|Mizrahi]] [[Haredi Judaism|Haredim]]
+| [[Aryeh Deri]]
+| style="text-align:center;"|7.44% 
+| {{Composition bar|9|120|{{party color|Shas}}}}
+|-
+| style="background:{{party color|Yisrael Beiteinu}};"|
+| [[Yisrael Beiteinu]]
+|[[Nationalism]]<br/>[[Secularism]]
+| {{Script/Hebrew|ל}}
+| [[1990s Post-Soviet aliyah|Russian-speakers]]
+| [[Avigdor Lieberman]]
+| style="text-align:center;"|6.98% 
+| {{Composition bar|8|120|{{party color|Yisrael Beiteinu}}}}
+|-
+| style="background:{{party color|United Torah Judaism}};"|
+| [[United Torah Judaism]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Ashkenazi Jews|Ashkenazi]] [[Haredi Judaism|Haredim]] 
+| [[Yaakov Litzman]]
+| style="text-align:center;"|6.06% 
+| {{Composition bar|7|120|{{party color|United Torah Judaism}}}}
+|-
+| style="background:#A7C645;"|
+| [[The Jewish Home|Jewish Home]]–[[Tkuma (political party)|National Union]]
+| [[Religious Zionism]]
+| style="text-align:left;" rowspan=2| {{Script/Hebrew|טב}}
+| [[Modern Orthodox Judaism|Modern Orthodox]] and<br>[[Hardal|Chardal]] Jews
+| [[Rafi Peretz]]
+| style="text-align:center;" rowspan=2|5.87%
+| {{Composition bar|4|120|#A7C645}}
+|-
+|style="background:{{party color|New Right (Israel)}};"|
+|[[New Right (Israel)|New Right]]
+|[[National conservatism]]
+| –
+|[[Naftali Bennett]]<ref>{{cite web|url=https://www.timesofisrael.com/naftali-bennett-not-ayelet-shaked-is-chairman-of-new-right-party-bylaws-show/|title=Naftali Bennett, not Ayelet Shaked, is chairman of New Right, party bylaws show|work=[[The Times of Israel]]|access-date=22 December 2019|date=11 September 2019|author=Nati Yefet}}</ref>
+|{{Composition bar|3|120|{{party color|New Right (Israel)}}}}
+|-
+| style="background:{{party color|Israeli Labor Party}};"|
+| [[Labor-Gesher]]
+| [[Social democracy]]
+| {{Script/Hebrew|אמת}}
+| –
+| [[Amir Peretz]]
+| style="text-align:center;" |4.80% 
+| {{Composition bar|6|120|{{party color|Israeli Labor Party}}}}
+|-
+| style="background:{{party color|Democratic Union (Israel)}};"|
+| [[Democratic Union (Israel)|Democratic Union]]
+| [[Progressivism]]
+| style="text-align:left;"|  {{Script/Hebrew|מרצ}}
+| –
+| [[Nitzan Horowitz]]
+| style="text-align:center;"|4.34% 
+| {{Composition bar|5|120|{{party color|Democratic Union (Israel)}}}}
+|}
+
+===Contesting parties===
+[[File:2020 Israeli legislative election ballot.jpg|thumb|upright|Ballot papers during the election]]
+* The central committee of the [[Likud]] party, on 8 December 2019, voted to cancel the  primary for its electoral list.<ref>{{Cite news|url=https://www.jpost.com/Israel-News/Likud-divisions-on-display-in-turbulent-meeting-610293|title=Likud divisions on display in turbulent meeting|work=[[The Jerusalem Post]]|author=Lahav Harkov|access-date=8 December 2019|date=8 December 2019}}</ref> However, an internal Likud court ruled on 19 December that it was unconstitutional, as the Likud constitution would have to be amended if primaries were cancelled.<ref>{{Cite news|url=https://www.timesofisrael.com/likud-court-strikes-down-vote-to-cancel-primaries-for-knesset-roster/|title=Likud court strikes down vote to cancel primaries for Knesset roster|work=[[The Times of Israel]]|author=Jacob Magid|access-date=18 December 2019|date=18 December 2019}}</ref> The central committee approved, on 12 December, the holding of a [[2019 Likud leadership election|leadership primary]] for the party on 26 December,<ref>{{Cite news|url=https://www.i24news.tv/en/news/israel/politics/1576171014-israel-likud-central-committee-approves-leadership-primary-on-december-26|title=Israel: Likud Central Committee approves leadership primary on December 26|work=[[i24 News]]|access-date=12 December 2019|date=12 December 2019}}</ref> in which Netanyahu defeated his challenger, [[Gideon Sa'ar]].<ref>{{cite web|last=Wootliff|first=Raoul|title=Netanyahu quashes Likud leadership challenge from Sa'ar with over 72%|work=[[The Times of Israel]]|date=27 December 2019|url=https://www.timesofisrael.com/netanyahu-declares-victory-in-likud-primary-appears-headed-for-landslide-win/|access-date=9 January 2020}}</ref> The Likud court, on 23 December 2019, overturned the decision to hold a primary for the Knesset slate.<ref>{{Cite news|url=https://www.jpost.com/Breaking-News/BREAKING-Likud-cancels-primaries-611903|title=Likud MK Gideon Sa'ar says he wants Benjamin Netanyahu to be president|work=[[The Jerusalem Post]]|author=Gil Hoffman|access-date=23 December 2019|date=23 December 2019}}</ref> Likud filed its list on 16 January.<ref name=toi16jan>{{cite web|url=https://www.timesofisrael.com/from-powerhouses-to-pirates-parties-file-for-march-vote-in-last-minute-flurry/|title=From powerhouses to Pirates, parties file for March vote just under the buzzer|date=16 January 2020|work=[[The Times of Israel]]|author=Raoul Wootliff|access-date=16 January 2020}}</ref>
+* [[Yair Lapid]] of the [[Blue and White (political alliance)|Blue and White]] alliance ({{Script/Hebrew|'''פה'''}}) indicated that he would abandon a previous agreement to rotate the premiership with [[Benny Gantz]] if another election takes place, meaning that only Gantz would be the Blue and White candidate for prime minister.<ref>{{Cite news|url=https://www.timesofisrael.com/lapid-gives-up-rotation-deal-with-gantz-in-bid-to-boost-blue-and-white/|title=Lapid gives up rotation deal with Gantz in bid to boost Blue and White|work=[[The Times of Israel]]|author=Raoul Wootliff|access-date=9 December 2019|date=9 December 2019}}</ref> The party submitted its list on 15 January.<ref>{{Cite news|url=http://www.israelnationalnews.com/News/Flash.aspx/484808|title=Photo: Blue & White submitted its list to the Knesset|work=[[Arutz Sheva]]|access-date=15 January 2020|date=15 January 2020}}</ref>
+*[[Joint List]] ({{Script/Hebrew|'''ודעם'''}})<ref name=toi16jan/>
+*[[Labor-Gesher-Meretz]] ({{Script/Hebrew|'''אמת'''}}): Labor and Gesher announced on 15 December that they would stay together for the March election.<ref>{{cite news|title=Labor, Gesher say they're sticking together for the March election|url=https://www.timesofisrael.com/labor-gesher-say-theyre-sticking-together-for-the-march-election/|date=15 December 2019|access-date=17 December 2019|work=[[The Times of Israel]]}}</ref> Labor announced on 15 December that [[Amir Peretz]] would remain head of the party.<ref>{{cite news|title=Labor votes to keep Amir Peretz at helm|url=https://www.timesofisrael.com/labor-votes-to-keep-amir-peretz-at-helm/|date=17 December 2019|access-date=17 December 2019|work=[[The Times of Israel]]}}</ref> Both of the decisions were ratified by the Labor Central Committee on 25 December, in addition to allowing Peretz to select two candidates for the first ten slots on the list, which would move down other candidates.<ref>{{cite news|title=Labor okays contentious motion letting Peretz reserve 2 candidates of his choice|url=https://www.timesofisrael.com/labor-vote-confirms-deal-with-gesher-lets-peretz-reserve-2-spots-on-slate/|date=25 December 2019|access-date=25 December 2019|work=[[The Times of Israel]]|author=Raoul Wootliff}}</ref> The [[Meretz]] party decided on 16 December against holding a leadership primary.<ref>{{cite news|title=Israel's Left-wing Meretz Party to Keep Chairman, Mulls Future of Merger|url=https://www.haaretz.com/israel-news/elections/2019-12-17/ty-article/.premium/israels-left-wing-meretz-party-to-keep-chairman-mulls-future-of-merger/0000017f-f69d-d5bd-a17f-f6bfc6460000|date=17 December 2019|access-date=17 December 2019|author=Jonathan Lis|work=[[Haaretz]]}}</ref> The party held a vote on 22 December and decided against holding a primary for the Knesset list (instead keeping the same slate of candidates as the previous election) and also confirmed [[Nitzan Horowitz]] as leader of the party.<ref>{{Cite news|url=http://www.israelnationalnews.com/News/Flash.aspx/482015|title=Meretz to keep Knesset list in upcoming elections |work=[[Arutz Sheva]]|access-date=22 December 2019|date=22 December 2019}}</ref> The [[Democratic Union (Israel)|Democratic Union]] initially announced on 7 January 2020 that it would run in the elections.<ref name=toi7jan>{{Cite news|url=https://www.timesofisrael.com/2-of-3-left-wing-slates-that-make-up-democratic-camp-ink-deal-to-stick-together/|title=2 of 3 left-wing slates that make up Democratic Camp ink deal to stick together|work=[[The Times of Israel]]|access-date=12 January 2020|date=7 January 2020|author=Jacob Magid}}</ref> On 7 January 2020, Peretz proposed the creation of a [[centre-left politics|centre-left]] political alliance between his party, the Blue and White party, and the Democratic Union.<ref>{{Cite news|url=https://www.timesofisrael.com/labor-gesher-proposes-union-of-center-left-with-blue-and-white-democratic-camp/|title=Labor-Gesher proposes union of center-left with Blue and White, Democratic Camp|work=[[The Times of Israel]]|access-date=8 January 2020|date=7 January 2020}}</ref> On 8 January, Gantz ruled out uniting with any party and suggested that Labor-Gesher merge with the Democratic Union.<ref>{{Cite news|url=https://www.timesofisrael.com/labor-gesher-leader-asks-centrist-blue-and-white-to-join-forces/|title=Center-left Labor asks centrist Blue and White to join forces, is turned down|work=[[The Times of Israel]]|access-date=8 January 2020|date=8 January 2020}}</ref> On 12 January, Labor announced that it was negotiating a joint list with Meretz to prevent the possibility of either party not making the electoral threshold and not entering the Knesset.<ref>{{Cite news|url=https://www.timesofisrael.com/labor-meretz-close-in-on-deal-to-run-as-joint-slate-in-march-elections/|title=Labor, Meretz close in on deal to run as joint slate in March elections|work=[[The Times of Israel]]|access-date=12 January 2020|date=12 January 2020|author=Raoul Wootliff}}</ref> Labor and Meretz announced a joint run on 13 January 2020,<ref name=as13jan>{{Cite news|url=http://www.israelnationalnews.com/News/News.aspx/274464|title=Labor and Meretz agree on joint run|work=[[Arutz Sheva]]|access-date=14 January 2020|date=13 January 2020|author=Elad Benari}}</ref> with the Labor party central committee voting in favor of ratification of the alliance the following day.<ref>{{Cite news|url=http://www.israelnationalnews.com/News/Flash.aspx/484648|title=Labor Conference approves the Labor-Gesher-Meretz joint run |work=[[Arutz Sheva]]|access-date=14 January 2020|date=14 January 2020}}</ref> Meretz approved the alliance on 14 January.<ref>{{Cite news|url=http://www.israelnationalnews.com/News/News.aspx/274575|title=Meretz approves agreement with Labor|work=[[Arutz Sheva]]|access-date=14 January 2020|date=15 January 2020|author=Elad Benari}}</ref> The alliance submitted its list on 15 January.<ref>{{Cite news|url=http://www.israelnationalnews.com/News/Flash.aspx/484811|title=Photo: Labor-Gesher-Meretz party submits its list to the Knesset|work=[[Arutz Sheva]]|access-date=15 January 2020|date=15 January 2020}}</ref>
+* [[Shas]] ({{Script/Hebrew|'''שס'''}})<ref>{{Cite news|url=http://www.israelnationalnews.com/News/Flash.aspx/484787|title=Photo: Shas submits list to the 23rd Knesset|work=[[Arutz Sheva]]|access-date=15 January 2020|date=15 January 2020}}</ref>
+* [[Yisrael Beiteinu]] ({{Script/Hebrew|'''ל'''}})<ref>{{Cite news|url=http://www.israelnationalnews.com/News/Flash.aspx/484781|title=Yisrael Beytienu submitted its list to the Knesset|work=[[Arutz Sheva]]|access-date=15 January 2020|date=15 January 2020}}</ref>
+* [[United Torah Judaism]]({{Script/Hebrew|'''ג'''}})<ref name=toi16jan/>
+* [[Yamina (political alliance)|Yamina]] ({{Script/Hebrew|'''טב'''}}): [[The Jewish Home]] and [[Otzma Yehudit]] announced on 20 December that they would run on a joint list (later named the United Jewish Home)<ref name=toi31dec>{{Cite news|url=https://www.timesofisrael.com/smotrich-says-he-wont-join-jewish-home-otzma-yehudit-merger-at-any-cost/|title=Smotrich says he won't join Jewish Home-Otzma Yehudit merger 'at any cost'|work=[[The Times of Israel]]|access-date=31 December 2019|date=31 December 2019|author=Jacob Magid}}</ref> and had called on Tkuma to join them.<ref>{{Cite news|url=http://www.israelnationalnews.com/News/News.aspx/273433|title=Jewish Home, Otzma Yehudit agree to joint run|work=[[Arutz Sheva]]|author=Hezki Baruch|access-date=20 December 2019|date=20 December 2019}}</ref> However, Jewish Home leader [[Rafi Peretz]] faced backlash on 21 December from over 80 officials of the party (including Jewish Home's "number 2", [[Moti Yogev]]) indicating that Peretz reached the deal with Otzma Yehudit unilaterally, and further warning that if the deal was not annulled, they would "convene" the central committee and announce party primaries. (They claim Peretz was against open primaries as he supposedly was afraid of losing his leadership position). They also sought a vote on the merger by the parties' central committee.<ref>{{Cite news|url=https://www.timesofisrael.com/jewish-home-chief-under-fire-from-within-party-over-merger-with-otzma-yehudit/|title=Jewish Home chief under fire from within his party for merger with Otzma Yehudit|work=[[The Times of Israel]]|author=Jacob Magid|access-date=21 December 2019|date=21 December 2019}}</ref> The merger was approved by the central committee on 13 January.<ref>{{Cite news|url=https://www.ynetnews.com/article/Bk156V9eU|title=Jewish Home approves joint running with Otzma Yehudit |work=[[Ynet]]|access-date=13 January 2020|date=13 January 2020|author=Amichai Atali}}</ref> [[Ayelet Shaked]] announced on 19 December that she would remain a member of the [[New Right (Israel)|New Right]], running as the number two on the party's list.<ref name=toi19dec>{{Cite news|url=https://www.timesofisrael.com/shaked-says-shes-sticking-with-new-right-as-bennetts-no-2/|title=Shaked says she's sticking with New Right as Bennett's No. 2|work=[[The Times of Israel]]|author=Jacob Magid|access-date=19 December 2019|date=19 December 2019}}</ref> A joint run between itself and [[Tkuma (political party)|Tkuma]] was announced on 14 January,<ref>{{Cite news|url=http://www.israelnationalnews.com/News/News.aspx/274536|title=Bennett, Smotrich, and Shaked agree to joint run, call Rafi Peretz to join alliance|work=[[Arutz Sheva]]|access-date=16 January 2020|date=14 January 2020}}</ref> following a collapse in negotiations between Tkuma and The Jewish Home.<ref>{{Cite news|url=https://www.timesofisrael.com/moments-before-closing-deal-talks-between-national-religious-parties-blow-up/|title=Moments before closing deal, talks between national religious parties blow up|work=[[The Times of Israel]]|access-date=14 January 2020|date=14 January 2020}}</ref> One apparent cause for the collapse was the cancellation of the vote to approve the merger between Tkuma and Jewish Home.<ref>{{Cite news|url=https://www.jpost.com/Breaking-News/New-Right-Speaker-Naftali-Bennett-and-Ayelet-Shaked-are-negotiating-with-National-Union-Chairman-Be-614115|title=Netanyahu pressuring Bennett to bring in far-right party|work=[[The Jerusalem Post]]|access-date=14 January 2020|date=14 January 2020|author=Jeremy Sharon}}</ref> The Jewish Home MK [[Moti Yogev]],<ref>{{Cite news|url=http://www.israelnationalnews.com/News/Flash.aspx/484624|title=MK Yogev to Rabbi Peretz: Unite with the New Right |work=[[Arutz Sheva]]|access-date=14 January 2020|date=14 January 2020}}</ref> Shaked,<ref>{{Cite news|url=http://www.israelnationalnews.com/News/Flash.aspx/484630|title=Shaked to Peretz: 'Put the disputes aside and join the union|work=[[Arutz Sheva]]|access-date=14 January 2020|date=14 January 2020}}</ref> New Right head [[Naftali Bennett]] and Tkuma head [[Bezalel Smotrich]] had all called on Peretz to join the New Right and Tkuma list.<ref>{{Cite news|url=http://www.israelnationalnews.com/News/News.aspx/274546|title=Rabbi Peretz faces heavy pressure to join unified list|work=[[Arutz Sheva]]|access-date=14 January 2020|date=14 January 2020}}</ref> Peretz had insisted that he would not abandon the agreement he signed with Otzma Yehudit,<ref>{{Cite news|url=http://www.israelnationalnews.com/News/Flash.aspx/484628|title=Minister Rabbi Peretz: I will not break the agreement with Ben Gvir |work=[[Arutz Sheva]]|access-date=14 January 2020|date=14 January 2020}}</ref> though he ultimately reneged on his promise and the Jewish Home, Tkuma and the New Right reformed the [[Yamina (political alliance)|Yamina]] alliance.<ref>{{Cite news|url=http://www.israelnationalnews.com/News/News.aspx/274617|title=Bennett, Peretz, Smotrich agree to joint run without Ben Gvir|work=[[Arutz Sheva]]|access-date=15 January 2020|date=15 January 2020}}</ref>
+* The new Kol Hanashim Women's Party ({{Script/Hebrew|'''נ'''}}), headed by Dr. Mazal Shaul, Sharon Roffe Ofir, Orit Taie and Dr. [[Elana Maryles Sztokman]] is running on a platform of women's leadership and gender equality.<ref>{{cite web|work=[[The Jerusalem Post]]|date= 14 January 2020|title=New women's party aims to be surprise of election|url=https://www.jpost.com/Israel-News/Politics-And-Diplomacy/New-womens-party-aims-to-be-surprise-of-election-613430}}</ref><ref>{{cite web|work=[[Arutz Sheva]]|title=New 'Kol Hanashim' women's party to submit list of 120 candidates for Knesset|date=14 January 2020 |url=http://www.israelnationalnews.com/News/News.aspx/274539}}</ref>
+
+===Not running===
+* [[Moshe Feiglin]] of [[Zehut]] announced on 13 December 2019 that his party would not run in the election.<ref>{{Cite news |url=https://www.timesofisrael.com/moshe-feiglin-says-his-right-wing-zehut-party-wont-run-in-march-elections/|title=Moshe Feiglin says his right-wing Zehut party won't run in March elections|work=[[The Times of Israel]]|author=Michael Bachner|access-date=13 December 2019|date=13 December 2019}}</ref>
+* [[Noam (political party)|Noam]] announced on 2 January 2020 that it would not run in the election.<ref>{{Cite tweet |user=TheJeremyMan|number=1212845391609237504|title=The Noam party announced tonight they will not run the upcoming election. That is a big win for Otzma.|work=[[Twitter]]|author=Jeremy Saltan|access-date=2 January 2020|date=2 January 2020}}</ref>
+* [[Stav Shaffir]] initially announced on 25 December that she would run independently as head of the [[Green Movement (Israel)|Green Movement]],<ref>{{Cite news|url=https://www.ynetnews.com/article/Bk3goBWyL|title=MK Stav Shaffir to head Green Party in coming elections|work=[[Ynet]]|author=Moran Azulay|access-date=25 December 2019|date=25 December 2019}}</ref> though was still working on creating an alliance of the Labor Party, Meretz, the Green Party and allies of former prime minister Barak, going as far as raising the possibility of giving her second slot on the Democratic Union list to [[Issawi Frej]], an Arab member of Meretz.<ref>{{Cite news|url=https://www.jpost.com/Israel-Elections/Shaffir-gives-up-second-slot-for-Arab-MK-612465|title=Shaffir gives up second slot for Arab MK|work=[[The Jerusalem Post]]|author=Gil Hoffman|access-date=30 December 2019|date=29 December 2019}}</ref> She let go of her demand for the second place on the list on 4 January 2020 in an attempt to keep the Democratic Union list united,<ref>{{Cite news|url=http://www.israelnationalnews.com/News/News.aspx/274076|title=Changing her tune, MK Stav Shaffir says she won't demand Democratic Union's second spot|work=[[Arutz Sheva]]|access-date=4 January 2020|date=4 January 2020}}</ref> though her Green Party was not included in the Democratic Union alliance<ref name=toi7jan/> or the Labor-Gesher-Meretz alliance.<ref name=as13jan/> She rebutted Horowitz' claim that she was offered the fifth seat on the Meretz list, instead stating that she would have received the second slot, but at the cost of "ousting" Golan and "dismantling" the Democratic Union, which she was unwilling to do.<ref>{{cite web|url=https://www.jpost.com/Breaking-News/Shaffir-to-Horowitz-Glad-youve-united-Its-a-shame-about-the-lies-614121|title=Shaffir to Horowitz: 'Glad you've united, It's a shame about the lies'|date=14 January 2020|work=[[The Jerusalem Post]]|access-date=14 January 2020}}</ref> Shaffir announced on 15 January that her party would not contest the elections.<ref>{{cite web|url=https://www.timesofisrael.com/snubbed-by-labor-and-meretz-shaffir-announces-she-wont-run-in-march-election/|title=Snubbed by Labor and Meretz, Shaffir announces she won't run in March election|date=15 January 2020|work=[[The Times of Israel]]|access-date=15 January 2020}}</ref>
+* Moshe Gerin of [[Tzomet]] announced that the party would not participate in the election and would instead support [[Likud]].<ref>{{Cite news |url=https://www.jpost.com/Israel-News/Politics-And-Diplomacy/Party-drops-out-of-Knesset-race-leaving-29-617760|title=Tzomet party drops out of Knesset race, leaving 29|work=[[The Jerusalem Post]]|author=Gil Hoffman|access-date=2 March 2020|date=16 February 2020}}</ref>
+
+==Opinion polls==
+{{main|Opinion polling for the 2020 Israeli legislative election}}
+{{#section-h: Opinion polling for the 2020 Israeli legislative election|Graphs}}
+
+===Exit polls===
+Three television channels released exit polls shortly after polls closed at 22:00. Following their release, Netanyahu tweeted "Thanks" in Hebrew.<ref>{{cite web |last1=Holmes |first1=Oliver |title=Israel election: exit poll puts Netanyahu ahead but short of majority |url=https://www.theguardian.com/world/2020/mar/02/israel-election-round-three-begins-as-voters-head-to-the-polls |website=The Guardian |access-date=2 March 2020 |date=2 March 2020}}</ref> Around three hours later, two of the channels released updated polls that took into account voting between 20:00 and 22:00, which showed a slight drop in predicted seats for the right-wing bloc.
+
+{| class=wikitable style=text-align:center
+!Source
+![[Likud]]
+![[Blue and White (political alliance)|B&W]]
+![[Joint List|JL]]
+![[Shas]]
+![[Israeli Labor Party|L]]–[[Gesher (2019 political party)|G]]–[[Meretz|M]]
+![[United Torah Judaism|UTJ]]
+![[Yamina (political alliance)|Yamina]]
+![[Yisrael Beiteinu|YB]]
+|-
+|align=left|[[Channel 12 (Israel)|Channel 12]] (initial)||37||33||14||9||7||7||7||6
+|-
+|align=left|[[Channel 13 (Israel)|Channel 13]] (initial)||37||32||14||9||6||8||6||8
+|-
+|align=left|[[Israeli Public Broadcasting Corporation|Kan]]||36||33||15||9||6||8||7||6
+|-
+|align=left|[[Channel 12 (Israel)|Channel 12]] (updated)||37||32||15||9||7||7||6||7
+|-
+|align=left|[[Channel 13 (Israel)|Channel 13]] (updated)||37||34||14||9||7||7||6||6
+|-
+|align=left colspan=10|Source: [https://www.timesofisrael.com/liveblog-march-2-2020/ The Times of Israel]
+|}
+
+==Results==
+{{multiple image
+ | width = 125
+ | image1 = Winning party by district in the 2020 Israeli legislative election.svg
+ | alt1 = Winning party by district
+ | image2 = Winning party by sub-district in the 2020 Israeli legislative election.svg
+ | alt2 = Winning party by sub-district
+ | footer = Largest party by [[Districts of Israel|Administrative district (left) and sub-district (right)]]
+{{Legend|#1f5aa5|[[Likud]]}}
+{{Legend|#04BEEF|[[Blue and White (political alliance)|Blue and White]]}}
+{{Legend|#01B2AC|[[Joint List]]}}
+}}
+{{Election results
+|image=[[File:Israel Knesset 2020.svg]]
+|party1=[[Likud]]|votes1=1352449|seats1=36|sc1=+4
+|party2=[[Blue and White (political alliance)|Blue and White]]|votes2=1220381|seats2=33|sc2=0
+|party3=[[Joint List]]|votes3=581507|seats3=15|sc3=+2
+|party4=[[Shas]]|votes4=352853|seats4=9|sc4=0
+|party5=[[United Torah Judaism]]|votes5=274437|seats5=7|sc5=0
+|party6=[[Labor-Gesher-Meretz]]|votes6=267480|seats6=7|sc6=–3
+|party7=[[Yisrael Beiteinu]]|votes7=263365|seats7=7|sc7=–1
+|party8=[[Yamina]]|color8=#b7cc15|votes8=240689|seats8=6|sc8=–1
+|party9=[[Otzma Yehudit]]|votes9=19402|seats9=0|sc9=0
+|party10=Liberal–Economic Power|votes10=3781|seats10=0|sc10=New|color10=#FEC80A
+|party11=Women's Voice|votes11=2773|seats11=0|sc11=New|color11=#86478C
+|party12=[[Pirate Party of Israel|The Pirates – For Democracy Click Here]]<!-- This is the name of the party as it appeared on the ballot. -->|votes12=1473|seats12=0|sc12=0|color12=black
+|party13=Mishpat Tzedek|votes13=1375|seats13=0|sc13=New|color13=#1B1464
+|party14=Israelist – Our Rights in Our Vote|votes14=980|seats14=0|sc14=0|color14=grey
+|party15=Me and You|votes15=812|seats15=0|sc15=New|color15=#232D82
+|party16=[[Ihud Bnei HaBrit|Ihud HaBrit VeHaShutafut]]|votes16=677|seats16=0|sc16=0|color16=#C6A973
+|party17=New Order|votes17=677|seats17=0|sc17=0|color17=#1BCAF7
+|party18=[[Koah Lehashpi'a]]|votes18=667|seats18=0|sc18=New|color18=#56719E
+|party19=[[Leader (political party)|Mitkademet]]|votes19=622|seats19=0|sc19=0|color19=#82C0C5
+|party20=[[Da'am Workers Party|Da'am–Green Economy–One Nation]]|votes20=612|seats20=0|sc20=0
+|party21=Jewish Heart|votes21=516|seats21=0|sc21=New|color21=#DA7722
+|party22=Shama|votes22=442|seats22=0|sc22=New|color22=#4800FF
+|party23=[[Bible Bloc Party|Bible Bloc]]|votes23=389|seats23=0|sc23=0|color23=orange
+|party24=Kama|votes24=350|seats24=0|sc24=0|color24=#5BC3EF
+|party25=Red and White|votes25=342|seats25=0|sc25=0|color25=#ffc0cb
+|party26=Vision|votes26=308|seats26=0|sc26=New
+|party27=Social Leadership|votes27=271|seats27=0|sc27=0|color27=#bdb76b
+|party28=Human Dignity|votes28=222|seats28=0|sc28=0|color28=lightskyblue
+|party29=Action for Israel|votes29=210|seats29=0|sc29=New
+|invalid=25073
+|total_sc=0
+|electorate=6453255
+|source=[https://votes23.bechirot.gov.il/ CEC] (votes), [https://www.timesofisrael.com/final-results-confirm-likud-with-36-seats-right-short-of-majority-with-58/ Times of Israel] (seats)
+}}
+
+==Aftermath==
+{{further|Thirty-fifth government of Israel}}
+On 8 March 2020, Lieberman gave Gantz his backing to form a new government.<ref>{{Cite web|url=https://www.haaretz.com/israel-news/elections/2020-03-08/ty-article/.premium/gantz-agrees-to-liebermans-terms-for-entering-government/0000017f-db72-df62-a9ff-dff71ad00000|title=Gantz Agrees to Lieberman's Terms for Entering Government|date=8 March 2020|work=[[Haaretz]]|author1=Aaron Rabinowitz|author2=Haaretz}}</ref> The next day, the Joint List agreed to work with Gantz and Lieberman to oust Netanyahu.<ref>{{Cite web|url=http://www.middleeasteye.net/news/israels-gantz-woos-joint-list-after-reaching-agreement-lieberman|title=Israel's Gantz woos Joint List after reaching agreement with Lieberman|work=[[Middle East Eye]]|date=9 March 2020|access-date=9 March 2020}}</ref> [[Orly Levy]] announced on 10 March that she would not support a minority government and had unofficially left the Labor–Gesher–Meretz alliance. Blue and White MKs [[Zvi Hauser]] and [[Yoaz Hendel]] had previously stated that they would not support a government that relied on the Joint List's support.<ref>{{Cite web|url=https://www.jpost.com/Breaking-News/Orly-Levy-Abecassis-opposes-Arab-Joint-List-backed-government-620470|title=Orly Levy's flipflop kills minority government|date=10 March 2020|work=[[The Jerusalem Post]]|author=[[Gil Hoffman]]|access-date=10 March 2020}}</ref> An aide to Gantz also stated that he plans to form a government by 23 March.<ref name=gantzpreps>{{cite news|url=https://www.timesofisrael.com/gantz-plans-to-swiftly-put-together-minority-government-report/|title=Gantz said planning to put together minority government by March 23|publisher=[[The Times of Israel]]|date=10 March 2020|access-date=10 March 2020}}</ref> Lieberman and Labor party leader Amir Peretz also reaffirmed on 11 March that an alliance with the Joint List would not change their party's position on forming a political alliance with Gantz.<ref>{{cite web|url=https://www.timesofisrael.com/gantz-peretz-press-ahead-with-center-left-coalition-bid-despite-setbacks/|title=Gantz, Peretz press ahead with center-left coalition bid despite setbacks|work=[[The Times of Israel]]|date=11 March 2020|access-date=12 March 2020}}</ref>
+
+The elected MKs were sworn in on 16 March 2020.<ref>{{Cite web|url=https://www.jpost.com/Israel-News/Amid-coronavirus-outbreak-new-MKs-are-sworn-in-to-Knesset-watch-live-621154|title=MKs sworn in to Knesset in ceremony adhering to coronavirus rules|date=16 March 2020|work=[[The Jerusalem Post]]|author=[[Gil Hoffman]]|access-date=16 March 2020}}</ref> On 15 March, Israeli President [[Reuven Rivlin]] announced that he had asked Gantz to form the new government after Gantz received support from 61 of the 120 MKs.<ref>{{cite web|url=https://www.timesofisrael.com/with-libermans-nod-gantz-gets-61-backers-to-form-coalition-topping-netanyahu/|title=Rivlin to task Gantz with forming government after he receives 61 endorsements|work=[[The Times of Israel]]|date=15 March 2020|access-date=17 March 2020|author1=Raoul Wootliff}}</ref>
+
+Prior to the election, Gantz vowed to form a government that would not include Netanyahu.<ref>{{Cite web|url=https://www.politico.com/news/2020/02/16/israel-netanyahu-gantz-elections-115510|title=Israel's Gantz vows to form government without Netanyahu|agency=Associated Press|work=[[Politico]]|language=en|access-date=22 March 2020|date=16 February 2020}}</ref> However, after the election and with the outbreak of the [[COVID-19 pandemic in Israel]], Gantz reversed his stance and announced he was willing to support an emergency coalition with Netanyahu.<ref>{{Cite web|url=https://www.timesofisrael.com/gantz-unity-govt-needed-now-im-waiting-for-netanyahu-to-ok-negotiations/|title=Gantz: Unity government needed now, I'm waiting for Netanyahu to okay talks|last=Wootliff|first=Raoul|work=[[The Times of Israel]]|language=en-US|access-date=22 March 2020|date=22 March 2020}}</ref> On 21 March, Netanyahu announced negotiations were completed for a national unity government with a rotating prime ministership where Netanyahu served first, to later be replaced by Gantz, although Gantz denied this and claimed negotiations were still ongoing.<ref>{{Cite web|url=https://www.jpost.com/Israel-News/Netanyahu-says-unity-deal-with-Blue-and-White-reached-621811|title=Netanyahu says unity deal with Blue and White reached|work=[[The Jerusalem Post]]|access-date=22 March 2020|author=Gil Hoffman|date=22 March 2020}}</ref> On 26 March, one day after Knesset Speaker [[Yuli Edelstein]] resigned, Gantz instead agreed to become Speaker of the Knesset.<ref name=march261>{{Cite news|url=https://www.ynetnews.com/article/H1drie9UI|title=Blue & White in turmoil as Gantz stands for Knesset speaker with right-wing support|date=26 March 2020|work=ynetnews}}</ref><ref name="march262">{{Cite web|url=https://www.jpost.com/israel-news/politics-and-diplomacy/likud-blue-and-white-negotiations-intensifying-622426|title=Blue and White splits as unity deal with Likud approaches|work=[[The Jerusalem Post]]|date=26 March 2020|access-date=26 March 2020}}</ref> The fact that right-wingers in Netanyahu's coalition agreed to support Gantz's bid to become speaker put the future of the Blue and White alliance in jeopardy. The same day, MKs elected Gantz as the new Speaker of the Knesset by a margin of 74–18.<ref name="march262"/>
+
+On 27 March 2020, it was revealed that a major obstacle to a possible long-term alliance between Gantz and Netanyahu emerged with regards to implementing U.S. President Donald Trump's Middle East peace plan. Barak Ravid of Israel's Channel 13 news revealed that despite Gantz's previous claim that he wanted to implement the peace plan, Gantz still wanted to hold peace talks with the Palestinians, which Trump and Netanyahu still opposed. Ravid stated that this would likely make the upcoming deal between Gantz and Netanyahu short-lived. As part of the proposed coalition deal between Netanyahu and Gantz, Gantz would replace Netanyahu as Prime Minister of Israel in 18 months.<ref name=gantzcrack>{{cite web|url=https://www.axios.com/trump-peace-plan-annexation-gantz-netanyahu-02d228a7-b5a9-49e7-ac15-e8676a193ce7.html|title=Trump peace plan a sticking point in Israel's Netanyahu-Gantz pact|work=[[Axios (website)|Axios]]|author=Barak Ravid|date=27 March 2020|access-date=27 March 2020}}</ref> On 12 April, Rivlin announced that he had denied Gantz's request for a two-week extension to form a government. Despite Likud requests for Rivlin to ask Netanyahu to form a new government, Rivlin hinted that he will also deny Netanyahu the right to a new government if no agreement between Gantz and Netanyahu was signed on 13 April 2020. If no deal is signed, and if the MKs do not change the PM recommendation numbers by midnight on 13 April, the Knesset will either hold a vote for PM candidates or approve another round of elections. Netanyahu acknowledged that he and Gantz were not close to signing a coalition deal.<ref name=knessetdecision>{{Cite web|url=https://www.timesofisrael.com/president-denies-gantzs-request-for-extension-to-form-a-government/|title=Rivlin rejects Gantz bid for more time to form gov't; may not give PM a chance|work=[[The Times of Israel]]|date=12 April 2020|access-date=12 April 2020|author=Raoul Wootliff}}</ref> On 13 April 2020, Rivlin agreed to extend the mandate for Gantz by another 48 hours after Gantz and Netanyahu both agreed to continue negotiations for a coalition government.<ref>{{cite news|url=https://www.haaretz.com/israel-news/elections/2020-04-14/ty-article/.premium/netanyahu-gantz-unity-talks-collapse-hours-before-mandate-to-form-govt-expires/0000017f-e5a6-dea7-adff-f5ffd2110000|title=Netanyahu, Gantz Jointly Ask President to Extend Mandate as They Negotiate Unity Gov't Into the Night|first=Chaim|last=Levinson|publisher=[[Haaretz]]|date=13 April 2020|access-date=13 April 2020}}</ref>
+
+Negotiations between Gantz and Netanyahu expired after the two failed to produce a coalition government by 15 April deadline. On 16 April, Rivlin responded by giving the Knesset a 21-day deadline to choose a new prime minister. If no candidate is selected, another round of elections will be held.<ref name=gantzbibifailed>{{cite news|url=https://www.timesofisrael.com/rivlin-sends-mandate-to-knesset-starting-21-day-clock-on-possible-new-election/|title=Rivlin gives Knesset 21 days to agree on the PM it wants, or go to new election|publisher=[[The Times of Israel]]|date=16 April 2020|access-date=16 April 2020}}</ref> The next election would likely be held by 4 August 2020. Despite not agreeing to a coalition government by the required deadline, Netanyahu and Gantz still pledged to continue talks.<ref name="nextelection?">{{cite news|url=https://www.bbc.com/news/world-middle-east-52322379|title=Israel 'heading towards record fourth election'|date=17 April 2020|access-date=17 April 2020|work=BBC}}</ref> However, on 17 April, a source close to Finance Minister [[Moshe Kahlon]] and an anonymous high-ranking Likud minister who spoke with Shas Party chairman [[Aryeh Deri]] told [[Al-Monitor]] that Kahlon and Deri were showing signs of splitting with Netanyahu, with Kahlon planning to also resign as Finance Minister. It was also reported that Deri, who serves as the mediator of talks between Gantz and Netanyahu, "might even be open to a new alliance with Blue and White — now that its anti-clerical component, Yair Lapid, quit the party and went his own way", and would only continue to support Netanyahu until the next election.<ref name=derikahlon>{{cite news|url=https://www.al-monitor.com/pulse/originals/2020/04/israel-benjamin-netanyahu-rightwing-camp-national-unity.html|title=Netanyahu's right-wing bloc starts cracking|first=Mazal|last=Mualem|publisher=Al-Monitor|date=17 April 2020|access-date=17 April 2020}}</ref>
+
+On 20 April, Netanyahu and Gantz signed the original coalition proposal which will see Netanyahu remain for power for only another 18 months was agreed to. After Netanyahu steps down, Gantz will take over as Israeli prime minister for at least 18 months.<ref name=dealagreed>{{cite news|url=https://www.haaretz.com/israel-news/elections/2020-04-20/ty-article/.premium/gantz-netanyahu-expected-to-sign-coalition-deal-on-monday-evening/0000017f-f6a9-d460-afff-ffef8ba70000|title=Netanyahu, Gantz Sign Coalition Deal to Form Government|publisher=[[Haaretz]]|date=20 April 2020|access-date=21 April 2020}}</ref> It was also agreed that the new Israeli government would have an equal number of cabinet ministers aligned with Likud and Blue and White.<ref>{{Cite web|url=https://www.jpost.com/israel-news/politics-and-diplomacy/why-is-the-new-coalition-deal-so-controversial-625332|title=Why is the new coalition deal so controversial?|work=[[The Jerusalem Post]]|date=21 April 2020 |access-date=21 April 2020}}</ref> Blue and White received the Justice, Economy, Labor and Welfare, Communications, Agriculture, Culture and Sports, Absorption, Tourism, Minorities, Diaspora, Science and Space, Strategic Affairs, and Social Affairs ministries. The positions of foreign minister, energy minister and environmental protection minister will rotate upon the change of prime minister.<ref>{{Cite web|url=https://www.timesofisrael.com/in-unity-deal-gantz-hopes-hes-compelled-netanyahu-to-let-him-be-pm-one-day/|title=In 'unity' deal, Gantz hopes he's compelled Netanyahu to let him be PM one day|last=Horovitz|first=David|work=[[The Times of Israel]]|language=en-US|access-date=21 April 2020}}</ref> The terms of the agreement also provide that Gantz serve as defense minister when the new government is sworn in, and would automatically become interim prime minister if early elections were to be called. The number of specific safeguarding clauses highlighted the mutual distrust of the two coalition partners.<ref>{{cite news|url=https://www.haaretz.com/israel-news/elections/2020-04-21/ty-article/.premium/after-gantz-and-netanyahu-sign-coalition-deal-this-is-israels-likely-next-cabinet/0000017f-f4d2-d5bd-a17f-f6faec700000|title=Netanyahu-Gantz Coalition Deal: This Is Israel's Likely Next Cabinet|first=Chaim|last=Levinson|publisher=[[Haaretz]]|date=21 April 2020|access-date=21 April 2020}}</ref><ref>{{cite news|url=https://www.jpost.com/opinion/they-say-third-times-the-charm-israels-3rd-defense-minister-in-a-year-625369|title=How will the IDF operate under its third defense minister in a year?|first=Anna|last=Ahronheim|publisher=[[The Jerusalem Post]]|date=21 April 2020|access-date=21 April 2020}}</ref>
+
+On 22 April, it was reported that the Netanyahu-aligned [[Yamina (political alliance)|Yamina political alliance]], headed by interim defence minister [[Naftali Bennett]], had not yet agreed to join the new coalition government, and was now "considering all options", including breaking with Netanyahu and joining the opposition. Bennett was said to be unhappy with the new coalition government's decision to hold back on [[judicial reform]].<ref name="bennettout?">{{cite news|url=https://www.timesofisrael.com/netanyahu-to-meet-with-yamina-heads-as-party-considers-joining-unity-government/|title=Netanyahu speaks with Bennett as Yamina considers joining unity government|first=Raoul|last=Wootliff|publisher=[[The Times of Israel]]|date=22 April 2020|access-date=22 April 2020}}</ref> The same day, however, officials from both the United Torah Judaism (UTJ) and Labor parties signed the coalition deal. As conditions for signing the deal, members from UTJ will serve as health minister and Knesset Finance Committee chairmanship, and will also hold two deputy minister positions and another Knesset committee chair, while Labor leader [[Amir Peretz]] will serve as economic minister and will coordinate with Blue and White on parliamentary matters and policy issues.<ref>{{Cite web|url=https://www.inn.co.il/News/News.aspx/434745|title=מנהלת הבדואים לפרץ? בימין זועמים - חדשות מדיניות ופוליטיקה|website=ערוץ 7 חדשות, פוליטיקה, תרבות, יהדות ועוד|date=22 April 2020 }}</ref><ref>{{cite news|url=https://www.timesofisrael.com/after-staking-mustache-on-not-joining-netanyahu-peretz-defends-doing-so-anyway/|title=After staking mustache on not joining Netanyahu, Peretz defends doing so anyway|first=Raoul|last=Wootliff|publisher=[[The Times of Israel]]|date=22 April 2020|access-date=22 April 2020}}</ref><ref name=utjlabor>{{cite news|url=https://hamodia.com/2020/04/22/utj-signs-coalition-deal/|title=UTJ Signs Coalition Deal|publisher=[[Hamodia]]|date=22 April 2020|access-date=22 April 2020|archive-date=24 July 2020|archive-url=https://web.archive.org/web/20200724190546/https://hamodia.com/2020/04/22/utj-signs-coalition-deal/|url-status=dead}}</ref> The Labor Party voted in favor of joining the government on 26 April 2020.<ref>{{cite news|url=https://www.jpost.com/breaking-news/controversial-labor-vote-under-way-625937|title=Labor votes by landslide to join government|publisher=[[The Jerusalem Post]]|date=26 April 2020|access-date=30 April 2020|author=Gil Hoffman}}</ref>
+
+On 30 April, the bill approving the new coalition government was given its first approval in Knesset.<ref>{{Cite news|url=https://www.haaretz.com/israel-news/elections/2020-04-30/ty-article/.premium/knesset-backs-bill-meant-to-ensure-netanyahu-gantz-rotation-in-first-of-three-votes/0000017f-db7c-df62-a9ff-dfff9f410000|title=Knesset Backs Bill Meant to Ensure Netanyahu-Gantz Rotation in First of Three Votes|first=Jonathan|last=Lis|date=30 April 2020|newspaper=Haaretz}}</ref> On 6 May, the coalition agreement was approved by the [[Israeli Supreme Court]].<ref>{{Cite web|url=https://www.jpost.com/israel-news/court-set-to-decide-on-fate-of-coalition-deal-on-thursday-627158|title=High Court green lights Netanyahu, coalition deal|website=[[The Jerusalem Post]]|author=Yonah Jeremy Bob|date=6 May 2020|access-date=6 May 2020}}</ref> The same day, both Blue and White and Likud issued a joint statement claiming that the new unity government would be sworn in the following week.<ref>{{Cite web|url=https://www.i24news.tv/en/news/israel/1588795078-israel-likud-blue-and-white-say-unity-gov-t-to-be-sworn-in-next-week|title=Israel: Likud, Blue and White say unity gov't to be sworn in next week|website=[[i24News]]|date=6 May 2020|access-date=6 May 2020}}</ref> On 7 May, the bill approving the new government became law after it was given final approval in the Knesset.<ref>{{Cite web|url=https://www.timesofisrael.com/knesset-okays-raft-of-legislation-anchoring-new-unity-coalition/|title=Knesset okays full legislative package anchoring new unity coalition|work=[[The Times of Israel]]|date=7 May 2020|access-date=7 May 2020}}</ref> Netanyahu and the new Israeli government were sworn in on 17 May.<ref>{{Cite web|url=https://www.israelhayom.com/2020/05/17/netanyahus-fifth-government-sworn-in-ending-year-long-political-paralysis/|title=Netanyahu wins confidence of Knesset, takes oath of office|date=17 May 2020|access-date=17 May 2020|work=[[Israel Hayom]] and [[Reuters]]}}</ref> On 23 December, the Knesset again dissolved, resulting in the need for new elections.<ref>{{cite news|url=https://www.israelnationalnews.com/News/News.aspx/293568|title=23rd Knesset dissolved, Israel going to elections|publisher=Arutz Sheva|date=22 December 2020|access-date=22 December 2020|author=Hezki Baruch}}</ref>
+
+==See also==
+*[[2020 in Israel]]
+*[[Elections in Israel]]
+*[[List of elections in 2020]]
+*[[List of members of the twenty-third Knesset]]
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category}}
+* [https://www.gov.il/en/departments/units/23-election-commitee/govil-landing-page Elections for the 23rd Knesset] at the [[Central Elections Committee (Israel)|Central Elections Committee]]
+* [https://web.archive.org/web/20200428042844/https://knesset.gov.il/description/eng/eng_mimshal_res23.htm The Twenty-Third Knesset:Knesset Elections Results]. [[Knesset]] site at the [[Wayback Machine]]
+* [https://elections.kaplanopensource.co.il/2020/ 2020 election results by locality and neighbourhood] Kaplan Open Source
+* [https://quantitatively.club/wp-content/uploads/2020/03/Knesset-22-vs-23.html 2020 election results by polling station]
+* Rudnitzky, Arik. [https://en.idi.org.il/articles/30961 The Arab Israeli Vote in the 23rd Knesset Elections]. [[Israel Democracy Institute]], 10 March 2020
+
+{{Israeli elections}}
+{{portal bar|Israel|Modern history|Politics}}
+
+[[Category:2020 elections in Israel|Legislative]]
+[[Category:Legislative elections in Israel]]
+[[Category:March 2020 in Israel|Legislative]]
+[[Category:2020 elections in Asia|Israel]]

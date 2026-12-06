@@ -1,0 +1,581 @@
+{{short description|none}}
+{{Use dmy dates|date=April 2019}}
+{{Infobox legislative election
+| country = Israel
+| previous_election = [[2015 Israeli legislative election|2015]]
+| next_election = [[September 2019 Israeli legislative election|Sept&nbsp;2019]]
+| election_date = 9 April 2019
+| outgoing_members = List of members of the twentieth Knesset
+| elected_members = List of members of the twenty-first Knesset
+| seats_for_election= All 120 seats in the [[Knesset]]
+| majority_seats = 61 
+| turnout = 68.46% ({{decrease}} 3.88[[Percentage point|pp]])
+| party1 = Likud
+| leader1 = {{nowrap|[[Benjamin Netanyahu]]}}
+| percentage1 = 26.46
+| last_election1 = 30
+| seats1 = 35
+| party2 = [[Blue and White (political alliance)|Blue and White]]
+| leader2 = [[Benny Gantz]]
+| percentage2 = 26.13
+| last_election2 = 11
+| seats2 = 35
+| party3 = Shas
+| leader3 = [[Aryeh Deri]]
+| percentage3 = 5.99
+| last_election3 = 7
+| seats3 = 8
+| party4 = United Torah Judaism
+| leader4 = [[Yaakov Litzman]]
+| percentage4 = 5.78
+| last_election4 = 6
+| seats4 = 8
+| party5 = [[Hadash]]–[[Ta'al]]
+| leader5 = [[Ayman Odeh]]
+| percentage5 = 4.49
+| last_election5 = 6
+| seats5 = 6
+| party6 = Israeli Labor Party
+| leader6 = [[Avi Gabbay]]
+| percentage6 = 4.43
+| last_election6 = 19
+| seats6 = 6
+| party7 = Yisrael Beiteinu
+| leader7 = [[Avigdor Lieberman]]
+| percentage7 = 4.01
+| last_election7 = 6<!--Seats won in last election – see guidance at Template:Infobox legislative election-->
+| seats7 = 5
+| party8 = [[Union of Right-Wing Parties|URWP]]
+| leader8 = [[Rafi Peretz]]
+| percentage8 = 3.70
+| last_election8 = 8<!--Seats won in last election – see guidance at Template:Infobox legislative election-->
+| seats8 = 5
+| party9 = Meretz
+| leader9 = [[Tamar Zandberg]]
+| percentage9 = 3.63
+| last_election9 = 5
+| seats9 = 4
+| party10 = Kulanu
+| leader10 = [[Moshe Kahlon]]
+| percentage10 = 3.54
+| last_election10 = 10
+| seats10 = 4
+| party11 = [[United Arab List|Ra'am]]–[[Balad (political party)|Balad]]
+| color11 = {{party color|United Arab List}}
+| leader11 = [[Mansour Abbas]]
+| percentage11 = 3.33
+| last_election11 = 7
+| seats11 = 4
+
+| title = [[Prime Minister of Israel|Prime Minister]]
+| before_election = [[Benjamin Netanyahu]]
+| before_party = [[Likud]] ([[Thirty-fourth government of Israel|34th]])
+| after_election = [[Benjamin Netanyahu]]
+| after_party = [[Likud]] ([[caretaker government|caretaker]])
+}}
+
+Early legislative elections were held in [[Israel]] on 9 April 2019 to elect the 120 members of the 21st [[Knesset]]. Elections had been due in November 2019, but were brought forward following a dispute between members of the [[34th government of Israel|current government]] over a bill on [[Haredi conscription in Israel|Haredi conscription]], as well as impending [[Trial of Benjamin Netanyahu|corruption charges]] against incumbent [[Prime Minister of Israel|prime minister]] [[Benjamin Netanyahu]].
+
+Netanyahu's [[Likud]] tied with [[Blue and White (political alliance)|Blue and White]] alliance of [[Benny Gantz]], both winning 35 seats. The balance of power was held by smaller parties, with a majority being right-wing and religious parties that had previously sat in coalition with Likud, which would have allowed Netanyahu to form the next government.
+
+Due to fractures over [[Haredi conscription in Israel|Haredi conscription]] within the Netanyahu coalition, [[Thirty-fifth government of Israel#First election – April 2019|efforts at government formation]] ultimately failed, leading to a [[September 2019 Israeli legislative election|snap election in September]] five months later.
+
+==Background==
+{{further|Thirty-fourth government of Israel|List of members of the twentieth Knesset}}
+Defense Minister [[Avigdor Lieberman]] had opposed a [[Conscription|draft]] law (supported by the [[Haredi Judaism|Haredi]] parties) which would allow full-time Torah students exemptions from serving in the [[Israel Defense Forces|IDF]].<ref>{{cite news|url=https://www.ynetnews.com/articles/0,7340,L-5161067,00.html|title=Netanyahu to meet with Lieberman over coalition crisis |date=12 March 2018|website=Ynetnews|access-date=12 March 2018|last1=Azulay |first1=Moran }}</ref> [[Meretz]] and [[Yesh Atid]] submitted a proposal on 12 March 2018 seeking the dissolution of the [[Knesset]].<ref>{{cite news|url=https://www.ynetnews.com/articles/0,7340,L-5160485,00.html|title=Meretz, Yesh Atid seek to dissolve the Knesset |date=12 March 2018|website=Ynetnews|access-date=12 March 2018|last1=Azulay |first1=Moran }}</ref> Early elections were averted at that point in time.<ref>{{cite web|url=https://www.timesofisrael.com/in-last-minute-deal-coalition-okays-compromise-to-dodge-early-elections/|title=In last-minute deal, coalition okays compromise to dodge early elections|date=13 March 2018|website=The Times of Israel|access-date=14 March 2018}}</ref>
+
+Lieberman would eventually leave the government over the [[Gaza–Israel clashes (November 2018)|cease-fire]] with [[Hamas]] in [[Gaza Strip|Gaza]].<ref>{{Cite news|url=https://www.haaretz.com/israel-news/2018-11-14/ty-article/.premium/lieberman-steps-down-and-the-timing-couldnt-be-worse-for-netanyahu/0000017f-db50-df9c-a17f-ff58ad410000|title=Explained // Defense Minister Resigns, Firing First Salvo of Israeli Elections. The Timing Couldn't Be Worse for Netanyahu|last=Pfeffer|first=Anshel|date=14 November 2018|work=Haaretz|access-date=14 November 2018|language=en}}</ref><ref>{{Cite news|url=https://www.bbc.com/news/world-middle-east-46207094|title=Israel defence minister resigns over Gaza|date=14 November 2018|work=BBC News|access-date=14 November 2018|language=en-GB}}</ref> This leaves the governing coalition with 61 seats (out of 120 in total).<ref>{{Cite news|url=https://www.timesofisrael.com/as-liberman-quits-looming-draft-law-deadline-puts-netanyahu-under-the-gun/|title=As Liberman quits, looming draft law deadline puts Netanyahu under the gun|access-date=14 November 2018|language=en-US|work=Times of Israel|author=Marissa Newman}}</ref> [[The Jewish Home]] announced on 16 November 2018 that it would leave the government, as [[Naftali Bennett]] (the head of the party) was not given Lieberman's former Defense Ministry post.<ref>{{Cite news|url=https://www.timesofisrael.com/israel-heads-toward-elections-as-jewish-home-says-will-leave-coalition/|title=Israel heads toward elections as Jewish Home says it will leave coalition|access-date=16 November 2018|language=en-US|work=Times of Israel|author=Raoul Wootliff}}</ref> Reports were that Netanyahu would not be giving the post to Bennett and was to meet with other coalition leaders on 18 November to determine a date for early election.<ref>{{Cite news|url=https://www.cnn.com/2018/11/16/middleeast/israel-elections-intl/index.html|title=Israel heading for early elections after turbulent week for Netanyahu|author=Oren Liebermann|work=CNN|access-date=16 November 2018}}</ref> However, after further discussion, Bennett decided to stay on as education minister, narrowly avoiding the collapse of the Netanyahu government again.<ref>{{Cite news|url=https://www.wsj.com/articles/israels-fragile-coalition-survives-as-key-partner-reverses-withdrawal-threat-1542627954|title=Israeli Government Crisis Raises Fresh Doubts for U.S. Peace Plan|author1=Felicia Schwartz|author2=Dov Lieber|work=[[The Wall Street Journal]]|access-date=19 November 2018|language=en-US}}</ref> However, continued dysfunction over various issues, including military service for the Haredim, caused parliament to dissolve and early elections to be called for 9 April 2019.<ref name=INN1>{{Cite news|url=http://www.israelnationalnews.com/News/News.aspx/256756|title=It's final: 20th Knesset dissolved, Israel heading to elections|date=26 December 2018|work=[[Israel National News]]|access-date=22 February 2019}}</ref> Had early elections not been called, the regularly scheduled elections would have taken place seven months later, on 5 November 2019.
+
+==Electoral system==
+{{further|Elections in Israel}}
+The 120 seats in the [[Knesset]] are elected by [[closed list]] [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election is 3.25%. In most cases, this implies a minimum party size of four seats, but on some occasions, a party can end up with three.<ref>{{cite news|title=With Bader-Ofer method, not every ballot counts|url=https://www.jpost.com/Israel-Elections/With-Bader-Ofer-method-not-every-ballot-counts-394027|work=The Jerusalem Post|date=16 March 2014}}</ref>
+
+While election day was on 9 April 2019, polls opened in embassies around the world on 28 March.<ref>{{cite tweet |author=Israel in Ireland |user=IsraelinIreland |number=1111235587749629954 |date=28 March 2019 |title=Early voting 🗳️is taking place today in #Israeli embassies around the world 🌍. H.E. Ophir Kariv and other Israelis working at the Embassy of #Israel in #Ireland are casting their vote! The elections take place in Israel on April 9th. #Israeltothepolls #Elections2019 #IsraElex19 https://t.co/n0CxCUKq0A |language=en |access-date=16 January 2023 |archive-url=https://web.archive.org/web/20190507172233/https://twitter.com/IsraelinIreland/status/1111235587749629954 |archive-date=7 May 2019 |url-status=live}}</ref>
+
+===Surplus-vote agreements===
+[[image:20190409 091600 Polling station in Israel (cropped).jpg|thumb|right|200px|Voting in the election day in a polling station in HaBiluyim Primary School in [[Ramat Gan]].]]
+{{further|D'Hondt method}}
+Two party lists can sign a [[Apparentment#Israel|surplus-vote agreement]] that allows them to compete for leftover seats as though they are running together on the same list. The [[Hagenbach-Bischoff system|Bader–Ofer method]] disproportionately favors larger lists, meaning that such an alliance is more likely to receive leftover seats than both of its comprising lists would be individually. If the alliance receives leftover seats, the Bader–Ofer calculation is then applied privately, to determine how the seats are divided among the two allied lists.<ref>[https://www.knesset.gov.il/lexicon/eng/seats_eng.htm The Distribution of Knesset Seats Among the Lists – the Bader-Offer Method], [[Knesset]] website</ref> The following agreements were signed by parties prior to the election:
+
+*[[Union of Right-Wing Parties]] and [[Likud]]<ref>{{cite news|title=Jewish Home signs vote sharing agreement with Likud|url=http://www.israelnationalnews.com/News/Flash.aspx/448589|work=Israel National News|date=20 February 2019|access-date=20 February 2019}}</ref>
+*[[New Right (Israel)|New Right]] and [[Yisrael Beiteinu]]<ref>{{cite news|title=New Right unveils Knesset slate featuring equal representation for women|url=https://www.timesofisrael.com/new-right-unveils-knesset-slate-featuring-equal-representation-for-women/|work=Times of Israel|date=20 February 2019|access-date=25 February 2019}}</ref>
+*[[Meretz]] and [[Israeli Labor Party|Labor]]<ref>{{cite news|title=Labor and Meretz sign vote sharing agreement|url=http://www.israelnationalnews.com/News/Flash.aspx/449002|work=Israel National News|date=25 February 2019|access-date=25 February 2019}}</ref>
+*[[United Torah Judaism]] and [[Shas]]<ref>{{cite news|title=United Torah Judaism and Shas sign vote-sharing agreement|url=http://www.israelnationalnews.com/News/Flash.aspx/450087|work=Israel National News|date=6 March 2019|access-date=6 March 2019}}</ref>
+*[[Hadash]]–[[Ta'al]] and [[Balad (political party)|Balad]]-[[United Arab List|Ra'am]]<ref>{{Cite web|url=https://www.jpost.com/Israel-Elections/Raam-Balad-and-Hadash-Taal-586135|title=Ra'am-Balad and Hadash-Ta'al - Israel Elections|website=The Jerusalem Post|date=8 April 2019 |access-date=10 April 2019}}</ref>
+
+==Political parties==
+{{main list|List of political parties in Israel}}
+
+===Factions before the election===
+The table below lists the parliamentary factions represented in the [[20th Knesset]].
+{| class="wikitable"
+|-
+! rowspan="2" colspan=2| Name
+! rowspan="2"| Ideology
+! rowspan="2"| Symbol
+! rowspan="2"| Primary demographic
+! rowspan="2"| Leader
+! colspan="2"| 2015 result
+! rowspan="2" |Seats at 2018<br />dissolution
+|-
+! Votes (%)
+! Seats
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| [[Conservatism]]
+| {{Script/Hebrew|מחל}}
+| -
+| [[Benjamin Netanyahu]]
+| style="text-align:center;"|23.40%
+| {{Composition bar|30|120|{{party color|Likud}}}}
+|{{Composition bar|30|120|{{party color|Likud}}}}
+|-
+| style="background:{{party color|Israeli Labor Party}};"|
+| [[Israeli Labor Party|Labor]]
+| [[Social democracy]]
+| rowspan=2|{{Script/Hebrew|אמת}} 
+| -
+| [[Avi Gabbay]]
+| style="text-align:center;" rowspan=2|18.67%{{efn|name=A|Hatnua and the Labor Party ran as a joint list called the [[Zionist Union]]. [[Amir Peretz]] was elected as a member of Hatnua, but defected to Labor before the split.}}
+| {{Composition bar|18|120|{{party color|Israeli Labor Party}}}}
+| {{Composition bar|19|120|{{party color|Israeli Labor Party}}}}
+|-
+| style="background:{{party color|Hatnuah}};"|
+|[[Hatnua]]
+|[[Liberalism]]
+| -
+|[[Tzipi Livni]]
+|{{Composition bar|6|120|{{party color|Hatnua}}}}
+|{{Composition bar|5|120|{{party color|Hatnua}}}}
+|-
+| style="background:{{party color|Joint List}};"|
+| [[Joint List]]
+| [[Big tent]]
+| rowspan=2|{{Script/Hebrew|ודעם}}
+| [[Arab citizens of Israel|Israeli Arabs]]
+| [[Ayman Odeh]]
+| style="text-align:center;" rowspan=2| 10.54%{{efn|name=B|[[Ta'al]] ran as part of the [[Joint List]] and split off before the 2019 elections. Due to rotation agreements, one seat Ta'al initially held in the Knesset rotated to other factions of the Joint List.}}
+| {{Composition bar|11|120|{{party color|Joint List}}}}
+|{{Composition bar|12|120|{{party color|Joint List}}}}
+|-
+| style="background:{{party color|Ta'al}};"|
+| [[Ta'al]]
+| [[Arab nationalism]]
+| [[Arab citizens of Israel|Israeli Arabs]]
+| [[Ahmad Tibi]]
+| {{Composition bar|2|120|{{party color|Ta'al}}}}
+|{{Composition bar|1|120|{{party color|Ta'al}}}}
+|-
+| style="background:{{party color|Yesh Atid}};"|
+| [[Yesh Atid]]
+| [[Liberalism]]
+| {{Script/Hebrew|פה}}
+| -
+| [[Yair Lapid]]
+| style="text-align:center;"| 8.81%
+| {{Composition bar|11|120|{{party color|Yesh Atid}}}}
+|{{Composition bar|11|120|{{party color|Yesh Atid}}}}
+|-
+| style="background:{{party color|Kulanu}};"|
+| [[Kulanu]]
+| [[Economic egalitarianism]]
+| {{Script/Hebrew|כ}}
+| -
+| [[Moshe Kahlon]]
+| style="text-align:center;"| 7.49%
+| {{Composition bar|10|120|{{party color|Kulanu}}}}
+|{{Composition bar|10|120|{{party color|Kulanu}}}}
+|-
+| style="background:{{party color|The Jewish Home}};"|
+| [[The Jewish Home|Jewish Home]]
+| [[Religious Zionism]]<br>[[Religious conservatism]]
+| {{Script/Hebrew|טב}}
+| [[Modern Orthodox Judaism|Modern Orthodox]] and<br>[[Chardal]] Jews
+| [[Rafi Peretz]]
+| style="text-align:center;"| 6.74%
+| {{Composition bar|8|120|{{party color|The Jewish Home}}}}
+|{{Composition bar|5|120|{{party color|The Jewish Home}}}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|שס}}
+| [[Sephardic Jews|Sephardic]] and<br>[[Mizrahi Jews|Mizrahi]] [[Haredi Judaism|Haredim]]
+| [[Aryeh Deri]]
+| style="text-align:center;"| 5.73%
+| {{Composition bar|7|120|{{party color|Shas}}}}
+|{{Composition bar|7|120|{{party color|Shas}}}}
+|-
+| style="background:{{party color|United Torah Judaism}};"|
+| [[United Torah Judaism]]
+| [[Religious conservatism]]
+| {{Script/Hebrew|ג}}
+| [[Ashkenazi Jews|Ashkenazi]] [[Haredi Judaism|Haredim]]
+| [[Yaakov Litzman]]
+| style="text-align:center;"| 5.03%
+| {{Composition bar|6|120|{{party color|United Torah Judaism}}}}
+|{{Composition bar|6|120|{{party color|United Torah Judaism}}}}
+|-
+| style="background:{{party color|Yisrael Beiteinu}};"|
+| [[Yisrael Beiteinu]]
+| [[Nationalism]]<br>[[Secularism]]
+| {{Script/Hebrew|ל}}
+| [[1990s Post-Soviet aliyah|Russian-speakers]]
+| [[Avigdor Lieberman]]
+| style="text-align:center;"| 5.11%
+| {{Composition bar|6|120|{{party color|Yisrael Beiteinu}}}}
+|{{Composition bar|5|120|{{party color|Yisrael Beiteinu}}}}
+|-
+| style="background:{{party color|Meretz}};"|
+| [[Meretz]]
+| [[Progressivism]]<br>[[Secularism]]
+| {{Script/Hebrew|מרצ}}
+| -
+| [[Tamar Zandberg]]
+| style="text-align:center;"| 3.93%
+| {{Composition bar|5|120|{{party color|Meretz}}}}
+|{{Composition bar|5|120|{{party color|Meretz}}}}
+|-
+| style="background: {{party color|New Right (Israel)}};"|
+|[[New Right (Israel)|New Right]]
+|[[National conservatism]]<br />[[Economic liberalism]]
+| {{Script/Hebrew|נ}}
+| -
+|[[Naftali Bennett]],<br />[[Ayelet Shaked]]
+| colspan="2" |{{Center|N/A}}
+|{{Composition bar|3|120|{{party color|New Right (Israel)}}}}
+|-
+|style="background:{{party color|Independent (politician)}}"|
+|Independent<!-- Do not change to Gesher as the party is not recognised as a Knesset faction-->
+|
+| -
+| -
+|[[Orly Levy]]
+| colspan="2" |{{Center|''N/A''}}
+|{{Composition bar|1|120|{{party color|Independent (politician)}}}}
+|}
+
+{{notelist}}
+
+===Public expression of interest===
+* The [[Zehut]] Party, under the leadership of [[Moshe Feiglin]], was founded in 2015 for the purpose of running in the Knesset elections as a right-wing [[libertarian]] [[Zionism|Zionist]] party.<ref>{{cite web|url=https://zehut.org.il/zehut-platform/?lang=en|title=Zehut Platform|last=tzvimoshe|website=Zehut|language=en-US|access-date=21 February 2019}}</ref><ref>{{cite web|url=https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/|title=Zehut|website=en.idi.org.il|access-date=21 February 2019}}</ref> It held Israel's first [[open primary|open primaries]] on 29 January 2019.<ref>{{cite web|url=https://www.jpost.com/Opinion/Open-primaries-are-good-for-all-Israelis-and-good-for-Israel-578856|title=Open primaries are good for all Israelis and good for Israel|website=[[The Jerusalem Post]]|date=27 January 2019|access-date=11 February 2019|author=Albert Levy}}</ref>
+* [[Naftali Bennett]], [[Ayelet Shaked]] and [[Shuli Mualem]]<ref>{{cite news |last1=Israel |first1=David |title=Bennett's, Shaked's 'New Right' Party to Challenge Netanyahu |url=http://www.jewishpress.com/news/israel/religious-secular-in-israel-israel/bennetts-shakeds-new-right-party-to-challenge-netanyahu/2018/12/29/ |access-date=29 December 2018 |work=Jewish Press |date=29 December 2018}}</ref> announced on 29 December 2018 that they would leave [[the Jewish Home]] party and form a new religious-secular party called the [[New Right (Israel)|New Right]].<ref name="auto">{{cite web|url=https://www.haaretz.com/israel-news/ministers-bennett-and-shaked-to-announce-formation-of-new-party-1.6788899|archive-url=https://web.archive.org/web/20181229205444/https://www.haaretz.com/israel-news/ministers-bennett-and-shaked-to-announce-formation-of-new-party-1.6788899|url-status=dead|archive-date=29 December 2018|title=Political Drama: Senior Israeli Ministers Launch New Right-wing Party|website=[[Haaretz]]|date=30 December 2018|access-date=30 December 2018}}</ref>
+* Engineer and [[Nazareth]] resident Salman Abu Ahmad announced on 2 January that he launched a new [[Arab citizens of Israel|Israeli Arab]] party named New Horizon — An Arab Centrist Party, which would participate in the elections.<ref>{{cite web|url=https://www.timesofisrael.com/new-centrist-arab-party-registers-ahead-of-elections|title=New 'centrist' Arab party registers ahead of elections|website=[[The Times of Israel]]|date=3 January 2019|access-date=3 January 2019}}</ref> However, the party did not run.
+* Former IDF brigadier general [[Gal Hirsch]] announced on 8 January that he launched a new party named Shield of Israel.<ref name=toi8jan>{{cite web|url=https://www.timesofisrael.com/despite-possible-indictments-ex-idf-general-gal-hirsch-launches-political-party/|title=Despite possible indictments, ex-IDF general Gal Hirsch launches political party|website=[[The Times of Israel]]|date=8 January 2019|access-date=8 January 2019}}</ref>
+* [[Motti Ashkenazi]] and Gad Haran will lead the Social Justice Party.<ref>{{cite web|url=https://www.timesofisrael.com/yom-kippur-war-vet-who-brought-down-government-launches-election-campaign/|title=Yom Kippur War vet who brought down government launches election campaign|website=[[The Times of Israel]]|date=14 January 2019|access-date=14 January 2019|author=Stuart Winer}}</ref>
+* Amos Danieli will run as part of the For Our Sake party.<ref>{{cite web|url=https://www.timesofisrael.com/commando-who-saved-netanyahus-life-sets-up-political-party/|title=Commando who saved Netanyahu's life 50 years ago sets up rival political party|website=[[The Times of Israel]]|date=15 January 2019|access-date=15 January 2019|author=Stuart Winer}}</ref>
+* Semyon Grafman will run as part of the Social Safety party, being known for attempting to register his party using a ballot symbol which is pronounced similar to the English word [[fuck]].<ref>{{cite news|url=https://www.timesofisrael.com/registering-new-party-youtube-star-urges-public-to-vote-fk/|title=Registering new party, YouTube star urges public to vote 'F**k'|author=Raoul Wootliff|work=[[The Times of Israel]]|date=20 February 2019|access-date=20 February 2019}}</ref>
+* [[Tkuma (political party)|Tkuma]] and [[The Jewish Home]] ran on a joint list named the [[Union of Right-Wing Parties]] alongside [[Otzma Yehudit]].<ref name=as14feb>{{cite web|url=http://www.israelnationalnews.com/News/News.aspx/259087|title=Jewish Home and National Union to run together|website=[[Israel National News]]|date=14 February 2019|access-date=14 February 2019|author=Hezki Baruch}}</ref><ref name=toi20feboy>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/jewish-home-party-votes-overwhelmingly-to-merge-with-extremist-otzma-yehudit/|title=Jewish Home party votes overwhelmingly to merge with extremist Otzma Yehudit|work=[[The Times of Israel]]|language=en-US|access-date=20 February 2019|author=Jacob Magid}}</ref>
+*Former Likud MK [[Oren Hazan]] headed the [[Tzomet]] party.<ref>{{cite web|url=http://www.israelnationalnews.com/News/News.aspx/259243|title=MK Oren Hazan leaves Likud, heads Tzomet party|website=Israel National News|language=en|access-date=18 February 2019|date=18 February 2019|author=Hezki Baruch}}</ref>
+* [[Orly Levy]] ran in the election with a political party named Gesher. She announced that she and her party would run independently after a failed joint-list agreement with [[Benny Gantz]] and his [[Blue and White (political party)|Resilience]] party.<ref>{{cite news|title=Levy-Abekasis: No merger with Gantz after his 'weird, hallucinatory' behavior|url=https://www.timesofisrael.com/levy-abekasis-no-merger-with-gantz-after-his-weird-hallucinatory-behavior/|work=[[The Times of Israel]]|date=20 February 2019}}</ref><ref>{{cite news|title=Gantz loses out on Levy's Gesher, aims for merger with Lapid|url=https://www.jpost.com/Israel-Elections/Gantz-loses-out-on-Levys-Gesher-aims-for-merger-with-Lapid-581278|work=[[The Jerusalem Post]]|date=20 February 2019|author=Gil Hoffman}}</ref>
+* [[Benny Gantz]]'s [[Blue and White (political party)|Israel Resilience Party]] ("Hosen LeYisrael" in Hebrew) ran on a united list named [[Blue and White (political alliance)|Blue & White]], with [[Moshe Ya'alon]]'s [[Telem (2019 political party)|Telem]], [[Yair Lapid]]'s [[Yesh Atid]] and former [[Israel Defense Forces]] [[Chief of the General Staff (Israel)|Chief of Staff]] [[Gabi Ashkenazi]].<ref name=inn21feb>{{cite web|url=http://www.israelnationalnews.com/News/News.aspx/259384|title=Gantz and Lapid to run together|website=[[Israel National News]]|date=21 February 2019|access-date=20 February 2019|author=Elad Benari}}</ref><ref name=bluewhite>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/united-gantz-lapid-party-to-be-called-blue-and-white/|website=[[The Times of Israel]]|date=21 February 2019|access-date=21 February 2019|title=United Gantz-Lapid party to be called 'Blue and White'|author=Jacob Magid}}</ref>
+
+===Withdrawals===
+* [[Tzipi Livni]] announced on 18 February 2019 that her [[Hatnua]] party would not contest the election.<ref name="jpost.com1">{{cite web|url=https://www.jpost.com/Israel-Elections/Livni-likely-to-quit-politics-this-week-Gantz-party-falls-in-polls-580955|title=Tearful Tzipi Livni quits politics|work=[[The Jerusalem Post]]|date=18 February 2019|access-date=20 February 2019|author=Gil Hoffman}}</ref>
+* [[Left-wing politics|Left-wing]] activist Eldad Yaniv announced on 30 December 2018 that he would re-form his 2013 party named "Eretz Hadasha", which would have run in the upcoming election,<ref>{{cite web|url=https://www.timesofisrael.com/anti-corruption-protest-leader-forms-new-party-ahead-of-elections/|title=Anti-corruption protest leader forms new party ahead of elections|work=[[The Times of Israel]]|date=30 December 2018|access-date=30 December 2018}}</ref> though Yaniv dropped out of the race following the revealing of the Gantz/Lapid joint list on 20 February 2019.<ref>{{cite web|url=http://www.israelnationalnews.com/News/Flash.aspx/448631|title=Eldad Yaniv's Eretz Hadasha Party won't run in the election|work=[[Israel National News]]|date=20 February 2019|access-date=20 February 2019}}</ref>
+*The [[Ale Yarok|Green Leaf]] party announced on 20 February 2019 that it would not participate in the election.<ref>{{cite news|title=Pro-marijuana legalization party to sit out elections|url=https://www.timesofisrael.com/pro-marijuana-legalization-party-to-sit-out-elections/|work=[[The Times of Israel]]|date=20 February 2019}}</ref>
+* Haredi Women's College founder [[Adina Bar-Shalom]] had expressed interest in participating in the elections with her newly formed, but unregistered, party Ahi Yisraeli,<ref>{{cite web|url=https://www.jpost.com/Israel-News/Daughter-of-Rabbi-Ovadia-Yosef-registers-new-political-party-563767|title=Adina Bar-Shalom registers new party, Ahi Yisraeli|website=[[The Jerusalem Post]]|date=30 July 2018|author=Jeremy Sharon}}</ref><ref name=jpost>{{cite web|url=https://www.jpost.com/Israel-News/Adina-Bar-Shalom-to-head-nascent-Achi-Israeli-party-575202|title=Adina Bar-Shalom to head nascent Achi Israeli party|website=[[The Jerusalem Post]]|author=Gil Hoffman|date=23 December 2018|access-date=25 December 2018}}</ref> though the party announced its withdrawal on 26 February 2019.<ref>{{cite web|url=http://www.israelnationalnews.com/News/Flash.aspx/449227|title=Israeli Brother party will not run in the elections |website=[[Israel National News]]|date=26 February 2019|access-date=26 February 2019}}</ref>
+* [[Yom-Tov Samia]] announced the withdrawal of B'Yahad on 4 March 2019.<ref>{{cite web|url=http://www.israelnationalnews.com/News/Flash.aspx/449772|title=B'yahad party won't run in upcoming Knesset elections |website=[[Israel National News]]|date=4 March 2019|access-date=4 March 2019}}</ref>
+* [[Eli Yishai]] announced the withdrawal of [[Yachad (political party)|Yachad]] on 27 March 2019.<ref>{{cite news|url=https://www.timesofisrael.com/eli-yishais-yachad-party-drops-out-of-election-race-boosting-right/|title=Eli Yishai's Yachad party drops out of election race, boosting right|author=Newman, Marissa|work=[[The Times of Israel]]|date=27 March 2019|access-date=28 March 2019}}</ref>
+
+==Campaign==
+{{main list|Party lists for the April 2019 Israeli legislative election}}
+Some parties, like Likud, Labor, the Jewish Home, Zehut and Meretz, have systems in which the leadership and most candidates on their lists are elected in primary elections.
+
+===Blue and White===
+[[Benny Gantz]]'s [[Blue and White (political party)|Israel Resilience Party]] and [[Moshe Ya'alon]]'s [[Telem (2019 political party)|Telem]] unveiled its party slate on 19 February 2019.<ref name=inn19feb>{{cite web|url=http://www.israelnationalnews.com/News/News.aspx/259303|title=Israel Resilience: Full list of candidates|first=Mordechai|last=Sones|work=[[Israel National News]]|date=19 February 2019|access-date=21 February 2019}}</ref> [[Yair Lapid]]'s Yesh Atid party unveiled its party slate on 18 February 2019.<ref>{{cite web|url=https://www.timesofisrael.com/lapid-unveils-yesh-atid-list-says-unity-with-gantz-still-on-the-table/|title=Lapid unveils Yesh Atid list, says unity with Gantz still 'on the table'|first=Raoul|last=Wootliff|work=[[The Times of Israel]]|date=18 February 2019|access-date=19 February 2019}}</ref> On 21 February 2019, the three parties agreed to run on a united list named [[Blue and White (political alliance)|Blue and White]].<ref>{{cite web|url=http://www.israelnationalnews.com/News/News.aspx/259402|title=Lapid-Gantz-Ya'alon list: 'Blue and White'|work=[[Israel National News]]|date=21 February 2019|access-date=21 February 2019}}</ref>
+
+===Union of Right-Wing Parties===
+[[The Jewish Home]] held its leadership primaries on 27 April 2017; [[Naftali Bennett]] won with 80.3% of the vote, Yonatan Branski received 12.2% and Yitzhak Zagha received 7.47%.<ref name="toi1">{{cite news|url=https://www.timesofisrael.com/bennett-wins-sweeping-victory-in-jewish-home-leadership-race/|title=Bennett wins sweeping victory in Jewish Home leadership race|author=Wootliff, Raoul|work=[[The Times of Israel]]|date=28 April 2017|access-date=28 April 2017}}</ref> In the aftermath of the formation of the [[New Right (Israel)|New Right]] and Bennett's leaving, the Jewish Home cancelled its primaries.<ref>{{cite news|url=http://www.israelnationalnews.com/News/News.aspx/257160|title=The Jewish Home needs rehabilitation|author=Hezki Baruch|work=[[Israel National News]]|date=3 January 2019|access-date=3 January 2019}}</ref> [[Rafi Peretz]] was elected leader of the Jewish Home on 4 February.<ref>{{cite news|url=https://www.jpost.com/Breaking-News/Beit-Yehudi-leader-slams-Shaked-Bennet-You-dont-abandon-a-home-579683|title=Beit Yehudi leader slams Shaked, Bennet: You don't abandon a home|work=[[The Jerusalem Post]]|date=4 February 2019|access-date=4 February 2019}}</ref>
+{{clear}}
+
+The [[Tkuma (political party)|Tkuma]] party held its leadership primaries on 14 January 2019; [[Bezalel Smotrich]] defeated [[Uri Ariel]].<ref>{{cite news|url=https://www.jpost.com/Israel-News/Smotrich-hopes-to-head-religious-Zionist-bloc-after-big-win-over-Ariel-577355|author=Lahar Harkov|work=[[The Jerusalem Post]]|date=14 January 2019|access-date=19 February 2019|title=Smotrich hopes to head religious-Zionist bloc after big win over Ariel}}</ref>
+
+On 14 February 2019, Jewish Home agreed to run on a joint list with the [[Tkuma (political party)|Tkuma]] party. Jewish Home leader Rafi Peretz headed the joint list, with Tkuma chair Bezalel Smotrich as the number two.<ref name=as14feb/> On 20 February 2019, they agreed to include [[Otzma Yehudit]] in their list, titled the [[Union of Right-Wing Parties]].<ref name=toi20feboy/><ref>{{cite web|url=http://www.israelnationalnews.com/News/News.aspx/259430|title='Union of the Right-Wing Parties' submits Knesset list|work=[[Israel National News]]|author=Hezki Baruch|date=21 February 2019|access-date=21 February 2019}}</ref> The inclusion of Otzma Yehudit prompted strong criticism.<ref>{{Cite news|url=https://www.haaretz.com/us-news/2019-02-22/ty-article/.premium/ajc-changes-course-denounces-far-right-party-courted-by-netanyahu/0000017f-f7b6-d47e-a37f-ffbe31480000|title=Prominent Jewish Group Changes Course, Denounces Far-right Party Courted by Netanyahu|last=Tibon|first=Amir|date=22 February 2019|work=Haaretz|access-date=22 February 2019|language=en}}</ref><ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Jewish-groups-speak-out-against-union-of-Bayit-Yehudi-with-Otzmah-party-581291|title=Jewish groups speak out against union of Bayit Yehudi with Otzma Party|work=[[The Jerusalem Post]]|access-date=22 February 2019|author=Jeremy Sharon}}</ref><ref>{{cite web|url=https://www.timesofisrael.com/major-us-jewish-groups-slam-racist-and-reprehensible-extremist-israeli-party/|title=AIPAC slams 'racist and reprehensible' extremist party wooed by Netanyahu|work=[[The Times of Israel]]|access-date=22 February 2019|date=22 February 2019}}</ref>
+
+===Labor===
+{{see also|2019 Israeli Labor Party primary|2019 Israeli Labor Party leadership election}}
+The Labor Party held its leadership primaries [[2017 Israeli Labor Party leadership election|on 10 July 2017]]; [[Avi Gabbay]] defeated [[Amir Peretz]] in the run-off, with [[Isaac Herzog]] being defeated during the first round of voting.<ref>{{cite news|url=https://www.nytimes.com/2017/07/10/world/middleeast/avi-gabbay-israeli-labor-party.html|title=Israeli Labor Party Tries a New Leader: Gabbay, Self-Made Millionaire|author=Kershner, Isabel|work=[[The New York Times]]|date=10 July 2017|access-date=7 March 2018}}</ref> The party held primaries on 11 February 2019 to choose members for its slate.<ref>{{cite news|url=https://www.haaretz.com/israel-news/elections/despite-plunge-in-polls-israel-s-labor-not-rushing-to-join-meretz-1.6916776|archive-url=https://web.archive.org/web/20190208214626/https://www.haaretz.com/israel-news/elections/despite-plunge-in-polls-israel-s-labor-not-rushing-to-join-meretz-1.6916776|url-status=dead|archive-date=8 February 2019|title=Despite Plunge in Polls, Israel's Labor Not Rushing to Join Meretz|author=Lis, Jonathan|work=[[Haaretz]]|date=8 February 2019|access-date=8 February 2019}}</ref>
+{{clear}}
+
+===Likud===
+The Likud leadership primary election was originally scheduled for 23 February 2016 following Prime Minister [[Benjamin Netanyahu]]'s proposal,<ref>{{cite news|last1=Lis|first1=Jonathan|title=In Win for Netanyahu, Likud Votes for Early Primaries, Safeguarding His Leadership|url=https://www.haaretz.com/israel-news/2015-12-30/ty-article/.premium/in-win-for-netanyahu-likud-votes-for-early-primaries/0000017f-f67d-d47e-a37f-ff7dea030000|work=[[Haaretz]]|date=30 December 2015|language=en}}</ref> and later cancelled by a party court on the basis that the Likud constitution did not require a vote when there was only one candidate.<ref>{{cite news|last1=Lis|first1=Jonathan|title=Likud Calls Off Leadership Vote: Netanyahu to Remain Party Head Through 2023|url=https://www.haaretz.com/israel-news/2016-01-13/ty-article/.premium/likud-calls-off-leadership-vote/0000017f-e71b-dea7-adff-f7fb4b6f0000|access-date=10 January 2018|work=[[Haaretz]]|date=13 January 2016|language=en}}</ref><ref>{{cite news|title=Netanyahu declared Likud leader for seventh term|url=https://www.jpost.com/Israel-News/Politics-And-Diplomacy/Netanyahu-declared-Likud-leader-for-seventh-term-441570|work=[[The Jerusalem Post]]|date=14 January 2016}}</ref> Likud held the primary for the rest of its list on 5 February 2019, which resulted in several of Netanyahu's rivals winning senior spots.<ref name="toi-likud-primaries">{{cite news|url=https://www.timesofisrael.com/final-likud-results-give-edelstein-top-spot-behind-pm-while-saar-comes-in-5th/|title=Edelstein takes top spot in Likud primaries, with Netanyahu rival Sa'ar in 4th|author=Wootliff, Raoul|work=[[The Times of Israel]]|date=6 February 2019|access-date=6 February 2019}}</ref><ref>{{cite news|url=https://www.jpost.com/Breaking-News/Likud-sets-Feb-5-date-for-primary-575404|author=Gil Hoffman|work=[[The Jerusalem Post]]|date=25 December 2018|access-date=3 January 2019|title=Likud sets Feb 5 date for primary }}</ref> Voting irregularities surfaced in the primary results. In some cases, specific candidates received more votes in some locales than the total number of ballots cast in those locales. The Likud party investigated the matter.<ref>{{cite web|url=https://www.timesofisrael.com/voting-irregularities-surface-in-likud-primaries-results/|title=Voting irregularities surface in Likud primaries results|website=The Times of Israel|language=en-US|access-date=10 February 2019}}</ref> In the final results, Knesset speaker [[Yuli Edelstein]] came in first place, followed by [[Yisrael Katz (politician, born 1955)|Yisrael Katz]], [[Gilad Erdan]], [[Gideon Sa'ar]] and [[Miri Regev]].<ref>{{cite web|url=https://www.timesofisrael.com/final-likud-primary-tally-leaves-top-5-as-is-with-no-gain-for-pms-rival-saar/|title=Final Likud primary tally leaves top 5 as is, with no gain for PM's rival Sa'ar|work=[[The Times of Israel]]|language=en-US|access-date=14 February 2019|date=14 February 2019}}</ref>
+
+On 26 February 2019, the "Likud [[TV]]" [[studio]] released the [[Likud video of graves|graves video]], which raised an ire over use of military cemetery.
+
+On 28 February 2019, the Attorney General, [[Avichai Mandelblit]], announced his intent to indict Prime Minister Netanyahu on three charges which include bribery, fraud and breach of trust. These include trading legislation for favorable press coverage.<ref>{{Cite news | url=https://www.bbc.com/news/world-middle-east-47409739 |title = Benjamin Netanyahu: What are the corruption allegations?|work = BBC News|date = 28 February 2019}}</ref>
+
+===Meretz===
+{{see also|2018 Meretz leadership election}}
+
+Meretz held its leadership primaries on 22 March 2018; [[Tamar Zandberg]] won with 71% of the vote, Avi Buskila received 29%.<ref>{{cite news|url=https://www.jpost.com/Israel-News/Meretz-voters-elect-Tamar-Zandberg-as-new-leader-546892|author=Hoffman, Gil|work=[[The Jerusalem Post]]|date=22 March 2018|access-date=23 March 2018|title=Meretz voters elect Tamar Zandberg as new leader}}</ref> Meretz held its primary on 14 February 2019.<ref name=as14febm>{{cite news|url=http://www.israelnationalnews.com/News/News.aspx/259085|author=Elad Benari|work=[[Israel National News]]|date=14 February 2019|access-date=14 February 2019|title=Gilon and Rozin win Meretz primaries}}</ref>
+
+===Yisrael Beiteinu===
+[[Avigdor Lieberman]]'s [[Yisrael Beiteinu]] released its party slate on 19 February 2019.<ref name=toi19feb>{{cite web|url=https://www.timesofisrael.com/liberman-unveils-yisrael-beytenu-candidates-leaves-out-veteran-lawmakers/|title=Liberman unveils Yisrael Beytenu candidates, leaves out veteran lawmakers|first=Alexander|last=Fulbright|work=[[The Times of Israel]]|date=20 February 2019}}</ref>
+
+===Zehut===
+The Zehut party held Israel's first open primaries on 29 January 2019, in which all Israeli voters (including those living abroad) were able to vote via a secure online website. About 12,000 people voted in these primaries, which determined the order of the candidates who won in the party's internal primaries in September 2017.<ref>{{cite news|url=https://www.timesofisrael.com/with-first-open-primaries-moshe-feiglins-zehut-looks-for-a-public-identity/|author=Raoul Wootliff|work=[[The Jerusalem Post]]|date=29 January 2019|access-date=8 February 2019|title=With first open primaries, Moshe Feiglin's 'Zehut' looks for a public identity}}</ref><ref>{{cite news|url=https://www.20il.co.il/אלו-תוצאות-הפריימריז-של-מפלגת-זהות//|author=Eliran Tal|work=Channel 20 News Israel|date=30 January 2019|access-date=8 February 2019|title=אלו תוצאות הפריימריז של מפלגת זהות}}</ref>
+
+==Opinion polls==
+{{main|Opinion polling for the April 2019 Israeli legislative election}}
+
+These graphs show the polling trends from the time Knesset candidate lists were finalized on 21 February, until [[election silence|Friday before]] election day (5 April).
+
+If more than one poll was conducted on the same day, the graphs show the average of the polls for that date.
+
+===Blocs===
+{{Graph:Chart |width=480 |height=300 |xAxisTitle=Date |yAxisTitle=Seats |legend= |type=line
+|interpolate=monotone
+|xType=date
+|xAxisMax=1554768000000
+|yAxisMin=50
+|x= 2019/02/21, 2019/02/22, 2019/02/24, 2019/02/27, 2019/02/28, 2019/03/01, 2019/03/03, 2019/03/05, 2019/03/07, 2019/03/08, 2019/03/11, 2019/03/13, 2019/03/14, 2019/03/17, 2019/03/18, 2019/03/19, 2019/03/20, 2019/03/22, 2019/03/24, 2019/03/26, 2019/03/27, 2019/03/28, 2019/03/29, 2019/03/31, 2019/04/02, 2019/04/03, 2019/04/04, 2019/04/05
+|y1Title=Right-of-centre parties |y1=	61.5,	58,	61,	61,	62.5,	59,	59,	60.25,	62,	61,	64,	63,	65,	63,	66,	68,	63,	64.3,	61,	64.67,	68,	65.2,	69,	65,	62,	64.5,	64.17,	66
+|y2Title=Centre and left-of-centre parties |y2=	58.5,	62,	59,	59,	57.5,	61,	61,	59.75,	58,	59,	56,	57,	55,	57,	54,	52,	57,	55.7,	59,	55.33,	52,	54.8,	51,	55,	58,	55.5,	55.83,	54
+|colors=#1f5aa5,#00D5FF
+}}
+
+;Legend
+* '''Right-of-centre parties''': all [[Thirty-fourth government of Israel|current government]] parties—[[Likud]], [[Kulanu]],{{refn |group=fn |name=Kulanu |Kulanu is a centre to centre-right party that has expressed openness to serve in either a Likud- or Blue & White-led government.<ref>{{Cite news |url=https://www.timesofisrael.com/kulanu-minister-says-party-could-join-gantz-led-coalition/ |title=Kulanu minister says party does not rule out joining Gantz-led coalition |website=Times of Israel |date=2 March 2019 |access-date=29 March 2019}}</ref>}} [[Shas]], [[United Torah Judaism]] (UTJ), [[Union of Right-Wing Parties]] (URWP) and [[New Right (Israel)|New Right]]—as well as [[Yisrael Beiteinu]] and [[Zehut]].{{refn |group=fn |name=Zehut |Zehut is a right-wing libertarian party that has expressed openness to serve in either a Likud- or Blue & White-led government.<ref>{{Cite news |url=https://www.jpost.com/Opinion/The-Feiglin-phenomenon-583567 |title=The Feiglin phenomenon |website=Jerusalem Post |author=Lahav Harkov |date=17 March 2019 |access-date=29 March 2019}}</ref>}}
+* '''Centre and left-of-centre parties''': [[Israeli Labor Party|Labor]], [[Blue and White (political alliance)|Blue & White]],{{refn |group=fn |name=B&W |Blue & White has expressed its intention not to form a coalition with Ra'am-Balad or Hadash-Ta'al.<ref>{{Cite news |url=https://www.haaretz.com/israel-news/elections/gantz-rules-out-political-discourse-with-arab-parties-over-anti-israel-rhetoric-1.7041422 |archive-url=https://web.archive.org/web/20190319235418/https://www.haaretz.com/israel-news/elections/gantz-rules-out-political-discourse-with-arab-parties-over-anti-israel-rhetoric-1.7041422 |url-status=dead |archive-date=19 March 2019 |title=Gantz Rules Out 'Political Discourse' With Arab Parties Over 'anti-Israel' Rhetoric |date=19 March 2019 |work=Haaretz |access-date=29 March 2019}}</ref>}} [[Ra'am]]-[[Balad (political party)|Balad]], [[Hadash]]-[[Ta'al]], [[Meretz]] and [[Gesher (2019 political party)|Gesher]].{{refn |group=fn |name=Gesher |Gesher is a centre-left party that has expressed openness to serve in either a Likud- or Blue & White-led government.<ref>{{Cite news |url=https://www.jpost.com/Israel-News/Gesher-draws-line-on-Netanyahu-led-coalition-582339 |title=Gesher draws line on Netanyahu-led coalition |website=Jerusalem Post |author=Gil Hoffman |date=3 March 2019 |access-date=29 March 2019}}</ref>}}
+
+'''Note:''' Political blocs do not necessarily determine the exact make-up of post-election coalitions.
+
+===Parties===
+{{Graph:Chart |width=650 |height=600 |xAxisTitle=Date |yAxisTitle=Seats |legend= |type=line
+|interpolate=monotone
+|xType=date
+|xAxisMax = 1554768000000
+|yAxisMin=0
+|yGrid=5
+|x= 2019/02/21, 2019/02/22, 2019/02/24, 2019/02/27, 2019/02/28, 2019/03/01, 2019/03/03, 2019/03/05, 2019/03/07, 2019/03/08, 2019/03/11, 2019/03/13, 2019/03/14, 2019/03/17, 2019/03/18, 2019/03/19, 2019/03/20, 2019/03/22, 2019/03/24, 2019/03/26, 2019/03/27, 2019/03/28, 2019/03/29, 2019/03/31, 2019/04/02, 2019/04/03, 2019/04/04, 2019/04/05
+|y1Title=Blue & White |y1=	35.5,	34,	35.5,	36,	36.5,	36.5,	38,	34.5,	32.33,	35,	31,	32,	32,	30,	29,	29,	31.5,	30,	31.5,	30,	30,	30.4,	31,	31,	28,	28.5,	29.67,	29.33
+|y2Title=Likud |y2=	29.83,	27,	30,	29,	29,	29.5,	30,	30,	27.67,	29,	28,	32,	27,	31,	31,	32,	28,	28,	28,	29.33,	31,	28.8,	29,	29.5,	29,	29.5,	28,	27.67
+|y3Title=Labor |y3=	7.17,	6,	8.5,	8,	6.5,	6,	8,	7.75,	9.33,	8,	7,	10,	8.5,	9,	8,	8,	9.5,	8.67,	10,	8.33,	9,	8.8,	8,	8.5,	14,	10,	9.67,	9.67
+|y4Title=Hadash–Ta'al |y4=	8.33,	6,	7,	7,	9,	8,	9,	8.5,	8,	9,	7,	9,	6.5,	8,	7,	9,	7.5,	7.33,	7,	7.67,	8,	7,	7,	8,	6,	7.5,	6.83,	6.67
+|y5Title=URWP |y5=	5.83,	7,	6.5,	5,	8,	6,	7,	6,	7.33,	7,	7,	7,	7,	6,	9,	7,	5.5,	6.33,	6.5,	6.33,	7,	6.2,	7,	5,	7,	7,	6,	6.67
+|y6Title=UTJ |y6=	6.67,	6,	7,	7,	6.5,	7,	7,	6.75,	7.33,	8,	6,	7,	7,	6,	6,	6,	7,	6.67,	6.5,	6.67,	7,	6.4,	7,	6,	6,	6,	6.67,	6.67
+|y7Title=Shas |y7=	5.33,	4,	6,	4,	5.5,	6,	4,	5,	5,	6,	5,	6,	5.5,	6,	6,	4,	5,	4.67,	5.5,	6,	4,	5.4,	6,	5.5,	5,	5,	5.16,	5.67
+|y8Title=New Right |y8=	6.67,	6,	7.5,	8,	7,	6,	6,	5.5,	6.67,	6,	6,	7,	5,	6,	8,	6,	6,	6.33,	5,	6.33,	6,	6.2,	6,	5.5,	5,	5.5,	6,	6
+|y9Title=Meretz |y9=	4,	5,	5.5,	4,	5.5,	6,	6,	5,	5.67,	7,	6,	6,	6,	6,	5,	6,	4.5,	5.67,	4.5,	5,	5,	5.4,	5,	5.5,	5,	5.5,	5.67,	5.67
+|y10Title=Ra'am–Balad |y10=	4.16,	8,	3.7,	4,	1.5,	4.5,	2.64,	3.48,	3.47,	,	5,	3.12,	3.2,	4,	5,	3,	4,	4,	4,	3.64,	2.28,	3.68,	,	3.26,	5,	4,	3.73,	2.67
+|y11Title=Kulanu |y11=	3.51,	4,	3.2,	4,	4.5,	4.5,	5,	5,	4,	5,	4,	3.24,	4.5,	2.52,	2.76,	4,	4.5,	4.33,	4.06,	4.57,	4,	4.4,	5,	4.5,	4,	4.24,	4.97,	5
+|y12Title=Zehut |y12=	2.62,	,	3.06,	,	3.54,	2.76,	3.48,	3.28,	3.91,	,	4,	4,	4.5,	4,	6,	4,	4.5,	4.67,	5,	5.67,	5,	5.2,	5,	5,	6,	5,	5.67,	5.67
+|y13Title=Yisrael Beiteinu |y13=	4.5,	4,	3.8,	4,	3.2,	2.58,	2.52,	3.25,	2.53,	,	4,	3.48,	4.5,	4,	1.68,	5,	3.32,	4.33,	3.44,	3.13,	4,	3.68,	4,	4,	2.64,	4,	3.45,	2.67
+|y14Title=Gesher |y14=	3.02,	,	3,	1.2,	3,	3.18,	3.36,	3.07,	2.32,	,	2.76,	2.04,	2.58,	1.32,	2.76,	3.48,	2.34,	3.68,	2.96,	3.41,	3.12,	2.52,	,	2.28,	3.48,	2.94,	3.01,	2.16
+|y15Title=Threshold (3.25%) |y15=	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9,	3.9
+|colors=#04BEEF,#1f5aa5,#EE1C25,#C3382F,#8CC74B,#003366,#000000,#0085FF,#40AE49,#15793D,#00AFEF,#6AC7DF,#9AC0E2,#ED0963,#808080
+}}
+
+==Allegations of misconduct==
+The [[Hadash]]–[[Ta'al]] alliance filed a complaint requesting the removal of 1,200 concealed cameras in polling places in Arab communities.<ref name=TOIconcealed>{{cite news|url=https://www.timesofisrael.com/likud-admits-hiding-cameras-at-polling-stations-to-monitor-problem-arabs/|title=Likud admits deploying cameras at polling stations to monitor 'problem Arabs'|agency=Times of Israel|date=9 April 2019}}</ref><ref name="veconomist" >{{cite news|title=Binyamin Netanyahu appears to have won a fifth term|url=https://www.economist.com/middle-east-and-africa/2019/04/10/binyamin-netanyahu-appears-to-have-won-a-fifth-term|newspaper=[[The Economist]]|date=10 April 2019}}</ref> A judge overseeing the election ordered the concealed equipment removed.<ref name=TOIconcealed/> The company that set up the cameras, Kaizler Inbar, bragged about its role in social media posts.<ref>{{cite news|url=https://www.thedailybeast.com/israeli-election-pr-firm-boasts-about-lowering-voter-turnout-with-hidden-cameras-at-arab-polling-sites|title=Israeli PR Firm Boasts About Lowering Voter Turnout With Hidden Cameras at Arab Polling Sites|date=10 April 2019}}</ref>
+
+Fake IDs were used in [[Herzliya]] and some voting slips for [[Blue and White (political alliance)|Blue & White]], [[Meretz]], [[Likud]], [[Zehut]] and [[Yisrael Beiteinu]] disappeared in [[Petah Tikva]].
+
+[[Shas]] was criticized for giving out candles at polling stations.<ref>{{cite web|url=https://www.jpost.com/Israel-Elections/Election-misdemeanors-under-investigation-586241|title=Parties Furious over Reported Election Misdemeanours|work=The Jerusalem Post|date=9 April 2019}}</ref><ref>{{cite web|url=https://www.i24news.tv/en/news/israel/politics/1554780634-live-blog-israelis-head-to-the-polls-in-high-stake-election-for-prime-minister|work=I 24 News|date=9 April 2019|title=AS IT HAPPENED: Israelis cast ballots for next PM in high-stakes national election}}</ref>
+
+==Results==
+{{Election results
+|image=[[File:April Election Result.svg]]
+|party1=[[Likud]]|votes1=1140370|seats1=35|sc1=+5
+|party2=[[Blue and White (political alliance)|Blue and White]]|votes2=1125881|seats2=35|sc2=+24
+|party3=[[Shas]]|votes3=258275|seats3=8|sc3=+1
+|party4=[[United Torah Judaism]]|votes4=249049|seats4=8|sc4=+2
+|party5=[[Hadash]]–[[Ta'al]]|votes5=193442|seats5=6|sc5=0
+|party6=[[Israeli Labor Party|Labor Party]]|votes6=190870|seats6=6|sc6=–13
+|party7=[[Yisrael Beiteinu]]|votes7=173004|seats7=5|sc7=–1
+|party8=[[Union of Right-Wing Parties]]|votes8=159468|seats8=5|sc8=–3
+|party9=[[Meretz]]|votes9=156473|seats9=4|sc9=–1
+|party10=[[Kulanu]]|votes10=152756|seats10=4|sc10=–6
+|party11=[[United Arab List]]–[[Balad (political party)|Balad]]|votes11=143666|seats11=4|sc11=–3
+|party12=[[New Right (Israel)|New Right]]|votes12=138598|seats12=0|sc12=New
+|party13=[[Zehut]]|votes13=118031|seats13=0|sc13=New
+|party14=[[Gesher (2019 political party)|Gesher]]|votes14=74701|seats14=0|sc14=New
+|party15=Social Security|votes15=4618|seats15=0|sc15=New|color15=#e5aa70
+|party16=The Arab List ([[Arab Democratic Party (Israel)|Mada]]–[[Arab National Party|ANP]])|votes16=4135|seats16=0|sc16=0
+|party17=[[Social Justice (political party)|Social Justice]]|votes17=3843|seats17=0|sc17=New|color17=brown
+|party18=Shield of Israel|votes18=3394|seats18=0|sc18=New|color18=#960000
+|party19=Justice for All|votes19=3281|seats19=0|sc19=New|color19=#0ff
+|party20=[[Tzomet]]|votes20=2417|seats20=0|sc20=New
+|party21=Yashar|votes21=1438|seats21=0|sc21=New|color21=#fef478
+|party22=Zekhuyotenu BeKoleinu|votes22=1316|seats22=0|sc22=New|color22=gray
+|party23=Veteran Civil|votes23=1168|seats23=0|sc23=New|color23=#808000
+|party24=Kol Yisrael Ahim|votes24=1140|seats24=0|sc24=New|color24=#cc668d
+|party25=[[Pirate Party of Israel|Pirate Party]]|votes25=819|seats25=0|sc25=0|color25=black
+|party26=Pashut Ahava|votes26=733|seats26=0|sc26=New|color26=#ff355e
+|party27=[[Eretz Yisrael Shelanu]]|votes27=701|seats27=0|sc27=New
+|party28=We are all friends [[Na Nach]]|votes28=624|seats28=0|sc28=0|color28=lightblue
+|party29=MeHathala|votes29=603|seats29=0|sc29=New|color29=#ff91af
+|party30=Hope for Change|votes30=562|seats30=0|sc30=0|color30=#799a00
+|party31=[[Da'am Workers Party|Green Economy – One Nation]]|votes31=556|seats31=0|sc31=0
+|party32=Education|votes32=518|seats32=0|sc32=New|color32=plum
+|party33=Ahrayut LaMeyasdim|votes33=428|seats33=0|sc33=New|color33=#7b3f00
+|party34=Human Dignity|votes34=404|seats34=0|sc34=New|color34=lightskyblue
+|party35=Shavim|votes35=401|seats35=0|sc35=New|color35=lightgreen
+|party36=Social Leadership|votes36=385|seats36=0|sc36=New|color36=#bdb76b
+|party37=Ani VeAta|votes37=368|seats37=0|sc37=New|color37=#eb6109
+|party38=[[Bible Bloc Party|Bible Bloc]]|votes38=353|seats38=0|sc38=New|color38=orange
+|party39=[[Ihud Bnei HaBrit]]|votes39=265|seats39=0|sc39=New|color39=#C6A973
+|party40=[[Brit Olam]]|votes40=216|seats40=0|sc40=0
+|invalid=30983|color40=darkblue
+|total_sc=0
+|electorate=6339729
+|source=[https://web.archive.org/web/20190411205835/https://votes21.bechirot.gov.il/ CEC]
+}}
+
+===Members of the Knesset who lost their seats===
+{| class="wikitable sortable" style="font-size: 95%;"
+!colspan=2|Party
+!Name
+!Year elected
+|-
+! rowspan=1 style="background-color: {{party color|Blue and White (political alliance)}}" |
+| rowspan=1|[[Blue and White (political alliance)|Blue and White]]
+|[[Aliza Lavie]] 
+|[[2013 Israeli legislative election|2013]]
+|-
+! rowspan=1 style="background-color: {{party color|Gesher (2019 political party)}}" |
+| rowspan=1|[[Gesher (2019 political party)|Gesher]]
+|[[Orly Levy]]
+|[[2009 Israeli legislative election|2009]]
+|-
+! rowspan=4 style="background-color: {{party color|Kulanu}}" |
+| rowspan=4|[[Kulanu]]
+|[[Tali Ploskov]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Meirav Ben-Ari]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Akram Hasson]]
+|2016
+|-
+|[[Fentahun Seyoum]]
+|2019
+|-
+! rowspan=11 style="background-color: {{party color|Israeli Labor Party}}" |
+| rowspan=11|[[Israeli Labor Party|Labor]]
+|[[Merav Michaeli]]
+|[[2013 Israeli legislative election|2013]]
+|-
+|[[Omer Bar-Lev]]
+|[[2013 Israeli legislative election|2013]]
+|-
+|[[Revital Swid]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Haim Jelin]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Michal Biran]]
+|[[2013 Israeli legislative election|2013]]
+|-
+|[[Eitan Cabel]]
+|[[1996 Israeli general election|1996]]<ref name="cabel">{{cite web |title=Knesset Member, Eitan Cabel |url=https://www.knesset.gov.il/mk/eng/mk_eng.asp?mk_individual_id_t=64 |website=Knesset |access-date=9 May 2019}}</ref>
+|-
+|[[Yael Cohen Paran]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Saleh Saad]]
+|2017
+|-
+|[[Leah Fadida]]
+|2017
+|-
+|[[Nachman Shai]]
+|[[2009 Israeli legislative election|2009]]
+|-
+|[[Moshe Mizrahi (politician)|Moshe Mizrahi]]
+|2018
+|-
+! rowspan=7 style="background-color: {{party color|Likud}}" |
+| rowspan=7|[[Likud]]
+|[[Ayoob Kara]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Yehuda Glick]]
+|2016
+|-
+|[[Nurit Koren]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Anat Berko]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Yaron Mazuz]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Avraham Neguise]]
+|[[2015 Israeli legislative election|2015]]
+|-
+|[[Nava Boker]]
+|[[2015 Israeli legislative election|2015]]
+|-
+! rowspan=1 style="background-color: {{party color|Meretz}}" |
+| rowspan=1|[[Meretz]]
+|[[Mossi Raz]] 
+|2017
+|-
+! rowspan=3 style="background-color: #0085FF" |
+| rowspan=3|[[New Right (Israel)|New Right]]
+|[[Naftali Bennett]]
+|[[2013 Israeli legislative election|2013]]
+|-
+|[[Ayelet Shaked]]
+|[[2013 Israeli legislative election|2013]]
+|-
+|[[Shuli Mualem]]
+|[[2013 Israeli legislative election|2013]]
+|-
+! style="background-color: {{party color|Tzomet}}" |
+| [[Tzomet]]
+|[[Oren Hazan]]
+|[[2015 Israeli legislative election|2015]]
+|-
+! rowspan=2 style="background-color: #15793D" |
+| rowspan=2|[[United Arab List]]
+|[[Talab Abu Arar]]
+|[[2013 Israeli legislative election|2013]]
+|-
+|[[Said al-Harumi]]
+|2017
+|-
+! rowspan=1 style="background-color: {{party color|Yisrael Beiteinu}}" |
+| rowspan=1|[[Yisrael Beiteinu]]
+|[[Hamad Amar]]
+|[[2009 Israeli legislative election|2009]]
+|-
+|}
+
+==Aftermath==
+{{main|2018–2022 Israeli political crisis}}
+
+Leader of Blue and White faction Benny Gantz conceded, paving the way for incumbent Prime Minister Benjamin Netanyahu to start talks with other parties to form a governing coalition.<ref>{{Cite news|url=https://www.cnn.com/2019/04/10/middleeast/israel-election-results-benjamin-netanyahu-benny-gantz-intl/index.html|title=Netanyahu set for fifth term as Israel's leader as rival concedes defeat|last=Liebermann|first=Oren|date=10 April 2019|work=CNN|access-date=10 April 2019|language=en}}</ref> On 15 and 16 April, leaders of all the parties who won seats in the Knesset met with President [[Reuven Rivlin]] to recommend a designated person to form a government. Netanyahu received recommendations from leaders representing 65 seats in the Knesset, whereas Gantz received recommendations from leaders representing only 45 seats in the Knesset. Leaders of the two Arab parties, representing 10 seats in the Knesset, declined to make any recommendation. Based on the recommendations he received, Rivlin designated Netanyahu to form the next governing coalition.<ref>{{Cite news|url=https://www.timesofisrael.com/president-officially-taps-netanyahu-to-form-next-government/|title=President officially taps Netanyahu to form next government|date=17 April 2019|work=The Times of Israel|access-date=17 April 2019|language=en}}</ref> After a month of negotiations, Netanyahu's failure to form a government led to a 74 to 45 vote in the Knesset in favour of dispersing just after midnight on 29 May 2019. [[September 2019 Israeli legislative election|The new election]] was scheduled for 17 September 2019.<ref>{{cite news|url=https://www.jpost.com/Israel-News/Elections-set-for-Sept-17-after-coalition-talks-fail-591044|title=Israel goes back to elections as Netanyahu fails to form coalition|date=29 May 2019|work=[[The Jerusalem Post]]}}</ref>
+
+==See also==
+{{Portal|Israel|Politics}}
+*[[2018–2022 Israeli political crisis]]
+*[[List of members of the twenty-first Knesset]]
+*[[2018 Israeli municipal elections]]
+*[[2019 in Israel]]
+*[[List of elections in 2019]]
+
+==Notes==
+{{notelist}}
+{{Reflist|group=fn}}
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category}}
+* [https://bechirot21.bechirot.gov.il/election/English/pages/default.aspx Elections for the 21st Knesset] at the [[Central Elections Committee (Israel)|Israeli Central Elections Committee]]
+* [https://elections.madlan.co.il/ Election results by city and neighbourhood]
+
+{{Israeli elections}}
+
+[[Category:2019 elections in Israel|Legislative]]
+[[Category:April 2019 in Israel|Legislative]]
+[[Category:Legislative elections in Israel|2019 04]]
+[[Category:2019 elections in Asia|Israel]]

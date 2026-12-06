@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Israel · Valg til Knesset</title>
+  <meta name="description" content="Valg til Knesset 1949–2022: hele landet som én valgkrets, sperregrensen som er hevet fra 1 til 3,25 prosent, stemmer som ikke ga sete, partifamilier over 75 år, tettstedskart 2009–2022 og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <style>
+    table.data th.l, table.data td.l { text-align: left; }
+    .il-map svg { display: block; width: 100%; height: auto; }
+    .il-map .land { fill: var(--surface-2); stroke: var(--line); stroke-width: .8; }
+    .il-map .land.il { fill: var(--surface); stroke: var(--text-3); }
+    .il-map .land.ps { fill: var(--surface-2); stroke: var(--text-3); stroke-dasharray: 3 2; }
+    .il-map .sjo { fill: none; }
+    .il-map circle.sted { stroke: var(--surface); stroke-width: .5; cursor: pointer; }
+    .il-map circle.sted.selected { stroke: var(--text); stroke-width: 2; }
+    .il-map text.kartnavn { fill: var(--text-3); font: italic 11px var(--sans); pointer-events: none; }
+    .kom-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+    @media (max-width: 860px) { .kom-layout { grid-template-columns: 1fr; } }
+    .kom-controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 8px; }
+    .kom-search input { margin-left: 6px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text); font: inherit; }
+    .grad { height: 10px; border-radius: 5px; margin-top: 8px; }
+    .grad-labels { display: flex; justify-content: space-between; color: var(--text-3); font-size: .78rem; }
+    table.data td.under { color: var(--text-3); }
+    .wrapcell { white-space: normal !important; min-width: 160px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#sperregrensen" class="hide-sm">Sperregrensen</a>
+        <a href="#tettsteder" class="hide-sm">Tettsteder</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Israel · Knesset 1949–2022 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Én valgkrets og en stadig høyere sperregrense</h1>
+        <p class="lead muted">De 120 setene i Knesset fordeles på landsbasis etter listenes stemmetall. Det finnes ingen valgkretser og ingen utjevning, bare en sperregrense: 1 prosent fram til 1988, så 1,5, 2 og fra 2015 3,25 prosent. Studien dekker alle 25 valg fra 1949 til 2022 med stemmer og seter for hver liste, og fra 2009 stemmene i over 1 100 byer, landsbyer og bosetninger.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Ja, stort sett</h3>
+            <p>Gallagher-indeksen har i snitt vært 2,2, lavere enn i Norge og Østerrike og nær Sverige og Nederland. Alle setene fordeles i én pott, så det er bare stemmene til lister under sperregrensen som skaper skjevhet. I 2020, da nesten alle stemmene gikk til lister over grensen, var indeksen 0,9.</p>
+          </div>
+          <div>
+            <h3>Sperregrensen avgjør skjevheten</h3>
+            <p>Siden grensen ble hevet til 3,25 prosent i 2015, har opptil 8,8 prosent av stemmene gått tapt. I november 2022 falt Meretz (3,16 %), Balad (2,91 %) og Det jødiske hjem (1,19 %) under grensen. Likud, Religiøs sionisme, Shas og UTJ fikk 64 av 120 seter med 48,4 prosent av stemmene. Med den gamle grensen på 1 prosent ville de fått 61.</p>
+          </div>
+          <div>
+            <h3>Mange lister, kortlivede sentrumspartier</h3>
+            <p>Mellom 8 og 15 lister har kommet inn i hvert Knesset, og ingen liste har noen gang hatt flertall alene. Mapai og senere Alignment fikk 40–56 seter fram til 1973. Siden 1977 har Likud oftest vært størst. Sentrumspartiene Dash, Kadima, Kulanu og Blå og hvit har vokst raskt og falt like raskt.</p>
+          </div>
+          <div>
+            <h3>Store forskjeller i valgdeltakelse</h3>
+            <p>I de arabiske tettstedene har valgdeltakelsen svingt mellom 45 og 65 prosent i valgene siden 2009, og den var høyest da de arabiske partiene stilte samlet i Felleslisten. I de jødiske bosetningene på Vestbredden stemte 74–80 prosent, og nesten ni av ti stemte på høyrepartier og religiøse partier.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2022</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Knesset</h3><p class="small muted">Til venstre: den faktiske fordelingen. Til høyre: de samme stemmene med 1 prosent sperregrense, slik reglene var fram til 1988. Fargene viser partifamilier.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Listene: stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Den stiplede linjen er sperregrensen. Lister under 0,5 prosent er utelatt.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis tabell for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1949–2022</div>
+        <h2 id="tid-tittel">Fra Mapai-dominans til to blokker og mange lister</h2>
+        <p class="narrow muted">Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete</button>
+              <button type="button" data-v="parties" aria-pressed="false">Lister i Knesset</button>
+              <button type="button" data-v="largest" aria-pressed="false">Største liste</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partifamilienes styrke</h3><p class="small muted">Andel av stemmene eller setene. Listene er gruppert i åtte familier etter partienes opphav og plass i politikken (se metoden).</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="sperregrensen" aria-labelledby="sperre-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Sperregrensen</div>
+        <h2 id="sperre-tittel">Lister som falt utenfor</h2>
+        <p class="narrow muted">Sperregrensen ble hevet i 1992, 2006 og 2015, blant annet for å gjøre det lettere å danne regjering. Etter hver økning har partiene slått seg sammen i felleslister, men ved flere valg har store lister havnet like under grensen. Figuren viser andelen av stemmene som gikk til lister uten sete, og grensen som gjaldt. Tabellen viser alle lister med minst 1 prosent av stemmene som ikke kom inn.</p>
+        <figure class="card fig">
+          <div id="lost-chart" class="chart"></div>
+          <div class="legend-row small" id="lost-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Lister med minst 1 prosent uten sete</h3><p class="small muted">Kolonnen til høyre viser setene listen ville fått med 1 prosent sperregrense og ellers de samme stemmene og reglene.</p></figcaption>
+          <div class="table-wrap" id="under-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="tettsteder" aria-labelledby="kom-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Tettstedene 2009–2022</div>
+        <h2 id="kom-tittel">Byer, landsbyer og bosetninger</h2>
+        <p class="narrow muted">Hvert punkt er et tettsted i valgkomiteens tall, plassert etter koordinatene i statistikkbyråets tettstedsfil og med størrelse etter antall stemmer. Bosetningene på Vestbredden er med fordi innbyggerne stemmer der. Palestinerne på Vestbredden og i Gaza har ikke stemmerett ved valg til Knesset, og i Øst-Jerusalem har de fleste palestinere ikke israelsk statsborgerskap. Stemmer avgitt i dobbeltkonvolutt (soldater, sykehus, diplomater og andre som stemmer utenfor sin krets, 6–10 prosent av stemmene de siste valgene) kan ikke knyttes til et tettsted. Derfor er deltakelsen her litt lavere enn i hele landet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største familie</button>
+            <button type="button" data-v="share" aria-pressed="false">Familiens andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+          </div>
+          <label class="kom-search">Finn tettsted
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="il-map" id="il-map"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg et tettsted</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Fire slags tettsteder</h3><p class="small muted">Tettstedene er delt etter befolkningen i statistikkbyråets register: jødiske tettsteder i Israel, arabiske (inkludert drusiske og beduinske), blandede byer (bl.a. Jerusalem, Tel Aviv–Jafo, Haifa, Lod, Ramla, Akko) og bosetningene på Vestbredden. Tabellen viser andelen av stemmene til hver partifamilie og valgdeltakelsen i <span class="map-year-out">2022</span>.</p></figcaption>
+          <div class="table-wrap" id="group-table"></div>
+          <div id="group-chart" class="chart"></div>
+          <p class="small muted">Linjene viser valgdeltakelsen i hver gruppe ved de åtte valgene.</p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Sperregrense og fordelingsmetode</h2>
+        <p class="narrow muted">Simulatoren fordeler de 120 setene på de samme listestemmene med andre regler. Med reglene som gjaldt, gjenskaper den setene ved alle valgene med høyst to seter i avvik. Avvikene skyldes restmandatavtalene (heskemei odafim). Med en slik avtale regnes to lister som én når de siste setene fordeles, og avtalene er ikke med i simulatoren.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Sperregrense: <output id="sim-thr-out">3,25 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.25" value="3.25">
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt / Bader-Ofer (dagens)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="hare">Største brøk (Hare, 1951–1969)</option>
+              </select>
+            </label>
+            <button type="button" class="btn" id="sim-hist">Reglene ved valget</button>
+            <button type="button" class="btn" id="sim-reset">Dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg</h3><p class="small muted">Andelen av stemmene som ikke ga sete med de valgte reglene (heltrukket) og faktisk (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Landstall 1949–2022:</strong> stemmer og seter for alle lister, ugyldige stemmer og stemmeberettigede er hentet fra Wikipedias artikkel om hvert valg (CC BY-SA). Kildene der er Den sentrale valgkomiteen for Knesset, Israel Democracy Institute og Nohlen mfl. For 2009–2022 er listenes stemmetall kontrollert mot valgkomiteens egne tall, og de stemmer eksakt.</li>
+          <li><strong>Tettsteder 2009–2022:</strong> Den sentrale valgkomiteen for Knesset via data.gov.il, stemmer per tettsted (2009: per stemmekrets, summert). Listene er oppgitt med valgbokstavene. Bokstavene er koblet til listene ved at landssummen er lik listens stemmetall. I 2013 mangler dobbeltkonvoluttene i fila, og der er bokstavene for listene over 1 prosent koblet for hånd. Lister under 1 prosent i hele landet er slått sammen til «andre».</li>
+          <li><strong>Tettstedsregister og kart:</strong> Israels statistiske sentralbyrå (CBS), tettstedsfila for 2023 via data.gov.il: koordinater (omregnet fra ITM), distrikt og befolkningsgruppe. Noen små tettsteder og militærleirer uten koordinater eller befolkningsgruppe er utelatt (under 0,1 prosent av stemmene). Grensene er Natural Earth (via world-atlas). Den stiplede grensen viser Vestbredden og Gaza, uten at kartet tar stilling til grensespørsmål.</li>
+        </ul>
+        <h3>Regler</h3>
+        <ul>
+          <li>1949: d'Hondt (Hagenbach-Bischoff). 1951–1969: største brøk (Hare). Fra 1973: Bader-Ofer, som gir samme resultat som d'Hondt. Sperregrensen var 1 prosent til 1988, 1,5 prosent 1992–2003, 2 prosent 2006–2013 og 3,25 prosent fra 2015.</li>
+          <li>Direktevalg av statsminister 1996–2001 er ikke med; tallene for 1996 og 1999 gjelder valget til Knesset.</li>
+        </ul>
+        <h3>Partifamilier</h3>
+        <ul>
+          <li>Listene er gruppert i åtte familier. Felleslister regnes til familien til hovedpartiet: Likud Yisrael Beiteinu (2013) til høyre, Arbeiderpartiet–Gesher–Meretz (2020) til arbeiderbevegelsen. Yisrael Beiteinu og Nytt håp regnes til høyre, Religiøs sionisme og Otzma Yehudit til religiøse sionister og nasjonalistisk høyre. De arabiske listene som var knyttet til Mapai fram til 1970-tallet, regnes til de arabiske partiene. Den forente religiøse fronten i 1949 omfattet også de ultraortodokse partiene, men regnes til de religiøse sionistene.</li>
+          <li>Gallagher-indeksen og stemmene uten sete er regnet på listenivå.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/israel.test.mjs</code> kontrollerer at setene summerer til 120 og stemmene til de gyldige, at ingen liste under sperregrensen har sete (og omvendt), at reglene gjenskaper alle valg med høyst to seter i avvik, kjente tall for 2022, at tettstedene summerer til landstallene, og koordinatene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Wikipedia (CC BY-SA), Den sentrale valgkomiteen for Knesset og Israels statistiske sentralbyrå (data.gov.il), Natural Earth.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="israel.js"></script>
+</body>
+</html>
