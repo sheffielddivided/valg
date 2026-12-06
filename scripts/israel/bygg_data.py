@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Bygger land/israel/data/israel.json og tettsteder.json.
 
-* Landstall 1949–2022 (25 valg): Wikipedia, malen {{Election results}} i artikkelen om hvert valg
+* Landstall 1949–2026 (26 valg): Wikipedia, malen {{Election results}} i artikkelen om hvert valg
   (stemmer og mandater for alle lister, ugyldige stemmer og stemmeberettigede; kildene der er
   Den sentrale valgkomiteen, Israel Democracy Institute og Nohlen mfl.).
-* Tettsteder 2009–2022 (8 valg): Den sentrale valgkomiteen via data.gov.il. Bokstavkodene for listene
+* Tettsteder 2009–2026 (9 valg): Den sentrale valgkomiteen via data.gov.il (2026: CSV-fila
+  på valgkomiteens resultatside). Bokstavkodene for listene
   kobles til listene på Wikipedia ved at landssummen per bokstav er lik listens stemmetall.
   I 2013 mangler valgkomiteens tettstedsfil dobbeltkonvoluttene (6 %); der er bokstavene for listene
   med minst 1 % koblet for hånd (LETTERS_2013), og resten regnes som «andre».
@@ -32,7 +33,7 @@ ELECTIONS = [  # nøkkel, dato, Knesset
     ("1992", "1992-06-23", 13), ("1996", "1996-05-29", 14), ("1999", "1999-05-17", 15), ("2003", "2003-01-28", 16),
     ("2006", "2006-03-28", 17), ("2009", "2009-02-10", 18), ("2013", "2013-01-22", 19), ("2015", "2015-03-17", 20),
     ("2019a", "2019-04-09", 21), ("2019b", "2019-09-17", 22), ("2020", "2020-03-02", 23), ("2021", "2021-03-23", 24),
-    ("2022", "2022-11-01", 25),
+    ("2022", "2022-11-01", 25), ("2026", "2026-10-27", 26),
 ]
 LABEL = {"2019a": "apr. 2019", "2019b": "sep. 2019"}
 
@@ -59,7 +60,7 @@ FAMILIES = {
 # Wikipedia-lenkemålet for listen -> partifamilie.
 FAMILY_OF = {
     "ARB": ["Mapai", "Ahdut HaAvoda", "Rafi (political party)", "Alignment (Israel)", "Israeli Labor Party",
-            "One Israel", "Zionist Union", "Labor-Gesher-Meretz"],
+            "One Israel", "Zionist Union", "Labor-Gesher-Meretz", "The Democrats (Israel)"],
     "VEN": ["Mapam", "Ratz (political party)", "Meretz", "Moked", "Left Camp of Israel", "Meri (political party)",
             "Democratic Union (Israel)"],
     "SEN": ["Progressive Party (Israel)", "Independent Liberals (Israel)", "Democratic Movement for Change", "Shinui",
@@ -67,17 +68,19 @@ FAMILY_OF = {
             "Blue and White (political alliance)", "Blue and White (political party)", "National Unity (Israel)",
             "Third Way (Israel)", "Telem (1981 political party)", "Yahad (defunct political party)",
             "Ometz (political party)", "Movement for the Renewal of Social Zionism", "Gesher (2019 political party)",
-            "Tafnit", "New Liberal Party (Israel)"],
+            "Tafnit", "New Liberal Party (Israel)", "Yashar (political party)",
+            "Together (Israel)"],
     "HOY": ["Herut", "General Zionists", "Israeli Liberal Party", "Gahal", "Likud", "Free Centre", "National List",
-            "Shlomtzion (political party)", "Yisrael BaAliyah", "Yisrael Beiteinu", "New Hope (Israel)", "Hatzohar"],
+            "Shlomtzion (political party)", "Yisrael BaAliyah", "Yisrael Beiteinu", "New Hope (Israel)", "Hatzohar",
+            "The Reservists (political party)"],
     "NAS": ["United Religious Front", "Hapoel HaMizrachi", "Mizrachi (political party)", "National Religious Front",
             "National Religious Party", "Tehiya", "Tzomet", "Moledet", "Kach (political party)", "Morasha",
             "National Union (Israel)", "The Jewish Home", "Union of Right-Wing Parties", "New Right (Israel)", "Yamina",
             "Religious Zionist Party", "Otzma Yehudit", "Zehut", "Yachad (political party)",
             "Herut – The National Movement", "Jewish National Front", "Movement for Greater Israel", "Meimad",
-            "Fighters' List"],
+            "Fighters' List", "Amcha Yisrael", "Noam (political party)"],
     "ULT": ["Agudat Yisrael", "Poalei Agudat Yisrael", "Religious Torah Front", "Shas", "Degel HaTorah",
-            "United Torah Judaism"],
+            "United Torah Judaism", "Jerusalem Faction", "Haredi Public"],
     "ARA": ["Maki (historical political party)", "Maki (political party)", "Hadash", "Hadash–Ta'al",
             "Progressive List for Peace", "Arab Democratic Party (Israel)", "United Arab List", "Ra'am",
             "Balad (political party)", "Joint List", "Democratic List of Nazareth", "Democratic List for Israeli Arabs",
@@ -100,7 +103,8 @@ SHORT = {
     "Israeli Liberal Party": "Det liberale partiet", "Liberal Party": "Det liberale partiet",
     "General Zionists": "Generelle sionister", "Progressive Party": "Det progressive partiet",
     "Independent Liberals": "Uavhengige liberale", "Democratic Movement for Change": "Dash",
-    "Centre Party": "Sentrumspartiet", "Labour Alignment": "Alignment (Maarach)", "Alignment": "Alignment (Maarach)",
+    "Centre Party": "Sentrumspartiet", "The Democrats": "Demokratene", "Together": "Sammen (Bennett–Lapid)",
+    "Religious Zionism – Zehut": "Religiøs sionisme–Zehut", "The Reservists – New Economic": "Reservistene", "Labour Alignment": "Alignment (Maarach)", "Alignment": "Alignment (Maarach)",
 }
 
 
@@ -183,7 +187,7 @@ def national():
 LETTERS_2013 = {"מחל": "Likud Yisrael Beiteinu", "פה": "Yesh Atid", "אמת": "Labor Party", "טב": "The Jewish Home",
                 "שס": "Shas", "ג": "United Torah Judaism", "צפ": "Hatnua", "מרץ": "Meretz", "עם": "Ra'am", "ו": "Hadash",
                 "ד": "Balad", "כן": "Kadima", "נץ": "Otzma LeYisrael", "ץ": "Am Shalem", "קנ": "Ale Yarok–The Liberal List"}
-CEC = {"18": "2009", "19": "2013", "20": "2015", "21": "2019a", "22": "2019b", "23": "2020", "24": "2021", "25": "2022"}
+CEC = {"18": "2009", "19": "2013", "20": "2015", "21": "2019a", "22": "2019b", "23": "2020", "24": "2021", "25": "2022", "26": "2026"}
 META = {"_id", "סמל ועדה", "שם ישוב", "סמל ישוב", "סמל קלפי", "בזב", "בז''ב", "מצביעים", "כשרים", "פסולים", "ת. עדכון"}
 
 

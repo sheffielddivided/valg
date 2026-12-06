@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Henter data til Israel-studien (valg til Knesset 1949–2022).
+"""Henter data til Israel-studien (valg til Knesset 1949–2026).
 
   * wiki/<år>.txt      Wikipedia (CC BY-SA), wikitekst for hvert valg (action=raw). Malen
                        {{Election results}} har stemmer og mandater for alle listene, gyldige
@@ -17,6 +17,8 @@ import json
 import pathlib
 import time
 import urllib.parse
+import csv
+import io
 import urllib.request
 
 OUT = pathlib.Path(__file__).resolve().parents[2] / "data" / "israel" / "raw"
@@ -26,7 +28,7 @@ ELECTIONS = {
     "1949": "1949 Israeli Constituent Assembly election",
     **{y: f"{y} Israeli legislative election" for y in
        ["1951", "1955", "1959", "1961", "1965", "1969", "1973", "1977", "1981", "1984", "1988", "1992",
-        "2003", "2006", "2009", "2013", "2015", "2020", "2021", "2022"]},
+        "2003", "2006", "2009", "2013", "2015", "2020", "2021", "2022", "2026"]},
     "1996": "1996 Israeli general election",
     "1999": "1999 Israeli general election",
     "2019a": "April 2019 Israeli legislative election",
@@ -35,7 +37,9 @@ ELECTIONS = {
 DATASET = "https://data.gov.il/api/3/action/package_show?id="
 STORE = "https://data.gov.il/api/3/action/datastore_search?"
 BYCODE = "d47a54ff-87f0-44b3-b33a-f284c0c38e5a"  # «קובץ היישובים 2023»
-CEC_KNESSET = ["18", "19", "20", "21", "22", "23", "24", "25"]
+CEC_KNESSET = ["18", "19", "20", "21", "22", "23", "24", "25", "26"]
+# Valgkomiteens egne resultatsider har CSV per tettsted (expc.csv) før dataene kommer til data.gov.il.
+CEC_CSV = "https://media{k}.bechirot.gov.il/files/expc.csv"
 
 
 def fetch(url):
@@ -79,6 +83,13 @@ def main():
     for k in CEC_KNESSET:
         # Tettsteder der de finnes (19–25), ellers stemmekretser (18).
         cands = [r for r in votes if f"ה-{k} " in r["name"] + " "]
+        if not cands:
+            url = CEC_CSV.format(k=k)
+            text = fetch(url).decode("utf-8-sig")
+            rows = [{c: (int(v) if v.strip().lstrip("-").isdigit() else v.strip()) for c, v in r.items() if c}
+                    for r in csv.DictReader(io.StringIO(text))]
+            save(f"cec/{k}.json", json.dumps(rows, ensure_ascii=False).encode(), url)
+            continue
         res = next((r for r in cands if "יישובים" in r["name"] or "ישובים" in r["name"]), None) or cands[0]
         rows, url = store(res["id"])
         save(f"cec/{k}.json", json.dumps(rows, ensure_ascii=False).encode(), url)

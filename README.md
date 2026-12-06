@@ -14,7 +14,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/belgia/` | Kammeret 1919–2024: stemmer og seter i 31 valg, språksplittelsen av partiene, Flandern mot Wallonia over 100 år, d'Hondt med 5 % sperregrense i 11 provinskretser, stemmer per sete, kommunekart 2014–2024 og simulator. |
 | `land/osterrike/` | Nationalrat 1919–2024: stemmer og seter i 29 valg, de omvendte flertallene i 1953 og 1959, tre nivåer med d'Hondt i hele landet og 4 % sperregrense (mandatspeilet 2024 gjenskapt), delstater og regionalkretser 1999–2024, kommunekart 2013–2024 og simulator. |
 | `land/sveits/` | Nationalrat 1902–2023: stemmer og seter i 34 valg, overgangen fra flertallsvalg til forholdsvalg i 1919, de 26 kantonene som separate valgkretser 1971–2023 (stemmer uten sete, stemmeberettigede per sete), listeforbindelsenes effekt, språkregioner, kommunekart 1971–2023 og simulator. |
-| `land/israel/` | Knessetvalg 1949–2022: stemmer og seter for alle lister i 25 valg, én landsdekkende krets med sperregrense fra 1 til 3,25 %, lister som falt utenfor, partifamilier over tid, stemmer i over 1 100 tettsteder 2009–2022 (jødiske, arabiske, blandede og bosetninger på Vestbredden) og simulator. |
+| `land/israel/` | Knessetvalg 1949–2026: stemmer og seter for alle lister i 26 valg, én landsdekkende krets med sperregrense fra 1 til 3,25 %, lister som falt utenfor, partifamilier over tid, stemmer i over 1 100 tettsteder 2009–2026 (jødiske, arabiske, blandede og bosetninger på Vestbredden) og simulator. |
 | `sammenligning/` | Valgsystemene i alle landstudiene side om side: Gallagher-indeks, effektivt antall partier, setebonus til største parti, stemmer uten sete og valgdeltakelse ved siste valg og over tid, effektiv terskel, skapte flertall og «feil vinner», og en oversikt over systemene. |
 | `prognose/frankrike-2027/` | Kommende valg: presidentvalget i Frankrike 2027. Vektet snitt av meningsmålingene for første og andre runde (med alle kandidatoppsett), Polymarket-kursene med historikk og en sammenligning av de to. Oppdateres daglig av GitHub Actions. |
 | `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
@@ -216,7 +216,7 @@ Testen sjekker setetallene i alle valg, setene i 2023, at kantonene summerer til
 
 ## Data for Israel
 
-Stemmer og seter for alle lister 1949–2022 er fra Wikipedia-malen {{Election results}} på hver valgside (CC BY-SA). Stemmene per tettsted 2009–2022 er fra den sentrale valgkomiteen (CEC) via data.gov.il (datastore-API-et), og tettstedenes navn, befolkningsgruppe og koordinater er fra statistikkbyråets (CBS) tettstedsfil bycode2023. Stemmer i dobbeltkonvolutt kan ikke knyttes til et tettsted og står som «utenfor». Kartet er Natural Earth 10m (world-atlas), klippet rundt Israel. Restmandatavtalene er ikke modellert, så simulatoren kan avvike med opptil to seter fra det faktiske resultatet.
+Stemmer og seter for alle lister 1949–2026 er fra Wikipedia-malen {{Election results}} på hver valgside (CC BY-SA). Stemmene per tettsted 2009–2026 er fra den sentrale valgkomiteen (CEC) via data.gov.il (datastore-API-et; 2026 fra CSV-fila på valgkomiteens resultatside til den kommer dit), og tettstedenes navn, befolkningsgruppe og koordinater er fra statistikkbyråets (CBS) tettstedsfil bycode2023. Stemmer i dobbeltkonvolutt kan ikke knyttes til et tettsted og står som «utenfor». Kartet er Natural Earth 10m (world-atlas), klippet rundt Israel. Restmandatavtalene er ikke modellert, så simulatoren kan avvike med opptil to seter fra det faktiske resultatet.
 
 ```bash
 python3 scripts/israel/hent_data.py
@@ -225,7 +225,7 @@ cd scripts/kart && npm run israel && cd ../..
 node tests/israel.test.mjs
 ```
 
-Testen sjekker at hvert valg har 120 seter, at simuleringen med reglene som gjaldt treffer innen to seter, kjente tall for 2022, partifamiliene, og at tettstedene og stemmene utenfor summerer til landstallene.
+Testen sjekker at hvert valg har 120 seter, at simuleringen med reglene som gjaldt treffer innen to seter, kjente tall for 2022 og 2026, partifamiliene, og at tettstedene og stemmene utenfor summerer til landstallene.
 
 ## Prognose: Frankrike 2027
 

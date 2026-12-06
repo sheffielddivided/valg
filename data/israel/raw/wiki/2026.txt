@@ -1,0 +1,1270 @@
+{{Short description|none}}
+{{Merge from |1=Unity (Israel) |target=2026 Israeli legislative election |afd=Unity (Israel) |date =December 2026 }}
+{{pp-semi-indef|small=yes}}
+{{Use dmy dates|date=December 2026}}
+{{Infobox legislative election
+| country = Israel
+| previous_election = [[2022 Israeli legislative election|2022]]
+| next_election = ''Next''
+| election_date = {{Start date|2026|10|27|df=y}} 
+| opinion_polls = Opinion polling for the 2026 Israeli legislative election
+| outgoing_members = List of members of the twenty-fifth Knesset
+| elected_members = List of members of the twenty-sixth Knesset
+| seats_for_election = All 120 seats in the [[Knesset]]
+| majority_seats = 61
+| turnout = 77.98% ({{increase}} 7.35pp)
+| party1 = [[Likud]]{{efn|Likud signed a merger deal with New Hope, which brought four additional seats (from the previous Knesset composition).}}
+| leader1 = [[Benjamin Netanyahu]]
+| percentage1 = 20.51
+| seats1 = 27
+| last_election1 = 36
+| party2 = [[Yashar (political party)|Yashar]]
+| leader2 = [[Gadi Eisenkot]]
+| percentage2 = 16.05
+| seats2 = 21
+| last_election2 = New
+| party3 = Together (Israel)
+| leader3 = [[Naftali Bennett]]
+| percentage3 = 9.35
+| seats3 = 12
+| last_election3 = 24
+| party4 = [[Joint List]]
+| leader4 = [[Yousef Jabareen]]
+| percentage4 = 8.80
+| seats4 = 11
+| last_election4 = 5
+| party5 = [[The Democrats (Israel)|Democrats]]
+| leader5 = [[Yair Golan]]
+| percentage5 = 6.44
+| seats5 = 8
+| last_election5 = 4
+| party6 = Ra'am
+| leader6 = [[Mansour Abbas]]
+| percentage6 = 5.93
+| seats6 = 8
+| last_election6 = 5
+| party7 = Yisrael Beiteinu
+| leader7 = [[Avigdor Lieberman]]
+| percentage7 = 5.93
+| seats7 = 7
+| last_election7 = 6
+| party8 = Otzma Yehudit
+| leader8 = [[Itamar Ben-Gvir]]
+| percentage8 = 5.74
+| seats8 = 7
+| last_election8 = 6
+| party9 = United Torah Judaism
+| leader9 = [[Ya'akov Asher]]
+| percentage9 = 5.49
+| seats9 = 7
+| last_election9 = 7
+| party10 = Shas
+| leader10 = [[Aryeh Deri]]
+| percentage10 = 5.26
+| seats10 = 6
+| last_election10 = 11
+| party11 = [[Religious Zionist Party|RZP]]–<wbr>[[Zehut]]
+| leader11 = [[Bezalel Smotrich]]
+| percentage11 = 5.11
+| seats11 = 6
+| last_election11 = 7
+| title = [[Prime Minister of Israel|Prime Minister]]
+| before_election = [[Benjamin Netanyahu]]
+| before_party = [[Likud]] ([[Thirty-seventh government of Israel|37th]])
+| after_election = [[Thirty-eighth government of Israel|TBD]]
+| after_party = 
+| map = {{Switcher
+ | [[File:2026 Israeli legislative election (results by district, bloc and vote percentage).svg|300px]]
+ | Results by district
+ | [[File:2026 Israeli election results by municipality.svg|300px]]
+ | Results by municipality}}
+}}
+
+Legislative elections were held in [[Israel]] on 27 October 2026 to elect the 120 members of the [[26th Knesset]] and determine which parties would  succeed the [[Thirty-seventh government of Israel|37th government]], which is a [[caretaker government]] led by Prime Minister [[Benjamin Netanyahu]], and would be replaced by the [[Thirty-eighth government of Israel|38th government]].
+
+The outgoing [[25th Knesset]] became the first Israeli legislature to complete its full four-year term without early dissolution since 1988, ending the prolonged [[2018–2022 Israeli political crisis|political crisis of 2018–2022]] that saw five consecutive snap elections. However, the government's tenure was marked by political turmoil, including [[2023 Israeli judicial reform protests|mass protests]] over [[2023 Israeli judicial reform|judicial reform]], the [[7 October attacks]] and the subsequent [[Gaza war]], and recurring coalition crises over [[Haredi conscription in Israel|Haredi military conscription]]. Key issues in the election campaign were national security, rising cost of living, military conscription, and crime. The election saw several new parties compete, most notably [[Yashar (political party)|Yashar]] and [[Together (Israel)|Together]], led by [[Gadi Eisenkot]] and [[Naftali Bennett]], respectively.
+
+The day of the election saw an exceptionally high [[voter turnout]] especially among Arab communities, along with allegations regarding [[election integrity]] and controversies regarding [[political violence|threats to physical security]]. Prime Minister Netanyahu's bloc alleged irregularities in the election process in the Arab communities, however these claims were largely dismissed by electoral and law enforcement officials. No party or bloc won a clear majority in the Knesset following the election, with parties in the previous government losing 11 seats, Jewish opposition parties gaining two seats and Arab parties gaining nine seats. Since the end of the election, the process of government formation among the different parties remains ongoing.
+
+== Background ==
+[[File:2026 Israeli elections.jpg|thumb|A voting booth containing official paper ballot slips of the 2026 Israeli elections]]
+{{see also|Impact of the Gaza war#Netanyahu government|Haredi conscription in Israel}}
+After the [[Thirty-sixth government of Israel|36th government]] lost its majority, [[2022 Israeli legislative election|snap elections]] were called in 2022. They resulted in [[Benjamin Netanyahu]]'s bloc gaining a majority,<ref>{{Cite news |date=3 November 2022 |title=Netanyahu bloc wins majority in Knesset, final poll results show |work=Financial Times|url=https://www.ft.com/content/539db912-d743-4cfe-a721-236c251e81ba |access-date=4 January 2023 |archive-date=4 January 2023|archive-url=https://web.archive.org/web/20230104184245/https://www.ft.com/content/539db912-d743-4cfe-a721-236c251e81ba |url-status=live}}</ref> and a [[Thirty-seventh government of Israel|government]] was successfully negotiated between [[Likud]], [[Otzma Yehudit]], [[Noam (political party)|Noam]], [[Religious Zionist Party]], [[United Torah Judaism]], and [[Shas]].<ref>{{cite web |last=Lidman |first=Melanie |date=19 October 2026 |title=A look at key parties in Israel's Oct. 27 election seen as a referendum on Netanyahu |url=https://apnews.com/article/israel-election-parties-explainer-netanyahu-e9295f7ccae3e00f373c5925d1254cd5|access-date=29 October 2026 |website=Associated Press}}</ref> The coalition was sworn in on 29 December 2022.<ref>{{Cite news |title=Benjamin Netanyahu returns as PM of Israel's most far-right gov't|url=https://www.aljazeera.com/news/2022/12/29/netanyahu-to-be-sworn-in-as-head-of-new-far-right-israeli-govt |access-date=9 November 2023 |work=[[Al Jazeera English]] |language=en |archive-date=4 January 2023 |archive-url=https://web.archive.org/web/20230104184245/https://www.aljazeera.com/news/2022/12/29/netanyahu-to-be-sworn-in-as-head-of-new-far-right-israeli-govt |url-status=live}}</ref><ref>{{Cite news |title=Benjamin Netanyahu sworn in as Israel's prime minister for sixth time |url=https://news.sky.com/story/benjamin-netanyahu-to-be-sworn-in-as-israels-prime-minister-for-sixth-time-12776103 |access-date=9 November 2023 |work=[[Sky News]] |language=en |archive-date=4 January 2023 |archive-url=https://web.archive.org/web/20230104184245/https://news.sky.com/story/benjamin-netanyahu-to-be-sworn-in-as-israels-prime-minister-for-sixth-time-12776103 |url-status=live}}</ref>
+
+In January 2023, the 37th government announced a package of proposed [[2023 Israeli judicial reform|judicial reforms]] that would have significantly changed the balance of power between the judiciary and the executive and legislative branches.<ref>{{cite news |last=Lubell |first=Maayan |title=Explainer: Israel's disputed judicial overhaul is back, what's new? |url=https://www.reuters.com/world/middle-east/israels-disputed-judicial-overhaul-is-back-whats-new-2023-07-10/ |work=[[Reuters]] |date=10 July 2023 |access-date=29 July 2026 |archive-url=https://web.archive.org/web/20251102110742/https://www.reuters.com/world/middle-east/israels-disputed-judicial-overhaul-is-back-whats-new-2023-07-10/ |archive-date=2 November 2025 |url-status=live}}</ref> The proposals triggered one of the [[2023 Israeli judicial reform protests|largest protest movements in Israeli history]], with weekly demonstrations taking place across the country for several months. Following mass protests, a nationwide general strike, and growing opposition from business leaders, military reservists and civil society organizations, Netanyahu announced in March 2023 that the legislative process would be suspended to allow negotiations with the opposition.<ref>{{cite news |title=Bibi suspends judicial overhaul after mass protests across Israel |url=https://www.axios.com/2023/03/27/netanyahu-israeli-judicial-overhaul-suspend-protests |work=[[Axios (website)|Axios]] |last=Ravid |first=Barak |date=27 March 2023 |access-date=29 July 2026 |archive-url=https://web.archive.org/web/20260729101917/https://www.axios.com/2023/03/27/netanyahu-israeli-judicial-overhaul-suspend-protests |archive-date=29 July 2026 |url-status=live}}</ref>
+
+Negotiations later broke down, and the coalition resumed advancing parts of the reform. In July 2023, the Knesset approved an amendment to ''Basic Law: The Judiciary'' preventing courts from applying the "reasonableness" standard to decisions of the government and its ministers.<ref>{{cite web |title=Israel: Legislation Abolishes Reasonableness as a Standard for Judicial Review of Government's Decisions |url=https://www.loc.gov/item/global-legal-monitor/2023-10-24/israel-legislation-abolishes-reasonableness-as-a-standard-for-judicial-review-of-governments-decisions/ |website=[[Library of Congress]] |date=24 October 2023 |access-date=29 July 2026 |archive-url=https://web.archive.org/web/20250421010723/https://www.loc.gov/item/global-legal-monitor/2023-10-24/israel-legislation-abolishes-reasonableness-as-a-standard-for-judicial-review-of-governments-decisions |archive-date=21 April 2025 |url-status=live}}</ref> On 1 January 2024, the [[Supreme Court of Israel|Supreme Court]], sitting as the High Court of Justice, ruled by an 8–7 majority that the amendment was unconstitutional and struck it down.<ref>{{cite news |title=Israel's Supreme Court overturns a key component of Netanyahu's polarizing judicial overhaul |url=https://apnews.com/article/78733a94428b8b9f2c311ee6779eba23 |work=[[Associated Press]] |last1=Federman |first1=Josef |last2=Lidman |first2=Melanie |date=1 January 2024 |access-date=29 July 2026}}</ref>
+
+Following the [[October 7 attacks]], the opposition party [[National Unity (Israel)|National Unity]] joined the government to form an emergency national unity coalition, with [[Benny Gantz]] and [[Gadi Eisenkot]] joining the newly formed [[Israeli war cabinet|war cabinet]].<ref name="toi12oct">{{Cite news |last=Keller-Lynn |first=Carrie |date=12 October 2023 |title=Knesset okays war cabinet; PM: Saturday 'most horrible day for Jews since Holocaust' |url=https://www.timesofisrael.com/knesset-okays-war-cabinet-pm-saturday-most-horrible-day-for-jews-since-holocaust/ |url-status=live |archive-url=https://web.archive.org/web/20231012222230/https://www.timesofisrael.com/knesset-okays-war-cabinet-pm-saturday-most-horrible-day-for-jews-since-holocaust/ |archive-date=12 October 2023 |access-date=28 March 2024 |work=[[The Times of Israel]]}}</ref> While the emergency coalition provided short-term stability, Netanyahu's government simultaneously faced sustained public and political pressure to resign and call for early elections.<ref>{{Cite news |date=7 November 2023 |title=Netanyahu facing resignation calls for Oct. 7 security failures, Gaza bombardment |url=https://www.cbsnews.com/video/israeli-pm-benjamin-netanyahu-facing-resignation-calls/ |access-date=9 November 2023 |work=[[CBS News]] |archive-url=https://web.archive.org/web/20240926040823/https://www.cbsnews.com/video/israeli-pm-benjamin-netanyahu-facing-resignation-calls/ |archive-date=26 September 2024 |url-status=live}}</ref><ref>{{Cite news |last=Sokol |first=Sam |date=7 November 2023 |title=Pro-Bibi Newspaper Changes Tune and Calls for His Resignation After War Ends |url=https://www.haaretz.com/israel-news/2023-11-07/ty-article/pro-bibi-newspaper-changes-tune-and-calls-for-his-resignation-after-war-ends/0000018b-a96a-dc41-af9f-eb6a2a5a0000 |access-date=9 November 2023 |work=[[Haaretz]] |language=en |archive-url=https://web.archive.org/web/20250115001501/https://www.haaretz.com/israel-news/2023-11-07/ty-article/pro-bibi-newspaper-changes-tune-and-calls-for-his-resignation-after-war-ends/0000018b-a96a-dc41-af9f-eb6a2a5a0000 |archive-date=15 January 2025 |url-status=live}}</ref><ref>{{Cite news |last=Marsden |first=Ariella |date=5 November 2023 |title=Netanyahu refusal to take responsibility for October 7 will be downfall |url=https://www.jpost.com/israel-news/article-771842 |access-date=9 November 2023 |work=[[The Jerusalem Post]] |archive-url=https://web.archive.org/web/20250425213617/https://www.jpost.com/israel-news/article-771842 |archive-date=25 April 2025 |url-status=live}}</ref><ref name="thenationalnews20231105">{{Cite news |last=Johnston |first=Holly |date=5 November 2023 |title=Poll finds the majority want Benjamin Netanyahu to resign as Israel protests spread |url=https://www.thenationalnews.com/mena/palestine-israel/2023/11/05/poll-finds-the-majority-want-benjamin-netanyahu-to-resign-as-israel-protests-spread/ |access-date=9 November 2023 |work=[[The National (Abu Dhabi)|The National]] |archive-url=https://web.archive.org/web/20250605043405/https://www.thenationalnews.com/mena/palestine-israel/2023/11/05/poll-finds-the-majority-want-benjamin-netanyahu-to-resign-as-israel-protests-spread/ |archive-date=5 June 2025 |url-status=live}}</ref> The emergency coalition eventually fractured, with [[Gideon Sa'ar]]'s [[New Hope (Israel)|New Hope]] faction splitting from National Unity and resigning from the government in March 2024 before rejoining in September<ref>{{cite web |last=Sokol |first=Sam |date=25 March 2024 |title=Gideon Sa'ar quits coalition after Netanyahu fails to appoint him to war cabinet |url=https://www.timesofisrael.com/gideon-saar-quits-coalition-after-netanyahu-fails-to-appoint-him-to-war-cabinet/ |access-date=2 April 2024 |work=[[The Times of Israel]] |archive-url=https://web.archive.org/web/20250422175034/https://www.timesofisrael.com/gideon-saar-quits-coalition-after-netanyahu-fails-to-appoint-him-to-war-cabinet/ |archive-date=22 April 2025 |url-status=live}}</ref><ref>{{cite news |title=As he officially rejoins government, Sa'ar blasts opposition for 'living in Oct. 6' |url=https://www.timesofisrael.com/as-he-officially-rejoins-government-saar-blasts-opposition-for-living-in-oct-6/ |access-date=16 August 2025 |work=[[The Times of Israel]] |date=30 September 2024 |archive-url=https://web.archive.org/web/20250327210604/https://www.timesofisrael.com/as-he-officially-rejoins-government-saar-blasts-opposition-for-living-in-oct-6/ |archive-date=27 March 2025 |url-status=live }}</ref> and ultimately agreeing in 2025 to merge with Likud.<ref>{{Cite news |date=13 March 2025 |title=Gideon Sa'ar's New Hope signs agreement to rejoin Likud in next elections |url=https://www.timesofisrael.com/gideon-saars-new-hope-signs-agreement-to-rejoin-likud-in-next-elections/ |access-date=22 March 2025 |work=[[The Times of Israel]] |language=en |archive-url=https://web.archive.org/web/20250322170728/https://www.timesofisrael.com/gideon-saars-new-hope-signs-agreement-to-rejoin-likud-in-next-elections/ |archive-date=22 March 2025 |url-status=live}}</ref><ref name="toi13aug">{{cite news |last=Sokol |first=Sam |date=13 August 2025 |title=Ruling Likud party approves merger with Gideon Sa'ar's New Hope |url=https://www.timesofisrael.com/ruling-likud-party-approves-merger-with-gideon-saars-new-hope/ |access-date=10 November 2026 |work=[[The Times of Israel]] |archive-url=https://web.archive.org/web/20250815032741/https://www.timesofisrael.com/ruling-likud-party-approves-merger-with-gideon-saars-new-hope/ |archive-date=15 August 2025 |url-status=live}}</ref> The remaining National Unity alliance formally departed the government on 9 June 2024.<ref>{{Cite news |last1=Sokol |first1=Sam |date=9 June 2024 |title=Gantz quits war government, says PM preventing 'true victory' over Hamas, urges elections |url=https://www.timesofisrael.com/urging-elections-gantz-quits-wartime-government-accuses-pm-of-botching-war-effort/ |access-date=6 July 2024 |work=[[The Times of Israel]] |language=en |archive-url=https://web.archive.org/web/20240915110135/https://www.timesofisrael.com/urging-elections-gantz-quits-wartime-government-accuses-pm-of-botching-war-effort/ |archive-date=15 September 2024 |url-status=live}}</ref> [[Otzma Yehudit]] temporarily exited the coalition in January 2025 in protest of a [[January 2025 Gaza war ceasefire|Gaza ceasefire agreement]],<ref>{{Cite news |last=Sokol |first=Sam |date=19 January 2025 |title=Otzma Yehudit exits coalition over Gaza deal, blasting it as 'victory for terrorism' |url=https://www.timesofisrael.com/otzma-yehudit-exits-coalition-over-gaza-deal-blasting-it-as-victory-for-terrorism/ |url-status=live |archive-url=https://web.archive.org/web/20260920235305/https://www.timesofisrael.com/otzma-yehudit-exits-coalition-over-gaza-deal-blasting-it-as-victory-for-terrorism/ |archive-date=20 September 2026 |access-date=19 January 2025 |work=[[The Times of Israel]]}}</ref> and rejoined in March following the agreement's collapse.<ref>{{cite news |date=21 January 2025 |url=https://www.timesofisrael.com/ben-gvirs-sway-over-law-enforcement-to-continue-despite-formal-resignation/ |title=Ben Gvir said seeking to retain influence over law enforcement, despite resigning |last1=Summers |first1=Charlie |work=The Times of Israel |access-date=22 January 2025 |archive-url=https://web.archive.org/web/20250126090658/https://www.timesofisrael.com/ben-gvirs-sway-over-law-enforcement-to-continue-despite-formal-resignation/ |archive-date=26 January 2025 |url-status=live}}</ref><ref>{{cite news |date=20 March 2025 |url=https://www.timesofisrael.com/ben-gvir-reappointed-police-minister-as-knesset-okays-his-partys-return-to-government/ |title=Ben Gvir reappointed police minister as Knesset okays his party's return to government |last1=Sokol |first1=Sam |work=[[The Times of Israel]] |access-date=24 March 2025 |archive-url=https://web.archive.org/web/20251201064533/https://www.timesofisrael.com/ben-gvir-reappointed-police-minister-as-knesset-okays-his-partys-return-to-government/ |archive-date=1 December 2025 |url-status=live}}</ref>
+
+The coalition's stability was repeatedly tested by internal ideological fractures, most notably regarding the politically volatile issue of Haredi military conscription.<ref>{{Cite news |last1=Karmel |first1=Ariela |last2=Sokol |first2=Sam |date=30 March 2026 |title=Knesset approves 2026 budget, Israel's largest ever, sending billions to Haredi institutions |url=https://www.timesofisrael.com/knesset-approves-2026-budget-israels-largest-ever-sending-billions-to-haredi-institutions/ |access-date=30 March 2026 |work=[[The Times of Israel]] |archive-url=https://web.archive.org/web/20260330011338/https://www.timesofisrael.com/knesset-approves-2026-budget-israels-largest-ever-sending-billions-to-haredi-institutions/ |archive-date=30 March 2026 |url-status=live}}</ref> The instability reached a critical phase in July 2025, when both factions of [[United Torah Judaism]] ([[Degel HaTorah]] and [[Agudat Yisrael]]) resigned from the government in protest over the stalled conscription legislation.<ref>{{Cite news |last1=Azulay |first1=Moran |last2=Freid |first2=Shilo |date=14 July 2025 |title=Degel HaTorah faction says leaving government over draft exemption law |work=[[Ynet]] |url=https://www.ynetnews.com/article/hki11u1mlgx |access-date=18 July 2025 |archive-url=https://web.archive.org/web/20250714231634/https://www.ynetnews.com/article/hki11u1mlgx |archive-date=14 July 2025}}</ref><ref>{{Cite news |title=Agudat Yisrael announces resignation from government, following Degel HaTorah's lead |date=15 July 2025 |work=[[The Times of Israel]] |url=https://www.timesofisrael.com/liveblog_entry/agudat-yisrael-announces-resignation-from-government-following-degel-hatorahs-lead/ |access-date=15 July 2025 |archive-url=https://web.archive.org/web/20250715015810/https://www.timesofisrael.com/liveblog_entry/agudat-yisrael-announces-resignation-from-government-following-degel-hatorahs-lead/ |archive-date=15 July 2025 |url-status=live}}</ref><ref>{{Cite news |title=Does UTJ's departure mean that Israel is heading to an election? - analysis |last1=Breuer |first1=Eliav |date=15 July 2025 |work=[[The Jerusalem Post]] |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-861141 |access-date=15 July 2025 |archive-url=https://web.archive.org/web/20250715175328/http://www.jpost.com/israel-news/politics-and-diplomacy/article-861141 |archive-date=15 July 2025 |url-status=live}}</ref> Shortly after, [[Shas]] also withdrew its ministers from the government, further weakening the coalition.<ref>{{Cite news |title=Shas spiritual leaders order party members to quit government |date=16 July 2025 |work=[[The Jerusalem Post]] |url=https://www.jpost.com/israel-news/article-861246 |access-date=17 July 2025 |archive-url=https://web.archive.org/web/20250717023610/https://www.jpost.com/israel-news/article-861246 |archive-date=17 July 2025 |url-status=live}}</ref><ref name="tjp17july">{{Cite news |title=Deri to remain in Netanyahu's security cabinet, Shas's Arbel rescinds resignation |date=17 July 2025 |work=[[The Jerusalem Post]] |last=Breuer |first=Eliav |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-861387 |access-date=29 July 2025 |archive-url=https://web.archive.org/web/20250723064734/https://www.jpost.com/israel-news/politics-and-diplomacy/article-861387 |archive-date=23 July 2025 |url-status=live}}</ref><ref>{{Cite news |title=UTJ lawmakers forced out as resigning ministers reclaim Knesset seats |date=17 July 2025 |work=[[The Times of Israel]] |url=https://www.timesofisrael.com/liveblog_entry/utj-lawmakers-forced-out-as-resigning-ministers-reclaim-knesset-seats/ |access-date=18 July 2025 |last=Sokol |first=Sam |archive-url=https://web.archive.org/web/20250717124212/https://www.timesofisrael.com/liveblog_entry/utj-lawmakers-forced-out-as-resigning-ministers-reclaim-knesset-seats/ |archive-date=17 July 2025 |url-status=live}}</ref> While these parties often returned to their posts or remained in the coalition to avoid toppling the government, the recurring threat of collapse became a constant feature of Netanyahu's premiership. These fractures persisted until May 2026, when legislative momentum for dissolution grew across the political spectrum.<ref name=":1">{{Cite news |last1=Sokol|first1=Sam|last2=Karmel |first2=Ariela|date=12 May 2026 |title=Haredi factions push to dissolve Knesset, increasing likelihood of slightly earlier elections|url=https://www.timesofisrael.com/haredi-factions-back-dissolving-knesset-increasing-chance-for-early-elections/|access-date=12 May 2026|work=The Times of Israel}}</ref><ref>{{Cite news |last1=Neev |first1=Keshet |date=13 May 2026 |title=Coalition submits bill to dissolve Knesset, vote expected next week |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-896113 |access-date=13 May 2026 |work=The Jerusalem Post |archive-url=https://web.archive.org/web/20260513194329/https://www.jpost.com/israel-news/politics-and-diplomacy/article-896113 |archive-date=13 May 2026 |url-status=live}}</ref><ref>{{Cite news|last1=Sokol|first1=Sam|last2=Karmel|first2=Ariela|date=20 May 2026|title=MKs advance bill to dissolve Knesset, potentially trigger slightly earlier elections|url=https://www.timesofisrael.com/mks-unanimously-advance-bill-to-dissolve-knesset-and-trigger-elections-no-date-set/|access-date=20 May 2026|work=The Times of Israel|archive-url=https://web.archive.org/web/20260520114752/https://www.timesofisrael.com/mks-unanimously-advance-bill-to-dissolve-knesset-and-trigger-elections-no-date-set/|archive-date=20 May 2026|url-status=live}}</ref> However, with the Knesset nearing the completion of its full four-year term, these efforts would have only moved the election date forward by a few weeks.<ref>{{Cite news|last1=Neev|first1=Keshet|date=1 June 2026|title=Knesset panel advances dissolution bill ahead of first reading, debates date election date|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-897969|access-date=1 June 2026|work=The Jerusalem Post|archive-url=https://web.archive.org/web/20260601143919/https://www.jpost.com/israel-news/politics-and-diplomacy/article-897969|archive-date=1 June 2026|url-status=live}}</ref><ref>{{Cite news|last1=Sokol|first1=Sam|last2=Karmel|first2=Ariela|date=2 June 2026|title=MKs advance bill to dissolve Knesset and potentially move up elections to September|url=https://www.timesofisrael.com/mks-advance-bill-to-dissolve-knesset-and-potentially-move-up-elections-to-september/|access-date=1 June 2026|work=The Times of Israel|archive-url=https://web.archive.org/web/20260602033240/https://www.timesofisrael.com/mks-advance-bill-to-dissolve-knesset-and-potentially-move-up-elections-to-september/|archive-date=2 June 2026|url-status=live}}</ref>
+
+== Date and electoral schedule ==
+The Knesset formally dissolved on 17 July 2026.<ref name="ynet16july">{{Cite news |last1=Ettinger |first1=Amir |date=16 July 2026 |title=Israel heads to election on October 27 after Knesset dissolves itself |url=https://www.ynetnews.com/article/h1nremv4gl |access-date=16 July 2026 |work=Ynet |language=en-US |archive-url=https://web.archive.org/web/20260717043903/https://www.ynetnews.com/article/h1nremv4gl |archive-date=17 July 2026 |url-status=live}}</ref> By completing its full four-year term, the 25th Knesset became the first Israeli legislature to serve its full duration without early dissolution since 1988, and the 37th government became the first to complete a full term since the [[1973 Israeli legislative election|1973 election]].<ref>{{Cite news |date=12 July 2026 |title=Election date finalized for October 27, with government set to complete full term |url=https://www.timesofisrael.com/knesset-election-set-for-october-27-with-government-set-to-complete-full-term/ |access-date=21 September 2026 |work=The Times of Israel |last1=Freiberg |first1=Nava |archive-url=https://web.archive.org/web/20261017183356/https://www.timesofisrael.com/knesset-election-set-for-october-27-with-government-set-to-complete-full-term/ |archive-date=17 October 2026 |url-status=live}}</ref>
+
+The candidate list submission began on 7 September,<ref>{{cite web|url=https://www.ynet.co.il/news/elections2026/article/hkvatl5ome|title=הרבה מפלגות, מעט אותיות: הקרב הסמוי לקראת הגשת הרשימות|work=ynet|date=6 September 2026|access-date=18 October 2026|first=Amir|last=Etinger|lang=he-IL|archive-url=https://web.archive.org/web/20261019071210/https://www.ynet.co.il/news/elections2026/article/hkvatl5ome|archive-date=19 October 2026|url-status=live}}</ref><ref>{{cite web|url=https://www.maariv.co.il/news/politics/article-1371157|title=בחירות 2026: אלה האותיות של המפלגות שתשימו בקלפי|date=27 September 2026|work=Maariv|access-date=18 October 2026|first=Nahum|last=Perry|lang=he-IL|archive-url=https://web.archive.org/web/20261019011203/https://www.maariv.co.il/news/politics/article-1371157|archive-date=19 October 2026|url-status=live}}</ref> with the deadline the next day, 8 September,<ref>{{cite web |title=These Are the Candidates on the Final Knesset Slates for Israel's Main Parties Ahead of the October Election |url=https://www.haaretz.com/israel-news/elections/2026-09-08/ty-article/.premium/parties-submit-final-knesset-slates-for-israels-october-27-election/000001a0-8212-d3bd-adf3-92b331370000|website=[[Haaretz]] |access-date=24 September 2026|date=8 September 2026}}</ref> while the [[Apparentment#Israel|surplus-vote agreements]] deadline was 16 October.<ref>{{cite web|title=Pressure intensifies on Israel's smaller parties to merge or drop out of race|url=https://www.jns.org/news/israel-news/pressure-intensifies-on-israels-smaller-parties-to-merge-or-drop-out-of-race|website=[[Jerusalem News Syndicate]]|access-date=20 September 2026|date=6 September 2026|last1=Israel|first1=David|archive-url=https://web.archive.org/web/20260920153232/https://www.jns.org/news/israel-news/pressure-intensifies-on-israels-smaller-parties-to-merge-or-drop-out-of-race|archive-date=20 September 2026|url-status=live}}</ref>
+
+Voting at [[diplomatic missions]] began on 15 October,<ref>{{cite web|title=First Israeli ballots cast as diplomats vote abroad from New Zealand to New York|url=https://www.jpost.com/israel-election-2026/article-911747|website=[[The Jerusalem Post]]|access-date=15 October 2026|date=15 October 2026|last1=Glick|first1=Aaron|archive-url=https://web.archive.org/web/20261015033928/https://www.jpost.com/israel-election-2026/article-911747|archive-date=15 October 2026|url-status=live}}</ref> with an eligible pool of 4,800 voters,<ref>{{cite web|title=Israel's 2026 election gets underway abroad: 101 polling stations from New Zealand to California|url=https://www.ynetnews.com/article/sk2wclyhme|website=[[ynet]]|access-date=17 October 2026|date=15 October 2026|last1=Eichner|first1=Itamar|archive-url=https://web.archive.org/web/20261017090110/https://www.ynetnews.com/article/sk2wclyhme|archive-date=17 October 2026|url-status=live}}</ref> and ended the following day, with a turnout of 86 percent, 17 points higher than the previous election.<ref>{{cite web|title=Israeli emissaries abroad end voting, with turnout 17 percentage points higher than 2022|url=https://www.timesofisrael.com/israeli-emissaries-abroad-end-voting-with-turnout-17-percentage-points-higher-than-2022/|website=[[The Times of Israel]]|access-date=17 October 2026|date=16 October 2026|last1=Schneider|first1=Tal|archive-url=https://web.archive.org/web/20261017131532/https://www.timesofisrael.com/israeli-emissaries-abroad-end-voting-with-turnout-17-percentage-points-higher-than-2022/|archive-date=17 October 2026|url-status=live}}</ref> 
+
+Election day in Israel was 27 October.<ref>{{cite web |title=Israelis delivered an inconclusive election result. Cue the wishful thinking|url=https://www.timesofisrael.com/israelis-delivered-an-inconclusive-election-result-cue-the-wishful-thinking/|website=[[The Times of Israel]] |access-date=27 October 2026|date=28 October 2026|last1=Sales|first1=Ben}}</ref> The official results were confirmed on 4 November.<ref>{{cite web|title=Israel vote results confirmed as election commission rejects fraud claims|url=https://www.aljazeera.com/news/2026/11/4/israel-vote-results-confirmed-as-election-commission-rejects-fraud-claims|website=[[Al Jazeera English]]|access-date=11 November 2026|date=4 November 2026}}</ref> The new Knesset was sworn in on 10 November.<ref name="tjp10nov">{{cite web|title=WATCH: Israel's 26th Knesset sworn in as Eisenkot's bloc moves to assert control|url=https://www.jpost.com/israel-election-2026/article-914409|work=The Jerusalem Post|access-date=11 November 2026|date=10 November 2026|last1=Neev|first1=Keshet|last2=Davidov|first2=Jonah}}</ref>
+
+== Electoral system ==
+{{further|Elections in Israel}}
+
+The 120 seats in the [[Knesset]] are elected by [[closed list]] [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election is 3.25%.<ref>{{cite news|title=With Bader-Ofer method, not every ballot counts|url=https://www.jpost.com/Israel-Elections/With-Bader-Ofer-method-not-every-ballot-counts-394027|work=[[The Jerusalem Post]]|last=Harkov|first=Lahav|date=16 March 2014|access-date=9 November 2023|archive-date=11 May 2019|archive-url=https://web.archive.org/web/20190511083829/https://www.jpost.com/Israel-Elections/With-Bader-Ofer-method-not-every-ballot-counts-394027|url-status=live}}</ref>
+
+=== Expatriate voting and eligibility dispute ===
+Because Israeli law does not permit absentee voting at embassies for ordinary citizens, participation requires physical travel.<ref name="jpost0831">{{cite news |last=Sharabi |first=Meital |date=31 August 2026 |title=57 days until elections: Israelis abroad are already filling flights to Israel |work=[[The Jerusalem Post]] |url=https://www.jpost.com/travel/article-907121 |access-date=7 September 2026 |archive-url=https://web.archive.org/web/20260905054613/https://www.jpost.com/travel/article-907121 |archive-date=5 September 2026 |url-status=live}}</ref> Ahead of the vote, more than 33,000 expatriates registered with the nonpartisan Fly&Vote initiative,<ref name="jpost0831" /> drawing threats of legal action from Prime Minister Netanyahu over concerns they would lean opposition.<ref name="toi0831">{{cite web |title=33,000 Israeli expats seeking to return for vote, nonprofit says as it offers flights |work=[[The Times of Israel]] |date=31 August 2026 |url=https://www.timesofisrael.com/liveblog_entry/33000-israeli-expats-seeking-to-return-for-vote-nonprofit-says-as-it-offers-flights/ |access-date=7 September 2026 |archive-url=https://web.archive.org/web/20260909061911/https://www.timesofisrael.com/liveblog_entry/33000-israeli-expats-seeking-to-return-for-vote-nonprofit-says-as-it-offers-flights/ |archive-date=9 September 2026 |url-status=live}}</ref> Separately, a High Court petition by some 100 expats, removed from voter registries under the Interior Ministry's "Code 51" non-resident designation,<ref name="jta0828">{{cite news |last=Mozgovaya |first=Natasha |date=28 August 2026 |title=Israeli expats push for voting rights in Oct. 27 election |work=[[Jewish Telegraphic Agency]] |url=https://www.jta.org/2026/08/28/israel/israeli-expats-push-for-voting-rights-in-oct-27-election |access-date=7 September 2026 |archive-url=https://web.archive.org/web/20260907175551/https://www.jta.org/2026/08/28/israel/israeli-expats-push-for-voting-rights-in-oct-27-election |archive-date=7 September 2026 |url-status=live}}</ref> was unanimously dismissed on procedural grounds on 2 September 2026.<ref name="jta0906">{{cite news |last=Danan |first=Deborah |date=6 September 2026 |title=Israeli expats voting case dismissed by Israel's High Court |work=[[Jewish Telegraphic Agency]] |url=https://www.jta.org/2026/09/06/israel/israeli-expats-voting-case-dismissed-by-israels-high-court |access-date=7 September 2026 |archive-url=https://web.archive.org/web/20260907013531/https://www.jta.org/2026/09/06/israel/israeli-expats-voting-case-dismissed-by-israels-high-court |archive-date=7 September 2026 |url-status=live}}</ref><ref name="bagatz">{{cite web |title=בג"ץ 78862-08-26: אילנה מיטמן ואח' נ. שר הפנים – משרד הפנים |trans-title=HCJ 78862-08-26: Ilana Mittman et al. v. Minister of Interior |language=he-IL |date=2 September 2026 |url=https://bagats.org.il/judgments/%D7%94%D7%A2%D7%9C%D7%99%D7%95%D7%9F/78862-08-26.html |work=Supreme Court of Israel |access-date=7 September 2026 |archive-url=https://web.archive.org/web/20260908025608/https://bagats.org.il/judgments/%D7%94%D7%A2%D7%9C%D7%99%D7%95%D7%9F/78862-08-26.html |archive-date=8 September 2026 |url-status=live}}</ref>
+
+=== Surplus-vote agreements ===
+Two parties can sign a [[Apparentment#Israel|surplus-vote agreement]] that allows them to compete for leftover seats as if they were running together on the same list. The [[D'Hondt method|Bader–Ofer (D'Hondt) method]] slightly favours larger lists, meaning that alliances are more likely to receive leftover seats than parties would be individually. If the alliance receives leftover seats, the Bader–Ofer calculation is applied again, to determine how the seats are divided among the two allied lists.<ref>{{Cite web |title=The Distribution of Knesset Seats Among the Lists—the Bader-Offer Method |url=https://www.knesset.gov.il/lexicon/eng/seats_eng.htm |url-status=dead |archive-url=https://web.archive.org/web/20190402221447/https://www.knesset.gov.il/lexicon/eng/seats_eng.htm |archive-date=2 April 2019 |access-date= |website=[[Knesset]]}}</ref> The following parties signed surplus vote-sharing agreements for the 2026 election:
+* [[Together (Israel)|Together]] and [[Yisrael Beiteinu]]<ref name="tjp10sept"/>
+* [[Yashar (political party)|Yashar]] and [[The Democrats (Israel)|The Democrats]]<ref name="tjp10sept">{{cite news |last1=Neev |first1=Keshet |last2=Perets |first2=Shir |date=10 September 2026 |title=Bennett-Liberman, Eisenkot-Golan: Opposition parties sign surplus vote-sharing agreement |work=The Jerusalem Post |url=https://www.jpost.com/israel-election-2026/article-908296 |access-date=10 September 2026 |archive-url=https://web.archive.org/web/20260910141837/https://www.jpost.com/israel-election-2026/article-908296 |archive-date=10 September 2026 |url-status=live}}</ref>
+* [[Joint List]] and [[Ra'am]]<ref>{{cite news |date=12 September 2026 |title=Joint List and Ra'am sign surplus-vote deal ahead of Oct. 27 elections |work=The Times of Israel |url=https://www.timesofisrael.com/liveblog_entry/joint-list-and-raam-sign-surplus-vote-deal-ahead-of-oct-27-elections/ |access-date=12 September 2026 |archive-url=https://web.archive.org/web/20260913021014/https://www.timesofisrael.com/liveblog_entry/joint-list-and-raam-sign-surplus-vote-deal-ahead-of-oct-27-elections/ |archive-date=13 September 2026 |url-status=live}}</ref>
+* [[Likud]] and [[Religious Zionist Party|RZP]]–[[Zehut]]<ref>{{Cite web |date=6 October 2026 |title=Likud and Religious Zionism sign surplus-vote agreement |url=https://www.timesofisrael.com/liveblog_entry/likud-and-religious-zionism-sign-surplus-vote-agreement/ |access-date=7 October 2026 |website=The Times of Israel |archive-url=https://web.archive.org/web/20261008060628/https://www.timesofisrael.com/liveblog_entry/likud-and-religious-zionism-sign-surplus-vote-agreement/ |archive-date=8 October 2026 |url-status=live}}</ref>
+* [[Shas]] and [[United Torah Judaism]]<ref>{{Cite web |last1=Neev |first1=Keshet |date=11 October 2026 |title=Shas, UTJ sign surplus vote-sharing deal, pledge cooperation in next Knesset |url=https://www.jpost.com/israel-election-2026/article-911320 |access-date=11 October 2026 |website=The Jerusalem Post |archive-url=https://web.archive.org/web/20261011131027/https://www.jpost.com/israel-election-2026/article-911320 |archive-date=11 October 2026 |url-status=live}}</ref>
+* [[Brit Olam]] and Fixing the Electoral and Governing System<ref>{{cite web |date=19 October 2026 |title=הודעה על התקשרויות בין רשימות המועמדים – ילקוט הפרסומים, חוברת 15045, עמ' 1098, מיום 19 באוקטובר 2026 |url=https://www.gov.il/BlobFolder/guide/candidates-lists-26/he/yp15045.pdf |work=Central Elections Committee |access-date=23 October 2026 |language=he-IL}}</ref>
+
+== Political parties ==
+
+=== Factions before the election ===
+{{see also|List of political parties in Israel}}
+The following table displays the composition of the 25th Knesset at its dissolution on 17 July 2026:
+{| class="wikitable"
+! colspan="3" |Faction
+! colspan="2" |Party
+!Ideology
+!Leader
+!Members
+!Status
+|-
+|bgcolor={{party color|Likud}}|
+|[[File:Likud_Logo.svg|60x60px]]
+| colspan="3" | [[Likud]]
+|{{ubl|class=nowrap|[[Conservatism]] ([[Conservatism in Israel|Israeli]])|[[Zionism]]|[[Right-wing populism]]}}
+|{{Center|[[Benjamin Netanyahu]]}}
+|{{Center|32}}
+|style="background: #BFD;"|{{Center|Governing coalition}}
+|-
+|bgcolor={{party color|Yesh Atid}}|
+|[[File:YeshAtidLogo.svg|60x60px]]
+| colspan="3" | [[Yesh Atid]]
+|{{ubl|[[Liberalism]] ([[Liberalism in Israel|Israeli]])|[[Liberal Zionism]]|[[Secularism]]}}
+|{{Center|[[Yair Lapid]]}}
+|{{Center|24}}
+|style="background: #FFE3E3;"|{{Center|Opposition}}
+|-
+|bgcolor={{party color|Shas}}|
+|[[File:Shas_logo.png|60x60px|class=skin-invert-image]]
+| colspan="3" | [[Shas]]
+|{{ubl|[[Haredi Judaism|Haredi]] [[Sephardic Jews|Sephardic]]/<wbr/>[[Mizrahi Jews|Mizrahi]] interests|[[Religious conservatism]]|[[Social conservatism]]}}
+|{{Center|[[Aryeh Deri]]}}
+|{{Center|11}}
+|style="background: #BFD;"|{{Center|Governing coalition}}
+|-
+|style="background:{{party color|National Unity (Israel)}};"|
+|[[File:Blue_and_White_logo_2021.svg|60x60px]]
+|[[National Unity (Israel)|National Unity]]{{efn|After National Unity dissolved in July 2025, [[Benny Gantz]] renamed the faction name to "Blue and White-National Unity" to preserve the alliance's name.<ref>{{cite web |url=https://www.jpost.com/israel-news/article-859662 |title='We are all Blue and White': Gantz reverts National Unity party name after Eisenkot departure |work=[[The Jerusalem Post]] |date=1 July 2025 |access-date=18 October 2026 |archive-url=https://web.archive.org/web/20261018044426/https://www.jpost.com/israel-news/article-859662 |archive-date=18 October 2026 |url-status=live }}</ref><ref>{{cite web |url=https://www.timesofisrael.com/liveblog_entry/knesset-panel-approves-changing-name-of-gantzs-party-to-blue-and-white-national-unity/ |title=Knesset panel approves changing name of Gantz's party to Blue and White-National Unity |date=7 July 2025 |work=[[The Times of Israel]] |access-date=26 August 2025 |archive-url=https://web.archive.org/web/20250818163452/https://www.timesofisrael.com/liveblog_entry/knesset-panel-approves-changing-name-of-gantzs-party-to-blue-and-white-national-unity/ |archive-date=18 August 2025 |url-status=live }}</ref> }}
+|style="background:{{party color|National Unity (Israel)}};"|
+|[[Blue and White (political party)|Blue and White]]
+|{{ubl|[[Liberalism]] ([[Liberalism in Israel|Israeli]])|[[Liberal Zionism]]}}
+|{{Center|[[Benny Gantz]]}}
+|{{Center|8}}
+|style="background:#FFE3E3;"|{{Center|Opposition}}
+|-
+|bgcolor={{party color|Otzma Yehudit}}|
+|[[File:Otzma_Yehudit_2021_logo.svg|60x60px]]
+| colspan="3" | [[Otzma Yehudit]]
+|{{ubl|[[Kahanism]]|[[Ultranationalism]]}}
+|{{Center|[[Itamar Ben-Gvir]]}}
+|{{Center|7}}
+|style="background: #BFD;"|{{Center|Governing coalition}}
+|-
+|rowspan="2" style="background:{{party color|United Torah Judaism}};"|
+| rowspan="2" |[[File:Yahadut_HaTorah_logo.png|60x60px]]
+| rowspan="2" |[[United Torah Judaism]]
+|style="background:{{party color|Degel HaTorah}};"|
+|[[Degel HaTorah]]
+| rowspan="2" |{{ubl|class=nowrap|[[Haredi Judaism|Haredi]]-[[Ashkenazi]] interests|[[Religious conservatism]]|[[Social conservatism]]}}
+| rowspan="2" |{{Center|[[Moshe Gafni]]}}
+|rowspan="2"|{{Center|7}}
+|rowspan="2" style="background: #FFE3E3;"|{{Center|Opposition}}
+|-
+|style="background:{{party color|Agudat Yisrael}};"|
+|[[Agudat Yisrael]]
+|-
+|bgcolor={{party color|Religious Zionist Party}}|
+|[[File:Religious_Zionist_Party_logo_2026.png|60x60px]]
+| colspan="3" | [[Religious Zionist Party]]
+|{{ubl|[[Religious Zionism]]|[[Ultraconservatism]]|[[Ultranationalism ]]}}
+|{{Center|[[Bezalel Smotrich]]}}
+|{{Center|6}}
+|style="background: #BFD;"|{{Center|Governing coalition}}
+|-
+|bgcolor={{party color|Yisrael Beiteinu}}|
+|
+| colspan="3" | [[Yisrael Beiteinu]]
+|{{ubl|[[Secular Zionism]]|[[Russian Jews in Israel|Russian Jewish]] interests}}
+|{{Center|[[Avigdor Lieberman]]}}
+|{{Center|6}}
+|style="background: #FFE3E3;"|{{Center|Opposition}}
+|-
+|bgcolor={{party color|Ra'am}};"|
+|[[File:Raam_logo_2021.svg|60x60px]]
+| colspan="3" | [[Ra'am]]
+|{{ubl|[[Islamism]]|[[Social conservatism]]}}
+|{{Center|[[Mansour Abbas]]}}
+|{{Center|5}}
+|style="background: #FFE3E3;"|{{Center|Opposition}}
+|-
+|rowspan="2" style="background:{{party color|Hadash–Ta'al}};"|
+| rowspan="2" |[[File:Logo_Hadash_Ta'al.png|60x60px]]
+| rowspan="2" |[[Hadash–Ta'al]]
+|style="background:{{party color|Hadash}};"|
+|[[Hadash]]
+| rowspan="2" |{{ubl|[[Israeli Arab]] interests|[[Secularism]]|[[Socialism]]}}
+| rowspan="2" |{{Center|[[Ayman Odeh]]}}
+|rowspan="2"|{{Center|5}}
+|rowspan="2" style="background:#FFE3E3;"|{{Center|Opposition}}
+|-
+|style="background:{{party color|Ta'al}};"|
+|[[Ta'al]]
+|-
+|style="background:{{party color|Israeli Labor Party}};"|
+|[[File:The_Democrats_(Israel)_logo_2026.svg|60x60px]]
+|[[Israeli Labor Party|Labor]]
+|style="background:{{party color|The Democrats (Israel)}};"|
+|[[The Democrats (Israel)|The Democrats]]{{efn|Although the [[Israeli Labor Party]] and [[Meretz]] (which was not represented in the Knesset) merged to form the Democrats already in 2024, a request to rename the faction accordingly was denied by the Knesset's [[House Committee (Israel)|House Committee]] in February 2025.<ref name="tjp25feb">{{cite news |url=https://www.jpost.com/israel-news/article-843691 |title=Coalition denies Labor Party's bid to change name to The Democrats |date=25 February 2025 |access-date=27 July 2026 |work=[[The Jerusalem Post]] |last1=Rubin |first1=Bentzi |last2=Breuer |first2=Eliav |archive-url=https://web.archive.org/web/20260731070921/https://www.jpost.com/israel-news/article-843691 |archive-date=31 July 2026 |url-status=live}}</ref>}}
+|{{ubl|[[Social democracy]]|[[Liberal Zionism]]{{efn|name=Zionism|The Democrats were founded by the merger of two [[labor Zionist]] parties, Israeli Labor Party and Meretz, but The Democrats define themselves as "liberal-democratic Zionist", not officially "labor Zionism".<ref name="toi30june">{{cite news |title=Labor and Meretz merge into a united "liberal-democratic Zionist party": The Democrats |url=https://www.timesofisrael.com/labor-and-meretz-merge-into-united-liberal-democratic-zionist-party-the-democrats/ |access-date=22 May 2025 |work=[[The Times of Israel]] |date=30 June 2024 |first=Sam |last=Sokol |quote=In a joint statement, the new left-wing party said that the merger was “not a ‘technical bloc,’ but rather a historic process that produced, finally, one large and united party, a liberal-democratic Zionist party that will be a political home for a large part of the Israeli population.” |archive-url=https://web.archive.org/web/20250320000048/https://www.timesofisrael.com/labor-and-meretz-merge-into-united-liberal-democratic-zionist-party-the-democrats/ |archive-date=20 March 2025 |url-status=live}}</ref>}}}}
+|{{Center|[[Yair Golan]] (of party)<br/>[[Efrat Rayten]] (of faction)}}<!---This refers to the leadership at the date of the Knesset's dissolution. Merav Michaeli was no longer the leader of the Israeli Labor Party or of its parliamentary faction on 17 July 2026; she was succeeded by Yair Golan, who is not an MK, as party leader, and by Efrat Rayten as faction leader.--->
+|{{Center|4}}
+|style="background: #FFE3E3;"|{{Center|Opposition}}
+|-
+|bgcolor={{party color|New Hope (Israel)}}|
+|[[File:Yamin Mamlakhti.png|60x60px]]
+| colspan="3" | [[New Hope (Israel)|New Hope]]{{efn|New Hope and Likud signed a merger agreement in 2025,<ref name="toi13aug"/> and candidates from New Hope were placed alongside Likud candidates on the [[Party lists for the 2026 Israeli legislative election|2026 election party list]].<ref name=":4"/>}}
+|{{ubl|[[National liberalism]]|[[Economic liberalism]]|[[Zionism]]}}
+|{{Center|[[Gideon Sa'ar]]}}
+|{{Center|4}}
+|style="background: #BFD;"|{{Center|Governing coalition}}
+|-
+|bgcolor={{party color|Noam (political party)}}|
+|[[File:Logo_Noam.png|60x60px]]
+| colspan="3" | [[Noam (political party)|Noam]]
+|{{ubl|[[Religious Zionism]]|[[Religious conservatism]]|[[Fundamentalism]]}}
+|{{Center|[[Avi Maoz]]}}
+|{{Center|1}}
+|style="background: #D3D3D3;"|{{Center|Unaffiliated}}
+|}
+
+=== Outgoing members ===
+The table below lists all members of the Knesset (MKs) who did not stand for re-election.
+
+{| class="wikitable sortable mw-collapsible mw-collapsed" style="font-size: 95%;"
+|+style="white=space:nowrap;" |List of retiring members of the 25th Knesset
+|-
+! colspan="2" |Party
+!Name
+!Year first elected
+!Date announced
+|-
+! rowspan="5" style="background:{{party color|Blue and White (political party)}};" |
+| rowspan="5" |[[Blue and White (political party)|Blue and White]]
+|[[Yael Ron Ben-Moshe]]
+|[[2020 Israeli legislative election|2020]]
+|26 August 2026<ref name="GantzErdan"/>{{efn|name=fn1|The candidate announced their retirement from the party and did not appear on any other party's [[electoral list]].}}
+|-
+|[[Michael Biton]]
+|[[April 2019 Israeli legislative election|2019]]
+|8 September 2026<ref>{{Cite web |date=8 September 2026 |script-title=he:כחול לבן בראשות גנץ הגישה רשימה, הנדל קרא לה לפרוש |url=https://www.davar1.co.il/696470/ |access-date=9 September 2026 |website=Davar |language=he-IL |archive-url=https://web.archive.org/web/20260909103457/https://www.davar1.co.il/696470/ |archive-date=9 September 2026 |url-status=live}}</ref>
+|-
+|[[Benny Gantz]]
+|[[April 2019 Israeli legislative election|2019]]
+|19 October 2026<ref name="Website-1" />{{efn|name=fn10|As part of [[Blue and White (political party)|Blue and White]]'s withdrawal from the election}}
+|-
+|[[Alon Schuster]]
+|[[April 2019 Israeli legislative election|2019]]
+|19 October 2026<ref name="Website-1" />{{efn|name=fn10|As part of [[Blue and White (political party)|Blue and White]]'s withdrawal from the election}}
+|-
+|[[Pnina Tamano-Shata]]
+|[[2013 Israeli legislative election|2013]]
+|19 October 2026<ref name="Website-1" />{{efn|name=fn10|As part of [[Blue and White (political party)|Blue and White]]'s withdrawal from the election}}
+|-
+!style="background:{{party color|The Democrats (Israel)}};" |
+|[[The Democrats (Israel)|Democrats]]{{efn|Michaeli was elected to the Knesset as a member of the [[Israeli Labor Party]].}}
+|[[Merav Michaeli]]
+|[[2013 Israeli legislative election|2013]]
+|7 December 2023<ref>{{Cite web |date=7 December 2023 |script-title=he:מרב מיכאלי פורשת ממפלגת העבודה - ומקדימה את הפריימריז |url=https://www.calcalist.co.il/local_news/article/hygubmjia |access-date=3 July 2024 |website=Calcalist |language=he-IL |archive-url=https://web.archive.org/web/20240917183513/https://www.calcalist.co.il/local_news/article/hygubmjia |archive-date=17 September 2024 |url-status=live}}</ref>
+|-
+! rowspan="3" style="background:{{party color|Hadash–Ta'al}};" |
+| rowspan="3" |[[Hadash–Ta'al]]
+|[[Ayman Odeh]]
+|[[2015 Israeli legislative election|2015]]
+|16 May 2023<ref>{{Cite news |last=Halabi |first=Einav |date=16 May 2023 |script-title=he:איימן עודה פורש מהחיים הפוליטיים: "לא אתמודד לכנסת הבאה" |url=https://www.ynet.co.il/news/article/hj2jpv11sn |access-date=3 July 2024 |work=Ynet |language=he-IL |archive-url=https://web.archive.org/web/20240801184342/https://www.ynet.co.il/news/article/hj2jpv11sn |archive-date=1 August 2024 |url-status=live}}</ref>
+|-
+|[[Aida Touma-Suleiman]]
+|[[2015 Israeli legislative election|2015]]
+|16 May 2026<ref name="walla16may">{{Cite web |date=16 May 2026 |title=במקום איימן עודה: חד"ש בחרה בד"ר יוסף ג'בארין ליו"ר המפלגה - וואלה חדשות |url=http://news.walla.co.il/item/3838499 |access-date=16 May 2026 |website=Walla |language=he-IL |archive-url=https://web.archive.org/web/20260516113054/https://news.walla.co.il/item/3838499 |archive-date=16 May 2026 |url-status=live}}</ref>{{Efn|No official announcement was made. Suleiman did not seek re-nomination at her party's primary conference, held 16 May 2026.}}
+|-
+|[[Samir Bin Said]]
+|2025{{efn|Entered the Knesset as part of a rotation agreement between Hadash and Ta'al, following the resignation of [[Youssef Atauna]]}}
+|8 September 2026<ref>{{Cite web |script-title=ar:بعد انتقاده اللاذع وطلب انتسابه للجبهة.. النائب بن سعيد حول الأزمة مع الطيبي: 'تعلمت منه الكثير لكن لديّ مآخذ عليه' |url=http://panet.com/story/4282132 |access-date=1 October 2026 |website=Panet |language=ar |archive-url=https://web.archive.org/web/20261001230427/https://panet.com/story/4282132 |archive-date=1 October 2026 |url-status=live}}</ref><ref>{{Cite web |script-title=he:הרשימה המשותפת |url=https://www.gov.il/he/pages/hareshima-hameshutefet_list35 |access-date=1 October 2026 |website=Government of Israel}}</ref>{{efn|name=fn1}}
+|-
+! rowspan="2" style="background:{{party color|New Hope (Israel)}};" |
+| rowspan="2" |[[New Hope (Israel)|New Hope]]
+|[[Michel Buskila]]
+|2022{{efn|Became a member of the Knesset following the resignation of six members of the New Hope list between June 2021 and August 2022}}
+|8 September 2026<ref name=":4" />{{efn|name=fn4|Did not appear on Likud's electoral list}}
+|-
+|[[Akram Hasson]]
+|2012{{efn|Entered the Knesset following the death of [[Gideon Ezra]]}}
+|8 September 2026<ref name=":4" />{{efn|name=fn4}}
+|-
+!rowspan= "7" style="background:{{party color|Likud}};" |
+|rowspan="7" |[[Likud]]
+|[[Galit Distel-Atbaryan]]
+|[[2021 Israeli legislative election|2021]]
+|25 May 2026<ref>{{Cite web |last=Baruch |first=Hezki |date=25 May 2026 |title=MK Galit Distel-Atbaryan announces she will not run for Knesset in next elections |url=https://www.israelnationalnews.com/news/427576 |access-date=25 May 2026 |website=[[Arutz Sheva]] |archive-url=https://web.archive.org/web/20260530115232/https://www.israelnationalnews.com/news/427576 |archive-date=30 May 2026 |url-status=live}}</ref>
+|-
+|[[Eliyahu Revivo]]
+|[[2022 Israeli legislative election|2022]]
+|13 August 2026<ref>{{Cite web |last=Azulay |first=Moran |date=13 August 2026 |script-title=he:ח"כ אליהו רביבו הודיע שלא יתמודד בפריימריז |url=https://www.ynet.co.il/news/article/ryvo7gjimg |access-date=13 August 2026 |website=[[Ynet]] |archive-url=https://web.archive.org/web/20260813101543/https://www.ynet.co.il/news/article/ryvo7gjimg|archive-date=13 August 2026|url-status=live}}</ref>
+|-
+|[[Moshe Passal]]
+|2023{{efn|Entered the Knesset following the resignation of [[Galit Distel-Atbaryan]], who later returned to the Knesset under the [[Norwegian Law (Israel)|Norwegian Law]].}}
+|13 August 2026<ref>{{Cite web |script-title=he:"השריונים מקשים": ח"כ אליהו רביבו לא יתמודד בפריימריז בליכוד {{!}} חדשות 13 |url=https://13tv.co.il/item/news/politics/politics/oeddv-905309925/ |access-date=8 September 2026 |website=רשת 13 |language=he-IL |archive-url=https://web.archive.org/web/20260910170229/https://13tv.co.il/item/news/politics/politics/oeddv-905309925/ |archive-date=10 September 2026 |url-status=live}}</ref>
+|-
+|[[Tsega Melaku]]
+|2023{{efn|Entered the Knesset following the resignation of [[Ofir Akunis]].}}
+|14 August 2026<ref>{{Cite news |last=Azulay |first=Moran |date=14 August 2026 |script-title=he:ח"כ צגה מלקו פרשה מהפריימריז; גורמים בליכוד גיששו עם פנינה תמנו-שטה |url=https://www.ynet.co.il/news/article/bkg11uuh8ge |access-date=8 September 2026 |work=[[Ynet]] |language=he-IL |archive-url=https://web.archive.org/web/20260909012653/https://www.ynet.co.il/news/article/bkg11uuh8ge |archive-date=9 September 2026 |url-status=live}}</ref>
+|-
+|[[Yuli Edelstein]]
+|[[1996 Israeli general election|1996]]
+|4 September 2026<ref>{{Cite news |last=Azulay |first=Moran |date=4 July 2026 |script-title=he:יולי אדלשטיין מודיע רשמית: "לא אתמודד בפריימריז לליכוד" |url=https://www.ynet.co.il/news/article/h1l7kaixfg |access-date=29 September 2026 |work=[[Ynet]] |language=he-IL |archive-url=https://web.archive.org/web/20260704183906/https://www.ynet.co.il/news/article/h1l7kaixfg |archive-date=4 July 2026 |url-status=live}}</ref><ref>{{Cite web |script-title=he:גלעד ארדן הודיע: מפלגת "האחדות" בראשותי לא תתמודד בבחירות הקרובות |url=https://www.kan.org.il/content/kan-news/politic/live-1095963/ |access-date=29 September 2026 |website=[[Kan 11]] |language=he-IL}}</ref>{{efn|name=fn2|Edelstein announced his retirement from Likud, and joined [[Unity (Israel)|Unity]], which dropped out of the election on 4 September. He did not appear on any other party's [[electoral list]].}}
+|-
+|[[Eli Dellal]]
+|[[2022 Israeli legislative election|2022]]
+|8 September 2026<ref name=":4">{{Cite web |script-title=he:הליכוד בהנהגת בנימין נתניהו לראשות הממשלה |url=https://www.gov.il/he/pages/halikud-tikvahadasha_iist29 |access-date=29 September 2026 |website=Government of Israel |language=he-IL}}</ref>{{efn|name=fn3|Participated in Likud's internal primary elections but did not appear on the final list}}
+|-
+|[[Nissim Vaturi]]
+|[[2020 Israeli legislative election|2020]]
+|8 September 2026<ref name=":4" />{{efn|name=fn3}}
+|-
+!style="background:{{party color|Otzma Yehudit}};" |
+|[[Otzma Yehudit]]
+|[[Zvika Fogel]]
+|[[2022 Israeli legislative election|2022]]
+|6 September 2026<ref>{{Cite news |last=Ettinger |first=Amir |date=6 September 2026 |script-title=he:נדחק לאחור - ופורש: יו"ר הוועדה לביטחון לאומי מחוץ לרשימה של בן גביר |url=https://www.ynet.co.il/news/elections2026/article/hy0t001iogl |access-date=6 September 2026 |work=[[Ynet]] |language=he-IL |archive-url=https://web.archive.org/web/20260906141255/https://www.ynet.co.il/news/elections2026/article/hy0t001iogl |archive-date=6 September 2026 |url-status=live}}</ref>
+|-
+! rowspan="3" style="background:{{party color|Religious Zionist Party}};" |
+| rowspan="3" |[[Religious Zionist Party|Religious Zionist]]
+|[[Ofir Sofer]]
+|[[April 2019 Israeli legislative election|2019]]
+|15 July 2026<ref>{{Cite news |last1=אזולאי |first1=מורן |last2=אזולאי |first2=מורן |date=15 July 2026 |script-title=he:גם השר אופיר סופר פורש: "ישראל חייבת לבצר את ביטחונה" |url=https://www.ynet.co.il/news/article/byyt2xrvmg |access-date=15 July 2026 |work=[[Ynet]] |language=he-IL |archive-url=https://web.archive.org/web/20260715160626/https://www.ynet.co.il/news/article/byyt2xrvmg |archive-date=15 July 2026 |url-status=live}}</ref>
+|-
+|[[Moshe Solomon]]
+|[[2022 Israeli legislative election|2022]]
+|16 July 2026<ref>{{Cite web|last=Baruch|first=Hezki|date=16 July 2026|title=Another Religious Zionist MK announces exit from party|url=https://www.israelnationalnews.com/news/430294|access-date=13 August 2026|website=Arutz Sheva|archive-url=https://web.archive.org/web/20260827164621/https://www.israelnationalnews.com/news/430294|archive-date=27 August 2026|url-status=live}}</ref>
+|-
+|[[Michal Waldiger]]
+|[[2021 Israeli legislative election|2021]]
+|8 September 2026<ref>{{Cite web |date=9 September 2026 |script-title=he:אחרי יותר מ-5 שנים: מיכל וולדיגר נפרדת |url=https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1231394-0/ |access-date=1 October 2026 |website=Kippah |language=he-IL |archive-url=https://web.archive.org/web/20261001191600/https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1231394-0/ |archive-date=1 October 2026 |url-status=live}}</ref>
+|-
+!style="background:{{party color|Shas}};" |
+|[[Shas]]
+|[[Ya'akov Margi]]
+|[[2003 Israeli legislative election|2003]]
+|24 May 2026<ref>{{Cite web |last=סגל |first=עמית |date=24 May 2026 |script-title=he:חה"כ יעקב מרגי מש"ס הודיע שלא יתמודד שוב בבחירות |url=https://www.mako.co.il/news-politics/2026_q2/Article-ac60994785a5e91027.htm |access-date=24 May 2026 |website=N12 |language=he-IL |archive-url=https://web.archive.org/web/20261005235252/https://www.mako.co.il/news-politics/2026_q2/Article-ac60994785a5e91027.htm |archive-date=5 October 2026 |url-status=live}}</ref>
+|-
+!rowspan= "2" style="background:{{party color|United Torah Judaism}};" |
+|rowspan="2" |[[United Torah Judaism]]
+|[[Moshe Gafni]]
+|[[1988 Israeli legislative election|1988]]
+|5 September 2026<ref name=":0">{{Cite web |last1=Groweiss |first1=Daniel |last2=Shapira |first2=Ya'ara |date=5 September 2026 |script-title=he:חברי הכנסת משה גפני ואורי מקלב הודחו ממפלגת "דגל התורה" |url=https://www.kan.org.il/content/kan-news/politic/1096379/ |access-date=6 September 2026 |website=[[Kan 11]] |language=he-IL |archive-url=https://web.archive.org/web/20260906224432/https://www.kan.org.il/content/kan-news/politic/1096379/ |archive-date=6 September 2026 |url-status=live}}</ref>
+|-
+|[[Uri Maklev]]
+|2008{{efn|Entered the Knesset through an internal party rotation agreement. First elected in [[2009 Israeli legislative election|2009]].}}
+|5 September 2026<ref name=":0" />
+|-
+!rowspan= "7" style="background:{{party color|Yesh Atid}};" |
+|rowspan="7" |[[Yesh Atid]]{{Efn|Part of [[Together (Israel)|Together]].}} 
+|[[Yaron Levi]]
+|2023{{efn|Entered the Knesset following the resignation of [[Orna Barbivai]].}}
+|4 May 2026<ref>{{Cite news |date=4 May 2026 |script-title=he:ח"כ ירון לוי הודיע על פרישה מ"יש עתיד" |url=https://www.ynet.co.il/news/article/rkyoyabaze |access-date=8 September 2026 |work=[[Ynet]] |language=he-IL |archive-url=https://web.archive.org/web/20260908232947/https://www.ynet.co.il/news/article/rkyoyabaze |archive-date=8 September 2026 |url-status=live}}</ref>{{efn|name=fn1}}
+|-
+|[[Meir Cohen (politician)|Meir Cohen]]
+|[[2013 Israeli legislative election|2013]]
+|31 August 2026<ref>{{Cite news |date=31 August 2026 |title=Founding Yesh Atid member MK Meir Cohen won't run for reelection, says he is 'making room for next generation' |url=https://www.timesofisrael.com/liveblog_entry/founding-yesh-atid-member-mk-meir-cohen-wont-run-for-reelection-says-he-is-making-room-for-next-generation/ |access-date=31 August 2026 |work=[[The Times of Israel]] |last=Sokol |first=Sam |archive-url=https://web.archive.org/web/20260901195050/https://www.timesofisrael.com/liveblog_entry/founding-yesh-atid-member-mk-meir-cohen-wont-run-for-reelection-says-he-is-making-room-for-next-generation/ |archive-date=1 September 2026 |url-status=live}}</ref>
+|-
+|[[Mickey Levy]]
+|[[2013 Israeli legislative election|2013]]
+|31 August 2026<ref>{{Cite news |last=Azulay |first=Moran |date=31 August 2026 |script-title=he:מיקי לוי מיש עתיד הודיע שלא יתמודד בבחירות הקרובות |url=https://www.ynet.co.il/news/article/skluylmdgl |access-date=31 August 2026 |work=[[Ynet]] |language=he-IL |archive-url=https://web.archive.org/web/20260831211346/https://www.ynet.co.il/news/article/skluylmdgl |archive-date=31 August 2026 |url-status=live}}</ref>
+|-
+|[[Debbie Biton]]
+|[[2022 Israeli legislative election|2022]]
+|1 September 2026<ref>{{Cite web |last=Elimelech |first=Nadav |title=I24NEWS |date=1 September 2026 |script-title=he:עזיבה המונית: שלושה חברי כנסת הודיעו על פרישה מ"יש עתיד" ביממה האחרונה |url=https://www.i24news.tv/he/news/israel-elections-2026/artc-ac0c52f7 |access-date=1 September 2026 |website=[[i24NEWS]] |language=he-IL |archive-url=https://web.archive.org/web/20260922172117/https://www.i24news.tv/he/news/israel-elections-2026/artc-ac0c52f7 |archive-date=22 September 2026 |url-status=live}}</ref>
+|-
+|[[Tania Mazarsky]]
+|[[2021 Israeli legislative election|2021]]
+|1 September 2026<ref>{{Cite news |last=Azulay |first=Moran |date=1 September 2026 |script-title=he:שתי ח"כיות נוספות עוזבות את לפיד |url=https://www.ynet.co.il/news/elections2026/article/rkol8heuge |access-date=1 September 2026 |work=[[Ynet]] |language=he-IL |archive-url=https://web.archive.org/web/20260901134851/https://www.ynet.co.il/news/elections2026/article/rkol8heuge |archive-date=1 September 2026 |url-status=live}}</ref>
+|-
+|[[Karine Elharrar]]
+|[[2013 Israeli legislative election|2013]]
+|3 September 2026<ref>{{Cite web |date=3 September 2026 |script-title=he:גל הפרישות נמשך: קארין אלהרר לא תתמודד |url=https://www.inn.co.il/news/705545 |access-date=3 September 2026 |website=Arutz Sheva |language=he-IL |archive-url=https://web.archive.org/web/20260903144829/https://www.inn.co.il/news/705545 |archive-date=3 September 2026 |url-status=live}}</ref>
+|-
+|[[Michal Shir]]
+|[[April 2019 Israeli legislative election|2019]]
+|4 September 2026<ref>{{Cite news |last=Azulay |first=Moran |date=4 September 2026 |script-title=he:ח"כ מיכל שיר סגמן מיש עתיד לא תתמודד בבחירות הקרובות |url=https://www.ynet.co.il/news/article/r1ohdpudzg |access-date=3 September 2026 |work=[[Ynet]] |language=he-IL |archive-url=https://web.archive.org/web/20260904234055/https://www.ynet.co.il/news/article/r1ohdpudzg |archive-date=4 September 2026 |url-status=live}}</ref>
+|-
+!style="background:{{party color|Yisrael Beiteinu}};" |
+|[[Yisrael Beiteinu]]
+|[[Sharon Nir]]
+|[[2022 Israeli legislative election|2022]]
+|29 August 2026<ref>{{Cite web |date=29 August 2026 |script-title=he:אחרי ארבע שנים בכנסת: ח"כ שרון ניר מישראל ביתנו פורשת מהמרוץ |url=https://www.israelhayom.co.il/news/politics/article/21306152 |access-date=29 August 2026 |website=[[Israel Hayom]] |language=he-IL |archive-url=https://web.archive.org/web/20260830012608/https://www.israelhayom.co.il/news/politics/article/21306152 |archive-date=30 August 2026 |url-status=live}}</ref>
+|}
+
+=== Contesting parties ===
+{{Update section|date=October 2026}} 
+
+{{main list|Party lists for the 2026 Israeli legislative election}}
+
+38 parties submitted lists,<ref>{{Cite news |title=Israel's election takes shape as 38 parties submit slates, from Likud to Joint List |url=https://www.timesofisrael.com/israels-election-takes-shape-as-38-parties-submit-slates-from-likud-to-joint-list/ |work=[[The Times of Israel]] |date=8 September 2026 |access-date=8 September 2026 |language=en-US |last1=Levaton |first1=Stav |last2=Karmel |first2=Ariela |archive-url=https://web.archive.org/web/20260909122527/https://www.timesofisrael.com/israels-election-takes-shape-as-38-parties-submit-slates-from-likud-to-joint-list/ |archive-date=9 September 2026 |url-status=live}}</ref> with their [[Electoral symbol#Letters|electoral symbols]] also listed below.<ref>{{Cite web |script-title=he:רשימות המועמדים לבחירות לכנסת ה-26 |url=https://www.gov.il/he/pages/candidates-lists-26 |work=Central Elections Committee |language=he-IL |access-date=16 October 2026 |archive-url=https://web.archive.org/web/20260908210824/https://www.gov.il/he/pages/candidates-lists-26|archive-date=8 September 2026 |url-status=live}}</ref>
+
+{{div col |colwidth=30 }}
+{| class="wikitable sortable"
+|-
+! colspan=2| Name
+! colspan=2| Symbol
+|-
+| style="background:{{party color|Amcha Yisrael}};"|
+| [[Amcha Yisrael]]
+| style="text-align:center;"|{{Script/Hebrew|ך}}
+| style="text-align:center;"|{{Script/Arabic|خ}}
+|-
+| style="background:#101B68;"|
+| Ani VeAta
+| style="text-align:center;"|{{Script/Hebrew|פה}}
+| style="text-align:center;"|{{Script/Arabic|ف ه}}
+|-
+| style="background:{{party color|Bible Bloc Party}};"|
+| [[Bible Bloc Party|The Bible Bloc]]
+| style="text-align:center;"|{{Script/Hebrew|יק}}
+| style="text-align:center;"|{{Script/Arabic|ي ق}}
+|-
+| style="background:black"|
+| [[Jerusalem Faction|The Color Black, Guarding the World of Torah]]
+| style="text-align:center;"|{{Script/Hebrew|נר}}
+| style="text-align:center;"|{{Script/Arabic|ن ر}}
+|-
+| style="background:{{party color|The Democrats (Israel)}};"|
+| [[The Democrats (Israel)|The Democrats]]
+| style="text-align:center;"|{{Script/Hebrew|אמת}}
+| style="text-align:center;"|{{Script/Arabic|أ م ت}}
+|-
+| style="background:#FFF700;"|
+| Dawn's Light, a Party for Everyone
+| style="text-align:center;"|{{Script/Hebrew|בקר}}
+| style="text-align:center;"|{{Script/Arabic|ب ق ر}}
+|-
+| style="background:#12304C;"|
+| [[Brit Olam|Eternal Covenant]]
+| style="text-align:center;"|{{Script/Hebrew|זץ}}
+| style="text-align:center;"|{{Script/Arabic|ز ص}}
+|-
+| style="background:#E14227;"|
+| Fixing the Electoral and Governing System
+| style="text-align:center;"|{{Script/Hebrew|נקי}}
+| style="text-align:center;"|{{Script/Arabic|ن ق ي}}
+|-
+| style="background:#ABEC03;"|
+| Garden of Eden
+| style="text-align:center;"|{{Script/Hebrew|ה}}
+| style="text-align:center;"|{{Script/Arabic|ه}}
+|-
+| style="background:#7FD3F3;"|
+| Hakahal Party
+| style="text-align:center;"|{{Script/Hebrew|רץ}}
+| style="text-align:center;"|{{Script/Arabic|ر ص}}
+|-
+| style="background:#f5c518;"|
+| [[Haredi Public]]
+| style="text-align:center;"|{{Script/Hebrew|זך}}
+| style="text-align:center;"|{{Script/Arabic|ز خ}}
+|-
+| style="background:{{party color|Tzomet}};"|
+| [[Tzomet]]-[[Gadi Yevarkan|Beit Yisrael]]
+| style="text-align:center;"|{{Script/Hebrew|בי}}
+| style="text-align:center;"|{{Script/Arabic|ب ي}}
+|-
+| style="background:{{party color|Israel First}};"|
+| [[Israel First (political party)|Israel First]]
+| style="text-align:center;"|{{Script/Hebrew|י}}
+| style="text-align:center;"|{{Script/Arabic|ي}}
+|-
+| style="background:{{party color|Joint List}};"|
+| [[Joint List]]
+| style="text-align:center;"|{{Script/Hebrew|ודם}}
+| style="text-align:center;"|{{Script/Arabic|و ض م}}
+|-
+|
+| Just Law
+| style="text-align:center;"|{{Script/Hebrew|קץ}}
+| style="text-align:center;"|{{Script/Arabic|ق ص}}
+|-
+| style="background:{{party color|Likud}};"|
+| [[Likud]]
+| style="text-align:center;"|{{Script/Hebrew|מחל}}
+| style="text-align:center;"|{{Script/Arabic|م ح ل}}
+|-
+| style="background:#00FFF0;"|
+| New Order
+| style="text-align:center;"|{{Script/Hebrew|קך}}
+| style="text-align:center;"|{{Script/Arabic|ق خ}}
+|-
+| style="background:{{party color|Noam (political party)}};"|
+| [[Noam (political party)|Noam]]
+| style="text-align:center;"|{{Script/Hebrew|ני}}
+| style="text-align:center;"|{{Script/Arabic|ن ي}}
+|-
+| style="background:{{party color|Otzma Yehudit}};"|
+| [[Otzma Yehudit]]
+| style="text-align:center;"|{{Script/Hebrew|ב}}
+| style="text-align:center;"|{{Script/Arabic|ب}}
+|-
+|
+| Partnership for Everyone
+| style="text-align:center;"|{{Script/Hebrew|ד}}
+| style="text-align:center;"|{{Script/Arabic|ض}}
+|-
+|
+| Personal Security
+| style="text-align:center;"|{{Script/Hebrew|נץ}}
+| style="text-align:center;"|{{Script/Arabic|ن ص}}
+|-
+| style="background:{{party color|Pirate Party of Israel}};"|
+| [[Pirate Party of Israel]]
+| style="text-align:center;"|{{Script/Hebrew|צף}}
+| style="text-align:center;"|{{Script/Arabic|ص ف}}
+|-
+|
+| Redemption
+| style="text-align:center;"|{{Script/Hebrew|ק}}
+| style="text-align:center;"|{{Script/Arabic|ق}}
+|-
+| style="background:{{party color|Religious Zionist Party}};"|
+| [[Religious Zionist Party]] and [[Zehut]]
+| style="text-align:center;"|{{Script/Hebrew|ט}}
+| style="text-align:center;"|{{Script/Arabic|ط}}
+|-
+| style="background:{{party color|The Reservists (political party)}};"|
+| [[The Reservists (political party)|The Reservists]] and the [[New Economic Party]]
+| style="text-align:center;"|{{Script/Hebrew|די}}
+| style="text-align:center;"|{{Script/Arabic|د ي}}
+|-
+|
+| Sharshar for Love and Unity of the People
+| style="text-align:center;"|{{Script/Hebrew|צדק}}
+| style="text-align:center;"|{{Script/Arabic|ص د ق}}
+|-
+| style="background:{{party color|Shas}};"|
+| [[Shas]]
+| style="text-align:center;"|{{Script/Hebrew|שס}}
+| style="text-align:center;"|{{Script/Arabic|ش س}}
+|-
+| style="background:#6FA4E8;"|
+| Shema
+| style="text-align:center;"|{{Script/Hebrew|נף}}
+| style="text-align:center;"|{{Script/Arabic|ن ف}}
+|-
+|
+| Social Security
+| style="text-align:center;"|{{Script/Hebrew|ז}}
+| style="text-align:center;"|{{Script/Arabic|ز}}
+|-
+| style="background:{{party color|Together (Israel)}};"|
+| [[Together (Israel)|Together]]
+| style="text-align:center;"|{{Script/Hebrew|רק}}
+| style="text-align:center;"|{{Script/Arabic|رق}}
+|-
+| style="background:#D01A21;"|
+| Together We Will Succeed
+| style="text-align:center;"|{{Script/Hebrew|בד}}
+| style="text-align:center;"|{{Script/Arabic|ب د}}
+|-
+| style="background:{{party color|Ra'am}};"|
+| [[Ra'am]]
+| style="text-align:center;"|{{Script/Hebrew|עם}}
+| style="text-align:center;"|{{Script/Arabic|ع م}}
+|-
+| style="background:{{party color|United Torah Judaism}};"|
+| [[United Torah Judaism]]
+| style="text-align:center;"|{{Script/Hebrew|ג}}
+| style="text-align:center;"|{{Script/Arabic|ج}}
+|-
+|
+| Women's Voice
+| style="text-align:center;"|{{Script/Hebrew|קה}}
+| style="text-align:center;"|{{Script/Arabic|ق ه}}
+|-
+| style="background:{{party color|Yashar (political party)}};"|
+| [[Yashar (political party)|Yashar]]
+| style="text-align:center;"|{{Script/Hebrew|דרך}}
+| style="text-align:center;"|{{Script/Arabic|د ر خ}}
+|-
+| style="background:{{party color|Yisrael Beiteinu}};"|
+| [[Yisrael Beiteinu]]
+| style="text-align:center;"|{{Script/Hebrew|ל}}
+| style="text-align:center;"|{{Script/Arabic|ل}}
+|}
+{{div col end}}
+
+=== Withdrawn parties ===
+The following parties withdrew from the election after the list submission date.
+
+*[[Blue and White (political party)|Blue and White]] stated its intention to withdraw from the ballot on 19 October 2026.<ref name="Website-1">{{Cite web |last=Zerahia |first=Zvi |date=19 October 2026 |title=גנץ פורש מהמרוץ לכנסת, אבל משאיר אחריו חוב ענק של 11.7 מיליון שקל |url=https://www.calcalist.co.il/local_news/article/hjvkvam3fe |access-date=19 October 2026 |website=Calcalist |language=he-IL |archive-url=https://web.archive.org/web/20261020090441/https://www.calcalist.co.il/local_news/article/hjvkvam3fe |archive-date=20 October 2026 |url-status=live}}</ref> 
+
+*The Ahi party, headed by [[Haim Yosef Abergel]], withdrew on 23 October, following a meeting between Abergel and former [[Chief Rabbinate of Israel|Chief Rabbi]] [[Shlomo Amar]], as well as [[Almog Cohen (politician)|Almog Cohen]], Minister [[Yoav Kisch]] and Lior Katzav, who arrived as Benjamin Netanyahu's representative.<ref>{{Cite news|title=Ahi Party announces withdrawal, Netanyahu promises Rabbi Abargel deputy minister role in exchange|url=https://www.ynetnews.com/article/gjkgs82v2|work=ynet|date=23 October 2026|access-date=25 October 2026|language=en-US|last1=Freid|first1=Shilo|archive-url=https://web.archive.org/web/20261024021850/https://www.ynetnews.com/article/gjkgs82v2|archive-date=24 October 2026|url-status=live}}</ref>
+
+=== Abandoned bids ===
+The following parties, which did not have representation in the Knesset prior to the 2026 election, expressed interest but chose not to contest it:
+
+*A Whole and Strong Jewish Israel: The party, founded by far right activists [[Michael Ben-Ari]] and [[Baruch Marzel]], was initially barred by the Registrar of Political Parties following a recommendation from the [[Shin Bet]], though it was later allowed to run.<ref>{{Cite news |title=Shin Bet Chief Reverses Position, Enabling Far-Right Kahanist Party to Run in Israeli Election |url=https://www.haaretz.com/israel-news/israel-politics/2026-07-29/ty-article/.premium/far-right-party-able-to-run-in-israeli-election-after-shin-bet-chief-u-turn/0000019f-aa2d-d6af-a9ff-abfdcc710000 |work=[[Haaretz]] |date=29 July 2026 |access-date=7 October 2026 |language=en-US |first1=Chen |last1=Maanit}}</ref>
+
+*[[Amir Avivi]], founder of The Security Zionists, was planning to establish a new, centre-right party. He abandoned his plans fearing that too many parties running would have made it difficult for the right wing to win the election. <ref>{{Cite web |title=Reserve general scraps plans for right-wing party |url=https://www.israelnationalnews.com/news/432701 |access-date=4 September 2026 |date=4 September 2026 |website=Arutz Sheva |language=en-US |last=Cohen |first=Simon |archive-url=https://web.archive.org/web/20260904072351/https://www.israelnationalnews.com/news/432701 |archive-date=4 September 2026 |url-status=live}}</ref>
+
+*[[Unity (Israel)|Unity]] dropped out on 4 September 2026.<ref>{{Cite news |date=4 September 2026 |title=Unity Party leader Gilad Erdan withdraws from election after failed merger talks |url=https://www.jpost.com/israel-election-2026/article-907605 |access-date=4 September 2026 |work=[[The Jerusalem Post]] |archive-url=https://web.archive.org/web/20260904191827/https://www.jpost.com/israel-election-2026/article-907605 |archive-date=4 September 2026 |url-status=live}}</ref>
+
+* The Zionist Home – The Reservists alliance split on 5 September, with [[Hili Tropper]] joining Yashar, while [[Yoaz Hendel]] allied with the [[New Economic Party]].<ref>{{Cite web |title=Signed: Trooper in 6th place with Eisenkot, Shira Shapira in 10th place • Handel and Zelicha reunite |work=Haredim 10 |date=6 September 2026 |url=https://ch10.co.il/en/news/1100016/ |access-date=6 September 2026 |archive-url=https://web.archive.org/web/20260922172117/https://ch10.co.il/en/news/1100016/ |archive-date=22 September 2026 |url-status=live}}</ref> Hendel and Tropper emphasized in a joint statement that they would continue working together, even if they are not part of the same party.<ref>{{Cite web |title=Tropper and Hendel part ways: "No bad blood" |work=Arutz Sheva |date=6 September 2026 |url=https://www.israelnationalnews.com/news/432770 |access-date=6 September 2026 |archive-url=https://web.archive.org/web/20260906095226/https://www.israelnationalnews.com/news/432770 |archive-date=6 September 2026 |url-status=live}}</ref>
+
+* The leaders of [[Standing Together (movement)|Standing Together]] launched an "Arab-Jewish party" on 16 June 2026 called A Place for Us All.<ref>{{Cite news |title=Standing Together founders launch Arab-Jewish party, prompting fears of a fractured Israeli left |url=https://www.jta.org/2026/06/16/israel/standing-together-founders-launch-arab-jewish-party-prompting-fears-of-a-fractured-israeli-left |work=[[Jewish Telegraphic Agency]] |date=16 June 2026 |access-date=16 June 2026 |language=en-US |first1=Philissa |last1=Cramer |last2=Gilson |first2=Grace |archive-url=https://web.archive.org/web/20260617025335/https://www.jta.org/2026/06/16/israel/standing-together-founders-launch-arab-jewish-party-prompting-fears-of-a-fractured-israeli-left |archive-date=17 June 2026 |url-status=live}}</ref> The party is distinct from the movement.<ref>{{Cite news |title=Standing Together leaders launch new Arab-Jewish party: 'A Place for Us All' |url=https://www.timesofisrael.com/standing-together-leaders-launch-new-arab-jewish-party-a-place-for-us-all/ |work=[[The Times of Israel]] |date=16 June 2026 |access-date=16 June 2026 |language=en-US |first1=Ariela |last1=Karmel |archive-url=https://web.archive.org/web/20260616215202/https://www.timesofisrael.com/standing-together-leaders-launch-new-arab-jewish-party-a-place-for-us-all/ |archive-date=16 June 2026 |url-status=live}}</ref> It decided not to submit a list on 8 September.<ref>{{Cite news |script-title=he:לא יתמודדו: 'מקום לכולנו' היהודית-ערבית ותנועות המרכז 'הרבעון הרביעי' ו'אל הדגל' |url=https://www.davar1.co.il/696478/ |work=Davar |date=8 September 2026 |access-date=8 September 2026 |language=he-IL |first1=Or |last1=Guetta |archive-url=https://web.archive.org/web/20260909051023/https://www.davar1.co.il/696478/ |archive-date=9 September 2026 |url-status=live}}</ref>
+
+* [[Wajdi Sarhan]], a former commander of the IDF, launched a new Druze party called "Brotherhood Alliance" on 4 May 2026.<ref>{{Cite news |title=Former IDF commander Wajdi Sarhan launches first Druze political party in decades |url=https://www.timesofisrael.com/former-idf-commander-wajdi-sarhan-launches-first-druze-political-party-in-decades/ |work=[[The Times of Israel]] |date=5 May 2026 |access-date=16 May 2026 |language=en-US |first=Ariela |last=Karmel |archive-url=https://web.archive.org/web/20260519223609/https://www.timesofisrael.com/former-idf-commander-wajdi-sarhan-launches-first-druze-political-party-in-decades/ |archive-date=19 May 2026 |url-status=live}}</ref> The party did not submit a list to run in the election.<ref>{{Cite news |title=Druze 'Covenant of Brothers' chairman will not run for Knesset: 'Large parties didn't want to join us' |url=https://www.ynetnews.com/article/bfi2ue5qp |work=[[Ynet]] |date=8 August 2026 |access-date=8 August 2026 |language=en-US |last1=Halabi |first1=Einav |archive-url=https://web.archive.org/web/20260909042611/https://www.ynetnews.com/article/bfi2ue5qp |archive-date=9 September 2026 |url-status=live}}</ref>
+
+=== Electoral negotiations and exploratory talks ===
+* Beginning in April 2026, [[Benny Gantz]] held negotiations with [[Yoaz Hendel]] from [[The Reservists (political party)|The Reservists]] over a merger,<ref>{{Cite news |last=Neev |first=Keshet |date=19 April 2026 |title=Reservists Party vows to form Zionist government, discusses potential alliance with Gantz |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-893530 |access-date=11 May 2026 |website=[[The Jerusalem Post]] |language=en |archive-url=https://web.archive.org/web/20260512203644/https://www.jpost.com/israel-news/politics-and-diplomacy/article-893530 |archive-date=12 May 2026 |url-status=live}}</ref> with some talks also including [[Yaron Zelekha]] from the [[New Economic Party]].<ref>{{cite web |url=https://www.ice.co.il/local-news/news/article/1112127 |script-title=he:בני גנץ לא מסתכל לאחור: הרכש החדש שנרקם מאחורי הקלעים |lang=he-IL |date=6 May 2026 |work={{ill|ICE (Israel)|he|אייס (אתר אינטרנט)}} |access-date=11 May 2026 |archive-url=https://web.archive.org/web/20260511181248/https://www.ice.co.il/local-news/news/article/1112127 |archive-date=11 May 2026 |url-status=live}}</ref> By June, they also included former Fire and Rescue Commissioner [[Dedi Simchi]],<ref name="pivot">{{cite news |last=Karni |first=Yuval |url=https://www.ynetnews.com/article/skrltcgwze |title=Gantz accused of pivoting toward Netanyahu as he seeks lifeline with right-wing allies |date=7 June 2026 |work=[[Ynet]] |access-date=8 June 2026 |archive-url=https://web.archive.org/web/20260608090949/https://www.ynetnews.com/article/skrltcgwze |archive-date=8 June 2026 |url-status=live}}</ref> which reportedly reached a stalemate in early August.<ref>{{Cite news |title=The small-party showdown that could decide Israel's next government |url=https://www.ynetnews.com/article/r12xgtwufg |work=[[Ynet]] |date=6 August 2026 |access-date=20 September 2026 |language=en-US |last1=Azulay |first1=Moran |last2=Karni |first2=Yuval |last3=Ettinger |first3=Amir |archive-url=https://web.archive.org/web/20260921161102/https://www.ynetnews.com/article/r12xgtwufg |archive-date=21 September 2026 |url-status=live}}</ref> Talks between Gantz and Hendel stalled over the possibility of a coalition with [[Haredi Judaism|Haredi]] parties, which Hendel staunchly opposed,<ref name="toi25june">{{cite web|url=https://www.timesofisrael.com/potential-gantz-hendel-simhi-alliance-faces-hurdles-despite-merger-reports/|title=Potential Gantz-Hendel-Simhi alliance faces hurdles despite merger reports|date=25 June 2026|access-date=26 June 2026|last=Karmel|first=Ariela|work=The Times of Israel}}</ref> and talks collapsed by early July. Hendel partnered instead with [[Hili Tropper]] as "Foundations of Israel".<ref name="tropperhendel">{{Cite news |title=Yoaz Hendel's Reservists teams up with ex-minister Chili Tropper ahead of election |url=https://www.timesofisrael.com/yoaz-hendels-reservists-teams-up-with-ex-minister-chili-tropper-ahead-of-election/ |work=[[The Times of Israel]] |date=8 July 2026 |access-date=20 September 2026 |language=en-US |last=Karmel |first=Ariela |archive-url=https://web.archive.org/web/20261021122226/https://www.timesofisrael.com/yoaz-hendels-reservists-teams-up-with-ex-minister-chili-tropper-ahead-of-election/ |archive-date=21 October 2026 |url-status=live}}</ref> Gantz later reportedly held talks with [[Ayelet Shaked]] for a potential alliance.<ref>{{Cite web |date=26 July 2026 |title=Report: Gantz, Shaked in talks over joint election run |url=https://www.israelnationalnews.com/news/431383 |access-date=8 August 2026 |website=Arutz Sheva |archive-url=https://web.archive.org/web/20260807155603/https://www.israelnationalnews.com/news/431383 |archive-date=7 August 2026 |url-status=live}}</ref> [[Gilad Erdan]] of [[Unity (Israel)|Unity]] also met with Tropper for negotiations, but the two differed in their willingness to coalition with [[The Democrats (Israel)|The Democrats]].<ref>{{Cite news |title=Meet the 'Third Bloc' of right-wing parties pushing for a 'Zionist unity government' |work=[[The Times of Israel]] |date=11 August 2026 |access-date=20 September 2026 |url=https://www.timesofisrael.com/meet-the-third-bloc-of-right-wing-parties-pushing-for-a-zionist-unity-government/ |last=Sokol |first=Sam |archive-url=https://web.archive.org/web/20260921084645/https://www.timesofisrael.com/meet-the-third-bloc-of-right-wing-parties-pushing-for-a-zionist-unity-government/ |archive-date=21 September 2026 |url-status=live}}</ref> By late August, Erdan also held later-confirmed talks with Gantz on an electoral alliance.<ref name="GantzErdan">{{cite news |url=https://www.ynetnews.com/article/byx6ssnvgl |title=Gantz and Erdan discuss merger as both parties struggle below electoral threshold |date=26 August 2026 |work=[[Ynet]] |access-date=28 August 2026 |last=Karni |first=Yuval |archive-url=https://web.archive.org/web/20260827235036/https://www.ynetnews.com/article/byx6ssnvgl |archive-date=27 August 2026 |url-status=live}}</ref><ref>{{cite news |url=https://www.jpost.com/israel-election-2026/article-906871 |title=Gilad Erdan confirms talks with Benny Gantz on possible election alliance |date=28 August 2026 |work=[[103fm]] |publisher=[[The Jerusalem Post]] |access-date=28 August 2026 |last=Shlezinger |first=Yehuda |archive-url=https://web.archive.org/web/20260828041046/https://www.jpost.com/israel-election-2026/article-906871 |archive-date=28 August 2026 |url-status=live}}</ref> In the final [[Party lists for the 2026 Israeli legislative election|party list submission]], two lists represented this "third bloc": [[Blue and White (political party)|Blue and White]], and a joint list between Zelekha and Hendel.<ref>{{Cite news |title=Who needs unity? Israel's 'third bloc' collapses before election deadline |work=[[Ynet]] |date=7 September 2026 |access-date=20 September 2026 |url=https://www.ynetnews.com/article/sjmda0j00fe |last1=Karmi |first1=Yuval |archive-url=https://web.archive.org/web/20260921020116/https://www.ynetnews.com/article/sjmda0j00fe |archive-date=21 September 2026 |url-status=live}}</ref>
+
+* Prime Minister [[Benjamin Netanyahu]] proposed an alliance in August between [[Otzma Yehudit]] and the [[Religious Zionist Party]], which Otzma head [[Itamar Ben-Gvir]] strongly opposed. Polling by Otzma indicated that a merger would weaken that party, while [[Amcha Yisrael]], a new party headed by [[Ofer Winter]], would benefit.<ref>{{cite news |url=https://www.haaretz.com/israel-news/elections/2026-08-27/ty-article/.premium/ben-gvir-defies-netanyahu-warns-smotrich-alliance-could-scare-off-voters/000001a0-4494-d268-a1fe-5dd4a8cb0000 |title= Defying Netanyahu, Ben-Gvir Warns Smotrich Alliance Could Cost Him Votes to New Far-right Party |first=Yossi |last=Verter |date=26 August 2026 |access-date=26 August 2026 |work=[[Haaretz]]}}</ref> Netanyahu called for a meeting of the two parties, which Ben-Gvir dismissed. Likud, in response, accused Ben-Gvir of wanting to "burn tens of thousands of right-wing votes." The two parties had previously agreed to run together in the 2022 election, after Netanyahu brokered a similar agreement between the two, which resulted in the joint list winning 14 seats.<ref name=":2">{{cite news |url=https://www.timesofisrael.com/ben-gvir-rejects-pms-demand-to-merge-with-smotrich-drawing-scathing-response-from-likud/ |title=Ben Gvir refuses Netanyahu's demand to merge with Smotrich; Likud: He's crowning Eisenkot |date=28 August 2026 |access-date=28 August 2026 |work=[[The Times of Israel]] |archive-url=https://web.archive.org/web/20260828212344/https://www.timesofisrael.com/ben-gvir-rejects-pms-demand-to-merge-with-smotrich-drawing-scathing-response-from-likud/ |archive-date=28 August 2026 |url-status=live}}</ref> 
+
+* From late summer 2025 to mid-2026, key opposition leaders held bilateral and multi-party meetings to coordinate strategy against the government.<ref name=":3">{{Cite news |date=27 August 2025 |title=Liberman looks to set 'guiding principles' for next gov't with Bennett, Eisenkot|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-865454 |access-date=28 August 2025 |work=[[The Jerusalem Post]] |language=en |last1=Neev |first1=Keshet |archive-url=https://web.archive.org/web/20250828001119/https://www.jpost.com/israel-news/politics-and-diplomacy/article-865454 |archive-date=28 August 2025 |url-status=live}}</ref><ref>{{Cite news |date=27 August 2025 |title=Bennett, Liberman discuss war, replacement of gov't 'to fix Israel' in meeting |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-865487 |access-date=28 August 2025 |website=[[The Jerusalem Post]] |last=Neev |first=Keshet |language=en |archive-url=https://web.archive.org/web/20250827175539/http://www.jpost.com/israel-news/politics-and-diplomacy/article-865487 |archive-date=27 August 2025 |url-status=live}}</ref><ref>{{Cite news |last1=Sokol |first1=Sam |date=9 September 2025 |title=Netanyahu rivals increase coordination in effort to optimize bloc ahead of next election |url=https://www.timesofisrael.com/netanyahu-rivals-increase-coordination-in-effort-to-optimize-bloc-ahead-of-next-election/ |access-date=8 September 2025 |work=[[The Times of Israel]] |language=en |archive-url=https://web.archive.org/web/20250909235158/https://www.timesofisrael.com/netanyahu-rivals-increase-coordination-in-effort-to-optimize-bloc-ahead-of-next-election/ |archive-date=9 September 2025 |url-status=live}}</ref> In September 2025, [[Yisrael Beiteinu]]'s [[Avigdor Lieberman]], Yesh Atid's [[Yair Lapid]], Yashar's [[Gadi Eisenkot]], and The Democrats' [[Yair Golan]] established a "permanent forum" focused on developing a policy platform for a national constitution, universal military conscription, and preservation of the Jewish, democratic, and Zionist character of the state.<ref>{{Cite news |last1=Sokol |first1=Sam |date=21 September 2025 |title=Opposition chiefs form 'permanent forum' to work on ousting PM; Bennett, Gantz stay away |url=https://www.timesofisrael.com/most-opposition-chiefs-meet-form-permanent-forum-to-coordinate-ahead-of-next-election/ |access-date=20 September 2025 |work=[[The Times of Israel]] |language=en |archive-url=https://web.archive.org/web/20250921115325/https://www.timesofisrael.com/most-opposition-chiefs-meet-form-permanent-forum-to-coordinate-ahead-of-next-election/ |archive-date=21 September 2025 |url-status=live}}</ref> Lieberman also issued policy guidelines for a post-Netanyahu coalition.<ref name=":3" /><ref>{{Cite news |last1=Neev |first1=Keshet |date=25 January 2026 |title=Liberman sends guidelines to opposition heads for post-Netanyahu gov't, excluding Gantz |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-884505 |access-date=28 January 2026 |work=[[The Jerusalem Post]] |language=en |archive-url=https://web.archive.org/web/20260126140729/https://www.jpost.com/israel-news/politics-and-diplomacy/article-884505 |archive-date=26 January 2026 |url-status=live}}</ref> Broader attempts at a unified multi-party alliance, particularly involving [[Naftali Bennett]], Eisenkot, and Lapid,<ref>{{Cite news |last1=Neev |first1=Keshet |last2=Holcman |first2=Tobias |date=21 January 2026 |title=Gadi Eisenkot pushing for unified list with Bennett, Lapid to rival Netanyahu's Likud |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-884009 |access-date=23 January 2026 |work=[[The Jerusalem Post]] |language=en |archive-url=https://web.archive.org/web/20260123150604/https://www.jpost.com/israel-news/politics-and-diplomacy/article-884009 |archive-date=23 January 2026 |url-status=live}}</ref> faced friction over leadership positioning.<ref>{{Cite news |date=30 March 2026 |title=Eisenkot rejects Bennett's offer to unite parties, says he won't serve as 'number two' |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-891557 |access-date=29 March 2026 |work=[[The Jerusalem Post]] |language=en |last1=Neev |first1=Keshet |archive-url=https://web.archive.org/web/20260329174638/https://www.jpost.com/israel-news/politics-and-diplomacy/article-891557 |archive-date=29 March 2026 |url-status=live}}</ref> Ultimately, Bennett and Lapid reached an agreement to run on a Bennett-led joint electoral list named [[Together (Israel)|Together]] in April 2026.<ref>{{Cite news |date=18 May 2026 |title=Bennett, Eisenkot meet as anti-Netanyahu bloc weighs next steps |url=https://www.ynetnews.com/article/h1p4osuygx |access-date=18 May 2026 |work=[[Ynet]] |language=en |last1=Curiel |first1=Ilana |last2=Azulay |first2=Moran |archive-url=https://web.archive.org/web/20260518164326/https://www.ynetnews.com/article/h1p4osuygx |archive-date=18 May 2026 |url-status=live}}</ref> The five opposition leaders (Eisenkot, Bennett, Lapid, Golan and Lieberman) signed a document in late September 2026 in which they pledged "not to attack each other on the campaign trail" and to work together to increase turnout.<ref>{{Cite news |date=27 September 2026 |title='It is our duty to work together': Opposition chiefs meet, vow to do everything to form 'a government of repair' |url=https://www.timesofisrael.com/at-meeting-opposition-chiefs-pledge-not-to-attack-each-other-set-up-working-groups/ |access-date=26 September 2026 |work=[[The Times of Israel]] |language=en |archive-url=https://web.archive.org/web/20260927034503/https://www.timesofisrael.com/at-meeting-opposition-chiefs-pledge-not-to-attack-each-other-set-up-working-groups/ |archive-date=27 September 2026 |url-status=live}}</ref>
+
+== Leadership elections and primaries ==
+{{main list|Party lists for the 2026 Israeli legislative election}}
+[[Leadership election]]s were held by some parties to determine party leadership ahead of the election, while [[primary elections]] are held by some parties to determine the composition of their [[party lists]].
+
+=== Balad ===
+[[Balad (political party)|Balad]] held its party primary on 27 June 2026. [[Sami Abu Shehadeh]] was re-elected as party leader, while the rest of the list included Bechar Aouda, Maher Karkabi Sabah, Hassan Nasarsa and {{Interlanguage link|Orly Noy|he|אורלי נוי}}, board chairwoman at [[B'Tselem]] and the list's first Jewish candidate.<ref>{{Cite news |last=Halabi |first=Einav |date=27 June 2026 |script-title=he:לראשונה בהיסטוריית המפלגה: בל"ד בחרה מועמדת יהודייה בפריימריז |url=https://www.ynet.co.il/news/article/h111cawamze |access-date=28 June 2026 |work=[[Ynet]] |language=he-IL |archive-url=https://web.archive.org/web/20260627211528/https://www.ynet.co.il/news/article/h111cawamze |archive-date=27 June 2026 |url-status=live}}</ref>
+
+=== The Democrats ===
+{{Main|2026 The Democrats primaries}}
+Following [[Israeli Labor Party|Labor's]] poor electoral performance in the 2022 election, in which it won the minimum seats needed for entry into the Knesset and [[Meretz]] failed to cross the electoral threshold,<ref>{{cite news |last=Breuer |first=Eliav |date=3 November 2022 |title=Meretz officially out of Knesset for first time since party is formed |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-721398 |access-date=24 July 2026 |work=[[The Jerusalem Post]] |archive-url=https://web.archive.org/web/20260724185558/https://www.jpost.com/israel-news/politics-and-diplomacy/article-721398 |archive-date=24 July 2026 |url-status=live}}</ref> party chair [[Merav Michaeli]] announced in December 2023 that she planned to resign.<ref>{{cite news |last=Keller-Lynn |first=Carrie |date=7 December 2023 |title=Assailed for left's Knesset woes, Michaeli says she will step down as Labor chief |url=https://www.timesofisrael.com/assailed-for-lefts-knesset-woes-michaeli-says-she-will-step-down-as-labor-chief/ |access-date=9 December 2023 |work=[[The Times of Israel]] |archive-url=https://web.archive.org/web/20250327133923/https://www.timesofisrael.com/assailed-for-lefts-knesset-woes-michaeli-says-she-will-step-down-as-labor-chief/ |archive-date=27 March 2025 |url-status=live}}</ref> [[Yair Golan]] won a landslide victory in Labor's May 2024 [[2024 Israeli Labor Party leadership election|leadership primary election]] on a platform promising to unify the political left.<ref>{{cite web |last1=Sokol |first1=Sam |title=Yair Golan wins landslide victory in Labor primary with promise to unite the left |url=https://www.timesofisrael.com/yair-golan-wins-landslide-victory-in-labor-primary-with-promise-to-unite-the-left/ |work=[[The Times of Israel]] |access-date=10 June 2024 |date=28 May 2024 |archive-url=https://web.archive.org/web/20251019105925/https://www.timesofisrael.com/yair-golan-wins-landslide-victory-in-labor-primary-with-promise-to-unite-the-left/ |archive-date=19 October 2025 |url-status=live}}</ref> Labor and Meretz agreed to merge in July 2024, forming a new political party called [[The Democrats (Israel)|The Democrats]], with Golan serving as the unified party leader.<ref name="jp12">{{cite news|title=With an overwhelming majority, Meretz and Labor approve merge, becoming the Democrats|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-810075|access-date=13 July 2024|work=[[The Jerusalem Post]]|last=Shalev|first=Tal|date=12 July 2024|archive-url=https://web.archive.org/web/20250928095110/https://www.jpost.com/israel-news/politics-and-diplomacy/article-810075|archive-date=28 September 2025|url-status=live}}</ref> The new party approved the merger in May 2026.<ref>{{cite news |last=Sokol |first=Sam |title=Left-wing Democrats party ratifies merger of Labor and Meretz factions at party conference |url=https://www.timesofisrael.com/liveblog_entry/left-wing-democrats-party-ratifies-merger-of-labor-and-meretz-factions-at-party-conference/ |access-date=4 June 2026 |work=[[The Times of Israel]] |date=31 May 2026 |archive-url=https://web.archive.org/web/20260603200742/https://www.timesofisrael.com/liveblog_entry/left-wing-democrats-party-ratifies-merger-of-labor-and-meretz-factions-at-party-conference/ |archive-date=3 June 2026 |url-status=live}}</ref> The Democrats held [[2026 The Democrats primaries|a digital primary]] on 20 July 2026, with 97,000 of its 112,000 registered members casting ballots, an 86 per cent turnout.<ref>{{Cite web |date=20 July 2026 |title=Democrats announce primary results for 2026 Knesset election list |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-903068 |access-date=20 July 2026 |website=The Jerusalem Post |language=en |last=Neev |first=Keshet |archive-url=https://web.archive.org/web/20260819220849/https://www.jpost.com/israel-news/politics-and-diplomacy/article-903068 |archive-date=19 August 2026 |url-status=live}}</ref> Party leader Golan secured the top spot on the list, followed by serving MKs [[Naama Lazimi]], [[Gilad Kariv]], and [[Efrat Rayten]].<ref>{{Cite web |date=20 July 2026 |title=Israel election 2026: Democrats party unveils Knesset slate after 86% primary turnout |url=https://www.ynetnews.com/article/synmdasnzx |access-date=22 July 2026 |website=Ynet |language=en |last=Karni |first=Yuval |archive-url=https://web.archive.org/web/20260722120649/https://www.ynetnews.com/article/synmdasnzx |archive-date=22 July 2026 |url-status=live}}</ref>
+
+=== Hadash ===
+[[Hadash]] closed its primary nominations on 14 May; the parties committee, known as the National Council, was allowed to cast ballots.<ref>{{Cite news|date=14 May 2026|title=Arab party Hadash to pick new leaders, hopes to energize efforts for Joint List revival|url=https://www.timesofisrael.com/hadash-to-pick-new-leadership-as-arab-party-hopes-to-energize-bid-for-joint-list-revival/|access-date=21 May 2026|website=[[The Times of Israel]]|language=en|last1=Karmel|first1=Ariela|archive-url=https://web.archive.org/web/20260522033545/https://www.timesofisrael.com/hadash-to-pick-new-leadership-as-arab-party-hopes-to-energize-bid-for-joint-list-revival/|archive-date=22 May 2026|url-status=live}}</ref> The party held its primary two days later; former MK [[Yousef Jabareen]] defeated Shukry Awouda for the position of chairman. Incumbent leader [[Ayman Odeh]] and MK [[Aida Touma-Suleiman]] did not stand for re-election.<ref name="walla16may" /> It was the first party to select its electoral slate before the election.<ref>{{cite news|title=Hadash elects former MK Yousef Jabareen as party chairman, ousting Ayman Odeh|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-896367|access-date=17 May 2026|work=[[The Jerusalem Post]]|date=16 May 2026|last=Etiel|first=Yoav|archive-url=https://web.archive.org/web/20260516233025/https://www.jpost.com/israel-news/politics-and-diplomacy/article-896367|archive-date=16 May 2026|url-status=live}}</ref> The Hadash list included Jabareen, Jafar Farah, [[Ofer Cassif]], [[Youssef Atauna]] and [[Nihaya Washahi]].<ref>{{cite web|url=https://www.timesofisrael.com/former-mk-yousef-jabareen-elected-leader-of-arab-majority-party-hadash/|title=Former MK Yousef Jabareen elected leader of Arab-majority party Hadash|work=The Times of Israel|date=16 May 2026|access-date=24 May 2026|archive-url=https://web.archive.org/web/20260518185321/https://www.timesofisrael.com/former-mk-yousef-jabareen-elected-leader-of-arab-majority-party-hadash/|archive-date=18 May 2026|url-status=live}}</ref> Farah, who was placed fourth on the [[Joint List]], withdrew from the race following sexual harassment claims<ref>{{Cite web|date=4 September 2026|title=Hadash's Jafar Farah withdraws Knesset bid amid sexual harassment allegations|url=https://www.jpost.com/israel-election-2026/article-907607|access-date=21 September 2026|publisher=[[The Jerusalem Post]]|work=Walla|language=en|last1=Etiel|first1=Yoav|archive-url=https://web.archive.org/web/20260917040854/https://www.jpost.com/israel-election-2026/article-907607|archive-date=17 September 2026|url-status=live}}</ref> and was replaced by [[Faten Ghattas]].<ref>{{Cite web|date=8 September 2026|title=Joint List submits Knesset slate, vows to fight 'racism and supremacy'|url=https://www.timesofisrael.com/liveblog_entry/joint-list-submits-knesset-slate-vows-to-fight-racism-and-supremacy/|access-date=21 September 2026|website=[[The Times of Israel]]|language=en|last1=Levaton|first1=Stav|archive-url=https://web.archive.org/web/20260910190458/https://www.timesofisrael.com/liveblog_entry/joint-list-submits-knesset-slate-vows-to-fight-racism-and-supremacy/|archive-date=10 September 2026|url-status=live}}</ref>
+
+=== Likud ===
+{{Main|2026 Likud primary}}
+
+[[Likud]] formalized an agreement in August 2025 for the [[New Hope (Israel)|New Hope]] party to merge into it ahead of the next election.<ref name="toi13aug"/> The merger has not been approved by the Knesset [[House Committee (Israel)|House Committee]] as of July 2026.<ref>{{cite web |last=Karmel |first=Ariela |title=Disgruntled New Hope MK petitions High Court over stalled merger with Likud, says parties trying to deny her legal rights |url=https://www.timesofisrael.com/liveblog_entry/disgruntled-new-hope-mk-petitions-high-court-over-stalled-merger-with-likud-says-parties-trying-to-deny-her-legal-rights/ |website=The Times of Israel |access-date=29 July 2026 |date=19 July 2026 |archive-url=https://web.archive.org/web/20260719231158/https://www.timesofisrael.com/liveblog_entry/disgruntled-new-hope-mk-petitions-high-court-over-stalled-merger-with-likud-says-parties-trying-to-deny-her-legal-rights/ |archive-date=19 July 2026 |url-status=live}}</ref> Following multiple legal battles and postponements, the party's primary elections were rescheduled from 4 to 17 August 2026.<ref>{{Cite news |last=Karni |first=Yuval |date=21 July 2026 |title=Israel election 2026: Likud remains in limbo as legal battle over Netanyahu push to scrap primary drags on |url=https://www.ynetnews.com/article/skit0za4ge |access-date=21 August 2026 |work=[[Ynet]] |archive-url=https://web.archive.org/web/20260802051639/https://www.ynetnews.com/article/skit0za4ge |archive-date=2 August 2026 |url-status=live}}</ref> The internal race has been marked by disputes over Prime Minister Benjamin Netanyahu's push to expand reserved slots, alongside a party court ruling that barred incumbent lawmakers and ministers from running in regional district spots.<ref>{{Cite news |last1=Sokol |first1=Sam |date=4 August 2026 |title=In blow to Likud lawmakers, party court rules current MKs can't run for district spots |url=https://www.timesofisrael.com/in-blow-to-likud-lawmakers-party-court-rules-current-mks-cant-run-for-district-spots/ |access-date=5 August 2026 |work=[[The Times of Israel]] |archive-url=https://web.archive.org/web/20260805020914/https://www.timesofisrael.com/in-blow-to-likud-lawmakers-party-court-rules-current-mks-cant-run-for-district-spots/ |archive-date=5 August 2026 |url-status=live}}</ref> On 17 August, the [[2026 Likud primary]] was held with a 53% turnout for a total of 76,068 party members voting.<ref>{{Cite web|url=https://www.jpost.com/israel-election-2026/article-905846|title=Netanyahu's new list: Eli Cohen wins top slot in tense Likud primaries|date=18 August 2026|first=Keshet|last=Neev|access-date=21 August 2026|work=The Jerusalem Post|archive-url=https://web.archive.org/web/20260820203749/https://www.jpost.com/israel-election-2026/article-905846|archive-date=20 August 2026|url-status=live}}</ref> Party members voted for their preferred candidates with reserved slots for specific regional districts and for party leader [[Benjamin Netanyahu]].<ref>{{cite web|url=https://www.ynetnews.com/article/bjcpfdougx|title=40 candidates, 18 realistic slots: Likud primary sets up brutal battle for survival|date=13 August 2026|first=Moran|last=Azulay|access-date=13 August 2026|work=Ynet|archive-url=https://web.archive.org/web/20260813203505/https://www.ynetnews.com/article/bjcpfdougx|archive-date=13 August 2026|url-status=live}}</ref> The top candidates in the resulting party list are Netanyahu, [[Eli Cohen (politician, born 1972)|Eli Cohen]] and [[Amir Ohana]].<ref>{{cite web|url=https://www.timesofisrael.com/liveblog_entry/likud-submits-35-person-knesset-slate-featuring-9-netanyahu-appointees-just-4-women/|title=Likud submits 35-person Knesset slate featuring 9 Netanyahu appointees, just 4 women|date=8 September 2026|first=Ariela|last=Karmel|access-date=11 September 2026|work=The Times of Israel|archive-url=https://web.archive.org/web/20260910115524/https://www.timesofisrael.com/liveblog_entry/likud-submits-35-person-knesset-slate-featuring-9-netanyahu-appointees-just-4-women/|archive-date=10 September 2026|url-status=live}}</ref><ref>{{Cite news |last1=Shpigel |first1=Noa |date=18 August 2026 |title=Likud Primary Results: Which Netanyahu Lawmakers Topped the Party List – and Who's Out? |url=https://www.haaretz.com/israel-news/elections/2026-08-18/ty-article/.premium/likud-primary-results-which-netanyahu-lawmakers-topped-the-party-list/000001a0-1430-de4a-afe7-5ef235e30001 |access-date=21 August 2026 |work=[[Haaretz]] |archive-url=https://web.archive.org/web/20260822020651/https://www.haaretz.com/israel-news/elections/2026-08-18/ty-article/.premium/likud-primary-results-which-netanyahu-lawmakers-topped-the-party-list/000001a0-1430-de4a-afe7-5ef235e30001 |archive-date=22 August 2026 |url-status=live}}</ref>
+
+=== Ra'am ===
+{{Main|2026 Ra'am primary}}
+
+The [[Ra'am]] party announced in late July 2026 that it would hold its first independent primary on 22 August.<ref>{{Cite news|date=26 July 2026|title=פריימריז ברע"ם לראשונה מאז ההיפרדות ממועצת השורא, עבאס: "אנחנו רצים לבד"|url=https://www.ynet.co.il/news/article/hjn9ijvbzl|access-date=21 August 2026|website=[[ynet]]|language=he-IL|archive-url=https://web.archive.org/web/20260801192810/https://www.ynet.co.il/news/article/hjn9ijvbzl|archive-date=1 August 2026|url-status=live}}</ref> The party's list includes [[Mansour Abbas]], [[Walid Taha]], [[Waleed Alhwashla]], [[Iman Khatib-Yasin]] (in the reserved woman's slot) and [[Yasir Hujeirat]].<ref>{{Cite news|date=22 August 2026|title=Ra'am Selects Candidate List for Upcoming Elections|url=https://www.ynetnews.com/article/mnpvs6cf0|access-date=22 August 2026|website=[[ynet]]|last1=Halabi|first1=Einav|archive-url=https://web.archive.org/web/20260823014246/https://www.ynetnews.com/article/mnpvs6cf0|archive-date=23 August 2026|url-status=live}}</ref>
+
+=== Religious Zionist Party ===
+The [[Religious Zionist Party]] re-elected party leader [[Bezalel Smotrich]] in September 2025.<ref>{{Cite news|date=7 July 2026|title=Smotrich's Religious Zionism party to hold Knesset primary on July 26|url=https://www.timesofisrael.com/liveblog_entry/smotrichs-religious-zionism-party-to-hold-knesset-primary-on-july-26/|access-date=7 July 2026|website=[[The Times of Israel]]|language=en|last1=Karmel|first1=Ariela|archive-url=https://web.archive.org/web/20260714040453/https://www.timesofisrael.com/liveblog_entry/smotrichs-religious-zionism-party-to-hold-knesset-primary-on-july-26/|archive-date=14 July 2026|url-status=live}}</ref> In July 2026, the party held primaries to determine its electoral slate for the upcoming election,<ref>{{Cite news|date=22 July 2026|title=Religious Zionist Party unveils Knesset primary candidates as Bezalel Smotrich leads slate|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-903361|access-date=22 July 2026|website=[[The Jerusalem Post]]|language=en|last1=Neev|first1=Keshet|archive-url=https://web.archive.org/web/20260722211108/https://www.jpost.com/israel-news/politics-and-diplomacy/article-903361|archive-date=22 July 2026|url-status=live}}</ref> with 130 members of the parties' Central Committee voting to select candidates.<ref>{{Cite news|date=27 July 2026|title=Israel election 2026: Religious Zionists choose ideological purity as Smotrich faces uphill fight for survival|url=https://www.ynetnews.com/article/b1cabphsge|access-date=15 August 2026|website=[[Ynet]]|language=en|last1=Karni|first1=Yuval|archive-url=https://web.archive.org/web/20260816031331/https://www.ynetnews.com/article/b1cabphsge|archive-date=16 August 2026|url-status=live}}</ref> Smotrich retained his position at the head of the list, followed by incumbent lawmakers [[Orit Strook]], [[Simcha Rothman]], [[Zvi Sukkot]], and [[Ohad Tal]].<ref name="tjp26july">{{cite web|title=Smotrich's RZP releases primary results, MKs Strock, Rothman secure top slots|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-903698|website=[[The Jerusalem Post]]|access-date=20 August 2026|date=26 July 2026|last1=Neev|first1=Keshet|last2=Halpern|first2=Sam|last3=Perets|first3=Shir|archive-url=https://web.archive.org/web/20260827104748/https://www.jpost.com/israel-news/politics-and-diplomacy/article-903698|archive-date=27 August 2026|url-status=live}}</ref> The final list remains subject to adjustments, as Smotrich retains the authority to appoint two reserved seats, including an expected spot for [[Tzvika Mor]].<ref name="as26july">{{cite web|title=Religious Zionist Party unveils Knesset slate following primaries|url=https://www.israelnationalnews.com/news/430790|website=[[Arutz Sheva]]|access-date=27 July 2026|date=26 July 2026|last=Baruch|first=Hezki|archive-url=https://web.archive.org/web/20260726205716/https://www.israelnationalnews.com/news/430790|archive-date=26 July 2026|url-status=live}}</ref>
+
+=== The Reservists ===
+[[Yoaz Hendel]] was elected head of the [[The Reservists (political party)|The Reservists]] party on 9 June.<ref>{{Cite news|last=Azulay|first=Moran|date=9 June 2026|title=Yoaz Hendel Elected in Primaries to Continue Leading 'The Reservists'|url=https://www.ynetnews.com/article/emfk75eso|access-date=16 June 2026|website=[[Ynet]]|language=en|archive-url=https://web.archive.org/web/20260617031613/https://www.ynetnews.com/article/emfk75eso|archive-date=17 June 2026|url-status=live}}</ref> A week later, the party held their primaries.<ref>{{Cite news|last=Neev|first=Keshet|date=16 June 2026|title=Reservists Party holds primaries ahead of elections, bereaved families among candidates|url=https://www.jpost.com/israel-news/article-899614|access-date=16 June 2026|website=[[The Jerusalem Post]]|language=en|archive-url=https://web.archive.org/web/20260617052421/https://www.jpost.com/israel-news/article-899614|archive-date=17 June 2026|url-status=live}}</ref>
+
+== Campaign ==
+{{Main|2026 Israeli legislative election campaign}}
+The election campaign was primarily dominated by the two main political blocs, the [[national camp]] and the [[change bloc]], each with its own policy goals.<ref>{{Cite web |title=Israel's Election: Understanding Who's Who and What's at Stake |work=[[Council on Foreign Relations]] |date=22 October 2026 |url=https://www.cfr.org/articles/israels-election-whos-who-and-whats-at-stake|quote=There are two political blocs that can differentiate candidates on a macro level: the Netanyahu coalition and the anti-Netanyahu cadre }}</ref> The national camp, led by [[Likud]], primarily campaigned on national security, calling for increased military pressures on Israel's enemies including [[Hamas]] and [[Hezbollah]] to "guarantee Israel's security".<ref>{{Cite web |title=At Likud campaign event, Netanyahu vows to 'take land instead of giving it' |work=[[The Times of Israel]] |date=17 September 2026 |url=https://www.timesofisrael.com/liveblog_entry/at-likud-campaign-event-netanyahu-vows-to-take-land-instead-of-giving-it/ }}</ref> The change bloc consisted of [[Yashar (political party)|Yashar]], [[Together (Israel)|Together]], [[The Democrats (Israel)|The Democrats]] and [[Yisrael Beiteinu]],<ref>{{Cite web |last=Borger |first=Julian |title=Israel has 'historic' opportunity to change direction, says leader of Arab coalition |work=[[The Guardian]] |date=2 November 2026 |url=https://www.theguardian.com/world/2026/nov/02/israel-opposition-bloc-arab-coalition-knesset-yousef-jabareen }}</ref> and their main policies were establishing a state commission of inquiry into the [[October 7 attacks]],<ref>{{cite web |last1=Shpigel |first1=Noa |last2=Hauser Tov |first2=Michael |title=Israeli Ex-general Eisenkot Vows Oct. 7 Inquiry if Elected in Campaign Launch |url=https://www.haaretz.com/israel-news/elections/2026-06-30/ty-article/.premium/israeli-ex-general-eisenkot-vows-oct-7-inquiry-if-elected-in-campaign-launch/0000019f-19d8-d964-a1bf-3fdf3ca90000 |work=[[Haaretz]] |date=30 June 2026}}</ref><ref>{{cite web |last1=Azulay |first1=Moran|title='Our soldiers' blood is on your hands': Golan blames Netanyahu for fueling West Bank unrest |url=https://www.ynetnews.com/article/ry380wgrzg |work=[[Ynet]] |date=25 July 2026}}</ref><ref>{{cite web |last1=Neev |first1=Keshet |title=Liberman calls for 'decisive outcome,' vows not to sit in government with Netanyahu |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-895340 |work=[[The Jerusalem Post]] |access-date=6 August 2026 |date=6 May 2026}}</ref><ref name="termlimit">{{Cite news |last=Sokol |first=Sam |date=25 September 2025 |title=Naftali Bennett says first move as PM would be setting term limit for the post |url=https://www.timesofisrael.com/naftali-bennett-says-first-move-as-pm-would-be-setting-term-limit-for-the-post/ |access-date=5 November 2025 |work=[[The Times of Israel]] |language=en-US |issn=0040-7909}}</ref> enforcing [[Haredi conscription in Israel|Haredi conscription]],<ref>{{Cite web |title=Yashar party's Harush Gity identifies the issue of Haredi military service as a top priority |work=[[Jewish News Syndicate]] |date=27 March 2026 |url=https://www.jns.org/news/israel-news/yashar-partys-harush-gity-identifies-the-issue-of-haredi-military-service-as-a-top-priority|access-date=12 September 2026|last=Botol |first=Amelie }}</ref><ref>{{Cite web |title=Why did Lapid launch 'doom campaign' before election was even called? - analysis |work=The Jerusalem Post |date=17 February 2026 |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-887003|last1=Keinon |first1=Herb |access-date=24 May 2026 }}</ref> creating a constitution for the state,<ref>{{Cite web |title=Yashar! |work=[[Israel Democracy Institute]] |url=https://en.idi.org.il/israeli-elections-and-parties/parties/yashar/ }}</ref><ref>{{Cite web|date=11 May 2026 |title=Lapid says more party mergers to come soon ahead of elections, as Liberman calls for constitution |url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-895832 |access-date=14 May 2026|website=The Jerusalem Post |language=en|last1=Neev|first1=Keshet|last2=Ben-Nun|first2=Sarah}}</ref><ref>{{Cite web |title='The real right is me': Bennett sets his coalition terms, challenges Eisenkot to act |work=Israel Hayom |date=29 April 2026 |url=https://www.israelhayom.com/2026/04/29/bennett-coalition-terms-haredi-draft-lapid-alliance/ }}</ref> and implementing a [[term limit]] for prime ministers.<ref name="termlimit"/> Both blocs campaigned on lowering the cost of living in the country.<ref>{{cite news |title=Israel Election 2026: What does PM Netanyahu's Likud stand for? |url=https://www.jpost.com/israel-election-2026/article-911432 |work=[[The Jerusalem Post]] |date=18 October 2026 |access-date=22 October 2026}}</ref><ref>{{Cite web |title=Yashar party unveils plan for young adults with rent caps and military pay raises in campaign push |work=[[The Jerusalem Post]] |date=28 September 2026 |url=https://www.jpost.com/israel-election-2026/article-910016 }}</ref>
+
+Besides the two main blocs, other parties also had their own campaign policy promises. The Haredi parties [[United Torah Judaism]] and [[Shas]] both focus on preserving [[Exemption from military service in Israel|conscription exemptions]] for the Haredi population alongside state subsidies for social services in the community.<ref>{{Cite web |last=Sherman|first=Shimon |title=Israel's political parties explained: Shas and United Torah Judaism |work=[[Jewish News Syndicate]] |date=16 October 206 |url=https://www.jns.org/feature/israels-political-parties-explained-shas-and-united-torah-judaism }}</ref> The Arab parties [[Ra'am]] and [[Joint List]] mainly campaigned on the need to address increased violent crime within Arab communities.<ref>{{Cite news|title=Joint List to soon launch without Ra'am, deal in final stages, Hadash-Ta'al leader tells 'Post'|last1=Neev|first1=Keshet|work=[[The Jerusalem Post]]|url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-904480|date=3 August 2026|access-date=8 August 2026}}</ref><ref>{{Cite web |last=Eglash |first=Ruth |title=Why this Zionist Israeli is running with an Islamist party |work=[[Jewish Telegraphic Agency]] |date=20 October 2026 |url=https://www.jta.org/2026/10/20/israel/why-this-zionist-israeli-is-running-with-an-islamist-party }}</ref>
+
+== Conduct ==
+The ruling Likud party claimed in a statement that the election had been "stolen by Arab parties" after partial election results were released on 28 October. These results left Netanyahu's coalition short of a majority and predicted a record 19 seats for Arab-led parties.<ref name="TOI_StolenClaims">{{cite news |title=Likud claims election 'stolen' by Arab parties, demands investigation into alleged fraud |url=https://www.timesofisrael.com/liveblog_entry/likud-claims-election-stolen-by-arab-parties-demands-investigation-into-alleged-fraud/ |work=[[The Times of Israel]] |date=28 October 2026 |access-date=28 October 2026}}</ref> The party demanded that the Israel Police and Shin Bet immediately begin an investigation into alleged widespread irregularities in Arab communities, which they asserted included cash bribery, voter intimidation, double voting, and the use of illegal mobilization software.<ref name="JPost_LikudProbe">{{cite news |title=Netanyahu's Likud alleges Arab parties 'stole' Israeli election, demands investigation |url=https://www.jpost.com/israel-election-2026/article-913133 |work=[[The Jerusalem Post]] |date=28 October 2026 |access-date=28 October 2026 |archive-url=https://web.archive.org/web/20261029012536/https://www.jpost.com/israel-election-2026/article-913133 |archive-date=29 October 2026 |url-status=live}}</ref><ref name="Ynet_FraudProbe">{{cite news |last1=Azulay|first1=Moran|title=Netanyahu's Likud accuses Arab parties of election fraud, demands police probe |url=https://www.ynetnews.com/article/s1q6l51tmx |work=[[Ynetnews]] |date=28 October 2026 |access-date=2 November 2026}}</ref>
+
+Likud's statement alleged that Arab-majority parties "support terrorism and the destruction of the Jewish state".<ref name="Ynet_FraudProbe" /> An independent fact-checker pointed out that Likud did not offer any public proof to support its allegations of systematic fraud.<ref name="Haaretz_NoEvidence">{{cite news |last1=Hauser Tov |first1=Michael |title=Netanyahu's Likud Accuses Arab Parties of 'Stealing' Election Without Evidence |url=https://www.haaretz.com/israel-news/elections/2026-10-28/ty-article/.premium/netanyahus-likud-accuses-arab-parties-of-stealing-election-without-evidence/000001a1-8326-d9a9-a3ed-9bee69e60000 |work=[[Haaretz]] |date=28 October 2026 |access-date=28 October 2026}}</ref> Director of the CEC Dean Livne disputed charges of massive voter fraud, stating that he sees no probability of allegations of election fraud influencing the results.<ref name="TOI_CECRejection">{{cite news |last1=Hauser Tov |first1=Michael |title=Election panel director rejects claims of widespread voter fraud; Shin Bet: Foreign interference probe is 'limited' |url=https://www.timesofisrael.com/election-committee-director-rejects-claims-of-widespread-fraud-as-baseless/ |work=[[The Times of Israel]] |date=29 October 2026 |access-date=29 October 2026}}</ref><ref name="TOI_NoInfluence">{{cite news|title=Election panel director: 'I see no likelihood' allegations of election fraud will influence results |url=https://www.timesofisrael.com/liveblog_entry/election-panel-director-i-see-no-likelihood-allegations-of-election-fraud-will-influence-results/ |work=[[The Times of Israel]] |date=29 October 2026 |access-date=29 October 2026}}</ref> The rhetoric was denounced by representatives of Ra'am and the Joint List, who accused Netanyahu of using false incitement to undermine Arab citizens' democratic participation and divert attention away from the poor performance of his coalition.<ref name="Haaretz_NoEvidence" /> According to watchdog groups, in case the coalition failed to win a parliamentary majority, Likud operatives had prepared "rigged election" narratives weeks before the campaign.<ref name="Haaretz_RiggedConspiracy">{{cite news |last1=Hauser Tov |first1=Michael |title=Netanyahu's Likud to Film Arab Voters Outside Polling Stations, Preparing to Push 'Rigged Election' Conspiracy |url=https://www.haaretz.com/israel-news/elections/2026-10-27/ty-article/likud-to-film-arab-voters-near-polls-to-prepare-for-rigged-election-conspiracy/000001a1-79d1-d35c-a1ef-79dfa59d0000 |work=[[Haaretz]] |date=27 October 2026 |access-date=28 October 2026}}</ref>
+
+Likud claimed that get-out-the-vote organizations received illegal foreign funding from Turkey and Qatar.<ref name="HindustanTimes_Live">{{cite news |title=Israel election results LIVE: Netanyahu alleges foreign interference aimed at 'Islamisation' amid poll theft claims |url=https://www.hindustantimes.com/world-news/israel-elections-2026-live-updates-benjamin-netanyahu-gadi-eisenkot-likud-knesset-arab-parties-counting-result-exit-poll-101793236411625.html |work=[[The Hindustan Times]] |date=29 October 2026 |access-date=29 October 2026}}</ref> Shin Bet was instructed to investigate the matter by CEC Chairman Noam Sohlberg.<ref name="JPost_ShinBetProbe">{{cite news |last1=Davidov |first1=Jonah |last2=Baum |first2=Corinne |last3=Stein |first3=Amichai |title=Shin Bet probes suspected Qatari, Turkish funding to boost Arab turnout in Israeli election |url=https://www.jpost.com/israel-election-2026/article-913187 |work=[[The Jerusalem Post]] |date=29 October 2026 |access-date=29 October 2026}}</ref> Itamar Ben-Gvir, the minister of national security, called for arrests.<ref name="JPost_Arrests">{{cite news |title=Itamar Ben-Gvir demands arrests of Arab party leaders|last1=Davidov |first1=Jonah |url=https://www.jpost.com/israel-election-2026/article-913196 |work=[[The Jerusalem Post]] |date=29 October 2026 |access-date=4 November 2026}}</ref> Eisenkot called for the legal investigation to continue but warned Netanyahu against using unsubstantiated suspicions to postpone the swearing-in of the new Knesset. Arab party leaders and The Democrats leader [[Yair Golan]] vehemently denounced the rhetoric as an ugly campaign to delegitimize Arab Israeli citizens, with Golan adding that any genuine suspicion of damage to the integrity of the elections must be investigated.<ref name="IndianExpress_Live">{{cite news |title=Israel Election Results 2026 LIVE Updates: Arab party wins 8 seats, could spoil Netanyahu's dream |url=https://indianexpress.com/article/world/israel-election-results-2026-live-updates-knesset-netanyahu-gadi-eisenkot-seat-tally-exit-polls-10939966/ |work=[[The Indian Express]] |date=29 October 2026 |access-date=29 October 2026}}</ref><ref name="ABC_Probe">{{cite news |title=Israeli election official demands probe into foreign interference claims |url=https://www.abc.net.au/news/2026-10-29/israel-election-foreign-interference-allegations-investigation/107325606 |work=[[ABC News (Australia)|ABC News]] |date=29 October 2026 |access-date=29 October 2026}}</ref> The accusations were vehemently denied by both Turkey and Qatar, with Turkey dismissing them as fake propaganda and Qatar denouncing them as baseless political scapegoating.<ref name="HindustanTimes_Live" /><ref name="JPost_ShinBetProbe" />
+
+== Opinion polls ==
+{{More citations needed section|date=November 2026}}
+
+{{main|Opinion polling for the 2026 Israeli legislative election|Leadership opinion polling for the 2026 Israeli legislative election}}
+
+Throughout 2023, both [[Likud]] and [[Yesh Atid]] fell in popularity as [[National Unity (Israel)|National Unity]] rose. Then National Unity began falling in 2024 as Likud, [[Yisrael Beiteinu]] and the newly formed [[The Democrats (Israel)|Democrats]] rose.
+With the announcement of [[Bennett 2026]] in 2025, this new party initially gained high popularity, but began falling after joining with Yesh Atid to form [[Together (Israel)|Together]], with it being replaced by the new party [[Yashar (political party)|Yashar]]. A March 2026 poll by Zman Israel marked the first time that Yashar won more seats in a poll than Bennett 2026.<ref>{{cite news |date=19 March 2026 |title=Poll: In first, Eisenkot overtakes Bennett, emerges as Netanyahu’s top challenger|work=[[The Times of Israel]] |url=https://www.timesofisrael.com/liveblog_entry/poll-in-first-eisenkot-overtakes-bennett-emerges-as-netanyahus-top-challenger/|access-date=25 November 2026|last1=Schneider |first1=Tal|last2=Karmel|first2=Ariela}}</ref> By election day, Likud and Yashar became the two most popular competing parties.
+
+
+{{wide image|Opinion polls Israel 2026.svg|1000px|[[Local regression]] of polls conducted}}
+
+== Results ==
+The final results were published on 4 November.<ref>{{Cite web |title=Results of the Elections for the 26th Knesset: National Results |url=https://votes26.bechirot.gov.il/?lang=en |access-date=30 October 2026 |quote=In accordance with the provisions of Section 11 of the Basic Law: The Knesset and Section 84 of the Knesset Elections Law [Consolidated Version], 5729-1969, the final results of the 26th Knesset elections will be published in the Official Records by Wednesday, 24 Cheshvan 5787, November 4, 2026. Until that date, the results are subject to change}}</ref>
+
+More than 300,000 votes were cast for parties which did not pass the [[electoral threshold]].<ref>{{cite news |date=30 October 2026 |title=Over 300,000 votes 'wasted' in Israel's election: Who lost out and who escaped the damage?|work=[[Ynet]] |url=https://www.ynetnews.com/article/sjjh87gtmg|access-date=2 November 2026|last=Haas |first=Saar}}</ref>
+
+{{Election results
+|image=[[File:Israeli Knesset Composition 2026.svg]]
+
+|party1=[[Likud]]
+|votes1=1167591
+|seats1=27
+|sc1=−9{{efn|includes Gideon Saar's New Hope party's 4 seats}}
+
+|party2=[[Yashar (political party)|Yashar]]
+|votes2=913629
+|seats2=21
+|sc2=New
+
+|party3=[[Together (Israel)|Together]]
+|votes3=532018
+|seats3=12
+|sc3=−12
+
+|party4=[[Joint List]]
+|votes4=500755
+|seats4=11
+|sc4=+6
+
+|party5=[[The Democrats (Israel)|The Democrats]]
+|votes5=366278
+|seats5=8
+|sc5=+4
+
+|party6=[[Ra'am]]
+|votes6=337720
+|seats6=8
+|sc6=+3
+
+|party7=[[Yisrael Beiteinu]]
+|votes7=337450
+|seats7=7
+|sc7=+1
+
+|party8=[[Otzma Yehudit]]
+|votes8=326793
+|seats8=7
+|sc8=+1
+
+|party9=[[United Torah Judaism]]
+|votes9=312632
+|seats9=7
+|sc9=0
+
+|party10=[[Shas]]
+|votes10=299533
+|seats10=6
+|sc10=−5
+
+|party11={{nowrap|[[Religious Zionist Party|Religious Zionism]]}} – [[Zehut]]
+|votes11=290549
+|seats11=6
+|sc11=−1
+
+|party12=[[The Reservists (political party)|The Reservists]] – [[New Economic Party|New Economic]]
+|votes12=155199
+|seats12=0
+|sc12=0
+
+|party13=[[Amcha Yisrael]]
+|votes13=95764
+|seats13=0
+|sc13=New
+
+|party14=[[Jerusalem Faction|The Color Black]]
+|votes14=11271
+|seats14=0
+|sc14=New
+|color14=black
+
+|party15=[[Haredi Public]]
+|votes15=10604
+|seats15=0
+|sc15=New
+|color15=#f5c518
+
+|party16=[[Noam (political party)|Noam]]
+|votes16=9928
+|seats16=0
+|sc16=−1
+
+|party17=[[Tzomet]] – [[Gadi Yevarkan|Beit Yisrael]]
+|votes17=5713
+|seats17=0
+|sc17=0
+
+|party18=Partnership for Everyone
+|votes18=4077
+|seats18=0
+|sc18=New
+|color18=teal
+
+|party19=Sharshar for Love and Unity of the People
+|votes19=2086
+|seats19=0
+|sc19=New
+|color19=salmon
+
+|party20=Together We Will Succeed
+|votes20=1438
+|seats20=0
+|sc20=New
+|color20=#D01A21
+
+|party21=[[Pirate Party of Israel]]
+|votes21=1049
+|seats21=0
+|sc21=0
+
+|party22=[[Israel First]] – [[Ale Yarok]]
+|votes22=933
+|seats22=0
+|sc22=0
+
+|party23=New Order
+|votes23=918
+|seats23=0
+|sc23=0
+|color23=#00FFF0
+
+|party24=Hakahal Party
+|votes24=871
+|seats24=0
+|sc24=New
+|color24=#7FD3F3
+
+|party25=Just Law
+|votes25=778
+|seats25=0
+|sc25=New
+|color25=beige
+
+|party26=Fixing the Electoral and Governing System
+|votes26=761
+|seats26=0
+|sc26=New
+|color26=#E14227
+
+|party27=Dawn's Light
+|votes27=747
+|seats27=0
+|sc27=New
+|color27=#FFF700
+
+|party28=Women's Voice
+|votes28=712
+|seats28=0
+|sc28=New
+|color28=pink
+
+|party29=Kahal
+|votes29=580
+|seats29=0
+|sc29=New
+|color29=#438FA7
+
+|party30=Tkuma
+|votes30=569
+|seats30=0
+|sc30=0
+|color30=#FFD700
+
+|party31=Shema
+|votes31=524
+|seats31=0
+|sc31=New
+|color31=#6FA4E8
+
+|party32=Social Security
+|votes32=501
+|seats32=0
+|sc32=New
+|color32=#964B00
+
+|party33=Personal Security
+|votes33=482
+|seats33=0
+|sc33=New
+|color33=indigo
+
+|party34=[[Bible Bloc Party|The Bible Bloc]]
+|votes34=399
+|seats34=0
+|sc34=0
+
+|party35=Garden of Eden
+|votes35=322
+|seats35=0
+|sc35=0
+|color35=#ABEC03
+
+|party36=[[Brit Olam|Eternal Covenant]]
+|votes36=252
+|seats36=0
+|sc36=New
+|color36=#12304C
+
+
+
+|party37=[[Blue and White (political party)|Blue and White]] <i>(withdrawn)</i>
+|votes37=0
+|sc37=−8
+
+|party38=Achi <i>(withdrawn)</i>
+|votes38=0
+|color38=#E8F48C
+
+|total_sc=0
+
+|invalid=25971
+|electorate=7331981
+|source=[[Central Elections Committee]]<ref name="CEC-results">{{cite web |title=Results of the Elections for the 26th Knesset: National Results |url=https://votes26.bechirot.gov.il/nationalresults?lang=en |work=[[Central Elections Committee]] |access-date=29 October 2026 |archive-url=https://web.archive.org/web/20261028122525/https://votes26.bechirot.gov.il/nationalresults?lang=en |archive-date=28 October 2026 |url-status=live}}</ref>
+}}
+
+===By bloc===
+Seat changes are counted from the blocs' seats in the [[2022 Israeli legislative election|2022 election]]: 64 for the Netanyahu bloc, 46 for the non-Arab parties of the [[Change bloc|anti-Netanyahu bloc]] ([[Yesh Atid]], [[National Unity (Israel)|National Unity]], [[Yisrael Beiteinu]] and [[Israeli Labor Party|Labor]]), and 10 for the Arab parties ([[Ra'am]] and [[Hadash–Ta'al]]).
+
+{{Election results
+|image=[[File:Israeli Knesset Blocs 2026.svg]]
+
+|party1=[[National camp|Netanyahu's bloc]] ([[Likud]] + [[United Torah Judaism|UTJ]] + [[Otzma Yehudit|Otzma]] + [[Shas]] + [[Religious Zionist Party|RZP]]–[[Zehut]])
+|votes1=2397098
+|seats1=53
+|sc1=−11
+|color1={{party color|Likud}}
+
+|party3=[[Change bloc|Eisenkot's bloc]] ([[Yashar (political party)|Yashar]] + [[Together (Israel)|Together]] + [[The Democrats (Israel)|Democrats]] + [[Yisrael Beiteinu]])
+|votes3=2149375
+|seats3=48
+|sc3=+2
+|color3={{party color|Yashar (political party)}}
+
+|party4=Arab parties ([[Joint List]] + [[Ra'am]])
+|votes4=838475
+|seats4=19
+|sc4=+9
+|color4=#007A3D
+
+|party5=Others
+|votes5=306478
+|seats5=0
+|sc5=0
+|color5=#dcdcdc
+
+|total_sc=0
+|source=[[Central Elections Committee]]<ref name="CEC-results"/>
+}}
+
+===Coalition results by district===
+{| class="wikitable sortable" style="text-align:center"
+! rowspan="2" | District
+! colspan="2" | Right-wing{{efn|[[National camp]], consisting of [[Likud]], the [[Religious Zionist Party]], [[Otzma Yehudit]], [[Shas]], and [[United Torah Judaism]] (UTJ).}}
+! colspan="2" | Anti-Netanyahu{{efn|[[Change bloc]], consisting of [[Yashar (political party)|Yashar]], [[Together (Israel)|Together]], [[Yisrael Beiteinu]], and [[The Democrats (Israel)|the Democrats]].}}
+! colspan="2" | Arab parties{{efn|Consisting of the [[Joint List]] and [[Ra'am]].}}
+! colspan="2" | [[The Reservists (political party)|Reservists]]
+! colspan="2" | [[Amcha Yisrael]]
+! colspan="2" | Other parties
+! rowspan="2" | Total votes<ref>{{cite web |author=<!-- not stated --> |date= 27 October 2026|title= Results of the Elections for the 26th Knesset|url= https://votes26.bechirot.gov.il/nationalresults?lang=en|website= |location= Israel|publisher= Central Elections Committee|access-date= 12 November 2026}}</ref>
+|-
+! {{tooltip|#|Votes}}
+! {{tooltip|%|Percentage}}
+! {{tooltip|#|Votes}}
+! {{tooltip|%|Percentage}}
+! {{tooltip|#|Votes}}
+! {{tooltip|%|Percentage}}
+! {{tooltip|#|Votes}}
+! {{tooltip|%|Percentage}}
+! {{tooltip|#|Votes}}
+! {{tooltip|%|Percentage}}
+! {{tooltip|#|Votes}}
+! {{tooltip|%|Percentage}}
+|-
+| align="left" | [[Central District (Israel)|Central]]
+| 558,317
+| 40.32%
+| {{party shading/Yashar}} | '''634,932'''
+| {{party shading/Yashar}} | '''45.86%'''
+| 106,448
+| 7.69%
+| 48,802
+| 3.52%
+| 27,519
+| 1.99%
+| 8,597
+| 0.62%
+| 1,384,615
+|-
+| align="left" | [[Haifa District|Haifa]]
+| 209,502
+| 32.21%
+| {{party shading/Yashar}} | '''273,398'''
+| {{party shading/Yashar}} | '''42.04%'''
+| 137,432
+| 21.13%
+| 17,072
+| 2.62%
+| 8,490
+| 1.31%
+| 4,474
+| 0.69%
+| 650,368
+|-
+| align="left" | [[Jerusalem District|Jerusalem]]
+| {{party shading/Likud}} | '''284,294'''
+| {{party shading/Likud}} | '''67.52%'''
+| 89,468
+| 21.25%
+| 19,839
+| 4.71%
+| 8,309
+| 1.97%
+| 7,678
+| 1.82%
+| 11,483
+| 2.72%
+| 421,071
+|-
+| align="left" | [[Judea and Samaria Area|Judea and Samaria]]
+| {{party shading/Likud}} | '''187,608'''
+| {{party shading/Likud}} | '''79.11%'''
+| 32,087
+| 13.53%
+| 126
+| 0.05%
+| 5,156
+| 2.17%
+| 7,360
+| 3.10%
+| 4,799
+| 2.02%
+| 237,136
+|-
+| align="left" | [[Northern District (Israel)|Northern]]
+| 221,769
+| 25.09%
+| 237,893
+| 26.91%
+| {{party shading/Ra'am}} | '''394,359'''
+| {{party shading/Ra'am}} | '''44.61%'''
+| 13,719
+| 1.55%
+| 10,518
+| 1.19%
+| 5,689
+| 0.64%
+| 883,947
+|-
+| align="left" | [[Southern District (Israel)|Southern]]
+| {{party shading/Likud}} | '''394,521'''
+| {{party shading/Likud}} | '''51.22%'''
+| 197,519
+| 25.64%
+| 139,412
+| 18.10%
+| 20,352
+| 2.64%
+| 11,200
+| 1.45%
+| 7,305
+| 0.94%
+| 770,309
+|-
+| align="left" | [[Tel Aviv District|Tel Aviv]]
+| 335,235
+| 37.50%
+| {{party shading/Yashar}} | '''502,114'''
+| {{party shading/Yashar}} | '''56.17%'''
+| 14,478
+| 1.62%
+| 24,236
+| 2.71%
+| 11,124
+| 1.24%
+| 6,719
+| 0.75%
+| 893,906
+|-
+| align="left" | {{ill|Double envelope|he|הצבעה במעטפות כפולות}} votes{{efn|For voters outside of their registered precinct, mostly soldiers but also police officers, hospital workers, and prisoners.<ref>{{cite web |author=<!-- not stated --> |date= 22 September 2026|title= Voting with Outer (Double) Envelopes|url= https://www.gov.il/en/pages/election-about-info?chapterIndex=3|website= The Central Elections Committee|location= Israel|publisher= Central Elections Committee|access-date= 21 October 2026}}</ref><ref>{{cite web |author=Emanuel Fabian |date= 21 October 2026|title= Israeli soldiers cast election ballots at bases, outposts and beyond borders|url= https://www.timesofisrael.com/israeli-soldiers-cast-election-ballots-at-bases-outposts-and-beyond-borders/|location= Israel|work= [[The Times of Israel]]|access-date=21 October 2026}}</ref>}}
+| {{party shading/Likud}} | '''205,852'''
+| {{party shading/Likud}} | '''45.74%'''
+| 181,964
+| 40.43%
+| 26,381
+| 5.86%
+| 17,553
+| 3.90%
+| 11,875
+| 2.64%
+| 6,449
+| 1.43%
+| 450,074
+|-
+| align="left" | Total
+| {{party shading/Likud}} | '''2,397,098'''
+| {{party shading/Likud}} | '''42.12%'''
+| 2,149,375
+| 37.77%
+| 838,475
+| 14.73%
+| 155,199
+| 2.73%
+| 95,764
+| 1.68%
+| 55,515
+| 0.98%
+| 5,691,426
+|}
+
+=== Members of the Knesset who lost their seats ===
+{| class="wikitable sortable"
+|+style="white=space:nowrap;" |List of members who lost their seats
+|-
+! colspan="2" |Party
+!Name
+!Year first elected
+|-
+! rowspan="5" style="background-color: {{party color|Likud}}" |
+| rowspan="5" |[[Likud]]
+|[[Avihai Boaron]]<ref name="tjp1nov"/>
+|2023{{efn|name=fn5}}
+|-
+|[[Ze'ev Elkin]]<ref name="tjp1nov"/>
+|[[2006 Israeli legislative election|2006]]
+|-
+|[[May Golan]]
+|[[April 2019 Israeli legislative election|April 2019]]
+|-
+|[[Amit Halevi]]<ref name="tjp1nov"/>
+|2020{{efn|name=fn5|Entered the Knesset as a replacement via the [[Norwegian Law (Israel)|Norwegian law]]}}
+|-
+|[[Hanoch Milwidsky]]
+|[[2022 Israeli legislative election|2022]]
+|-
+! style="background-color: {{party color|New Hope (Israel)}}" |
+|[[New Hope (Israel)|New Hope]]
+|[[Sharren Haskel]]
+|2015
+|-
+! style="background-color: {{party color|Noam (political party)}}" |
+|[[Noam (political party)|Noam]]
+|[[Avi Maoz]]
+|[[2021 Israeli legislative election|2021]]
+|-
+! rowspan="2" style="background-color: {{party color|Religious Zionist Party}}" |
+| rowspan="2" |[[Religious Zionist Party|Religious Zionist]]
+|[[Zvi Sukkot]]<ref name="tjp1nov">{{Cite news |last=Solomon |first=Avi |date=1 November 2026 |title= Below the threshold: Elkin, Sukkot, Radman among those left out of 26th Knesset after election|language=en |work=The Jerusalem Post|url=https://www.jpost.com/israel-election-2026/article-913391 |access-date=1 November 2026}}</ref>
+|2023{{efn|name=fn5}}
+|-
+|[[Ohad Tal]]
+|[[2022 Israeli legislative election|2022]]
+|-
+! rowspan="5" style="background-color: {{party color|Shas}}" |
+| rowspan="5" |[[Shas]]
+|-
+|[[Moshe Abutbul (politician)|Moshe Abutbul]]
+|[[September 2019 Israeli legislative election|September 2019]]
+|-
+|[[Erez Malul]]
+|2023{{efn|name=fn5}}
+|-
+|[[Yonatan Mishraki]]
+|2023{{efn|name=fn5}}
+|-
+|[[Aryeh Deri]]<ref>{{Cite news |last=Ettinger |first=Amir |date=8 November 2026 |title=Shas leader Aryeh Deri quits Knesset after election defeat but retains party leadership|language=en |work=ynet|url=https://www.ynetnews.com/article/skfhbxrazg |access-date=13 November 2026}}</ref>
+|1992{{efn|name=fn6|Resigned from the Knesset}}
+|-
+! style="background-color: {{party color|United Torah Judaism}}" |
+|[[United Torah Judaism]]
+|[[Ya'akov Tessler]]
+|[[April 2019 Israeli legislative election|April 2019]]
+|-
+! rowspan="9" style="background-color: {{party color|Yesh Atid}}" |
+| rowspan="9" |[[Yesh Atid]]
+|[[Vladimir Beliak]]<ref name="tjp1nov"/>
+|[[2020 Israeli legislative election|2020]]
+|-
+|[[Simon Davidson]]
+|2021{{efn|name=fn5}}
+|-
+|[[Yasmin Fridman]]
+|2021{{efn|name=fn5}}
+|-
+|[[Yorai Lahav-Hertzanu]]
+|[[April 2019 Israeli legislative election|April 2019]]
+|-
+|[[Roni Malkai]]
+|2026
+|-
+|[[Matti Sarfati Harkavi]]
+|[[2022 Israeli legislative election|2022]]
+|-
+|[[Naor Shiri]]<ref name="tjp1nov"/>
+|[[2022 Israeli legislative election|2022]]
+|-
+|[[Shelly Tal Meron]]
+|2023
+|-
+|[[Moshe Tur-Paz]]
+|2021
+|-
+! style="background-color: {{party color|Yisrael Beiteinu}}" |
+|[[Yisrael Beiteinu]]
+|[[Evgeny Sova]]
+|[[April 2019 Israeli legislative election|April 2019]]
+|-
+|}
+
+== Aftermath ==
+Due to neither the Netanyahu bloc nor the [[change bloc]] being predicted to win a majority, ''[[The Guardian]]'' stated, based on exit polls, that the election was likely to result in weeks of competition to determine who could form a government. The election was marked by record voting turnout by [[Arab citizens of Israel]].<ref name="Graham-Harrison1">{{Cite news |last1=Graham-Harrison |first1=Emma |last2=Borger |first2=Julian |last3=Beaumont |first3=Peter |date=27 October 2026 |title=Israel election too close to call as exit polls give Netanyahu bloc slightly fewer seats |url=https://www.theguardian.com/world/2026/oct/27/israel-election-too-close-to-call-as-exit-polls-give-netanyahu-bloc-slightly-fewer-seats |access-date=27 October 2026 |work=The Guardian |language=en-GB |issn=0261-3077}}</ref> Based on the exit polls showing successful results for the Arab parties, [[University of California]] political scientist [[Dov Waxman]] predicted that this could be the first government relying on outside support from Arab parties since the [[Twenty-fifth government of Israel|1993–1995 government]] led by [[Yitzhak Rabin]].<ref>{{Cite web|last1=Sayed|first1=Mahmoud|last2=Mustafa|first2=Ali|last3=Abuomer|first3=Enes|title=Opposition leads Netanyahu camp in Israel vote, Arab parties up: Exit polls|url=https://www.aljazeera.com/news/liveblog/2026/10/27/israel-election-results-live-exit-polls-soon-as-netanyahu-faces-tight-race|access-date=27 October 2026|website=Al Jazeera English|date=27 October 2026 |language=en|archive-url=https://web.archive.org/web/20261027204252/https://www.aljazeera.com/news/liveblog/2026/10/27/israel-election-results-live-exit-polls-soon-as-netanyahu-faces-tight-race|archive-date=27 October 2026|url-status=live}}</ref> [[BBC]] diplomatic correspondent [[Paul Adams (journalist)|Paul Adams]] stated that Israeli Arabs, who usually have lower turnout than Jewish Israelis, were motivated to vote in order to defeat Netanyahu.<ref>{{Cite web |last=Adams |first=Paul|date=27 October 2026 |title=Arab-majority parties could win record number of seats|url=https://www.bbc.com/news/live/cqpvgnlm9944t?post=asset%3A40e426a1-cccb-4d2b-8220-25b457a7d938#post |access-date=27 October 2026 |website=BBC News |language=en-GB}}</ref>
+
+[[Yashar (political party)|Yashar]] leader [[Gadi Eisenkot]] said that the election was a vote of no-confidence in Prime Minister [[Benjamin Netanyahu]]. Former prime minister [[Yair Lapid]] called it a "total collapse" of the [[Likud]] bloc.<ref name="Graham-Harrison1" /> Ushar Gabai, assistant to far-right [[Otzma Yehudit]] leader [[Itamar Ben-Gvir]], told reporters: "Obviously I'm disappointed, the people of Israel are stupid."<ref>{{Cite news |title=Far-right minister Ben-Gvir's aide reportedly calls Israeli voters 'stupid' |url=https://www.sbs.com.au/news/live-blog/israel-election-2026-live-updates/7z47797ge#000001a1-7f3a-d95f-abb5-ff3e06cd0000 |access-date=30 October 2026 |work=[[Special Broadcasting Service]] |language=en}}</ref> Netanyahu stated that he did not view the election as a defeat. He claimed that the majority of the "[[Zionist]] public" voted for the right-wing parties, and that the Knesset "must establish a strong, right-wing, nationalist government", and dismissed the idea of forming a coalition with the Arab parties.<ref>{{Cite news |last1=Lidman |first1=Melanie |last2=Anna |first2=Cara |date=28 October 2026 |title=Netanyahu remains far from defeated |url=https://apnews.com/article/israel-elections-netanyahu-eisenkot-arab-coalition-results-d4680e90210c9a8611853fda9d0deb61 |access-date=28 October 2026 |work=[[AP News]]}}</ref> Political analyst Abed Abou Shhadeh pointed out the possibility that one of the parties of the opposition bloc "goes rogue" and joins Netanyahu's bloc.<ref>{{Cite news|title='Rogue opposition parties' may emerge with vote too close to call |url=https://aje.news/smbodj?update=5093674 |access-date=2 November 2026 |work=[[Al Jazeera English]] |language=en}}</ref>
+
+By 5:15 PM [[Israel Standard Time|IST]] on 28 October 2026, the Netanyahu-led bloc (Likud, [[Otzma Yehudit]], [[United Torah Judaism]], [[Shas]], and the [[Religious Zionist Party]]) had gained a [[Plurality (voting)|plurality]] of seats in the Knesset of around 53 seats, compared to the Eisenkot-led opposition (Yashar, [[Together (Israel)|Together]], [[The Democrats (Israel)|Democrats]], and [[Yisrael Beiteinu]]) of 48 seats.<ref>{{Cite news |last1=Sands |first1=Leo |last2=Rasgon |first2=Adam |last3=Renner |first3=Adina |last4=Halbfinger |first4=David M. |last5=Laban |first5=Heedo Abu |last6=Odenheimer |first6=Natan |last7=Odenheimer |first7=Natan |last8=Goldbaum |first8=Christina |last9=Boxerman |first9=Aaron |date=28 October 2026 |title=Israel Election Results Live Updates: Exit Polls Show No Clear Winner |url=https://www.nytimes.com/live/2026/10/28/world/israel-elections |access-date=28 October 2026 |work=[[The New York Times]] |language=en-US |issn=0362-4331 |archive-url=https://web.archive.org/web/20261028131501/https://www.nytimes.com/live/2026/10/28/world/israel-elections |archive-date=28 October 2026 |url-status=live}}</ref>
+
+A panel of CEC members voted on 4 November to approve the results, with three (Sohlberg, as well as representatives from [[Yesh Atid]] and [[Blue and White (political party)|Blue and White]]) in favor, none against and two members of Likud and Shas abstaining. The full CEC voted the same day, with 15 in favor, two opposed and 14 abstaining. Sohlberg afterwards presented the official election results to president [[Isaac Herzog]].<ref>{{Cite news |last1=Eichner |first1=Itamar |date=4 November 2026 |title=Herzog receives official election results as Eisenkot looks set for first shot at forming government |url=https://www.ynetnews.com/article/syxx2dutfg |access-date=4 November 2026 |work=ynet}}</ref>
+
+=== Swearing in ===
+The new Knesset was sworn in on 10 November,<ref name="tjp10nov"/> with 47 new MKs.<ref>{{Cite news |last1=Ettinger |first1=Amir |last2=Freid |first2=Shilo|last3=Halabi|first3=Einav |date=2 November 2026 |title= 47 new lawmakers enter the Knesset: The faces to watch |url=https://www.ynetnews.com/article/byqwj18tmx |access-date=4 November 2026|work=ynet}}</ref>
+
+=== Parliamentary activity ===
+{{main|List of members of the twenty-sixth Knesset#Legislative activities}}
+
+The Knesset formed an [[Arrangements Committee]] of 22 members, chaired by Yashar MK [[Roy Folkman]], in early November with a Knesset vote of 63 in favor to 50 opposed. The organization of the committee gave the Yashar bloc greater influence, after two proposals by Likud MK [[Ofir Katz]], which would have given the Likud bloc more seats than the Yashar bloc, were rejected.<ref>{{cite news |last=Karmel|first=Ariela |title=Knesset approves makeup of powerful Arrangements Committee 63-50, rejecting Likud bid to dilute Arab parties' influence|url=https://www.timesofisrael.com/liveblog_entry/knesset-approves-makeup-of-powerful-arrangements-committee-63-50-rejecting-likud-bid-to-dilute-arab-parties-influence/|work=[[The Times of Israel]]|date=11 November 2026 |access-date=18 November 2026}}</ref>
+
+=== Government formation ===
+{{main|Thirty-eighth government of Israel}}
+
+President [[Isaac Herzog]] announced on 1 November that he would invite party leaders, beginning 4 November, to begin the consultation process to determine who should be given the first choice to form a government.<ref>{{cite news |last=Berman |first=Lazar |title='Stop climbing trees': Herzog offers party leaders ladders down, signals push for unity government|url=https://www.timesofisrael.com/stop-climbing-trees-and-face-reality-in-appeal-to-leaders-herzog-signals-push-for-unity-government/|work=[[The Times of Israel]]|date=1 November 2026 |access-date=1 November 2026}}</ref>
+
+[[Together (Israel)|Together]] leader [[Naftali Bennett]] announced the same day that his party would recommend [[Gadi Eisenkot]] as prime minister.<ref>{{Cite news |date=2 November 2026 |title= Bennett, Golan pledge to back Eisenkot as PM, as bloc mulls which coalition to seek |url= https://www.timesofisrael.com/bennett-golan-pledge-to-back-eisenkot-as-pm-as-bloc-mulls-which-coalition-to-seek/ |access-date=2 November 2026 |work=[[The Times of Israel]]}}</ref> [[The Democrats (Israel)|The Democrats]] head [[Yair Golan]] announced on 2 November that it would also recommend Eisenkot.<ref>{{Cite news |date=2 November 2026 |title=Democrats to recommend Eisenkot for prime minister ahead of meeting with Herzog |url=https://www.jpost.com/israel-election-2026/article-913583 |access-date=2 November 2026 |work=[[The Jerusalem Post]]|last=Neev|first=Keshet}}</ref> Despite expressing skepticism on the coalition formation, [[Yisrael Beiteinu]] leader [[Avigdor Lieberman]] stated that day that he will recommend Eisenkot as prime minister.<ref>{{Cite web |title=Lieberman Says He Will Recommend Eisenkot to Form Coalition, Backs Lapid for Knesset Speaker |url=https://www.haaretz.com/israel-news/elections/2026-11-02/ty-article/.premium/lieberman-backs-eisenkot-to-form-coalition-lapid-for-knesset-speaker/000001a1-9c1c-d125-a3b1-fddec9950000 |date=2 November 2026|url-status= |work=[[Haaretz]]}}</ref>
+
+Eisenkot subsequently received the backing of the two major Arab-majority lists. Ra'am declared on 4 November that it would recommend Eisenkot, increasing his initial total to 56 recommendations.<ref>{{cite web |url=https://www.timesofisrael.com/liveblog_entry/raam-will-recommend-eisenkot-for-pm-likely-giving-him-first-shot-at-forming-government/ |title=Ra'am will recommend Eisenkot for PM, likely giving him first shot at forming government |work=[[The Times of Israel]] |date=4 November 2026 |access-date=5 November 2026}}</ref> The Joint List did the same on 5 November, declaring that they had unanimously decided to support him in order to prevent Netanyahu from taking office again. Eisenkot received an absolute majority of 67 recommendations out of the 120-seat Knesset following the support of both Arab-led lists.<ref name="ToI 2">{{cite web |url=https://www.timesofisrael.com/liveblog_entry/joint-list-says-it-will-back-eisenkot-as-pm-handing-him-majority-of-recommendations/ |title=Joint List says it will back Eisenkot as PM, handing him majority of recommendations |work=[[The Times of Israel]] |date=5 November 2026 |access-date=5 November 2026}}</ref> The Joint List stated during discussions with Herzog that it would provide external support to the opposition-led minority government without joining the coalition.<ref name="ToI_3">{{cite web|url=https://www.timesofisrael.com/liveblog_entry/joint-list-tells-herzog-it-seeks-to-support-government-from-outside-wont-topple-it-even-amid-war/ |title=Joint List tells Herzog it seeks to support government from outside, won't topple it even amid war |work=[[The Times of Israel]] |date=5 November 2026 |access-date=5 November 2026}}</ref> When asked about a possible military campaign, party leaders clarified that they would not overthrow the government in the event of a security crisis.<ref name="ToI_3" /><ref>{{cite news |url=https://www.haaretz.com/israel-news/elections/2026-11-05/ty-article/.premium/in-presidential-talks-both-arab-majority-parties-endorse-eisenkot-to-form-govt/000001a1-ac3e-defa-a7f7-ac7f0e860000 |title=In Presidential Talks, Both Arab-majority Parties Endorse Eisenkot to Form Govt |work=[[Haaretz]] |date=5 November 2026|access-date=5 November 2026}}</ref> However, despite these endorsements, Zionist opposition bloc leaders continued to disagree about formal governing cooperation with the Arab parties.<ref>{{cite news |url=https://www.haaretz.com/israel-news/elections/2026-11-05/ty-article/.premium/abbas-ual-backs-eisenkot-joint-list-seeks-to-follow-but-his-bloc-is-wary/000001a1-ab39-dd7a-a3ed-eb79fdd60000 |title=Joint List Says It Will Recommend Eisenkot to Form Gov't, Following Abbas' UAL |work=[[Haaretz]] |date=5 November 2026 |access-date=5 November 2026}}</ref>
+
+On 8 November, Herzog officially presented the mandate to Eisenkot and tasked him to form a new government. The law states that the candidate tasked has 28 days to form a government with the possibility of an extension for another 14 days, if needed.<ref>{{cite web |title=Receiving mandate to form government, Eisenkot acknowledges task 'requires creative and unconventional political moves' |url=https://www.timesofisrael.com/liveblog_entry/receiving-mandate-to-form-government-eisenkot-acknowledges-task-requires-creative-and-extraordinary-political-moves/|website=[[The Times of Israel]] |access-date=8 November 2026|date=8 November 2026|last=Karmel |first=Ariela}}</ref> Ra'am declared that even in the absence of a formal coalition agreement, it would vote to back a government headed by Eisenkot.<ref>{{cite news |last=Khoury |first=Jack |date=8 November 2026 |title=United Arab List Ready to Support Eisenkot Government Without Formal Coalition Deal |url=https://www.haaretz.com/israel-news/elections/2026-11-08/ty-article/.premium/united-arab-list-ready-to-back-eisenkot-government-without-coalition-deal/000001a1-b95d-d146-ada9-f97d6b280000 |work=[[Haaretz]] |access-date=9 November 2026}}</ref> On 28 November, Ra'am leader Mansour Abbas stated in a [[Channel 12 (Israel)|Channel 12]] interview that his party considered Hamas a terrorist organization, meeting a precondition set by Eisenkot for joining coalition talks.<ref>{{cite news |last=Berman |first=Lazar |title=Mansour Abbas affirms that his Ra'am party considers Hamas a terror organization |url=https://www.timesofisrael.com/mansour-abbas-affirms-that-his-raam-party-considers-hamas-a-terror-organization/ |work=[[The Times of Israel]] |date=29 November 2026}}</ref> On 2 December, [[Bennett 2026]] leader [[Naftali Bennett]] announced he would not sit in a government with members of the [[Joint List]].<ref>{{cite news |last1=Karmel |first1=Ariela|last2=Levaton|first2=Stav |title=Bennett upends coalition talks, ruling out Joint List and demanding UTJ compromise on draft |url=https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/ |work=[[The Times of Israel]] |date=3 November 2026|access-date=3 November 2026}}</ref> On 3 December, all of Bennett 2026's MKs except Bennett announced that they would break with Bennett and still remain in favor of a government featuring the Joint List, which was also endorsed by Bennett's coalition partner [[Yair Lapid]].<ref>{{Cite news |title=Bennett dumped by his own faction after trying to block Eisenkot’s bid for government |url=https://www.timesofisrael.com/bennett-dumped-by-his-own-faction-after-upending-eisenkots-bid-for-government/ |access-date=3 December 2026 |work=The Times of Israel |language=en-US |issn=0040-7909|last1=Karmel |first1=Ariela |date=3 November 2026}}</ref> On 6 December,  Eisenkot notified Herzog that he had formed a coalition.<ref>{{cite news |title=Eisenkot to become Israel's new PM, ousting Netanyahu and promising change |url=https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change |work=The Guardian |date=6 December 2026 |last1=Graham-Harrison |first1=Emma |access-date=6 December 2026|work=The Guardian}}</ref>
+
+== See also ==
+*[[Elections in Israel]]
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{reflist}}
+
+==Further reading==
+{{Commonscat}}
+*{{cite web|url=https://p.ynet.co.il/cityschoice|title=עיר בחירה|first=Sa'ar|last=Hess|work=ynet|date=10 September 2026|archive-url=https://web.archive.org/web/20260912175218/https://p.ynet.co.il/cityschoice|archive-date=12 September 2026|lang=he-IL}}
+*{{cite web|url=https://www.ynet.co.il/news/elections2026/article/hkvatl5ome|title=הרבה מפלגות, מעט אותיות: הקרב הסמוי לקראת הגשת הרשימות|first=Amir|last=Etinger|work=Yedioth Ahronoth|date=6 September 2026|access-date=12 September 2026|archive-url=https://web.archive.org/web/20260912175540/https://www.ynet.co.il/news/elections2026/article/hkvatl5ome|archive-date=12 September 2026|lang=he-IL}}
+
+{{Israeli elections}}
+{{portal bar|Israel|Modern history|Politics}}
+
+[[Category:2026 elections in Israel|Legislative election]]
+[[Category:2026 in Israel|Legislative election]]
+[[Category:October 2026 in Asia|Israeli legislative election]]
+[[Category:Legislative elections in Israel|2026]]
+[[Category:2026 Israeli legislative election| ]]
+[[Category:October 2026 elections]]

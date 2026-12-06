@@ -105,6 +105,11 @@
    "sha256": "315d60daa641fb1e8d15d4cd9fa3dfd6d5089752a7d120d1d876974d2d3ab890",
    "bytes": 101053
   },
+  "wiki/2026.txt": {
+   "url": "https://en.wikipedia.org/w/index.php?title=2026_Israeli_legislative_election&action=raw",
+   "sha256": "42dda8d5520ed16b206fb3cc44a43255887c508a94a8b60feb58e63225135236",
+   "bytes": 157169
+  },
   "wiki/1996.txt": {
    "url": "https://en.wikipedia.org/w/index.php?title=1996_Israeli_general_election&action=raw",
    "sha256": "956017e47e62a2cd94081d3ee4e946f6dd655cbead1b80ea4c3db8e254253bbe",
@@ -164,6 +169,11 @@
    "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=b392b8ee-ba45-4ea0-bfed-f03a1a36e99c",
    "sha256": "501b521ada43b092078bfd19b0c35e48a2251e87133dd0d2552a298a9c2e6861",
    "bytes": 731764
+  },
+  "cec/26.json": {
+   "url": "https://media26.bechirot.gov.il/files/expc.csv",
+   "sha256": "4bcd8964b2ebf415cada7568d5f4637721b6aab5c640c72ccbb63cf4fbed86f2",
+   "bytes": 716631
   },
   "bycode2023.json": {
    "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=d47a54ff-87f0-44b3-b33a-f284c0c38e5a",

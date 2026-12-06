@@ -8,9 +8,9 @@ const T = JSON.parse(readFileSync(new URL("../land/israel/data/tettsteder.json",
 const sum = (a) => a.reduce((x, y) => x + y, 0);
 const el = (id) => D.valg.find((e) => e.id === id);
 
-// 25 valg 1949–2022, 120 seter hver gang
-assert.equal(D.valg.length, 25);
-assert.deepEqual([D.valg[0].id, D.valg.at(-1).id], ["1949", "2022"]);
+// 26 valg 1949–2026, 120 seter hver gang
+assert.equal(D.valg.length, 26);
+assert.deepEqual([D.valg[0].id, D.valg.at(-1).id], ["1949", "2026"]);
 for (const e of D.valg) {
   assert.equal(sum(e.lister.map((l) => l.seter)), 120, `seter ${e.id}`);
   assert.equal(sum(e.lister.map((l) => l.stemmer)), e.gyldige, `gyldige ${e.id}`);
@@ -42,14 +42,25 @@ assert.equal(el("1977").lister[0].orig, "Likud");
 assert.deepEqual(Object.keys(D.familier).sort(), ["AND", "ARA", "ARB", "HOY", "NAS", "SEN", "ULT", "VEN"]);
 assert.equal(byFamily(e22).ULT.seter, 18);
 
+// Kjente tall: 2026 (valgkomiteens endelige resultater 4. november)
+const e26 = el("2026");
+assert.equal(e26.gyldige, 5691426);
+assert.equal(e26.stemmeberettigede, 7331981);
+assert.equal(e26.deltakelse, 77.98);
+const seats26 = Object.fromEntries(e26.lister.filter((l) => l.seter).map((l) => [l.id, l.seter]));
+assert.deepEqual(seats26, { likud: 27, yashar: 21, together: 12, "joint-list": 11, "the-democrats": 8, "ra-am": 8, "yisrael-beiteinu": 7,
+  "otzma-yehudit": 7, "united-torah-judaism": 7, shas: 6, "religious-zionist-party": 6 });
+assert.equal(e26.lister.find((l) => l.id === "the-reservists").stemmer, 155199);
+assert.equal(byFamily(e26).ARA.seter, 19);
+
 // Simulatoren: 2022 med 1 % sperregrense gir Meretz og Balad seter
 const s1 = allocate(e22.lister, { threshold: 1, method: "dhondt" });
 assert.ok(s1.meretz > 0 && s1.balad > 0, "Meretz og Balad med 1 %");
 assert.equal(sum(Object.values(s1)), 120);
 assert.equal(sum(Object.values(allocate(e22.lister, { threshold: 0, method: "hare" }))), 120);
 
-// Tettstedene 2009–2022
-assert.deepEqual(T.valg.map((v) => v.id), ["2009", "2013", "2015", "2019a", "2019b", "2020", "2021", "2022"]);
+// Tettstedene 2009–2026
+assert.deepEqual(T.valg.map((v) => v.id), ["2009", "2013", "2015", "2019a", "2019b", "2020", "2021", "2022", "2026"]);
 for (const v of T.valg) {
   const y = v.id;
   const e = el(y);

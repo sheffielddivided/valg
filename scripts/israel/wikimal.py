@@ -42,9 +42,9 @@ def _split(b):
 def text(v):
     """[[Lenke|Tekst]] -> Tekst, fjern maler og referanser."""
     v = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", v, flags=re.S)
+    v = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)  # lenker først: {{nowrap|[[A|B]]}}
     v = re.sub(r"\{\{(?:ill|nowrap|lang\|[a-z]+)\|([^|{}]*)[^{}]*\}\}", r"\1", v)
     v = re.sub(r"\{\{[^{}]*\}\}", "", v)
-    v = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
     v = re.sub(r"<[^>]+>", "", v)
     return re.sub(r"\s+", " ", v).strip()
 

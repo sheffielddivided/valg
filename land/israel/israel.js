@@ -11,7 +11,8 @@ const DARK = { HOY: "#4f7fd0", ULT: "#a88c72", ARA: "#a46fc8", AND: "#8a8a8a" };
 const GROUPS = { J: "Jødiske tettsteder", M: "Blandede byer", A: "Arabiske tettsteder", V: "Bosetninger på Vestbredden" };
 const GROUP_COLORS = { J: "#1f6fd6", M: "#7a6a00", A: "#7d3fa1", V: "#d9480f" };
 const GROUP_DARK = { J: "#6ba6ff", M: "#d6c34a", A: "#c08ae0", V: "#ff8a4c" };
-const state = { id: "2022", mapId: "2022", dispro: "gallagher", strength: "votes", map: { metric: "winner", fam: "HOY", sel: null } };
+const LAST = "2026";
+const state = { id: LAST, mapId: LAST, dispro: "gallagher", strength: "votes", map: { metric: "winner", fam: "HOY", sel: null } };
 let D; let T; let topo; const A = new Map(); let ORDER;
 
 const fam = (k) => D.familier[k];
@@ -60,13 +61,13 @@ function setYear(id) {
 // ---------- toppen ----------
 function renderHero() {
   const list = [...A.values()];
-  const a = A.get("2022");
+  const a = A.get(LAST);
   const maxLost = list.reduce((p, q) => (q.lost > p.lost ? q : p));
   kpiHost("hero-kpis", [
-    kpi("Gallagher-indeks, snitt 1949–2022", fmt.dec1(d3.mean(list, (x) => x.gallagher)), `laveste ${fmt.dec1(d3.min(list, (x) => x.gallagher))}, høyeste ${fmt.dec1(d3.max(list, (x) => x.gallagher))} (apr. 2019)`),
+    kpi(`Gallagher-indeks, snitt 1949–${LAST}`, fmt.dec1(d3.mean(list, (x) => x.gallagher)), `laveste ${fmt.dec1(d3.min(list, (x) => x.gallagher))}, høyeste ${fmt.dec1(d3.max(list, (x) => x.gallagher))} (apr. 2019)`),
     kpi("Sperregrense", "3,25 %", "fra 2015; 1 % fram til 1988"),
-    kpi("Stemmer uten sete", `${fmt.dec1(a.lost)} %`, maxLost === a ? "i 2022, mest ved noe valg" : `i 2022; mest i ${maxLost.e.label} (${fmt.dec1(maxLost.lost)} %)`),
-    kpi("Lister i Knesset", `${d3.min(list, (x) => x.parties)}–${d3.max(list, (x) => x.parties)}`, `${a.parties} i 2022; minst ${a.minMaj} trengs for flertall`),
+    kpi("Stemmer uten sete", `${fmt.dec1(a.lost)} %`, maxLost === a ? `i ${LAST}, mest ved noe valg` : `i ${LAST}; mest i ${maxLost.e.label} (${fmt.dec1(maxLost.lost)} %)`),
+    kpi("Lister i Knesset", `${d3.min(list, (x) => x.parties)}–${d3.max(list, (x) => x.parties)}`, `${a.parties} i ${LAST}; minst ${a.minMaj} trengs for flertall`),
   ]);
 }
 
