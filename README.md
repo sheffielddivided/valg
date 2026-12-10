@@ -15,6 +15,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/osterrike/` | Nationalrat 1919–2024: stemmer og seter i 29 valg, de omvendte flertallene i 1953 og 1959, tre nivåer med d'Hondt i hele landet og 4 % sperregrense (mandatspeilet 2024 gjenskapt), delstater og regionalkretser 1999–2024, kommunekart 2013–2024 og simulator. |
 | `land/sveits/` | Nationalrat 1902–2023: stemmer og seter i 34 valg, overgangen fra flertallsvalg til forholdsvalg i 1919, de 26 kantonene som separate valgkretser 1971–2023 (stemmer uten sete, stemmeberettigede per sete), listeforbindelsenes effekt, språkregioner, kommunekart 1971–2023 og simulator. |
 | `land/israel/` | Knessetvalg 1949–2026: stemmer og seter for alle lister i 26 valg, én landsdekkende krets med sperregrense fra 1 til 3,25 %, lister som falt utenfor, partifamilier over tid, stemmer i over 1 100 tettsteder 2009–2026 (jødiske, arabiske, blandede og bosetninger på Vestbredden) og simulator. |
+| `land/portugal/` | Parlamentsvalg 1976–2025: stemmer og seter for alle lister i 22 valgkretser (24 i 1976), d'Hondt uten utjevning, rene flertall med under halvparten av stemmene, utenlandskretsene, kommunekart 2009–2025 og simulator. |
 | `sammenligning/` | Valgsystemene i alle landstudiene side om side: Gallagher-indeks, effektivt antall partier, setebonus til største parti, stemmer uten sete og valgdeltakelse ved siste valg og over tid, effektiv terskel, skapte flertall og «feil vinner», og en oversikt over systemene. |
 | `prognose/frankrike-2027/` | Kommende valg: presidentvalget i Frankrike 2027. Vektet snitt av meningsmålingene for første og andre runde (med alle kandidatoppsett), Polymarket-kursene med historikk og en sammenligning av de to. Oppdateres daglig av GitHub Actions. |
 | `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
@@ -226,6 +227,19 @@ node tests/israel.test.mjs
 ```
 
 Testen sjekker at hvert valg har 120 seter, at simuleringen med reglene som gjaldt treffer innen to seter, kjente tall for 2022 og 2026, partifamiliene, og at tettstedene og stemmene utenfor summerer til landstallene.
+
+## Data for Portugal
+
+Stemmer og mandater per liste og valgkrets 1976–2025 er fra Comissão Nacional de Eleições (CNE), de offisielle resultatkartene i regnearkformat. Fram til 2015 er kretsene rader og listene kolonner, fra 2019 er det omvendt. Ett mandat og fem stemmetall med åpenbare skrivefeil er rettet i `bygg_data.py`, kontrollert mot totalraden og kretsens prosentandel. Resultatene per kommune (concelho) 2009–2025 er de foreløpige tallene fra MAIs resultatsider (eleicoes.mai.gov.pt), én JSON-fil per kommune. Kartet er GISCO LAU 2024 (© EuroGeographics), der freguesiene slås sammen til de 308 kommunene.
+
+```bash
+python3 scripts/portugal/hent_data.py
+python3 scripts/portugal/bygg_data.py
+cd scripts/kart && npm run portugal && cd ../..
+node tests/portugal.test.mjs
+```
+
+Testen sjekker antall seter og kretser i hvert valg, at d'Hondt i hver valgkrets gjenskaper setene i alle 18 valg, kjente tall for 1987–2025, utenlandskretsene, og at kommunene omtrent summerer seg til kretsene.
 
 ## Prognose: Frankrike 2027
 

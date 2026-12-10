@@ -1,0 +1,132 @@
+{
+ "cne/1976.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/1976_ar/docs_geral/1976_ar_quadro_resultados.zip",
+  "sha256": "504803fa12e8f25390b811b4f7285b79422f7f6ae46ce259c4938de8ea3eb7a4",
+  "bytes": 22882
+ },
+ "cne/1979.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/1979_ar/docs_geral/1979_ar_quadro_resultados.zip",
+  "sha256": "cc905ab5564dfcdf10efd8e1d6bed95c1fcd2d1c47088e05d0953f63c7450034",
+  "bytes": 19488
+ },
+ "cne/1980.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/1980_ar/docs_geral/1980_ar_quadro_resultados.zip",
+  "sha256": "3cd498b5bc6528c05217afd6289d4d4f0feac5893c5c9e6a653dec91528bf627",
+  "bytes": 22331
+ },
+ "cne/1983.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/1983_ar/docs_geral/1983_ar_quadro_resultados.zip",
+  "sha256": "5fd217adfe5d876a4fc0d310305f4017ab3aa414793af7587bbd6a43a3050192",
+  "bytes": 21744
+ },
+ "cne/1985.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/1985_ar/docs_geral/1985_ar_quadro_resultados.zip",
+  "sha256": "b4033811c87bcbd615d0897031e99e606195b9fcdd502e4a21b8282e66ec3403",
+  "bytes": 21421
+ },
+ "cne/1987.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/1987_ar/docs_geral/1987_ar_quadro_resultados.zip",
+  "sha256": "ecf1f4687aaae3503ae8268bace1c7976ffd1e423ee8d7c67802eb8a82c19f4d",
+  "bytes": 22734
+ },
+ "cne/1991.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/1991_ar/docs_geral/1991_ar_quadro_resultados.zip",
+  "sha256": "cc9fd7c6bb23137591b7d6be2aa4fa2faca76effeb98f8bea5db14bfa8fe39b7",
+  "bytes": 21858
+ },
+ "cne/1995.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/1995_ar/docs_geral/1995_ar_quadro_resultados.zip",
+  "sha256": "276ee973d7e4ab3357c1c565de4e03eed3fbcfa7b69fc9d0b2ce2405f4ced67d",
+  "bytes": 21876
+ },
+ "cne/1999.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/1999_ar/docs_geral/1999_ar_quadro_resultados.zip",
+  "sha256": "a5448113c2bca311078bcae2fbc41c31b5551d2af50529dae30e81d5f706efed",
+  "bytes": 21438
+ },
+ "cne/2002.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/2002_ar/docs_geral/2002_ar_quadro_resultados.zip",
+  "sha256": "36befca7d2fccc785f2124fb59e8856d614675701af6f4f977dd50e8b3b622b8",
+  "bytes": 22247
+ },
+ "cne/2005.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/2005_ar/docs_geral/2005_ar_quadro_resultados.zip",
+  "sha256": "e163b3f5e97ec1e47f070c81972ac2e2175308f82c9d869b70e35ef979ad4c5e",
+  "bytes": 21301
+ },
+ "cne/2009.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/2009_ar/docs_geral/2009_ar_quadro_resultados.zip",
+  "sha256": "3ef6aaee05a56c0ea9df73eee0397c0e3fe7b10f9deccf5efbb3f6ab83ed07fd",
+  "bytes": 23459
+ },
+ "cne/2011.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/2011_ar/docs_geral/2011_ar_quadro_resultados.zip",
+  "sha256": "3f9deaa5211dd5aa9054a1721e44ea007aed92444cdb8b9e15d74c168bd484e7",
+  "bytes": 23874
+ },
+ "cne/2015.xls": {
+  "url": "https://www.cne.pt/sites/default/files/dl/2015ar-quadro_resultados.zip",
+  "sha256": "bb466e9ab9c2ac757e46d92a05c89b6fd9badf9b9d35f6ec0d1c5778d0497196",
+  "bytes": 59392
+ },
+ "cne/2019.xls": {
+  "url": "https://www.cne.pt/sites/default/files/dl/ar2019-quadro-resultados.zip",
+  "sha256": "b810dbc4c37400465f813c60fd1617d07b689100aa3430fd3104441ae80ab771",
+  "bytes": 48128
+ },
+ "cne/2022.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/2022ar_quadro_resultados.zip",
+  "sha256": "0871cef6c260ca5a0d63d3625de2cb3b8c88f5007d40b58ff386cbb54bf7aa8e",
+  "bytes": 21234
+ },
+ "cne/2024.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_ar/docs_geral/2024_ar_quadro_resultados.zip",
+  "sha256": "957aa9704ebc0cb58544eb1ddb8c040b595d0d8f29c666e7b6793c4f8d473487",
+  "bytes": 32782
+ },
+ "cne/2025.xlsx": {
+  "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/2025_ar/docs_geral/2025_ar_mapa_resultados.zip",
+  "sha256": "d04829b253f3b2e2baa964e59deaff45cfac7ae9a4c96410253de9db1afbd3be",
+  "bytes": 31838
+ },
+ "kart/lau_2024.json": {
+  "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+  "sha256": "8d32de1dea345e0de6370e168a779762d235cf079c3816bb7f3a1efecd81d69f",
+  "bytes": 21163916
+ },
+ "mai/2009.json": {
+  "url": "https://www.eleicoes.mai.gov.pt/legislativas2009/static-data/territory-results/TERRITORY-RESULTS-LOCAL-DDCC00-AR.json",
+  "sha256": "11c21978701449762413913ef61a2f67d0db95cab37b0adb0b5599a7702f3dbf",
+  "bytes": 67675
+ },
+ "mai/2011.json": {
+  "url": "https://www.eleicoes.mai.gov.pt/legislativas2011/static-data/territory-results/TERRITORY-RESULTS-LOCAL-DDCC00-AR.json",
+  "sha256": "8c4eac87d361318183d5d08844334972ba2b766976f2233c8e8bb4ddc1b0b908",
+  "bytes": 68141
+ },
+ "mai/2015.json": {
+  "url": "https://www.eleicoes.mai.gov.pt/legislativas2015/static-data/territory-results/TERRITORY-RESULTS-LOCAL-DDCC00-AR.json",
+  "sha256": "e274f53d56a7b88f10727356fcce757697f0d8b0f92929e4bdec5e3286e32119",
+  "bytes": 73069
+ },
+ "mai/2019.json": {
+  "url": "https://www.eleicoes.mai.gov.pt/legislativas2019/static-data/territory-results/TERRITORY-RESULTS-LOCAL-DDCC00-AR.json",
+  "sha256": "eb145b1a17ca144e1165084f1c0514f192c696c90d558d53b55c1f8ab4af381c",
+  "bytes": 80609
+ },
+ "mai/2022.json": {
+  "url": "https://www.eleicoes.mai.gov.pt/legislativas2022/assets/static/territory-results/territory-results-LOCAL-DDCC00-AR.json",
+  "sha256": "39a351b0d0ab930e9d43a86bd5a05737ee68561d6716f96d8d6db58ab8a16d2a",
+  "bytes": 70835
+ },
+ "mai/2024.json": {
+  "url": "https://www.eleicoes.mai.gov.pt/legislativas2024/assets/static/territory-results/territory-results-LOCAL-DDCC00-AR.json",
+  "sha256": "aec0e75185ab5c4c5361ac2e22b3668f36463f69c367fdc2a41ca0fc887cb7a0",
+  "bytes": 70085
+ },
+ "mai/2025.json": {
+  "url": "https://www.eleicoes.mai.gov.pt/legislativas2025/assets/static/territory-results/territory-results-LOCAL-DDCC00-AR.json",
+  "sha256": "ef25bfb579f866a2049f650f4cb0509eb5e5c586c9e76f36ea5b76c696340600",
+  "bytes": 68279
+ }
+}

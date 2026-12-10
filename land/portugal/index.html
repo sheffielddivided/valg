@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal · Parlamentsvalg</title>
+  <meta name="description" content="Valg til Assembleia da República 1976–2025: d'Hondt i 22 valgkretser uten utjevning, flertall med 42 prosent, utenlandskretsene, kommunekart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Portugal · Assembleia da República 1976–2025 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Forholdstall som gir flertall</h1>
+        <p class="lead muted">De 230 setene i Assembleia da República fordeles med d'Hondt i 22 valgkretser: de 18 distriktene på fastlandet, Azorene, Madeira og to kretser for portugisere i utlandet. Det er ingen sperregrense og ingen utjevningsmandater. Kretsene varierer fra 2 seter i Portalegre til 48 i Lisboa. Velgerne stemmer på en lukket partiliste. Studien dekker alle 18 valg fra 1976 til 2025 med resultater per valgkrets, og kommunene 2009–2025.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Mer skjevt enn det ser ut</h3>
+            <p>Gallagher-indeksen har i snitt vært rundt 5, på nivå med Spania og godt over Finland, som også bruker d'Hondt i valgkretser uten utjevning. Med alle 230 setene fordelt på landsbasis ville indeksen ligget mellom 0,5 og 1,5 i alle valg. Skjevheten var størst i 2019 og 2022, med nesten 8.</p>
+          </div>
+          <div>
+            <h3>Flertall med 42 prosent</h3>
+            <p>Ett parti eller én allianse har fått rent flertall i seks av 18 valg: AD i 1979 og 1980, PSD i 1987 og 1991 og PS i 2005 og 2022. I 2022 fikk PS 120 av 230 seter med 42,5 prosent av stemmene. Med fordeling på landsbasis ville partiet fått 101 seter og manglet 15 til flertall.</p>
+          </div>
+          <div>
+            <h3>Innlandet og utlandet teller mindre</h3>
+            <p>I Portalegre, Beja, Bragança, Évora og Guarda er det bare 2 eller 3 seter, og et parti trenger i praksis 19–25 prosent for å få et sete. I 2022 ga over halvparten av stemmene i Portalegre ingen uttelling. De to utenlandskretsene har 2 seter hver for 1,6 millioner registrerte velgere, rundt ti ganger så mange per sete som i Portugal.</p>
+          </div>
+          <div>
+            <h3>Fra to til tre store partier</h3>
+            <p>Fra 1976 vekslet PS og PSD om makten. Chega fikk 1 sete i 2019, 12 i 2022, 50 i 2024 og 60 i 2025, og ble nest største parti foran PS. Valgdeltakelsen blant bosatte i Portugal falt fra 84 prosent i 1980 til 54 prosent i 2019 og har siden steget til 64–66 prosent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2025</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Assembleia da República</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: alle setene fordelt med d'Hondt på landsbasis, uten valgkretser og uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til fordeling på landsbasis.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1976–2025</div>
+        <h2 id="tid-tittel">Samme regler i 50 år</h2>
+        <p class="narrow muted">Grunnloven fra 1976 krever forholdstall, og d'Hondt i distriktene har vært brukt siden valget til den grunnlovgivende forsamlingen i 1975. Antall seter ble satt ned fra 250 til 230 i 1991. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1976–2025</div>
+        <h2 id="krets-tittel">Antall seter avgjør hvor mange stemmer som teller</h2>
+        <p class="narrow muted">Setene fordeles på kretsene etter antall registrerte velgere, bortsett fra de to utenlandskretsene, som har 2 seter hver uansett størrelse. Den omtrentlige terskelen er 75 % / (seter + 1), et vanlig mål på hvor mye et parti trenger for å være sikker på et sete. I 1976 var Azorene delt i tre kretser.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="dist"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Stemmer uten uttelling, <span class="dist-year">2025</span></h3><p class="small muted">Hvert punkt er en valgkrets: antall seter (vannrett) og andelen av stemmene som gikk til lister uten sete i kretsen (loddrett). Den grå kurven er den omtrentlige terskelen. Utenlandskretsene er oransje.</p></figcaption>
+            <div id="dist-scatter"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Registrerte velgere per sete, <span class="dist-year">2025</span></h3><p class="small muted">Den stiplede linjen er snittet for hele landet. Utenlandsportugisere har blitt registrert automatisk siden 2018.</p></figcaption>
+            <div id="dist-perseat"></div>
+          </figure>
+        </div>
+        <div class="region-grid" id="dist-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kommunene 2009–2025</div>
+        <h2 id="kart-tittel">Fra rødt til oransje, og Chega i sør</h2>
+        <p class="narrow muted">I 2022 var PS største parti i 253 av de 308 kommunene. I 2025 var AD (PSD) størst i 215 og Chega i 60, nesten alle i sør: 11 av 16 kommuner i Algarve, 11 i Santarém og mange i Alentejo og Setúbal, der kommunistene var størst i flere kommuner så sent som i 2009. Velg år og mål, eller vis valgkretsene med andelen stemmer uten uttelling. Kartet viser kommunene (concelhos); Azorene og Madeira er vist i egne rammer.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            <button type="button" data-v="lost" aria-pressed="false">Tapte stemmer (kretser)</button>
+          </div>
+          <label class="kom-search">Finn kommune
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="pt-map" style="aspect-ratio: 3 / 4"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en kommune</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Større kretser eller hele landet</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på stemmene i hver valgkrets. Dagens regel (d'Hondt i hver krets) gjenskaper alle 18 valg eksakt. «Åtte storkretser» slår distriktene sammen til de fem fastlandsregionene, Azorene, Madeira og utlandet, som får like mange seter som kretsene hadde. Når kretser slås sammen, regnes valgallianser og partiets egne lister sammen.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="district">22 valgkretser (dagens)</option>
+                <option value="regions">Åtte storkretser</option>
+                <option value="national">Hele landet</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt (dagens)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">ingen</output>
+              <input type="range" id="sim-thr" min="0" max="8" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1976–2025</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med dagens regler (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Valgkretser 1976–2025:</strong> Comissão Nacional de Eleições (CNE), de offisielle resultatkartene i regnearkformat: registrerte velgere, stemmegivende, blanke og ugyldige stemmer, og stemmer og mandater per liste i hver valgkrets. Landstallene er summen av kretsene. Valget til den grunnlovgivende forsamlingen i 1975 finnes bare som PDF og er ikke med.</li>
+          <li><strong>Rettelser:</strong> Regnearket for 1983 gir PS ett mandat i kretsen utenfor Europa; det er fjernet, slik at summen blir 101 som i totalraden. Fem stemmetall med åpenbare skrivefeil (1979, 1983 og 1985) er rettet der kretsens prosentandel og totalraden viser det riktige tallet. Tre små avvik mot totalraden står igjen (1976, 1985 og 1995, 3–500 stemmer).</li>
+          <li><strong>Kommuner 2009–2025:</strong> Secretaria-Geral do Ministério da Administração Interna (eleicoes.mai.gov.pt), resultatene per kommune (concelho). Dette er de foreløpige tallene fra valgnatten. De avviker litt fra de offisielle kretstallene, mest i 2019 (0,25 % i hele landet og 4 % i Faro). Stemmer fra utlandet er ikke med i kommunetallene.</li>
+          <li><strong>Kart:</strong> © EuroGeographics for de administrative grensene (GISCO, LAU 2024). Freguesiene er slått sammen til kommuner. Selvagens-øyene er utelatt.</li>
+        </ul>
+        <h3>Lister og partier</h3>
+        <ul>
+          <li>Stemmeseddelen har lister, og flere partier stiller ofte på felles liste, som AD (PSD, CDS og PPM) i 1979–80 og 2024–25 og PàF i 2015. Setene er fordelt på listene. For å følge partiene over tid er listene samlet i grupper: alliansene regnes til PSD, CDU og APU til kommunistpartiet, UDP og PSR til Bloco de Esquerda og FRS (1980) til PS. Der PSD og CDS stilte hver for seg i Azorene og Madeira, regnes listene til hvert sitt parti.</li>
+          <li>Andelene er regnet av de gyldige stemmene, uten blanke og ugyldige. De er derfor litt høyere enn de offisielle portugisiske prosentene, som regnes av alle avgitte stemmer (PS fikk 41,4 prosent i 2022 regnet slik).</li>
+          <li>Gallagher-indeksen er regnet mellom listenes andel av stemmene og setene nasjonalt. Fordelingen «hele landet» slår sammen listene i hver gruppe.</li>
+          <li>Valgdeltakelsen er stemmegivende delt på registrerte velgere. Utenlandsportugisere ble registrert automatisk fra 2018, og deltakelsen blant dem er lav, derfor vises deltakelsen både med og uten utlandet.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/portugal.test.mjs</code> kontrollerer antall seter i hvert valg, at d'Hondt i hver valgkrets gjenskaper setene i alle 18 valg, setene per parti i 2022 og 2025 og at kommunene omtrent summerer seg til kretsene i Portugal.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Comissão Nacional de Eleições, Secretaria-Geral do MAI, © EuroGeographics (GISCO).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="portugal.js"></script>
+</body>
+</html>

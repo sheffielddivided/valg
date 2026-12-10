@@ -86,6 +86,15 @@ export const ADAPTERE = {
   },
 
   // ---------------- Vest-Europa ----------------
+  620: () => {
+    const D = load("land/portugal/data/portugal.json");
+    return {
+      system: { type: "PRD", seter: 230, kretser: 22, metode: "d'Hondt", sperregrense: null, utjevning: "ingen", effektivTerskel: taagepera(230, 22), tekst: "22 valgkretser med d'Hondt og uten utjevning eller sperregrense: 18 distrikter, Azorene, Madeira og to utenlandskretser med 2 seter hver." },
+      perioder: [{ fra: 1976, til: null, type: "PRD", tekst: "d'Hondt i valgkretsene uten utjevning (250 seter til 1987, 230 fra 1991)" }],
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnoutHome })),
+    };
+  },
   826: () => {
     const D = load("land/storbritannia/data/uk.json");
     return {
