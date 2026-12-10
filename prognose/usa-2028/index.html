@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USA 2028 · Presidentvalget</title>
+  <meta name="description" content="Prognosemodell for presidentvalget i USA 2028: valgmannskollegiet simulert fra meningsmålingene, resultatene i 2020 og 2024 og nominasjonskursene på Polymarket, oppdatert hver dag.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../../land/storbritannia/uk.css">
+  <style>
+    .status { display: inline-block; font-size: .8rem; color: var(--text-2); background: var(--surface-2); border-radius: 99px; padding: 3px 10px; margin-top: 10px; }
+    .events { list-style: none; padding: 0; margin: 0; columns: 2 320px; column-gap: 32px; }
+    .events li { break-inside: avoid; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .88rem; }
+    .events time { display: block; font-size: .75rem; color: var(--text-3); }
+    .odds { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 4px 0 14px; }
+    .odds-bar { position: relative; height: 34px; border-radius: 6px; overflow: hidden; display: flex; }
+    .odds-bar span { display: flex; align-items: center; padding: 0 10px; font: 600 .9rem var(--sans); color: #fff; white-space: nowrap; }
+    .odds-bar span:last-of-type { justify-content: flex-end; }
+    .odds-bar .tie { padding: 0; }
+    .odds-mid { position: absolute; left: 50%; top: -2px; bottom: -2px; border-left: 2px dashed var(--surface); }
+    .odds-names { display: flex; justify-content: space-between; font-size: .88rem; }
+    .model-controls { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; margin: 8px 0 14px; }
+    .model-controls label { display: grid; gap: 4px; font-size: .85rem; color: var(--text-2); min-width: 220px; }
+    .model-controls select, .model-controls input[type=range] { width: 100%; }
+    .model-controls select { padding: 7px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text); font: inherit; font-size: .9rem; }
+    table.matrix td, table.matrix th { text-align: center; }
+    table.matrix td:first-child, table.matrix th:first-child { text-align: left; }
+    table.matrix td .cell { display: inline-block; min-width: 64px; padding: 4px 6px; border-radius: 5px; color: #fff; font-weight: 600; }
+    table.matrix td .sub { display: block; font-size: .72rem; color: var(--text-3); font-weight: 400; margin-top: 2px; }
+    table.polls td.lead { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#modell" class="hide-sm">Prognosen</a>
+        <a href="#oppgjor" class="hide-sm">Oppgjørene</a>
+        <a href="#nominasjon" class="hide-sm">Nominasjonene</a>
+        <a href="#marked" class="hide-sm">Polymarket</a>
+        <a href="#malinger" class="hide-sm">Målingene</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Kommende valg · <a href="../../land/usa/">USA</a></div>
+        <h1>Presidentvalget i USA 2028</h1>
+        <p class="lead muted">Valget holdes 7. november 2028. Presidenten velges av 538 valgmenn, og det trengs 270 for å vinne. Ingen av partiene har nominert en kandidat, og primærvalgene begynner tidlig i 2028. Prognosen simulerer valgmannskollegiet fra meningsmålingene, resultatene i 2020 og 2024 og sjansene kandidatene har for å bli nominert. Den oppdateres hver dag.</p>
+        <div class="status" id="status">Laster data …</div>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Status nå</h2>
+        <div class="answer-grid" id="svar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="modell" aria-labelledby="modell-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Prognosen</div>
+        <h2 id="modell-tittel">Hvem vinner valgmannskollegiet?</h2>
+        <p class="narrow muted">Modellen trekker 20 000 mulige valgresultater. I hvert av dem trekkes først kandidatene etter sjansen de har for å bli nominert, så et nasjonalt resultat rundt det modellen venter for det oppgjøret, og til slutt et eget avvik for hver delstat. Valgmennene telles i hvert trekk. Velg et bestemt oppgjør eller flytt det nasjonale snittet for å se hva som skal til.</p>
+        <div class="model-controls">
+          <label>Oppgjør <select id="scen"></select></label>
+          <label>Flytt det nasjonale resultatet: <output id="adj-out">0</output>
+            <input type="range" id="adj" min="-6" max="6" step="0.5" value="0">
+          </label>
+          <button type="button" class="btn" id="reset">Tilbakestill</button>
+        </div>
+        <div class="card fig">
+          <div class="odds" id="odds"></div>
+          <div class="kpis kpis-4" id="model-kpis"></div>
+        </div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Valgmenn til Demokratene</h3><p class="small muted">Andelen av simuleringene med hvert antall valgmenn. Blått er demokratisk seier (270 eller flere), rødt republikansk, og 269 er uavgjort, som avgjøres i Representantenes hus.</p></figcaption>
+            <div id="ev-chart"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Sannsynlighet per delstat</h3><p class="small muted">Blått: Demokratene vinner, rødt: Republikanerne. Maine og Nebraska fordeler valgmenn per kongressdistrikt. District of Columbia (3 valgmenn) er for lite til å vises.</p></figcaption>
+            <div class="kom-map" id="us-map" style="aspect-ratio: 8 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Vippestatene</h3><p class="small muted">Delstatene der begge partier har minst 5 prosent sjanse. «Vippestat» er hvor ofte delstaten gir vinneren valgmann nummer 270. «2024» er Demokratenes margin den gangen, og «ventet» er marginen modellen venter nå.</p></figcaption>
+          <div class="table-wrap" id="swing-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="oppgjor" aria-labelledby="oppgjor-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Meningsmålingene</div>
+        <h2 id="oppgjor-tittel">Demokrat mot republikaner</h2>
+        <p class="narrow muted">Instituttene spør hvem velgerne ville stemt på i tenkte oppgjør. Snittet slår sammen alle oppgjørene og viser Demokratenes andel av stemmene til de to kandidatene. Vekten halveres for hver 60. dag, og målinger eldre enn ett år er ikke med. Det skraverte feltet er det modellen venter etter at snittet er kombinert med resultatet i 2024, med ett standardavvik på hver side.</p>
+        <figure class="card fig">
+          <div id="h2h-chart" class="chart"></div>
+          <div class="legend-row small" id="h2h-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Sjansen i hvert oppgjør</h3><p class="small muted">Demokratenes sjanse for å vinne valgmannskollegiet hvis disse to blir nominert. Under står snittet av målingene for akkurat det oppgjøret (Demokratenes andel av de to) og antall målinger. Kandidatene er de med høyest kurs i nominasjonsmarkedene.</p></figcaption>
+          <div class="table-wrap" id="matrix"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="nominasjon" aria-labelledby="nom-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Primærvalgene</div>
+        <h2 id="nom-tittel">Hvem blir nominert?</h2>
+        <p class="narrow muted">Snittet av de nasjonale målingene blant partienes velgere (vekten halveres for hver 14. dag, 60 dagers vindu) sammen med kursene på Polymarket. Det er kursene for nominasjonen modellen bruker til å vekte oppgjørene. «Effekt» er hvor mye bedre (+) eller dårligere enn partiet ellers Demokratene gjør det i oppgjørene der kandidaten er med, i prosentpoeng.</p>
+        <div class="fig-head">
+          <div class="seg" role="group" aria-label="Parti" data-seg="party">
+            <button type="button" data-v="D" aria-pressed="true">Demokratene</button>
+            <button type="button" data-v="R" aria-pressed="false">Republikanerne</button>
+          </div>
+        </div>
+        <div>
+          <figure class="card fig">
+            <figcaption><h3 id="nom-chart-title">Snittet over tid</h3><p class="small muted">De seks kandidatene med høyest snitt nå. Punktene er enkeltmålingene.</p></figcaption>
+            <div id="nom-chart" class="chart"></div>
+            <div class="legend-row small" id="nom-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Snitt og kurser</h3></figcaption>
+            <div class="table-wrap" id="nom-table"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="marked" aria-labelledby="marked-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Prediksjonsmarkedet</div>
+        <h2 id="marked-tittel">Modellen mot Polymarket</h2>
+        <p class="narrow muted">På Polymarket handles kontrakter som betaler 1 dollar hvis et parti eller en kandidat vinner. Prisen kan leses som markedets sannsynlighet. Figuren viser markedets sannsynlighet for at Demokratene vinner, og modellens sannsynlighet regnet med målingene som var kjent hver uke (med dagens nominasjonskurser).</p>
+        <figure class="card fig">
+          <div id="mkt-chart" class="chart"></div>
+          <div class="legend-row small" id="mkt-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Vinner valget, per kandidat</h3><p class="small muted">Polymarkets kurs for at kandidaten blir president (normalisert til 100 %), mot nominasjonskursen ganget med modellens sannsynlighet for at partiet vinner med den kandidaten.</p></figcaption>
+          <div class="table-wrap" id="win-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="malinger" aria-labelledby="mal-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kildene</div>
+        <h2 id="mal-tittel">Enkeltmålingene</h2>
+        <p class="narrow muted">De nasjonale oppgjørsmålingene, nyeste først. Målinger med en tredjekandidat vises, men brukes ikke i modellen. RV er registrerte velgere, LV sannsynlige velgere og A alle voksne.</p>
+        <figure class="card fig">
+          <div class="table-wrap" id="poll-table"></div>
+          <button type="button" class="btn" id="more-polls" style="margin-top:10px">Vis flere målinger</button>
+        </figure>
+        <h3>Delstatsmålinger</h3>
+        <p class="small muted">Det finnes ennå bare noen få, og de brukes ikke i modellen.</p>
+        <figure class="card fig"><div class="table-wrap" id="state-table"></div></figure>
+        <h3>Hendelser</h3>
+        <ul class="events" id="events"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik virker modellen</h2>
+        <h3>Kilder</h3>
+        <ul>
+          <li><strong>Målinger:</strong> Wikipedia (CC BY-SA): «Nationwide opinion polling for the 2028 United States presidential election», tilsvarende side for delstatene og sidene for de nasjonale primærvalgmålingene i begge partier. Tabellene lenker til instituttenes egne rapporter.</li>
+          <li><strong>Polymarket:</strong> det åpne API-et (Gamma og CLOB) for hendelsene «Presidential Election Winner 2028», «Which party wins 2028», «Democratic Presidential Nominee 2028» og «Republican Presidential Nominee 2028»: midtkursen mellom beste kjøps- og salgskurs, omsetning og daglig kurshistorikk.</li>
+          <li><strong>Grunnlaget:</strong> resultatene per delstat i 2020 og 2024 fra <a href="../../land/usa/">USA-studien</a> (MIT Election Data and Science Lab), og resultatene per kongressdistrikt i Maine og Nebraska fra Wikipedia. Valgmennene fordeles etter folketellingen i 2020, som i 2024.</li>
+          <li><strong>Oppdatering:</strong> en planlagt jobb i GitHub Actions henter dataene hver morgen, bygger datafila, kjører testene og publiserer bare hvis de går gjennom. Simuleringen kjøres i nettleseren.</li>
+        </ul>
+        <h3>Modellen</h3>
+        <ol>
+          <li><strong>Målingssnitt.</strong> Demokratenes andel av stemmene til de to kandidatene i hver nasjonal oppgjørsmåling, vektet med 0,5<sup>alder/60 dager</sup> × √(utvalg/1000), med tak på 3000, og delt på antall målinger fra samme institutt det siste året.</li>
+          <li><strong>Utgangspunkt.</strong> Snittet kombineres med Demokratenes andel i 2024 (49,2 prosent av de to partienes stemmer), vektet etter presisjon. Usikkerheten i 2024-resultatet som prognose er den typiske endringen fra ett valg til det neste siden 1976 (4,1 poeng). Usikkerheten i målingssnittet er satt til 6 poeng to år før valget og faller lineært til 2 poeng på valgdagen. Langt fra valget betyr målingene derfor lite.</li>
+          <li><strong>Kandidatene.</strong> Avviket i hvert oppgjør fra det samlede snittet fordeles på de to kandidatene med ridge-regresjon (straff tilsvarende fire målinger uten avvik), så en kandidat med få målinger trekkes mot null. Effektene skaleres med målingenes vekt i utgangspunktet. Oppgjørene vektes med nominasjonskursene på Polymarket. De åtte med høyest kurs i hvert parti er egne scenarier, og resten regnes som en kandidat uten effekt.</li>
+          <li><strong>Delstatene.</strong> Hver delstat og hvert kongressdistrikt i Maine og Nebraska har en lean: avviket fra landet i 2024 (vekt 3/4) og 2020 (vekt 1/4). Den følger den nasjonale endringen, med et uavhengig avvik per delstat (standardavvik 2 poeng, mot 1,2–1,4 i de faktiske endringene 2016–2024) og et ekstra avvik per distrikt (1,5 poeng).</li>
+        </ol>
+        <h3>Forbehold</h3>
+        <ul>
+          <li>To år før valget er hverken kandidatene eller valgkampsakene kjent. Målinger av tenkte oppgjør har vært dårlige spådommer så tidlig, og modellen lar dem derfor telle lite.</li>
+          <li>Modellen bruker ikke økonomi, godkjenning av presidenten eller midtveisvalget som egne faktorer. Den antar at delstatene følger landet (uniform svingning), og at avvikene er uavhengige, bortsett fra distriktene i Maine og Nebraska. I virkeligheten beveger like delstater seg sammen, så sannsynlighetene i ytterkantene er trolig for skarpe.</li>
+          <li>Polymarket-kursene for nominasjonen er markedets vurdering, ikke målinger. Markedet er ikke åpent for alle i USA og handles i kryptovaluta.</li>
+        </ul>
+        <p>Testen <code>tests/prognose_usa.test.mjs</code> kontrollerer at målingene er lest riktig (datoer, utvalg, andeler), at grunnlaget har 538 valgmenn og stemmer med resultatet i 2024, markedsdataene, og modellen: snittet, kandidateffektene, kombinasjonen, at simuleringen gir 2024-resultatet når den nasjonale andelen settes lik 2024 uten usikkerhet, og at den er symmetrisk og deterministisk.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Wikipedia (CC BY-SA) og institutter som lenket der, Polymarket, MIT Election Data and Science Lab, U.S. Census Bureau (kart). <span id="footer-time"></span></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="prognose.js"></script>
+</body>
+</html>

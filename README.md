@@ -18,6 +18,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/portugal/` | Parlamentsvalg 1976–2025: stemmer og seter for alle lister i 22 valgkretser (24 i 1976), d'Hondt uten utjevning, rene flertall med under halvparten av stemmene, utenlandskretsene, kommunekart 2009–2025 og simulator. |
 | `sammenligning/` | Valgsystemene i alle landstudiene side om side: Gallagher-indeks, effektivt antall partier, setebonus til største parti, stemmer uten sete og valgdeltakelse ved siste valg og over tid, effektiv terskel, skapte flertall og «feil vinner», og en oversikt over systemene. |
 | `prognose/frankrike-2027/` | Kommende valg: presidentvalget i Frankrike 2027. Vektet snitt av meningsmålingene for første og andre runde (med alle kandidatoppsett), Polymarket-kursene med historikk og en sammenligning av de to. Oppdateres daglig av GitHub Actions. |
+| `prognose/usa-2028/` | Kommende valg: presidentvalget i USA 2028. Prognosemodell som simulerer valgmannskollegiet fra målingssnittet av tenkte oppgjør, resultatene per delstat i 2020 og 2024 og nominasjonskursene på Polymarket, med snitt for primærvalgene og sammenligning med markedet. Oppdateres daglig av GitHub Actions. |
 | `land/italia/` | Deputertkammeret 1948–2022: fra rent forholdstall via Mattarellum og Porcellum (flertallsbonus) til Rosatellum, koalisjoner, region- og provinskart og simulator. |
 | `land/usa/` | Representantenes hus 1976–2024 og presidentvalg 1976–2024: stemmer og seter, effektivitetsgap og distriktsgrenser per delstat, valgmannskollegiet og stemmevekt, distriktskart 2024 og simulator for forholdstall og flermannskretser. |
 | `land/canada/` | Underhusvalg 1867–2025: stemmer og seter per parti og provins for alle 45 valg, falske flertall og valg der partiet med flest stemmer tapte, kretskart 2021 (omregnet) og 2025, og simulator for forholdstall og MMP. |
@@ -252,6 +253,18 @@ node tests/prognose_frankrike.test.mjs
 ```
 
 Arbeidsflyten `.github/workflows/prognose.yml` kjører de tre stegene hver morgen kl. 05.17 UTC og committer til main bare når testene går gjennom. Den hopper over dagene med publiseringsforbud før hver valgrunde. Den kan også startes manuelt fra Actions-fanen. Snittet regnes i nettleseren av `prognose/frankrike-2027/snitt.js`, som testen også dekker.
+
+## Prognose: USA 2028
+
+Målingene leses fra Wikipedia-sidene «Nationwide opinion polling for the 2028 United States presidential election», tilsvarende side for delstatene og sidene for de nasjonale primærvalgmålingene i begge partier (CC BY-SA). Markedskursene og kurshistorikken hentes fra Polymarkets åpne API for vinneren, partiet og nominasjonene. Grunnlaget for delstatene er presidentvalgene 2020 og 2024 fra `land/usa/data/usa.json` og resultatene per kongressdistrikt i Maine og Nebraska fra Wikipedia. Rådataene lagres i `data/prognose/usa-2028/raw/` og sjekkes ikke inn.
+
+```bash
+python3 scripts/prognose/usa_2028/hent_data.py
+python3 scripts/prognose/usa_2028/bygg_data.py
+node tests/prognose_usa.test.mjs
+```
+
+Modellen ligger i `prognose/usa-2028/modell.js` og kjøres i nettleseren: målingssnittet kombineres med 2024-resultatet etter presisjon, kandidateffektene tilpasses med ridge-regresjon, og 20 000 simuleringer med en lean per delstat gir sannsynlighetene. Testen sjekker dataene, at simuleringen gjenskaper 2024 (226 valgmenn til Demokratene) og 2020 (303 med dagens fordeling), og regnestykkene i modellen. Arbeidsflyten `.github/workflows/prognose_usa.yml` kjører hver morgen kl. 05.41 UTC og committer til main bare når testene går gjennom.
 
 ## Sammenligning
 
