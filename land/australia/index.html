@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Australia · Preferansevalg og stemmeplikt</title>
+  <meta name="description" content="Valgene til Australias Representantenes hus 1949–2025: preferansevalg i enmannskretser, topartipreferert stemme (TPP), seter vunnet bakfra, stemmeplikt, Senatets STV, alle valgkretsene, kretskart 2004–2025 og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <style>
+    .seg-stack { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+    .el-table { font-size: .85rem; }
+    .el-table td, .el-table th { text-align: left; }
+    .el-table td.num, .el-table th.num { text-align: right; }
+    .el-table .bak td:first-child::after { content: " · B"; color: var(--text-3); font-size: .8em; }
+    .seg button:disabled { opacity: .4; cursor: not-allowed; }
+    .count-table td:not(:first-child), .count-table th:not(:first-child) { text-align: right; }
+    .count-table .out td { color: var(--text-3); }
+    .count-table td.elim { text-decoration: line-through; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#preferanser" class="hide-sm">Preferanser</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#senatet" class="hide-sm">Senatet</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Australia · Representantenes hus 1949–2025 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Enmannskretser med rangering</h1>
+        <p class="lead muted">Australia velger Representantenes hus i enmannskretser, som Storbritannia, men velgerne rangerer alle kandidatene: 1, 2, 3 og så videre. Får ingen over halvparten av førstepreferansene, strykes den svakeste og stemmene går videre til neste valg på seddelen, helt til én kandidat har flertall. Det kalles preferansevalg (<em>preferential voting</em>, internasjonalt <em>instant-runoff</em>). Det er stemmeplikt, og nesten alle kretser ender som en duell mellom Labor og den liberal-nasjonale koalisjonen. Studien dekker alle 30 valg fra 1949 til 2025, og hver valgkrets med hele opptellingen og kart for de åtte valgene 2004–2025.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid" id="svar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2025</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Representantenes hus</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: like mange seter fordelt med Sainte-Laguë på førstepreferansene i hele landet, uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Førstepreferanser og seter</h3><p class="small muted">Lys stolpe viser andelen av førstepreferansene, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til ren forholdstallsfordeling.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Førstepreferanser</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle partiene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1949–2025</div>
+        <h2 id="tid-tittel">To blokker som krymper</h2>
+        <p class="narrow muted">Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="major" aria-pressed="false">Labor + koalisjonen</button>
+              <button type="button" data-v="cross" aria-pressed="false">Andre i huset</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+              <button type="button" data-v="informal" aria-pressed="false">Ugyldige</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av førstepreferansene eller setene. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Førstepreferanser</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Topartipreferert stemme og seter</h3><p class="small muted">Labors andel av den topartipreferte stemmen (TPP, alle stemmer fordelt til enten Labor eller koalisjonen) og Labors andel av setene de to blokkene fikk til sammen. Ringene markerer valg der blokken med flest TPP-stemmer ikke dannet regjering.</p></figcaption>
+          <div id="tpp-chart" class="chart"></div>
+          <div class="legend-row small" id="tpp-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="preferanser" aria-labelledby="pref-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Preferansene</div>
+        <h2 id="pref-tittel">Når andrevalget avgjør</h2>
+        <p class="narrow muted">I en krets der vinneren har over halvparten av førstepreferansene, spiller preferansene ingen rolle. Slike kretser var før normalen. Når flere stemmer på Grønne, One Nation og uavhengige, må stadig flere kretser avgjøres ved at stemmene til de strøkne kandidatene telles videre. Noen ganger vinner en kandidat som lå bak etter førstepreferansene.</p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Kretser avgjort på preferanser</h3><p class="small muted">Andel av kretsene der vinneren ikke hadde over halvparten av førstepreferansene, og andelen der vinneren lå bak etter førstepreferansene.</p></figcaption>
+            <div id="pref-chart" class="chart"></div>
+            <div class="legend-row small" id="pref-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Kretser som ikke var Labor mot koalisjonen</h3><p class="small muted">Antall kretser der de to siste kandidatene i opptellingen ikke var én fra Labor og én fra koalisjonen, fordelt på hvem som vant.</p></figcaption>
+            <div id="nonclassic-chart"></div>
+            <div class="legend-row small" id="nonclassic-legend"></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Hvor går preferansene?</h3><p class="small muted">Andelen av velgerne til hvert parti som til slutt havnet hos Labor når stemmene ble fordelt mellom Labor og koalisjonen (AEC, 2004–2025). Resten gikk til koalisjonen.</p></figcaption>
+          </div>
+          <div id="flow-chart" class="chart"></div>
+          <div class="legend-row small" id="flow-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="count-title">Opptellingen i en krets</h3><p class="small muted" id="count-desc">Hver kolonne er én telling. Den svakeste kandidaten strykes, og stemmene fordeles videre etter neste preferanse.</p></figcaption>
+            <label class="kom-search">Krets <select id="count-div"></select></label>
+          </div>
+          <div class="table-wrap" id="count-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 2004–2025</div>
+        <h2 id="krets-tittel">Marginale og trygge kretser</h2>
+        <p class="narrow muted">Australske valganalytikere ordner kretsene i en «pendel» etter vinnerens margin i to-kandidat-preferert stemme (TCP): prosentpoeng over 50. Under 6 poeng regnes som marginalt, 6–10 som ganske trygt og over 10 som trygt.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Marginene, <span class="dist-year">2025</span></h3><p class="small muted">Antall kretser etter vinnerens margin, fordelt på vinnerens parti.</p></figcaption>
+            <div id="maj-chart"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Kretsene, <span class="dist-year">2025</span></h3><p class="small muted" id="dist-desc"></p></figcaption>
+            <div class="table-wrap" id="dist-table" style="max-height: 420px; overflow-y: auto"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kretskart 2004–2025</div>
+        <h2 id="kart-tittel">Hvem vant hvor</h2>
+        <p class="narrow muted">Kartet viser valgkretsene ved de åtte siste valgene. Byene har mange små kretser; bruk knappene for å zoome inn. Klikk på en krets for å se resultatet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg-stack">
+            <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+              <button type="button" data-v="winner" aria-pressed="true">Vinner</button>
+              <button type="button" data-v="margin" aria-pressed="false">Margin</button>
+              <button type="button" data-v="tpp" aria-pressed="false">Topartipreferert</button>
+              <button type="button" data-v="first" aria-pressed="false">Ledet på førstepref.</button>
+              <button type="button" data-v="pref" aria-pressed="false">Avgjort på preferanser</button>
+            </div>
+            <div class="seg" role="group" aria-label="Zoom" data-seg="mapzoom">
+              <button type="button" data-v="all" aria-pressed="true">Hele landet</button>
+              <button type="button" data-v="syd" aria-pressed="false">Sydney</button>
+              <button type="button" data-v="mel" aria-pressed="false">Melbourne</button>
+              <button type="button" data-v="bri" aria-pressed="false">Brisbane</button>
+              <button type="button" data-v="per" aria-pressed="false">Perth</button>
+              <button type="button" data-v="ade" aria-pressed="false">Adelaide</button>
+            </div>
+          </div>
+          <label class="kom-search">Finn krets
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <p class="small muted" id="map-note"></p>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="au-map" style="aspect-ratio: 5 / 4"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en valgkrets</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-detail" class="table-wrap"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="senatet" aria-labelledby="senat-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Senatet 2004–2025</div>
+        <h2 id="senat-tittel">Det andre kammeret er proporsjonalt</h2>
+        <p class="narrow muted">Senatet velges med overførbar enkeltstemme (STV) i hver delstat: seks senatorer per delstat ved et vanlig valg (halve Senatet), tolv ved oppløsning av begge kamre (2016), og to fra hvert av territoriene. Alle delstatene har like mange senatorer uansett folketall. Her er Liberal og Nationals slått sammen til koalisjonen, fordi de ofte stiller felles lister.</p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Gallagher-indeksen i de to kamrene</h3><p class="small muted">Representantenes hus (førstepreferanser og seter, koalisjonen samlet) og senatorene valgt ved samme valg.</p></figcaption>
+            <div id="senate-chart" class="chart"></div>
+            <div class="legend-row small" id="senate-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Senatorer valgt i <span class="senate-year">2025</span></h3><p class="small muted" id="senate-desc"></p></figcaption>
+            <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="senate"></div>
+            <div class="table-wrap" id="senate-table"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Andre regler, samme stemmer</h2>
+        <p class="narrow muted">Simulatoren bruker førstepreferansene og kretsvinnerne fra hvert valg. «Flertallsvalg» og «forholdstallsvalg per delstat» krever kretsresultatene og finnes derfor bare for 2004–2025. «Flertallsvalg» gir kretsen til kandidaten med flest førstepreferanser, som i Storbritannia. Velgerne ville trolig ha stemt annerledes, og koalisjonspartiene ville sjelden ha stilt mot hverandre, så det er bare en pekepinn. «Forholdstallsvalg per delstat» fordeler like mange seter som delstaten har kretser, på førstepreferansene i delstaten. Uavhengige og samlegruppen «andre partier» får ingen seter ved forholdstallsvalg.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="pref">Preferansevalg (dagens)</option>
+                <option value="fptp">Flertallsvalg på førstepreferanser</option>
+                <option value="state">Forholdstallsvalg per delstat</option>
+                <option value="pr">Forholdstallsvalg i hele landet</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="dhondt">d'Hondt</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">ingen</output>
+              <input type="range" id="sim-thr" min="0" max="8" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1949–2025</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med preferansevalget (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul id="metode-data">
+          <li><strong>Resultater 2004–2025:</strong> Australian Electoral Commission (AEC, CC BY 4.0), nedlastingene fra results.aec.gov.au: førstepreferanser for hver kandidat, to-kandidat-preferert og topartipreferert stemme per krets, hele opptellingen (<em>distribution of preferences</em>), manntall, valgdeltakelse, ugyldige stemmer, preferanseflyt per parti og senatsvalget.</li>
+          <li><strong>Resultater 1949–2001:</strong> Wikipedia (CC BY-SA), artikkelen om hvert valg: partienes førstepreferanser og seter, topartipreferert stemme, valgdeltakelse og ugyldige stemmer. For 1983–2001 viser artiklene partitabellen bare som utdrag fra en annen side, så førstepreferansene er hentet som prosentandeler fra stolpediagrammet og setene fra figuren over de valgte medlemmene (for 1983 og 1987 fra infoboksen). Kretsresultatene for disse valgene er ikke med: Wikipedia avviste den automatiske nedlastingen av sidene for hver krets («too many requests»). Kretsanalysene, kartet, opptellingene og Senatet gjelder derfor 2004–2025.</li>
+          <li><strong>Kart:</strong> Australian Bureau of Statistics (CC BY 4.0), «Commonwealth Electoral Divisions» i ASGC 2004 og 2007 og ASGS 2011, 2016, 2018, 2021 og 2024. Grensene fra 2011 brukes for både 2010 og 2013; Sør-Australia fikk nye grenser før 2013-valget, så kartet er der omtrentlig det året. Små øyer langt fra fastlandet er utelatt.</li>
+        </ul>
+        <h3>Partier</h3>
+        <ul>
+          <li>Liberal Party, Liberal National Party i Queensland (fra 2008) og Country Liberal Party i Nordterritoriet regnes sammen som Liberal. Country Party (fra 1975 National Country Party, fra 1982 National Party) regnes som Nationals. Sammen er de «koalisjonen» i topartipreferert stemme.</li>
+          <li>Democratic Labor Party og Queensland Labor Party, som brøt ut av Labor i 1955–57, er samlet som DLP. Palmer United Party (2013) og United Australia Party (2019–) er samlet. Nick Xenophon Team og Centre Alliance er samlet. Partier som aldri har vunnet et sete i huset, er samlet som «andre partier».</li>
+          <li>De uavhengige «teal»-kandidatene som vant trygge liberale kretser i 2022 og 2025, er uavhengige i dataene.</li>
+        </ul>
+        <h3>Mål</h3>
+        <ul>
+          <li>Gallagher-indeksen er regnet mellom partigruppenes andel av førstepreferansene og setene. Uavhengige og «andre partier» er hver sin gruppe.</li>
+          <li>En krets er «avgjort på preferanser» når vinneren ikke fikk over halvparten av førstepreferansene, og «vunnet bakfra» når en annen kandidat fikk flere førstepreferanser enn vinneren.</li>
+          <li>Marginen er vinnerens andel av to-kandidat-preferert stemme minus 50. Topartipreferert stemme (TPP) er alltid Labor mot koalisjonen, også i kretser der de to siste var andre kandidater. Før 1983 er TPP i hele landet anslag gjort i ettertid.</li>
+          <li>Fram til 1966 kunne medlemmene for Nordterritoriet og (fra 1949) Australian Capital Territory bare stemme om saker som gjaldt territoriet. De er likevel tatt med i setetallene.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/australia.test.mjs</code> kontrollerer antall seter i hvert valg, setene per parti mot de offisielle tallene, TPP og valgene der taperen på TPP dannet regjering, at hver krets har én vinner og at kretsvinnerne summerer til setene, at opptellingen ender med vinneren, at simulatoren gir riktig antall seter, og at kartene har alle kretsene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Australian Electoral Commission (CC BY 4.0), Australian Bureau of Statistics (CC BY 4.0), Wikipedia (CC BY-SA).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="australia.js"></script>
+</body>
+</html>

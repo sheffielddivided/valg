@@ -17,6 +17,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/israel/` | Knessetvalg 1949–2026: stemmer og seter for alle lister i 26 valg, én landsdekkende krets med sperregrense fra 1 til 3,25 %, lister som falt utenfor, partifamilier over tid, stemmer i over 1 100 tettsteder 2009–2026 (jødiske, arabiske, blandede og bosetninger på Vestbredden) og simulator. |
 | `land/portugal/` | Parlamentsvalg 1976–2025: stemmer og seter for alle lister i 22 valgkretser (24 i 1976), d'Hondt uten utjevning, rene flertall med under halvparten av stemmene, utenlandskretsene, kommunekart 2009–2025 og simulator. |
 | `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
+| `land/australia/` | Valg til Representantenes hus 1949–2025: preferansevalg i enmannskretser, førstepreferanser og seter for alle 30 valg, topartipreferert stemme og de fem valgene der taperen dannet regjering, stemmeplikt og valgdeltakelse, kretser avgjort på preferanser og vunnet bakfra, preferanseflyt og hele opptellingen per krets 2004–2025, kretskart 2004–2025, Senatet (STV) mot huset og simulator (flertallsvalg, forholdstall per delstat og i hele landet). |
 | `land/new-zealand/` | Valg til Representantenes hus 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og MMP fra 1996, stemmer og seter for alle 30 valg, hver valgkrets med vinner og flertall, sperregrensen og hale-regelen (ett kretssete), overheng, splittede stemmer, Māori-kretsene, kretskart 2008–2023 og simulator (MMP på FPP-valgene og omvendt). |
 | `sammenligning/` | Valgsystemene i alle landstudiene side om side: Gallagher-indeks, effektivt antall partier, setebonus til største parti, stemmer uten sete og valgdeltakelse ved siste valg og over tid, effektiv terskel, skapte flertall og «feil vinner», og en oversikt over systemene. |
 | `prognose/frankrike-2027/` | Kommende valg: presidentvalget i Frankrike 2027. Vektet snitt av meningsmålingene for første og andre runde (med alle kandidatoppsett), Polymarket-kursene med historikk og en sammenligning av de to. Oppdateres daglig av GitHub Actions. |
@@ -293,6 +294,19 @@ node tests/sammenligning.test.mjs
 `scripts/sammenligning/adaptere.mjs` har én adapter per land, med ISO-koden fra `assets/data/studier.json` som nøkkel. Adapteren beskriver valgsystemet (type, seter, kretser, metode, sperregrense, effektiv terskel), periodene med ulike ordninger, og gir stemmer, seter og valgdeltakelse i hele landet for hvert valg. Målene regnes ut i `sammenligning/maal.js`, som brukes av både siden og testen.
 
 **Nytt land:** legg til en adapter og kjør byggeskriptet. Testen feiler hvis et land i `studier.json` mangler adapter, eller hvis datafila ikke er bygd på nytt etter at dataene i en studie er endret.
+
+## Data for Australia
+
+Valgene 2004–2025 er fra Australian Electoral Commission (CC BY 4.0), nedlastingene på results.aec.gov.au: førstepreferanser per kandidat, to-kandidat-preferert og topartipreferert stemme per krets, hele opptellingen, manntall, valgdeltakelse, ugyldige stemmer, preferanseflyt per parti og Senatet. Valgene 1949–2001 er bare med på landsnivå, fra Wikipedia (CC BY-SA), artikkelen om hvert valg: partitabellen til og med 1980, ellers prosentandelene i stolpediagrammet og setene fra figuren over de valgte (1983 og 1987 fra infoboksen), samt topartipreferert stemme og valgdeltakelse. Skriptet kan også hente Wikipedia-sidene for hver krets («Electoral results for the Division of …»), men Wikipedia svarte «too many requests» på nedlastingen, så de er ikke brukt. Kretsgrensene er fra Australian Bureau of Statistics (CC BY 4.0), CED i ASGC 2004/2007 og ASGS 2011/2016/2018/2021/2024; grensene fra 2011 brukes for 2010 og 2013.
+
+```bash
+python3 scripts/australia/hent_data.py aec kart wiki
+python3 scripts/australia/bygg_data.py
+cd scripts/kart && npm run australia && cd ../..
+node tests/australia.test.mjs
+```
+
+Testen sjekker setene i hvert valg og per parti mot de offisielle tallene, topartipreferert stemme og valgene der taperen dannet regjering, at hver krets har én vinner og at vinnerne summerer til setene, at opptellingen ender med vinneren, Senatets setetall, at simulatoren gir riktig antall seter og at kartene har alle kretsene.
 
 ## Data for New Zealand
 

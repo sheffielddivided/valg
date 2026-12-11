@@ -1,0 +1,667 @@
+{
+ "aec/2004/GeneralEnrolmentByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/GeneralEnrolmentByDivisionDownload-12246.csv",
+  "sha256": "ff975f16fec1ef6d5c0366b5350195d59f55493777550181d38ffbcb496cfab7",
+  "bytes": 7401
+ },
+ "aec/2004/HouseDopByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/HouseDopByDivisionDownload-12246.csv",
+  "sha256": "ad95485899c58d287ff230782f634e2cb6ab1ae93e3e607692cad12d132829f3",
+  "bytes": 2463430
+ },
+ "aec/2004/HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-12246.csv",
+  "sha256": "ff6d749c55dbd11af0fe1d121f9827e776dbb86223c023f67621c159844fcfa5",
+  "bytes": 112464
+ },
+ "aec/2004/HouseInformalByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/HouseInformalByDivisionDownload-12246.csv",
+  "sha256": "0c365972749a56f38ce5335816e4d7ebc274c85a69ba12d17aa79c40e681ed57",
+  "bytes": 6797
+ },
+ "aec/2004/HouseMembersElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/HouseMembersElectedDownload-12246.csv",
+  "sha256": "73e837417419c1b738656a601e9eab0bd8e287671e4827cc6a5c758d4c17b1be",
+  "bytes": 8378
+ },
+ "aec/2004/HouseTcpByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/HouseTcpByCandidateByVoteTypeDownload-12246.csv",
+  "sha256": "a6d6a1533795d7a49ce55d3dda86f2785c70e627b175bd112a5735687e43889c",
+  "bytes": 29018
+ },
+ "aec/2004/HouseTcpFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/HouseTcpFlowByPartyDownload-12246.csv",
+  "sha256": "8077a41aebc75f30cca2f13ac41691a71e7e34c87f6126291c464478161abb46",
+  "bytes": 9596
+ },
+ "aec/2004/HouseTppByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/HouseTppByDivisionDownload-12246.csv",
+  "sha256": "df3aa235153c4138f3cda02bf0a5e18d3db53c2e788bf907420b752011fe6d9f",
+  "bytes": 8593
+ },
+ "aec/2004/HouseTppFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/HouseTppFlowByPartyDownload-12246.csv",
+  "sha256": "cc677d3e63b7afccb06db4f985eb5a6e7f27f3b4d730ae026e9466dd46da218e",
+  "bytes": 1594
+ },
+ "aec/2004/HouseTurnoutByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/HouseTurnoutByDivisionDownload-12246.csv",
+  "sha256": "926e78bc9ec5b190a6408424a85cec57423b9d13df4bafe33ed2190ef32e9aac",
+  "bytes": 6251
+ },
+ "aec/2004/SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-12246.csv",
+  "sha256": "b183cadc6438d9f19dc8dcc07e5e9616da223aed89b3441c4e5dd49418fd7a96",
+  "bytes": 10248
+ },
+ "aec/2004/SenateSenatorsElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/12246/results/Downloads/SenateSenatorsElectedDownload-12246.csv",
+  "sha256": "dfed3329dc8dd3a48edf52b1ef1abcd586be5724ba9134f4afbd257f87ff8344",
+  "bytes": 2759
+ },
+ "aec/2007/GeneralEnrolmentByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/GeneralEnrolmentByDivisionDownload-13745.csv",
+  "sha256": "549b880fc333206e477c6ab573ae926ecc66d44aca9fefb4992fb7846a6aa0fd",
+  "bytes": 7043
+ },
+ "aec/2007/HouseDopByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/HouseDopByDivisionDownload-13745.csv",
+  "sha256": "249d2eb184ca932adfabef3d5d021dde5805934e827d524d3402fa8e8325811b",
+  "bytes": 2300010
+ },
+ "aec/2007/HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-13745.csv",
+  "sha256": "f847af33d139855c60e83c8041ab7f488bfcfb52ad322ff6b6a8a48a9bf3cb3f",
+  "bytes": 110389
+ },
+ "aec/2007/HouseInformalByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/HouseInformalByDivisionDownload-13745.csv",
+  "sha256": "2ea4d1c605caf19d1422b3be1368344c310615bbeb3db918f6c97cc5e21bf824",
+  "bytes": 7077
+ },
+ "aec/2007/HouseMembersElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/HouseMembersElectedDownload-13745.csv",
+  "sha256": "0c27dd8e5fbc505b3e204e489b24208445be4dd3f16bd13b617ef9755bb253d9",
+  "bytes": 8853
+ },
+ "aec/2007/HouseTcpByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-13745.csv",
+  "sha256": "c29f3dfdb8a2f0ed9bd295f891100363276a9256f4765550a8cc137a1017c6f0",
+  "bytes": 28975
+ },
+ "aec/2007/HouseTcpFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/HouseTcpFlowByPartyDownload-13745.csv",
+  "sha256": "03d29b20e3b3d31b50095458142274519bd71fe02861dacf63f9fd8ca688559b",
+  "bytes": 8757
+ },
+ "aec/2007/HouseTppByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/HouseTppByDivisionDownload-13745.csv",
+  "sha256": "2b64ac146d41eab2b204d9b8b36add2dca64f3eb205cf7e50bb2cc195ac5b6c3",
+  "bytes": 8885
+ },
+ "aec/2007/HouseTppFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/HouseTppFlowByPartyDownload-13745.csv",
+  "sha256": "de6de6671c4aae59957cb92f9e209031ac8a28c1cf691512caec89070c221299",
+  "bytes": 1452
+ },
+ "aec/2007/HouseTurnoutByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/HouseTurnoutByDivisionDownload-13745.csv",
+  "sha256": "8008ebe80f0cd8dc5f43c285ce30b5c077a740142aa879946a643e0e27cfbfd4",
+  "bytes": 6349
+ },
+ "aec/2007/SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-13745.csv",
+  "sha256": "aedd4df2ce913711db0b2843f528edbd47fd556ed0d2556909901c7d7ffb494a",
+  "bytes": 11691
+ },
+ "aec/2007/SenateSenatorsElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/13745/Website/Downloads/SenateSenatorsElectedDownload-13745.csv",
+  "sha256": "6c0ebd8620f82f22ecebe4c25f0d088a57baab996b5ba470cbbc88c322192542",
+  "bytes": 1859
+ },
+ "aec/2010/GeneralEnrolmentByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/GeneralEnrolmentByDivisionDownload-15508.csv",
+  "sha256": "7bcf751b9b5e11ef8429be90f3abe6461d22be5b3326a14e6f8367ca18d24b6d",
+  "bytes": 6914
+ },
+ "aec/2010/HouseDopByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/HouseDopByDivisionDownload-15508.csv",
+  "sha256": "a9a7af507ff3d63eb1918fb8cf0c55587043d985125b57dd06fc5e254ad68c70",
+  "bytes": 1523056
+ },
+ "aec/2010/HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-15508.csv",
+  "sha256": "82c8c8b48d5d6fef7a6848176a892e33b24b985b2727c9064b70f434500c3ba0",
+  "bytes": 93764
+ },
+ "aec/2010/HouseInformalByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/HouseInformalByDivisionDownload-15508.csv",
+  "sha256": "9704b5aa618db84400b8c5e23b284f97526f138969300b2dffa4ed4df37c5e81",
+  "bytes": 6947
+ },
+ "aec/2010/HouseMembersElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/HouseMembersElectedDownload-15508.csv",
+  "sha256": "470e3f9bca2ad3888effde453d45a9f78e6878c3e4cdd3f62e937c52cb050d44",
+  "bytes": 9390
+ },
+ "aec/2010/HouseTcpByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-15508.csv",
+  "sha256": "39e706998587b023e702128c99b0f196921f33cbb507413cc4e0a3d311109131",
+  "bytes": 30077
+ },
+ "aec/2010/HouseTcpFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/HouseTcpFlowByPartyDownload-15508.csv",
+  "sha256": "c1d2d38bc3c058da3a79579bd3cd84be3abb04d893c401b03661beb697f8937c",
+  "bytes": 11783
+ },
+ "aec/2010/HouseTppByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/HouseTppByDivisionDownload-15508.csv",
+  "sha256": "434720fdf7946bc5f8b746376c2d76c059635dd5d6faceec91af08a75464d3f4",
+  "bytes": 8863
+ },
+ "aec/2010/HouseTppFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/HouseTppFlowByPartyDownload-15508.csv",
+  "sha256": "8589165c3ca51a5ef45facca4bfeab5f58da3c012b3e2e42d12177c8551abcc4",
+  "bytes": 1571
+ },
+ "aec/2010/HouseTurnoutByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/HouseTurnoutByDivisionDownload-15508.csv",
+  "sha256": "5b58f3568c021726ee823d9b3a0bf1070637f3119a259ff31c58d56659f057c0",
+  "bytes": 6446
+ },
+ "aec/2010/SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-15508.csv",
+  "sha256": "ac0219ce615a107edbc284fc8fd7a94588b3612efbdf5c71f3609dc54dee6384",
+  "bytes": 11405
+ },
+ "aec/2010/SenateSenatorsElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/15508/Website/Downloads/SenateSenatorsElectedDownload-15508.csv",
+  "sha256": "4459b3c883efdaa5e8499ac31fe5bf4e350253ea2f6b59a25e1b5210f70b77c1",
+  "bytes": 2027
+ },
+ "aec/2013/GeneralEnrolmentByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/GeneralEnrolmentByDivisionDownload-17496.csv",
+  "sha256": "3987626d40ac1149a1994448259a22e206fc7bb8cc93984146ec178913aa3d4c",
+  "bytes": 7324
+ },
+ "aec/2013/HouseDopByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/HouseDopByDivisionDownload-17496.csv",
+  "sha256": "db50c7cc803baeb8cba619f3efb18e419b563cabc2a58f077bfaede12a49449d",
+  "bytes": 3153236
+ },
+ "aec/2013/HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-17496.csv",
+  "sha256": "345200e5a625171f8db82d2b2b48f6853b3d32518d13076cd1129b547cba0598",
+  "bytes": 128281
+ },
+ "aec/2013/HouseInformalByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/HouseInformalByDivisionDownload-17496.csv",
+  "sha256": "2dcb3c6281754dd2b28c2a63d6a26c6b9accf020a5b936fc82136cc5c231f4f4",
+  "bytes": 6995
+ },
+ "aec/2013/HouseMembersElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/HouseMembersElectedDownload-17496.csv",
+  "sha256": "70c712dfa1e4939b6cff065f5253ff27ab1da2c73667ff8116455c3623d2ff4a",
+  "bytes": 8851
+ },
+ "aec/2013/HouseTcpByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-17496.csv",
+  "sha256": "1aa734e140043f8b2a831606b910825930286fbf929f753cde710a734a3e1f03",
+  "bytes": 30127
+ },
+ "aec/2013/HouseTcpFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/HouseTcpFlowByPartyDownload-17496.csv",
+  "sha256": "04ad679752ada8edd0497d96a82d6393e5dc70752651adb46811ebce4eb37678",
+  "bytes": 23261
+ },
+ "aec/2013/HouseTppByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/HouseTppByDivisionDownload-17496.csv",
+  "sha256": "ab68f96c8189e4b6b599564287a3f97cf81ecfa9b2bbd791151bb3b251ccb42b",
+  "bytes": 8865
+ },
+ "aec/2013/HouseTppFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/HouseTppFlowByPartyDownload-17496.csv",
+  "sha256": "7f7d5714802bd9701514a2e1e5e0397145c11cda2ec02f892bfdfe5ab25b3488",
+  "bytes": 2167
+ },
+ "aec/2013/HouseTurnoutByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/HouseTurnoutByDivisionDownload-17496.csv",
+  "sha256": "4802a43fe2154baf709319e805046247e57fb4873ec5ff3d3219e7cb94eda95f",
+  "bytes": 6448
+ },
+ "aec/2013/SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-17496.csv",
+  "sha256": "1c0b8c3781cfcdbb811a67564c74224df48db7df8802a37e0836ac5d1897b2cd",
+  "bytes": 20587
+ },
+ "aec/2013/SenateSenatorsElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/17496/Website/Downloads/SenateSenatorsElectedDownload-17496.csv",
+  "sha256": "3f69bb124d3eeeb4472ba13af4d8bec121820fe3c17a21520185020b7c19a902",
+  "bytes": 1993
+ },
+ "aec/2016/GeneralEnrolmentByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/GeneralEnrolmentByDivisionDownload-20499.csv",
+  "sha256": "949c50fbff56dd066f991c034b638086876e739a4d311bdf058e8ae640f71439",
+  "bytes": 7193
+ },
+ "aec/2016/HouseDopByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseDopByDivisionDownload-20499.csv",
+  "sha256": "ac72d05d7f6dedbcc4121330a3ac9a63ede306e100c4f2512b47d2f071d4befc",
+  "bytes": 2168980
+ },
+ "aec/2016/HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-20499.csv",
+  "sha256": "376f84e713fdf0836c1cc5a41b23919da2f2f8234b8c53c8ea33a18f7905c310",
+  "bytes": 109411
+ },
+ "aec/2016/HouseInformalByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseInformalByDivisionDownload-20499.csv",
+  "sha256": "3ad2070ec3129aafe888ad3f85709e87c932adcfc25624477d0fc23fc0ea98d0",
+  "bytes": 7079
+ },
+ "aec/2016/HouseMembersElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseMembersElectedDownload-20499.csv",
+  "sha256": "f82d50a8a211a4705a59b88b8b004379e1fb871a6cc5f0c509f59ca34a0c8458",
+  "bytes": 8995
+ },
+ "aec/2016/HouseTcpByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-20499.csv",
+  "sha256": "0c6df7a28b756c36b556399b7b4fb4fc7eed9e81566c6e8a046180c3946e9d9a",
+  "bytes": 30125
+ },
+ "aec/2016/HouseTcpFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseTcpFlowByPartyDownload-20499.csv",
+  "sha256": "966034cb325ccbca254d2f8c63eadbc60c5fe0b01095418d613e3252ac56593c",
+  "bytes": 36558
+ },
+ "aec/2016/HouseTppByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseTppByDivisionDownload-20499.csv",
+  "sha256": "0375626f85197221b54f52f29a3737ae374d37ec4ae739867706708037006a9b",
+  "bytes": 8890
+ },
+ "aec/2016/HouseTppFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseTppFlowByPartyDownload-20499.csv",
+  "sha256": "8b392ad0454bd554baaf334e3a1921dfb8f1c58cc685e9f3cde2be8201523efa",
+  "bytes": 2937
+ },
+ "aec/2016/HouseTurnoutByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseTurnoutByDivisionDownload-20499.csv",
+  "sha256": "ef777b88ef601fe2e236bdb8cad45d86e22fe869fddcf68f3d2021d7beca0602",
+  "bytes": 6595
+ },
+ "aec/2016/SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-20499.csv",
+  "sha256": "0ccebdc5a8035eea8053f078e31c082db81e70d90ccd644bde933081f8729c33",
+  "bytes": 19776
+ },
+ "aec/2016/SenateSenatorsElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/20499/Website/Downloads/SenateSenatorsElectedDownload-20499.csv",
+  "sha256": "157aaf2bb57669bfd96fd794016c82fdf18a5d79b3444c846d89ef6e1be8a5c9",
+  "bytes": 3535
+ },
+ "aec/2019/GeneralEnrolmentByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/GeneralEnrolmentByDivisionDownload-24310.csv",
+  "sha256": "c427386bbb8046606d3ceef827c6ec9fd1c5ce39b6e7bdbfb4d871bd4c6dd883",
+  "bytes": 7159
+ },
+ "aec/2019/HouseDopByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseDopByDivisionDownload-24310.csv",
+  "sha256": "dc797df1ac390e1a6a66ae5f121b0a2e32d46cf757ec4089743738cc82ad7e2a",
+  "bytes": 2426147
+ },
+ "aec/2019/HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-24310.csv",
+  "sha256": "44493b87fdf5093f748d5c0c0da0c997f65c2f8897ed803ab4cc9259932b0590",
+  "bytes": 117828
+ },
+ "aec/2019/HouseInformalByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseInformalByDivisionDownload-24310.csv",
+  "sha256": "c700bf4024469494a8be000a21e410d7acf8e1fb58dfa3f111bde05e7c84b860",
+  "bytes": 7137
+ },
+ "aec/2019/HouseMembersElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseMembersElectedDownload-24310.csv",
+  "sha256": "b5e02956edd3d5588a937d2ce0af483443a36fb13773a817cd7cc6d52a7a86c1",
+  "bytes": 9058
+ },
+ "aec/2019/HouseTcpByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-24310.csv",
+  "sha256": "d20412bc41cd435a1060475e84dc2fc11670ceb99fb3c1a727d98c593d13f71b",
+  "bytes": 30251
+ },
+ "aec/2019/HouseTcpFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseTcpFlowByPartyDownload-24310.csv",
+  "sha256": "c33ee6aaef9564f4b950ff9239d485f096a55800079795b5280cb7eac0892ef7",
+  "bytes": 30401
+ },
+ "aec/2019/HouseTppByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseTppByDivisionDownload-24310.csv",
+  "sha256": "33fb2d43a91cf3591b96b3fddb985199fbd14e48b130117a5ffe8a2dbefedeb2",
+  "bytes": 8881
+ },
+ "aec/2019/HouseTppFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseTppFlowByPartyDownload-24310.csv",
+  "sha256": "c7543adde7ff4fcc8e8fc61e1ad6bb8fc0de7d5aa3d991e0287a53dc66287406",
+  "bytes": 2482
+ },
+ "aec/2019/HouseTurnoutByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseTurnoutByDivisionDownload-24310.csv",
+  "sha256": "6980c61a9478c7743fe58bf117bb07fc522b23e0955610b89b332f8f19e3ade7",
+  "bytes": 6573
+ },
+ "aec/2019/SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-24310.csv",
+  "sha256": "7f83bad440862ef42e1a75a86eb696dff898ac6d45aecc34b5f457d3c3480b69",
+  "bytes": 16225
+ },
+ "aec/2019/SenateSenatorsElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/24310/Website/Downloads/SenateSenatorsElectedDownload-24310.csv",
+  "sha256": "bd5cea7bd10ed2936fa5f1b59c3f7884e53bd4b715da80d3891789051da9db2f",
+  "bytes": 1944
+ },
+ "aec/2022/GeneralEnrolmentByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/GeneralEnrolmentByDivisionDownload-27966.csv",
+  "sha256": "bc3908ce7a9664dfadca0c3c11d36e72ea7a9f0644b949d6dfa1b08035929fa0",
+  "bytes": 7205
+ },
+ "aec/2022/HouseDopByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseDopByDivisionDownload-27966.csv",
+  "sha256": "b5d4b053d4351865a39a236c0c82856519c983801afc8aa1a5e1efbd66016a8d",
+  "bytes": 3170598
+ },
+ "aec/2022/HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-27966.csv",
+  "sha256": "92e28be82f1d87d94079d36c3c0f9843aa0344202c8b1368b2529e3647856221",
+  "bytes": 131203
+ },
+ "aec/2022/HouseInformalByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseInformalByDivisionDownload-27966.csv",
+  "sha256": "d0da7d3e6daa8c4402b0ae94f7df1642d7e775be6e3945d7bb3d0384384e9212",
+  "bytes": 7200
+ },
+ "aec/2022/HouseMembersElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseMembersElectedDownload-27966.csv",
+  "sha256": "896160ee4de192338dcd50ccec178e37105b84b6053c0b78e9d1e72263b2389c",
+  "bytes": 9539
+ },
+ "aec/2022/HouseTcpByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-27966.csv",
+  "sha256": "5e2573e0e87e19dbc1713e6f44ddcfcf3231715887a7164d1060470f04afd0f8",
+  "bytes": 30091
+ },
+ "aec/2022/HouseTcpFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseTcpFlowByPartyDownload-27966.csv",
+  "sha256": "ff99279815595c732b2f6e26f0707d627b40bcf2422c56341f4b3ec54460ce5c",
+  "bytes": 24684
+ },
+ "aec/2022/HouseTppByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseTppByDivisionDownload-27966.csv",
+  "sha256": "7782fd17727f8f0b79ac8415e88bdb2a958616d8adb15beb7c69a969de20e09a",
+  "bytes": 8965
+ },
+ "aec/2022/HouseTppFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseTppFlowByPartyDownload-27966.csv",
+  "sha256": "48f677342b0c7824741b97dd33101156e8511f4a3cc18d379052f64620a8ff14",
+  "bytes": 2289
+ },
+ "aec/2022/HouseTurnoutByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseTurnoutByDivisionDownload-27966.csv",
+  "sha256": "92b8a18ba2df7aca7262d7b787ed159a20bc8182b58f533cf6848c32d1ea94d2",
+  "bytes": 6698
+ },
+ "aec/2022/SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-27966.csv",
+  "sha256": "4a7a82826db6c85314a24aad34097aea275038ed6fd8ae4c4022d0230d1b70cf",
+  "bytes": 14340
+ },
+ "aec/2022/SenateSenatorsElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/27966/Website/Downloads/SenateSenatorsElectedDownload-27966.csv",
+  "sha256": "af7a1eacd959687d1da3de71fc47a81968334f38b697467079b55395fc73ca90",
+  "bytes": 1937
+ },
+ "aec/2025/GeneralEnrolmentByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/GeneralEnrolmentByDivisionDownload-31496.csv",
+  "sha256": "19bc25f89362e14a910b2ed4857459b5daa63c3acba8582a0b9c132fe491c4f3",
+  "bytes": 7027
+ },
+ "aec/2025/HouseDopByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseDopByDivisionDownload-31496.csv",
+  "sha256": "5964cde553c850202d243992212e83e5b0f307c095f7b32019b615f376f19551",
+  "bytes": 2691352
+ },
+ "aec/2025/HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-31496.csv",
+  "sha256": "b4ff38969ed49fc09c89a5c84a7d5b6a4046ad53b5f4e3492e0e4e73beba17a9",
+  "bytes": 120059
+ },
+ "aec/2025/HouseInformalByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseInformalByDivisionDownload-31496.csv",
+  "sha256": "52d6201910a2401fbbf3ecb3f87c089aaff268b19ed9f5b463489fcf322078de",
+  "bytes": 7229
+ },
+ "aec/2025/HouseMembersElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseMembersElectedDownload-31496.csv",
+  "sha256": "2bb8da54d136fcb93b2b775d59f0d234998583966e00d35645f4df8e4d38b32c",
+  "bytes": 9554
+ },
+ "aec/2025/HouseTcpByCandidateByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-31496.csv",
+  "sha256": "870d7d326df7f59cf3c0638045eb0a42722f39b2b40b1b7e475d31a15bd221b7",
+  "bytes": 28907
+ },
+ "aec/2025/HouseTcpFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseTcpFlowByPartyDownload-31496.csv",
+  "sha256": "6860c663336d73e96d5fd0f807e9a09bd6d54c51959dbaf296ddda7b59cc9e1f",
+  "bytes": 21320
+ },
+ "aec/2025/HouseTppByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseTppByDivisionDownload-31496.csv",
+  "sha256": "6f48350be330f9d3424137f94b8f936dee47840f1eb2731606ce5ce673ebdde4",
+  "bytes": 8872
+ },
+ "aec/2025/HouseTppFlowByPartyDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseTppFlowByPartyDownload-31496.csv",
+  "sha256": "fdd50fedbd9f693fe61ca8a0e7c735d4b27bd4b177282fa155231a18b2cc20e2",
+  "bytes": 1840
+ },
+ "aec/2025/HouseTurnoutByDivisionDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseTurnoutByDivisionDownload-31496.csv",
+  "sha256": "37ae6598a2b4a54f6a8ad83ee787a1842d73ce82b9a405db3d00d765c34c1526",
+  "bytes": 6565
+ },
+ "aec/2025/SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-31496.csv",
+  "sha256": "084c7f88e18f62db0b1a18099b081c7ae12680240435a5f4c9aa14e92b29efd5",
+  "bytes": 12036
+ },
+ "aec/2025/SenateSenatorsElectedDownload.csv": {
+  "url": "https://results.aec.gov.au/31496/Website/Downloads/SenateSenatorsElectedDownload-31496.csv",
+  "sha256": "e1c24bfd933feb8b23ea6e451d07e39f70f7af59a1cf991c0e1e1ced42071c01",
+  "bytes": 1969
+ },
+ "kart/ASGC2004.geojson": {
+  "url": "https://geo.abs.gov.au/arcgis/rest/services/ASGC2004/CED/MapServer/1/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.004&geometryPrecision=4",
+  "sha256": "6beb8d2c9d7c1b434b7cb188947a40a7c7944d65945194cf026195371848c87a",
+  "bytes": 951962
+ },
+ "kart/ASGC2007.geojson": {
+  "url": "https://geo.abs.gov.au/arcgis/rest/services/ASGC2007/CED/MapServer/1/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.004&geometryPrecision=4",
+  "sha256": "9a5fac65a581cc3abdc0dbb7871dcd1b2f769a76385b0718ac03e9445ed6ab1c",
+  "bytes": 974592
+ },
+ "kart/ASGS2011.geojson": {
+  "url": "https://geo.abs.gov.au/arcgis/rest/services/ASGS2011/CED/MapServer/1/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.004&geometryPrecision=4",
+  "sha256": "7d654c0ab53c8ba3f4bdd242fb9df99c76c5c2c5227e48968376b0a36c42e2e9",
+  "bytes": 971191
+ },
+ "kart/ASGS2016.geojson": {
+  "url": "https://geo.abs.gov.au/arcgis/rest/services/ASGS2016/CED/MapServer/1/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.004&geometryPrecision=4",
+  "sha256": "3510cb8c59258073c931391868126fec7ce32a86ebb05d2a35e0c481c2bdbf7f",
+  "bytes": 1464919
+ },
+ "kart/ASGS2018.geojson": {
+  "url": "https://geo.abs.gov.au/arcgis/rest/services/ASGS2018/CED/MapServer/1/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.004&geometryPrecision=4",
+  "sha256": "1f07192c965606b6bfe57c28d36b862918f0c35aeb54331ad2a626128a645f0e",
+  "bytes": 1459120
+ },
+ "kart/ASGS2021.geojson": {
+  "url": "https://geo.abs.gov.au/arcgis/rest/services/ASGS2021/CED/MapServer/1/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.004&geometryPrecision=4",
+  "sha256": "580da5e85d341b9d2170845dc591d1ed917364e22e921a760bb90d75bbd92a80",
+  "bytes": 1470973
+ },
+ "kart/ASGS2024.geojson": {
+  "url": "https://geo.abs.gov.au/arcgis/rest/services/ASGS2024/CED/MapServer/1/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.004&geometryPrecision=4",
+  "sha256": "f3e3fdf88c8951669873d30bd6936411206e3db6bcc8549c2c365138836edb68",
+  "bytes": 1458724
+ },
+ "wiki_valg/1949.txt": {
+  "url": "https://en.wikipedia.org/wiki/1949_Australian_federal_election",
+  "sha256": "11d4d37788f2726ac33ab203098058e937f444dd4f7252aac39fa21f80f432cc",
+  "bytes": 25822
+ },
+ "wiki_valg/1951.txt": {
+  "url": "https://en.wikipedia.org/wiki/1951_Australian_federal_election",
+  "sha256": "31eacd715c00dbc42aa028459dc155b1cbf865ae60b342f877d0e27e1d35495d",
+  "bytes": 21329
+ },
+ "wiki_valg/1954.txt": {
+  "url": "https://en.wikipedia.org/wiki/1954_Australian_federal_election",
+  "sha256": "beeb3a5681071b980bbbdff587db07585e06fd7fc7c71b5065bc2d268f7b439d",
+  "bytes": 12926
+ },
+ "wiki_valg/1955.txt": {
+  "url": "https://en.wikipedia.org/wiki/1955_Australian_federal_election",
+  "sha256": "9186fa9cd2250b9cacf0d9b1e32460f414679928b6476689714ed3ce9f3a9f7b",
+  "bytes": 14660
+ },
+ "wiki_valg/1958.txt": {
+  "url": "https://en.wikipedia.org/wiki/1958_Australian_federal_election",
+  "sha256": "bbe659965b3d0a428f15802a2ac9826088bffd15c2b40ebe2e043717a6a4e52d",
+  "bytes": 15432
+ },
+ "wiki_valg/1961.txt": {
+  "url": "https://en.wikipedia.org/wiki/1961_Australian_federal_election",
+  "sha256": "6b32dbd858e723537b52c2eea95f9efacbfcfae0a3503d370a3b50f8f3663296",
+  "bytes": 22625
+ },
+ "wiki_valg/1963.txt": {
+  "url": "https://en.wikipedia.org/wiki/1963_Australian_federal_election",
+  "sha256": "60655e31333d28dccac76e1daffb75d50946d6106c537479d2c73b4c8112d980",
+  "bytes": 20263
+ },
+ "wiki_valg/1966.txt": {
+  "url": "https://en.wikipedia.org/wiki/1966_Australian_federal_election",
+  "sha256": "34c31c8c89e43da0beb1b70ccfa64a616200935758ab67172772241c5c356d77",
+  "bytes": 15256
+ },
+ "wiki_valg/1969.txt": {
+  "url": "https://en.wikipedia.org/wiki/1969_Australian_federal_election",
+  "sha256": "f107e501ac2aa4b864ec0b2a5f956870a9424374d33f7d5e7d60c30f95d038c3",
+  "bytes": 18538
+ },
+ "wiki_valg/1972.txt": {
+  "url": "https://en.wikipedia.org/wiki/1972_Australian_federal_election",
+  "sha256": "85db99a23d11f0ac8e0d41a439d5941d5cc71945dc568251e545577b1613570f",
+  "bytes": 23949
+ },
+ "wiki_valg/1974.txt": {
+  "url": "https://en.wikipedia.org/wiki/1974_Australian_federal_election",
+  "sha256": "abd2e8236ab00d013b1afbfd3bb614e72ee2a18444ee8bf322dfba371c3d8092",
+  "bytes": 26381
+ },
+ "wiki_valg/1975.txt": {
+  "url": "https://en.wikipedia.org/wiki/1975_Australian_federal_election",
+  "sha256": "a4ba052f21d42987f45fd9235f5638bbcc3db49ffcaf027ed5a193e1ea50f036",
+  "bytes": 28907
+ },
+ "wiki_valg/1977.txt": {
+  "url": "https://en.wikipedia.org/wiki/1977_Australian_federal_election",
+  "sha256": "27b2df02eb1e4a5d9ea106478d6b5e2295b64ed70a3160bbcf18c7c43c7a68ab",
+  "bytes": 23331
+ },
+ "wiki_valg/1980.txt": {
+  "url": "https://en.wikipedia.org/wiki/1980_Australian_federal_election",
+  "sha256": "dcf227e2f391067f3e4e13565a13a14a83e696cee7f68db955a636d6a853b6fd",
+  "bytes": 24101
+ },
+ "wiki_valg/1983.txt": {
+  "url": "https://en.wikipedia.org/wiki/1983_Australian_federal_election",
+  "sha256": "f28f51b8b7a2ce4eb05dd48de1c3e888b2a24d41954c78cc22843826b5dc5e12",
+  "bytes": 26629
+ },
+ "wiki_valg/1984.txt": {
+  "url": "https://en.wikipedia.org/wiki/1984_Australian_federal_election",
+  "sha256": "83dbd3f56e480ca8ec6ce93404c0106ba564f8e4ab17c501a4b930665ae345fd",
+  "bytes": 15729
+ },
+ "wiki_valg/1987.txt": {
+  "url": "https://en.wikipedia.org/wiki/1987_Australian_federal_election",
+  "sha256": "00011d4eefbfb665f8f42091a4a7565651e3d5557d4b64c7ab4a57ae607614f8",
+  "bytes": 23641
+ },
+ "wiki_valg/1990.txt": {
+  "url": "https://en.wikipedia.org/wiki/1990_Australian_federal_election",
+  "sha256": "5b1489820aec61a01b84ee587f024fbff84ce6915ae5ab6c756b3b281bbb1ec6",
+  "bytes": 22818
+ },
+ "wiki_valg/1993.txt": {
+  "url": "https://en.wikipedia.org/wiki/1993_Australian_federal_election",
+  "sha256": "2104afb2fbf19f6b902b53ed7cc2b74c8f2673676464fd0351e3e2dcdb87f4aa",
+  "bytes": 22610
+ },
+ "wiki_valg/1996.txt": {
+  "url": "https://en.wikipedia.org/wiki/1996_Australian_federal_election",
+  "sha256": "e9fe56cdd1bad735f0b489c3180efbbcffbc64fac7493b51b00b7899958b34af",
+  "bytes": 28205
+ },
+ "wiki_valg/1998.txt": {
+  "url": "https://en.wikipedia.org/wiki/1998_Australian_federal_election",
+  "sha256": "5b571367a007a956557fc77da5cda16684339691aa1e372bbdd2e62c0f4871ad",
+  "bytes": 39470
+ },
+ "wiki_valg/2001.txt": {
+  "url": "https://en.wikipedia.org/wiki/2001_Australian_federal_election",
+  "sha256": "c2fccec45e017665f37931f11f259532b3497d59d542bb86505d844a7f20b70b",
+  "bytes": 22860
+ },
+ "wiki_valg/2004.txt": {
+  "url": "https://en.wikipedia.org/wiki/2004_Australian_federal_election",
+  "sha256": "fe28999b2a4b439342664134c36348195a7cbe69bf22bb6413de9231e8f36c07",
+  "bytes": 68239
+ },
+ "wiki_valg/2007.txt": {
+  "url": "https://en.wikipedia.org/wiki/2007_Australian_federal_election",
+  "sha256": "48742449d2a1db62e54b8ba9863ab359028b9b4ad8a931b99ce93f3624a5dd0b",
+  "bytes": 133646
+ },
+ "wiki_valg/2010.txt": {
+  "url": "https://en.wikipedia.org/wiki/2010_Australian_federal_election",
+  "sha256": "d3bba30e9c75d13048cd502abe8b0ee51d05ea36bd1eed418b20a57262109df4",
+  "bytes": 82480
+ },
+ "wiki_valg/2013.txt": {
+  "url": "https://en.wikipedia.org/wiki/2013_Australian_federal_election",
+  "sha256": "75423d3bee18bba12af26cee54f4c241628835084f2ed69628e7545c61a7e7f1",
+  "bytes": 104382
+ },
+ "wiki_valg/2016.txt": {
+  "url": "https://en.wikipedia.org/wiki/2016_Australian_federal_election",
+  "sha256": "7cdbac17da50e1015419001e3cdd94baa65c374de66b40bfc46ec85d13ddb70a",
+  "bytes": 162548
+ },
+ "wiki_valg/2019.txt": {
+  "url": "https://en.wikipedia.org/wiki/2019_Australian_federal_election",
+  "sha256": "fd8fe3674144650940f8f5743d0713effa3a9006c31c7351ec533531862cd3ae",
+  "bytes": 128700
+ },
+ "wiki_valg/2022.txt": {
+  "url": "https://en.wikipedia.org/wiki/2022_Australian_federal_election",
+  "sha256": "ca5e891d21d83721bf55df9b4dbd58736223ecdf4f9f2790240ca44d19a7fdba",
+  "bytes": 199865
+ },
+ "wiki_valg/2025.txt": {
+  "url": "https://en.wikipedia.org/wiki/2025_Australian_federal_election",
+  "sha256": "e37bb0f9ceb9355b982ee95505fe7a0c3fa7a9f43f0fc9ba7ef859cbee0b1f73",
+  "bytes": 326131
+ }
+}

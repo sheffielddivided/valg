@@ -268,6 +268,15 @@ export const ADAPTERE = {
   },
 
   // ---------------- Oseania ----------------
+  "036": () => {
+    const D = load("land/australia/data/australia.json");
+    return {
+      system: { type: "FPTP", seter: 150, kretser: 150, metode: "Preferansevalg (absolutt flertall etter overførte preferanser)", sperregrense: null, utjevning: "ingen", effektivTerskel: 50, tekst: "150 enmannskretser. Velgerne rangerer alle kandidatene, og stemmene til de svakeste overføres til en kandidat har over halvparten. Stemmeplikt. Senatet velges med STV i hver delstat." },
+      perioder: [{ fra: 1949, til: null, type: "FPTP", tekst: "Enmannskretser med preferansevalg (instant-runoff)" }],
+      partier: meta(D.parties), andre: ["IND", "OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
   554: () => {
     const D = load("land/new-zealand/data/new-zealand.json");
     return {

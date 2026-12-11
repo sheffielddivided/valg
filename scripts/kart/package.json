@@ -22,7 +22,8 @@
     "israel": "node bygg_israel_kart.mjs",
     "portugal": "node bygg_portugal_kart.mjs",
     "irland": "node bygg_irland_kart.mjs",
-    "new-zealand": "node bygg_new-zealand_kart.mjs"
+    "new-zealand": "node bygg_new-zealand_kart.mjs",
+    "australia": "node bygg_australia_kart.mjs"
   },
   "dependencies": {
     "d3-geo": "3.1.1",

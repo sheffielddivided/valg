@@ -119,7 +119,8 @@ function drawCountries(g, countries, projection, byId) {
 
   // Navnelapp på land med studier.
   g.selectAll("text.study-label")
-    .data(countries.filter((d) => byId.has(String(d.id))))
+    // Ett navn per land: har landet flere deler (som Australia i oseania.json), brukes den største.
+    .data(countries.filter((d) => byId.has(String(d.id)) && !countries.some((o) => o !== d && String(o.id) === String(d.id) && d3.geoArea(o) > d3.geoArea(d))))
     .join("text")
     .attr("class", "study-label")
     .attr("x", (d) => labelPoint(d, projection)[0])
