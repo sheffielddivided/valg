@@ -1,0 +1,187 @@
+{
+ "kart/land.geojson": {
+  "url": "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/TALB_2023Census_DwellingDensity_FINAL_Clipped/FeatureServer/0/query?where=1%3D1&outFields=TALB2023_V1_00_NAME&outSR=4326&f=geojson&maxAllowableOffset=0.0005&geometryPrecision=5",
+  "sha256": "f62a2e642684cd4caee3db012387aeb8993907175c113fdcbfb3cc655da2423b",
+  "bytes": 2163298
+ },
+ "kart/maori_2007.geojson": {
+  "url": "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/M%C4%81ori_Electorates_2007/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.0005&geometryPrecision=5",
+  "sha256": "c2baf9d408a640cbba39f9558b9dbd6559467708acbda9f0c770514872e8faf6",
+  "bytes": 177228
+ },
+ "kart/maori_2014.geojson": {
+  "url": "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/M%C4%81ori_Electorates_2014/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.0005&geometryPrecision=5",
+  "sha256": "9d3326a3536f8a70f5eb91f9ddb132d060af378cab774b71780fa2d3055e516e",
+  "bytes": 186321
+ },
+ "kart/maori_2020.geojson": {
+  "url": "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/M%C4%81ori_Electorates_2020/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&maxAllowableOffset=0.0005&geometryPrecision=5",
+  "sha256": "36ce7e0678e41586af35f1fa8a611ff7d8812360f6bb6d70246dab91740c1715",
+  "bytes": 191781
+ },
+ "wiki_res/2017.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=Results+of+the+2017+New+Zealand+general+election&action=raw",
+  "sha256": "e95a9f0e74684b9f74de21631c5d5d381996ee37ad0bf156f2b20ac451cde73d",
+  "bytes": 69758
+ },
+ "wiki_res/2020.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=Results+of+the+2020+New+Zealand+general+election&action=raw",
+  "sha256": "2be9c55b45dbcfe6ec4f68d99078f5627f771f7ac0758b375fd3363757e08fca",
+  "bytes": 57001
+ },
+ "wiki_res/2023.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=Results+of+the+2023+New+Zealand+general+election&action=raw",
+  "sha256": "63b9b6da6ecab426f844162bc1863f1343e9dbe6d584556b37df317320b06fcf",
+  "bytes": 58034
+ },
+ "wiki_valg/1935.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1935+New+Zealand+general+election&action=raw",
+  "sha256": "795b6fe600f7c0d6b9d6ddbd206a48a3a70a39253d2d0d5f6d5d97776066a470",
+  "bytes": 62845
+ },
+ "wiki_valg/1938.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1938+New+Zealand+general+election&action=raw",
+  "sha256": "1bee86bdcde28f920bf5264ea128e2c88d6501fafc6b2089b209039a676f79ee",
+  "bytes": 46930
+ },
+ "wiki_valg/1943.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1943+New+Zealand+general+election&action=raw",
+  "sha256": "c6049425495b0bd7cce763d9159a073925a2b6686362c0aa84e49bb8ac2b1115",
+  "bytes": 54491
+ },
+ "wiki_valg/1946.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1946+New+Zealand+general+election&action=raw",
+  "sha256": "727ec43116a0f8b892c19ff8d418fbfcd7a41865d00123e12a155e8497c82627",
+  "bytes": 39689
+ },
+ "wiki_valg/1949.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1949+New+Zealand+general+election&action=raw",
+  "sha256": "0401925091d9d08be09549c11ee42e53ed2673045d83d594276e7ef7cb811584",
+  "bytes": 32548
+ },
+ "wiki_valg/1951.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1951+New+Zealand+general+election&action=raw",
+  "sha256": "c489bcb9bd367c57b744e61ca25430bf9ebe84f6ff13167023afee01c16fb1d9",
+  "bytes": 29807
+ },
+ "wiki_valg/1954.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1954+New+Zealand+general+election&action=raw",
+  "sha256": "163048e1dfeabfe5fe32852a0b8b0a80931b830793a960cc918706010982f8e5",
+  "bytes": 40284
+ },
+ "wiki_valg/1957.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1957+New+Zealand+general+election&action=raw",
+  "sha256": "e6af362ce424af6dc98c5ec6847290bebc2b4e1e7749c9fd7473db2f9e828bcb",
+  "bytes": 40437
+ },
+ "wiki_valg/1960.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1960+New+Zealand+general+election&action=raw",
+  "sha256": "80832389c4f233e97937c2f26489b01c4d6e9cbece27b5e258f04dd09ab8930d",
+  "bytes": 37820
+ },
+ "wiki_valg/1963.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1963+New+Zealand+general+election&action=raw",
+  "sha256": "050a8072ed4a0fe2ab1ca2eae0eb24f3574b930e1f3930243660e078185f5923",
+  "bytes": 34374
+ },
+ "wiki_valg/1966.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1966+New+Zealand+general+election&action=raw",
+  "sha256": "d1f3b7d4f57e9c8c07c19d32670cdb343895ee526779dcb0bd94bf3d74cee07b",
+  "bytes": 32884
+ },
+ "wiki_valg/1969.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1969+New+Zealand+general+election&action=raw",
+  "sha256": "e5315d7589267447c3a7804a0e50a337861c8318d894e8a7cfa51669c794bd12",
+  "bytes": 37021
+ },
+ "wiki_valg/1972.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1972+New+Zealand+general+election&action=raw",
+  "sha256": "79b54063df00e5749b1d0fe9f2eae8713968e53de06e6cda40065e9764055672",
+  "bytes": 41366
+ },
+ "wiki_valg/1975.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1975+New+Zealand+general+election&action=raw",
+  "sha256": "30e67a6f8eae976013bee1e28e82ce6bf8e938b903c95e9eb4f604bdc6a99dc9",
+  "bytes": 47631
+ },
+ "wiki_valg/1978.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1978+New+Zealand+general+election&action=raw",
+  "sha256": "89dd4c2dd5e4ca2fa679cfe835736ade531010a7aa864eef556762cd0aafc2e5",
+  "bytes": 54276
+ },
+ "wiki_valg/1981.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1981+New+Zealand+general+election&action=raw",
+  "sha256": "5c24936a70811b5af604cc0d2910fa7575fd865ffe7b0bf3ed20576ed171eac3",
+  "bytes": 44781
+ },
+ "wiki_valg/1984.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1984+New+Zealand+general+election&action=raw",
+  "sha256": "8d0057e44f9552b11bc8711109ba44265929b9d70b5ca264a04f839d3741b006",
+  "bytes": 56694
+ },
+ "wiki_valg/1987.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1987+New+Zealand+general+election&action=raw",
+  "sha256": "c05e045e0deba101eb2f973f1747ee79a8be939648dac6e4894cc410b2d45eab",
+  "bytes": 51659
+ },
+ "wiki_valg/1990.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1990+New+Zealand+general+election&action=raw",
+  "sha256": "ce3d48741a02ababb5b9bee3fea3c65ae1d487b2d67f0ecbc1309d38f8a204da",
+  "bytes": 46046
+ },
+ "wiki_valg/1993.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1993+New+Zealand+general+election&action=raw",
+  "sha256": "868b798c3e0a514953653c9d8ea2bf88c11128b064daad0d08c49cccd0641d43",
+  "bytes": 71542
+ },
+ "wiki_valg/1996.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1996+New+Zealand+general+election&action=raw",
+  "sha256": "896f9d4ceca8312225c2a826c5d07ea02aed6e3fabafdca5b668935cb105fc35",
+  "bytes": 72125
+ },
+ "wiki_valg/1999.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=1999+New+Zealand+general+election&action=raw",
+  "sha256": "8995edf044db1e6870c76dfd867cf094adbec34f29966129fcbc696202d510e7",
+  "bytes": 72169
+ },
+ "wiki_valg/2002.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=2002+New+Zealand+general+election&action=raw",
+  "sha256": "1e8c5a047a2318f6c6a88c3100bf4c01c378ff18bad792695755159121341401",
+  "bytes": 59148
+ },
+ "wiki_valg/2005.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=2005+New+Zealand+general+election&action=raw",
+  "sha256": "e8a305c215f26beef408512059768c7cbc18972c487f37a5ee592a193ef02936",
+  "bytes": 76668
+ },
+ "wiki_valg/2008.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=2008+New+Zealand+general+election&action=raw",
+  "sha256": "53ac6f7e79d11537941fd0bfc406d3420179e4e4e22ba7c4c65a2ce0d1fe6804",
+  "bytes": 103631
+ },
+ "wiki_valg/2011.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=2011+New+Zealand+general+election&action=raw",
+  "sha256": "f88f52c7f847c68ea7703fddef3f82dc4e75da0c4e18d22e5583c210e6731f4f",
+  "bytes": 106950
+ },
+ "wiki_valg/2014.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=2014+New+Zealand+general+election&action=raw",
+  "sha256": "8fb1a71a06781a1267bb2717a92177c3c6522642981a6ced72a8c4bfe4e46644",
+  "bytes": 158558
+ },
+ "wiki_valg/2017.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=2017+New+Zealand+general+election&action=raw",
+  "sha256": "bf171ac9eba6cf58297ff2d27f47156c10dc6f35079e95fdc6ae31a20dbe042f",
+  "bytes": 189126
+ },
+ "wiki_valg/2020.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=2020+New+Zealand+general+election&action=raw",
+  "sha256": "388b5d11d8bf830ea2a0aa5de29e754177e737a5b7fd0db7cad2195a02c74f76",
+  "bytes": 222783
+ },
+ "wiki_valg/2023.txt": {
+  "url": "https://en.wikipedia.org/w/index.php?title=2023+New+Zealand+general+election&action=raw",
+  "sha256": "4214b4add335e47759eae8b4d95fb09943a33bcdf31817fd7e2c620b7b995f9b",
+  "bytes": 381068
+ }
+}

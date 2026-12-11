@@ -266,6 +266,20 @@ export const ADAPTERE = {
       valg: D.house.map((e) => ({ id: String(e.year), år: e.year, seter: 435, stemmer: e.votes, mandater: e.seats, deltakelse: null })),
     };
   },
+
+  // ---------------- Oseania ----------------
+  554: () => {
+    const D = load("land/new-zealand/data/new-zealand.json");
+    return {
+      system: { type: "PRC", seter: 120, kretser: 72, metode: "Sainte-Laguë på landsplan (MMP)", sperregrense: 5, utjevning: "full (partistemmene avgjør, overheng beholdes)", effektivTerskel: 5, tekst: "72 enmannskretser, 7 av dem Māori-kretser, og partilister. Partistemmene avgjør partienes seter. 5 % eller ett kretssete. Overhengsseter beholdes, så parlamentet kan få flere enn 120 seter." },
+      perioder: [
+        { fra: 1935, til: 1993, type: "FPTP", tekst: "Enmannskretser med relativt flertall (FPP)" },
+        { fra: 1996, til: null, type: "PRC", tekst: "MMP: kretser og lister, 5 % eller ett kretssete" },
+      ],
+      partier: meta(D.parties), andre: ["IND", "OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
 };
 
 export { periode };

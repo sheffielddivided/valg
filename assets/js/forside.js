@@ -1,4 +1,4 @@
-// Forside: klikkbart kart over Europa, Nord-Amerika og Midtøsten der land med studier er markert.
+// Forside: klikkbart kart over Europa, Nord-Amerika og Midtøsten, med Oseania i et innfelt, der land med studier er markert.
 import { initTheme, tooltip, escapeHtml } from "./felles.js";
 
 initTheme();
@@ -24,17 +24,20 @@ const REGION = {
   "780": "Trinidad og Tobago", "052": "Barbados", "630": "Puerto Rico",
   // Midtøsten
   "376": "Israel",
+  // Oseania (innfelt)
+  "036": "Australia", "554": "New Zealand",
 };
 
 const tip = tooltip();
 
 async function main() {
-  const [world, { studier }] = await Promise.all([
+  const [world, { studier }, oseania] = await Promise.all([
     fetch("assets/geo/verden.json").then((r) => r.json()),
     fetch("assets/data/studier.json").then((r) => r.json()),
+    fetch("assets/geo/oseania.json").then((r) => r.json()).catch(() => null),
   ]);
   renderList(studier);
-  renderMap(world, studier);
+  renderMap(world, studier, oseania);
 }
 
 function renderList(studier) {
@@ -48,7 +51,7 @@ function renderList(studier) {
     </a>`).join("");
 }
 
-function renderMap(world, studier) {
+function renderMap(world, studier, oseania) {
   const host = document.getElementById("kart");
   host.querySelector(".map-loading")?.remove();
   const byId = new Map(studier.map((s) => [s.id, s]));
@@ -69,7 +72,21 @@ function renderMap(world, studier) {
 
   svg.append("path").attr("class", "graticule").attr("d", path(d3.geoGraticule10()));
 
-  const g = svg.append("g");
+  drawCountries(svg.append("g"), countries, projection, byId);
+  // Oseania i et innfelt i Atlanterhavet mellom Karibia og Afrika.
+  if (oseania) {
+    const feats = topojson.feature(oseania, oseania.objects.land).features;
+    const box = [[455, 330], [635, 468]];
+    const pO = d3.geoMercator().fitExtent([[box[0][0] + 8, box[0][1] + 20], [box[1][0] - 8, box[1][1] - 8]], { type: "FeatureCollection", features: feats });
+    const gi = svg.append("g").attr("class", "inset");
+    gi.append("rect").attr("x", box[0][0]).attr("y", box[0][1]).attr("width", box[1][0] - box[0][0]).attr("height", box[1][1] - box[0][1]).attr("rx", 6).attr("class", "inset-frame");
+    gi.append("text").attr("class", "inset-label").attr("x", box[0][0] + 8).attr("y", box[0][1] + 14).text("Oseania");
+    drawCountries(gi, feats, pO, byId);
+  }
+}
+
+function drawCountries(g, countries, projection, byId) {
+  const path = d3.geoPath(projection);
   g.selectAll("path.country")
     .data(countries)
     .join("path")

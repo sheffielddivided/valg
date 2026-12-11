@@ -215,6 +215,18 @@
         "STV",
         "Valgkretser"
       ]
+    },
+    {
+      "id": "554",
+      "navn": "New Zealand",
+      "url": "land/new-zealand/",
+      "periode": "1935–2023",
+      "ingress": "New Zealand byttet fra flertallsvalg i enmannskretser til MMP i 1996, etter to valg der partiet med flest stemmer tapte. Hvor mye mer proporsjonalt ble det, hvorfor teller ett kretssete mer enn fire prosent, og hvor kommer overhengssetene fra?",
+      "tags": [
+        "MMP",
+        "Valgreform",
+        "Māori-kretser"
+      ]
     }
   ]
 }

@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Zealand · Fra FPP til MMP</title>
+  <meta name="description" content="Valgene til New Zealands parlament 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og blandet forholdstallsvalg (MMP) fra 1996, sperregrensen og hale-regelen, overheng, Māori-kretsene, kretskart 2008–2023 og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <style>
+    .seg-stack { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+    .el-table { font-size: .85rem; }
+    .el-table td, .el-table th { text-align: left; }
+    .el-table td:nth-child(5), .el-table th:nth-child(5) { text-align: right; }
+    .el-table .maori td:first-child::after { content: " · M"; color: var(--text-3); font-size: .8em; }
+    .sim-controls .check { display: flex; gap: 8px; align-items: center; }
+    .sim-controls .check input { width: auto; margin: 0; }
+    .seg button:disabled { opacity: .4; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#mmp" class="hide-sm">MMP</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · New Zealand · Representantenes hus 1935–2023 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Landet som byttet valgsystem</h1>
+        <p class="lead muted">Til og med 1993 valgte New Zealand parlamentet med flertallsvalg i enmannskretser (FPP, <em>first past the post</em>), slik som Storbritannia. To valg på rad fikk Labour flest stemmer og National flest seter. Etter to folkeavstemninger i 1992 og 1993 ble det innført blandet forholdstallsvalg (MMP, <em>mixed-member proportional</em>) etter tysk modell. Velgerne har to stemmer: én på en kandidat i kretsen og én på et parti. Partistemmene avgjør hvor mange av de 120 setene hvert parti får. Studien dekker alle 30 valg fra 1935 til 2023, hver valgkrets, og kart over kretsene 2008–2023.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid" id="svar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2023</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Representantenes hus</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: like mange seter fordelt med Sainte-Laguë på partienes stemmer i hele landet, uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="bars-title">Stemmer og seter</h3><p class="small muted" id="bars-desc"></p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small" id="bars-legend"></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle partiene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1935–2023</div>
+        <h2 id="tid-tittel">Fra to partier til seks</h2>
+        <p class="narrow muted">Den loddrette streken markerer overgangen fra FPP til MMP i 1996. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="wasted" aria-pressed="false">Stemmer uten sete</button>
+              <button type="button" data-v="enp" aria-pressed="false">Antall partier</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene (under MMP: partistemmene) eller setene. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="mmp" aria-labelledby="mmp-tittel">
+      <div class="wrap">
+        <div class="eyebrow">MMP 1996–2023</div>
+        <h2 id="mmp-tittel">Sperregrensen, hale-regelen og overheng</h2>
+        <p class="narrow muted">Et parti får listeseter hvis det får minst 5 prosent av partistemmene <em>eller</em> vinner minst én valgkrets. Den siste regelen kalles gjerne <em>coat-tailing</em>: en kretsvinner kan dra med seg partifeller inn fra listen. Vinner et parti flere kretser enn partistemmene gir rett til, beholder det setene, og parlamentet blir større enn 120 (overheng).</p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Seter partiet ikke ville fått uten en valgkrets</h3><p class="small muted">Partier under 5 prosent som kom inn fordi de vant en krets. Tallet er setene de fikk; uten hale-regelen hadde de bare fått kretssetene.</p></figcaption>
+            <div id="coattail" class="table-wrap"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Partistemmer som ikke ga sete</h3><p class="small muted">Andel av partistemmene til partier som falt under sperregrensen uten å vinne en krets. Klikk på en stolpe for å se valget.</p></figcaption>
+            <div id="wasted-bars"></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Splittede stemmer: kretsstemme minus partistemme</h3><p class="small muted">Prosentpoeng flere (eller færre) kandidatstemmer i kretsene enn partistemmer. Store partier får flere kandidatstemmer, fordi tilhengere av små partier stemmer taktisk i kretsen.</p></figcaption>
+          </div>
+          <div id="split-chart" class="chart"></div>
+          <div class="legend-row small" id="split-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1935–2023</div>
+        <h2 id="krets-tittel">Kretsene og Māori-setene</h2>
+        <p class="narrow muted">Siden 1868 har Māori hatt egne valgkretser. Velgere av Māori-avstamning kan velge om de vil stå i manntallet for en allmenn krets eller en Māori-krets. Fra 1996 følger antallet Māori-kretser antallet velgere i Māori-manntallet: fire til 1993, fem i 1996, seks i 1999 og sju fra 2002.</p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Hvem vant Māori-kretsene</h3><p class="small muted">Antall Māori-kretser vunnet av hvert parti. Rātana-bevegelsen samarbeidet med Labour fra 1936, og Labour vant alle fire kretsene fra 1943 til 1993.</p></figcaption>
+            <div id="maori-chart"></div>
+            <div class="legend-row small" id="maori-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Kretsseter og listeseter</h3><p class="small muted">Andel av partiets seter som ble vunnet i kretsene, 1996–2023. Under FPP var alle setene kretsseter.</p></figcaption>
+            <div id="elect-share"></div>
+            <div class="legend-row small" id="elect-legend"></div>
+          </figure>
+        </div>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Hvor trygge var kretsene, <span class="dist-year">2023</span></h3><p class="small muted">Flertallet til vinneren (stemmer foran nummer to) i hver krets, fordelt på vinnerens parti. Kretsene er større i dag enn før, så flertallene er ikke direkte sammenlignbare over tid.</p></figcaption>
+            <div id="maj-chart"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Kretsene, <span class="dist-year">2023</span></h3><p class="small muted" id="dist-desc"></p></figcaption>
+            <div class="table-wrap" id="dist-table" style="max-height: 420px; overflow-y: auto"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kretskart 2008–2023</div>
+        <h2 id="kart-tittel">Hvem vant hvor</h2>
+        <p class="narrow muted">Kartet viser valgkretsene ved de seks siste valgene. Māori-kretsene dekker hele landet en gang til, så de vises for seg. Auckland er forstørret i rammen. Klikk på en krets for å se resultatet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg-stack">
+            <div class="seg" role="group" aria-label="Kretser" data-seg="maplayer">
+              <button type="button" data-v="g" aria-pressed="true">Allmenne kretser</button>
+              <button type="button" data-v="m" aria-pressed="false">Māori-kretser</button>
+            </div>
+            <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+              <button type="button" data-v="winner" aria-pressed="true">Kretsvinner</button>
+              <button type="button" data-v="majority" aria-pressed="false">Flertall</button>
+              <button type="button" data-v="party" aria-pressed="false">Største på partistemmer</button>
+              <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+              <button type="button" data-v="split" aria-pressed="false">Splittet</button>
+            </div>
+          </div>
+          <label class="kom-search">Finn krets
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <p class="small muted" id="map-note"></p>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="nz-map" style="aspect-ratio: 4 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en valgkrets</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-detail" class="table-wrap"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">MMP på FPP-valgene, FPP på MMP-valgene</h2>
+        <p class="narrow muted">Simulatoren bruker stemmene og kretsvinnerne fra hvert valg. Under FPP hadde velgerne bare én stemme, og den brukes som partistemme. «MMP» lar kretsvinnerne beholde setene og fyller opp til det valgte antallet seter med listeseter. «Bare kretsene» gir hvert parti setene det vant i kretsene, som under FPP. «Forholdstallsvalg i hele landet» fordeler alle setene på stemmene uten kretser. Uavhengige og samlegruppen «andre partier» får aldri listeseter.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="mmp">MMP (dagens)</option>
+                <option value="fpp">Bare kretsene (FPP)</option>
+                <option value="pr">Forholdstallsvalg i hele landet</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="dhondt">d'Hondt</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">5 %</output>
+              <input type="range" id="sim-thr" min="0" max="8" step="0.5" value="5">
+            </label>
+            <label class="check"><input type="checkbox" id="sim-coat" checked> Ett kretssete holder (hale-regelen)</label>
+            <label class="check"><input type="checkbox" id="sim-over" checked> Overheng: parlamentet vokser</label>
+            <label>Seter i alt (uten overheng) <select id="sim-base">
+              <option value="120">120 (dagens)</option>
+              <option value="100">100</option>
+              <option value="140">140</option>
+              <option value="actual">Som ved valget</option>
+            </select></label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1935–2023</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med reglene som gjaldt ved valget (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Resultater 1935–2023:</strong> Wikipedia (CC BY-SA), artikkelen om hvert valg og for 2017, 2020 og 2023 artikkelen «Results of the … New Zealand general election». Derfra er partienes stemmer og seter, kretsstemmer og -seter under MMP, hver valgkrets med vinner, parti, nummer to og flertall, og partistemmene per krets 2017–2023 hentet. Valgkommisjonens egne sider (electionresults.govt.nz og elections.nz) stenger ute automatiske klienter, så tallene er ikke hentet direkte derfra. Setene per parti er kontrollert mot de offisielle tallene for alle valg.</li>
+          <li><strong>Valgdeltakelse:</strong> Andelen registrerte velgere som stemte, fra artikkelen om hvert valg. Manntallet i 1978 var sterkt overdrevet etter en mislykket omlegging, så tallet for 1978 er for lavt (anslått reelt nivå er rundt 80 prosent).</li>
+          <li><strong>Kart:</strong> Stats NZ (CC BY 4.0), «General Electorates» og «Māori Electorates» fra 2007, 2014 og 2020. Grensene fra 2007 gjaldt ved valgene 2008 og 2011, fra 2014 ved 2014 og 2017, og fra 2020 ved 2020 og 2023. Chathamøyene (del av Rongotai og Te Tai Tonga) og de subantarktiske øyene er utelatt fra kartet.</li>
+        </ul>
+        <h3>Partier</h3>
+        <ul>
+          <li>United–Reform-koalisjonen i 1935 regnes til National, som den ble til i 1936. Values Party (1972–1990) regnes med De grønne, NewLabour, Mana Motuhake og de andre Alliance-partiene med Alliance (også i 1993), Democrats/Social Credit med Social Credit, og United New Zealand, Future New Zealand (fra 2000) og United Future sammen. De kristne partiene og Conservative/New Conservative er samlet. Partier som aldri har vunnet et sete etter 1935, er samlet som «andre partier».</li>
+          <li>I 1943 vant Clifton Webb Kaipara for National, men Wikipedia-malen fører ham som uavhengig; det er rettet. I 2023 ble kretsvalget i Port Waikato avlyst fordi en kandidat døde. National vant suppleringsvalget i november og fikk et overhengssete til, så parlamentet fikk 123 seter. Studien viser resultatet fra valgdagen med 122 seter, slik som valgkommisjonens offisielle resultat.</li>
+        </ul>
+        <h3>Mål</h3>
+        <ul>
+          <li>Gallagher-indeksen er regnet mellom partigruppenes andel av stemmene og setene. Under MMP brukes partistemmene. Uavhengige og «andre partier» er hver sin gruppe.</li>
+          <li>«Stemmer uten sete» er andelen av stemmene (under MMP: partistemmene) til partigrupper som ikke fikk noe sete. Under FPP sier det lite om hvor mange stemmer som ikke ga uttelling i kretsene; det tallet er mye høyere.</li>
+          <li>«Antall partier» er det effektive antallet partier i parlamentet (Laakso–Taagepera), 1 / Σ s², der s er seteandelene.</li>
+          <li>Simulatoren følger valgloven (Electoral Act 1993, § 191): seter vunnet i kretsene av uavhengige og partier som ikke kvalifiserer, trekkes fra de 120 før fordelingen, og et parti med flere kretsseter enn det har krav på, beholder dem. Med dagens regler gjenskaper den setene for alle valgene 1996–2023.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/new-zealand.test.mjs</code> kontrollerer antall seter og kretser i hvert valg, setene per parti mot de offisielle tallene, at kretsvinnerne summerer til setene under FPP og kretssetene under MMP, at simulatoren gjenskaper alle MMP-valgene, og at kartet har alle kretsene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Wikipedia (CC BY-SA), Stats NZ (CC BY 4.0).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="new-zealand.js"></script>
+</body>
+</html>

@@ -16,6 +16,8 @@
 .map .country.study:hover, .map .country.study:focus { fill: var(--study-hover); outline: none; }
 .map .study-label { font: 600 13px var(--sans); fill: var(--text); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; pointer-events: none; }
 .map .graticule { fill: none; stroke: var(--grid); stroke-width: .5; }
+.map .inset-frame { fill: var(--ocean); stroke: var(--text-3); stroke-opacity: .45; stroke-width: 1; }
+.map .inset-label { font: 600 11px var(--sans); fill: var(--text-3); letter-spacing: .04em; text-transform: uppercase; }
 .map-note { margin-top: 8px; }
 #studier { padding-top: 40px; padding-bottom: 24px; }
 .study-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }

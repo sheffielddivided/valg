@@ -17,6 +17,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/israel/` | Knessetvalg 1949–2026: stemmer og seter for alle lister i 26 valg, én landsdekkende krets med sperregrense fra 1 til 3,25 %, lister som falt utenfor, partifamilier over tid, stemmer i over 1 100 tettsteder 2009–2026 (jødiske, arabiske, blandede og bosetninger på Vestbredden) og simulator. |
 | `land/portugal/` | Parlamentsvalg 1976–2025: stemmer og seter for alle lister i 22 valgkretser (24 i 1976), d'Hondt uten utjevning, rene flertall med under halvparten av stemmene, utenlandskretsene, kommunekart 2009–2025 og simulator. |
 | `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
+| `land/new-zealand/` | Valg til Representantenes hus 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og MMP fra 1996, stemmer og seter for alle 30 valg, hver valgkrets med vinner og flertall, sperregrensen og hale-regelen (ett kretssete), overheng, splittede stemmer, Māori-kretsene, kretskart 2008–2023 og simulator (MMP på FPP-valgene og omvendt). |
 | `sammenligning/` | Valgsystemene i alle landstudiene side om side: Gallagher-indeks, effektivt antall partier, setebonus til største parti, stemmer uten sete og valgdeltakelse ved siste valg og over tid, effektiv terskel, skapte flertall og «feil vinner», og en oversikt over systemene. |
 | `prognose/frankrike-2027/` | Kommende valg: presidentvalget i Frankrike 2027. Vektet snitt av meningsmålingene for første og andre runde (med alle kandidatoppsett), Polymarket-kursene med historikk og en sammenligning av de to. Oppdateres daglig av GitHub Actions. |
 | `prognose/usa-2028/` | Kommende valg: presidentvalget i USA 2028. Prognosemodell som simulerer valgmannskollegiet fra målingssnittet av tenkte oppgjør, resultatene per delstat i 2020 og 2024 og nominasjonskursene på Polymarket, med snitt for primærvalgene og sammenligning med markedet. Oppdateres daglig av GitHub Actions. |
@@ -293,9 +294,22 @@ node tests/sammenligning.test.mjs
 
 **Nytt land:** legg til en adapter og kjør byggeskriptet. Testen feiler hvis et land i `studier.json` mangler adapter, eller hvis datafila ikke er bygd på nytt etter at dataene i en studie er endret.
 
+## Data for New Zealand
+
+Resultatene 1935–2023 er fra Wikipedia (CC BY-SA): artikkelen om hvert valg, og for 2017, 2020 og 2023 «Results of the … New Zealand general election». Valgkommisjonens sider (electionresults.govt.nz, elections.nz) stenger for automatiske klienter. Skriptet leser partitabellen (under MMP også kretsstemmer, kretsseter og listeseter), malene «NZ electorate result …» og vanlige tabellrader for hver valgkrets, og partistemmene per krets 2017–2023. Kaipara 1943 er rettet til National. I 2023 ble kretsvalget i Port Waikato avlyst; dataene viser valgdagens 122 seter. Kretsgrensene 2007, 2014 og 2020 (allmenne kretser og Māori-kretser) er fra Stats NZ (CC BY 4.0) og omfatter sjøterritoriet, så kartskriptet klipper dem mot kommunegrensene (TALB 2023), som Stats NZ har klippet langs kysten.
+
+```bash
+python3 scripts/new-zealand/hent_data.py
+python3 scripts/new-zealand/bygg_data.py
+cd scripts/kart && npm run new-zealand && cd ../..
+node tests/new-zealand.test.mjs
+```
+
+Testen sjekker antall seter, kretser og Māori-kretser i hvert valg, at kretsvinnerne summerer til setene (FPP) eller kretssetene (MMP), de offisielle setetallene per parti, at MMP-reglene gjenskaper setene for alle valgene 1996–2023 og at kartet har alle kretsene.
+
 ## Kartet
 
-`assets/geo/verden.json` er et forenklet utsnitt av Natural Earth (world-atlas 50m). Bygg det på nytt med:
+`assets/geo/verden.json` er et forenklet utsnitt av Natural Earth (world-atlas 50m), og `assets/geo/oseania.json` er Australia og New Zealand til innfeltet på forsidekartet. Bygg dem på nytt med:
 
 ```bash
 cd scripts/kart && npm install && npm run bygg
