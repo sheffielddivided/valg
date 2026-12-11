@@ -103,7 +103,7 @@ export function lineChart(el, opts) {
     .call(d3.axisLeft(y).ticks(5).tickFormat((d) => yFormat(d, false))).call((g) => g.select(".domain").remove());
   const step = w < 520 ? Math.ceil(xs.length / 5) : Math.ceil(xs.length / 11);
   svg.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.b})`)
-    .call(d3.axisBottom(x).tickValues(xs.filter((_, i) => i % step === 0 || i === xs.length - 1)).tickFormat(axisLabel));
+    .call(d3.axisBottom(x).tickValues(xs.filter((_, i) => (i % step === 0 && xs.length - 1 - i >= Math.ceil(step / 2)) || i === xs.length - 1)).tickFormat(axisLabel));
   if (zero) svg.append("line").attr("x1", m.l).attr("x2", w - m.r).attr("y1", y(0)).attr("y2", y(0)).attr("stroke", cssVar("--text-3"));
   if (refLine != null) svg.append("line").attr("x1", m.l).attr("x2", w - m.r).attr("y1", y(refLine)).attr("y2", y(refLine)).attr("stroke", cssVar("--text-3")).attr("stroke-dasharray", "4 3");
   const an = svg.append("g").attr("class", "annot");

@@ -203,6 +203,18 @@
         "d'Hondt",
         "Valgkretser"
       ]
+    },
+    {
+      "id": "372",
+      "navn": "Irland",
+      "url": "land/irland/",
+      "periode": "1923–2024",
+      "ingress": "Velgerne rangerer kandidatene, og setene fordeles med overførbar enkeltstemme (STV) i kretser med 3–5 seter. Hvor mye avgjør andre- og tredjepreferansene, hvorfor blir så mange uavhengige valgt, og hvordan ville Dáil sett ut med listevalg?",
+      "tags": [
+        "Overførbar enkeltstemme",
+        "STV",
+        "Valgkretser"
+      ]
     }
   ]
 }

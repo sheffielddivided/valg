@@ -20,7 +20,8 @@
     "osterrike": "node bygg_osterrike_kart.mjs",
     "sveits": "node bygg_sveits_kart.mjs",
     "israel": "node bygg_israel_kart.mjs",
-    "portugal": "node bygg_portugal_kart.mjs"
+    "portugal": "node bygg_portugal_kart.mjs",
+    "irland": "node bygg_irland_kart.mjs"
   },
   "dependencies": {
     "d3-geo": "3.1.1",

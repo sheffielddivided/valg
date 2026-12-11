@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Irland · Dáil-valg</title>
+  <meta name="description" content="Valg til Dáil Éireann 1923–2024: overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene, uavhengige, kvinner, kretskart 2016–2024 og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <style>
+    .seg-stack { display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
+    @media (max-width: 640px) { .seg-stack { align-items: flex-start; } }
+    .heat { overflow-x: auto; }
+    .heat svg { display: block; }
+    .heat .cell-label { font-size: 11px; font-variant-numeric: tabular-nums; pointer-events: none; }
+    .cand-table td:nth-child(n+3), .cand-table th:nth-child(n+3) { text-align: right; }
+    .cand-table .won td:first-child { font-weight: 600; }
+    .cand-table .tick { color: var(--good); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#overforinger" class="hide-sm">Overføringene</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Irland · Dáil Éireann 1923–2024 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Velgerne rangerer kandidatene</h1>
+        <p class="lead muted">Irland velger Dáil Éireann med overførbar enkeltstemme (STV, <em>single transferable vote</em>). Velgerne nummererer kandidatene 1, 2, 3 og så videre, og det finnes ingen partilister. En kandidat er valgt når hen når kvoten. Overskuddet fra valgte kandidater og stemmene til kandidater som slås ut, går videre til neste preferanse. I 2024 ble 174 seter fordelt i 43 kretser med 3–5 seter. Studien dekker alle 31 valg fra 1923 til 2024 med hver kandidat i hver krets, overføringene ved de tre siste valgene og kart over kretsene 2016–2024.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid" id="svar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Førstepreferanser og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Dáil Éireann</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: alle setene fordelt med d'Hondt på partienes førstepreferanser i hele landet, der hver uavhengig kandidat er sin egen liste.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Førstepreferanser og seter</h3><p class="small muted">Lys stolpe viser andelen av førstepreferansene, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til fordeling på landsbasis.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Førstepreferanser</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle partiene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1923–2024</div>
+        <h2 id="tid-tittel">Fra Fianna Fáils hundreår til tre like store partier</h2>
+        <p class="narrow muted" id="tid-ingress">STV ble innført i 1921, og forsøkene på å erstatte det med flertallsvalg i enmannskretser falt i folkeavstemningene i 1959 og 1968. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="ind" aria-pressed="false">Uavhengige</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av førstepreferansene eller setene. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Førstepreferanser</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="overforinger" aria-labelledby="ov-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Overføringene</div>
+        <h2 id="ov-tittel">Andre og tredje preferanse avgjør mange seter</h2>
+        <p class="narrow muted" id="ov-ingress">Med STV teller ikke bare førstepreferansen. Et parti som er mange velgeres andrevalg, kan vinne seter med færre førstepreferanser enn konkurrentene. Figuren sammenligner de valgte med de kandidatene som hadde flest førstepreferanser i hver krets, altså utfallet uten overføringer.</p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Seter som overføringene snudde</h3><p class="small muted">Andelen seter i bestridte kretser der den valgte ikke var blant de M kandidatene med flest førstepreferanser (M = antall seter). Klikk på et punkt for å se valget.</p></figcaption>
+            <div id="changed-chart"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Vunnet og tapt på overføringer, <span class="year-out">2024</span></h3><p class="small muted">Faktiske seter minus seter partiet ville fått om de M kandidatene med flest førstepreferanser ble valgt i hver krets.</p></figcaption>
+            <div id="gain-bars"></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Hvor overføringene gikk, <span id="tr-year">2024</span></h3><p class="small muted" id="tr-desc"></p></figcaption>
+            <div class="seg-stack">
+              <div class="seg" role="group" aria-label="Valg" data-seg="tryear">
+                <button type="button" data-v="2016" aria-pressed="false">2016</button>
+                <button type="button" data-v="2020" aria-pressed="false">2020</button>
+                <button type="button" data-v="2024" aria-pressed="true">2024</button>
+              </div>
+              <div class="seg" role="group" aria-label="Overføringer" data-seg="trkind">
+                <button type="button" data-v="uten" aria-pressed="true">Uten partifelle igjen</button>
+                <button type="button" data-v="alle" aria-pressed="false">Alle</button>
+              </div>
+            </div>
+          </div>
+          <div id="heat" class="heat"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1923–2024</div>
+        <h2 id="krets-tittel">Små kretser, høy terskel</h2>
+        <p class="narrow muted" id="krets-ingress">Grunnloven krever minst tre seter per krets, og fra 1948 har ingen krets hatt mer enn fem. Med Droop-kvoten må en kandidat ha 25 prosent av stemmene for å være sikker på et sete i en tremannskrets og 16,7 prosent i en femmannskrets. Antall seter per krets fastsettes etter folketallet, med omtrent like mange innbyggere per TD.</p>
+        <figure class="card fig">
+          <figcaption><h3>Seter etter kretsstørrelse</h3><p class="small muted">Antall seter i kretser med 1–9 seter ved hvert valg. Universitetskretsene (1923–1933) og kretser der alle ble valgt uten motkandidater, er med.</p></figcaption>
+          <div id="mag-chart" class="chart"></div>
+          <div class="legend-row small" id="mag-legend"></div>
+        </figure>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Stemmer uten uttelling, <span class="dist-year">2024</span></h3><p class="small muted">Hvert punkt er en valgkrets: antall seter (vannrett) og andelen førstepreferanser til partier og uavhengige uten sete i kretsen (loddrett). Den grå kurven er Droop-kvoten, 1 / (seter + 1).</p></figcaption>
+            <div id="dist-scatter"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Velgere per sete, <span class="dist-year">2024</span></h3><p class="small muted">Registrerte velgere per sete. Den stiplede linjen er snittet for hele landet.</p></figcaption>
+            <div id="dist-perseat"></div>
+          </figure>
+        </div>
+        <div class="region-grid" id="dist-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kretskart 2016–2024</div>
+        <h2 id="kart-tittel">Hvem vant hvor</h2>
+        <p class="narrow muted" id="kart-ingress">Kartet viser valgkretsene ved de tre siste valgene. Klikk på en krets for å se alle kandidatene med førstepreferanser og hvem som ble valgt. Dublin er forstørret i rammen.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="seats" aria-pressed="false">Partiets seter</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            <button type="button" data-v="changed" aria-pressed="false">Overføringene avgjorde</button>
+          </div>
+          <label class="kom-search">Finn krets
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="ie-map" style="aspect-ratio: 4 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en valgkrets</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-detail" class="table-wrap"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kvinner" aria-labelledby="kv-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kandidatene</div>
+        <h2 id="kv-tittel">Kvinner og kandidatkvoten</h2>
+        <p class="narrow muted" id="kv-ingress">Fra valget i 2016 mister partiene halvparten av den offentlige støtten hvis under 30 prosent av kandidatene er kvinner (40 prosent fra 2023).</p>
+        <figure class="card fig">
+          <figcaption><h3>Andel kvinner blant kandidatene og de valgte</h3></figcaption>
+          <div id="women-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Uten overføringer, med lister eller i hele landet</h2>
+        <p class="narrow muted">Simulatoren bruker førstepreferansene. «Ingen overføringer» velger de kandidatene som hadde flest førstepreferanser i hver krets, som med enkeltstemme uten overføring (SNTV). «Listevalg i kretsene» fordeler setene på partienes samlede førstepreferanser i hver krets, slik som i Portugal og Spania. Hver uavhengig kandidat og hvert lite parti regnes som en egen liste. Kretser uten motkandidater og formannen beholder de faktiske setene.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="stv">STV i kretsene (dagens)</option>
+                <option value="topm">Ingen overføringer (SNTV)</option>
+                <option value="district">Listevalg i kretsene</option>
+                <option value="national">Listevalg i hele landet</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">ingen</output>
+              <input type="range" id="sim-thr" min="0" max="8" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til dagens regler</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1923–2024</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med dagens regler (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Kandidater og kretser 1923–2024:</strong> ElectionsIreland.org (Christopher Took og Seán Donnelly), resultatsiden for hver valgkrets ved alle 31 valg: velgere, kvote, gyldige og ugyldige stemmer, og for hver kandidat parti, førstepreferanser, om kandidaten ble valgt, og kjønn. Landstallene er summen av kretsene. Sidene for Galway 1927 og 1932, Mayo 1997 og 2002, Meath East 2020 og Cork North-Central 2024 mangler eller er ufullstendige; de kretsene er hentet fra Wikipedia.</li>
+          <li><strong>Partitilhørighet:</strong> ElectionsIreland fører en del partifolk som uavhengige: National League i 1927, Clann na Talmhan 1943–54 og National Labour 1944–48. For valgte kandidater rettes partiet etter Wikipedia-artikkelen om hver Dáil. National Labour regnes med Labour, og Official Sinn Féin/SFWP 1973–1982 med Workers' Party. Uavhengige bønder regnes som uavhengige. Clann na Talmhan får derfor ett eller to seter mer i 1943 og 1944 enn i Manning (1972), og ett mindre i 1948 og 1954.</li>
+          <li><strong>Valgdeltakelse før 1992:</strong> ElectionsIreland mangler manntallet, så tallet er hentet fra Wikipedia-artikkelen om hvert valg. Fra 1992 er det regnet ut fra kretsene.</li>
+          <li><strong>Overføringene 2016–2024:</strong> Wikipedia (CC BY-SA), stemmetallene etter hver telling i artiklene om valgkretsene. Tallene er kontrollert mot førstepreferansene fra ElectionsIreland; kretser der summen avviker, er utelatt.</li>
+          <li><strong>Kart:</strong> Tailte Éireann (CC BY 4.0), valgkretsgrensene fra 2013, 2017 og 2023, brukt ved valgene i 2016, 2020 og 2024.</li>
+        </ul>
+        <h3>Partier og uavhengige</h3>
+        <ul>
+          <li>For å følge partiene over tid er noen samlet: Cumann na nGaedheal (1923–1933) regnes til Fine Gael, de anti-traktat-republikanske kandidatene (1923) og Sinn Féin til Sinn Féin, og Farmers' Party, National Centre Party og Clann na Talmhan til bondepartiene. Socialist Party, AAA, Solidarity og People Before Profit regnes sammen. Uavhengige kandidater, også de som kalte seg uavhengig Labour eller uavhengige bønder, er samlet som «uavhengige».</li>
+          <li>Formannen (Ceann Comhairle) gjenvelges automatisk fra 1927 og regnes til partiet hen kom fra.</li>
+          <li>Kretser der alle kandidatene ble valgt uten motkandidater, har ingen stemmer. Setene er med i setetallene, men ikke i andelene av stemmene eller i valgdeltakelsen.</li>
+          <li>Gallagher-indeksen er regnet mellom partigruppenes andel av førstepreferansene og setene, med de uavhengige som én gruppe. Med STV er førstepreferansene bare en del av bildet: et parti som får mange overføringer, kan med rette få flere seter enn førstepreferansene tilsier.</li>
+          <li>Valgdeltakelsen er gyldige og ugyldige stemmer delt på registrerte velgere i de bestridte kretsene. For de eldste valgene er bare gyldige stemmer kjent.</li>
+        </ul>
+        <h3>Overføringene</h3>
+        <ul>
+          <li>Mellom to tellinger er kilden den eller de kandidatene som mister stemmer: en kandidat som slås ut (hele bunken) eller en valgt kandidat med overskudd. Stemmene som ikke går til noen gjenværende kandidat, er ikke overførbare. Tellinger der kandidater fra flere partier slås ut samtidig, er utelatt.</li>
+          <li>«Uten partifelle igjen» tar bare med overføringer der ingen kandidat fra samme parti var med i tellingen lenger. Det viser hvilke andre partier velgerne foretrakk. Fra uavhengige regnes alle overføringer slik.</li>
+          <li>«Seter som overføringene snudde» sammenligner de valgte med de M kandidatene som hadde flest førstepreferanser, der M er antall seter i kretsen.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/irland.test.mjs</code> kontrollerer antall seter og kretser i hvert valg, setene per parti i 2016, 2020 og 2024 mot de offisielle tallene, at førstepreferansene summerer til de gyldige stemmene i hver krets, kvotene, overføringene og at kartet har alle kretsene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: ElectionsIreland.org, Wikipedia (CC BY-SA), Tailte Éireann (CC BY 4.0).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="irland.js"></script>
+</body>
+</html>

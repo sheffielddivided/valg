@@ -16,6 +16,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/sveits/` | Nationalrat 1902–2023: stemmer og seter i 34 valg, overgangen fra flertallsvalg til forholdsvalg i 1919, de 26 kantonene som separate valgkretser 1971–2023 (stemmer uten sete, stemmeberettigede per sete), listeforbindelsenes effekt, språkregioner, kommunekart 1971–2023 og simulator. |
 | `land/israel/` | Knessetvalg 1949–2026: stemmer og seter for alle lister i 26 valg, én landsdekkende krets med sperregrense fra 1 til 3,25 %, lister som falt utenfor, partifamilier over tid, stemmer i over 1 100 tettsteder 2009–2026 (jødiske, arabiske, blandede og bosetninger på Vestbredden) og simulator. |
 | `land/portugal/` | Parlamentsvalg 1976–2025: stemmer og seter for alle lister i 22 valgkretser (24 i 1976), d'Hondt uten utjevning, rene flertall med under halvparten av stemmene, utenlandskretsene, kommunekart 2009–2025 og simulator. |
+| `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
 | `sammenligning/` | Valgsystemene i alle landstudiene side om side: Gallagher-indeks, effektivt antall partier, setebonus til største parti, stemmer uten sete og valgdeltakelse ved siste valg og over tid, effektiv terskel, skapte flertall og «feil vinner», og en oversikt over systemene. |
 | `prognose/frankrike-2027/` | Kommende valg: presidentvalget i Frankrike 2027. Vektet snitt av meningsmålingene for første og andre runde (med alle kandidatoppsett), Polymarket-kursene med historikk og en sammenligning av de to. Oppdateres daglig av GitHub Actions. |
 | `prognose/usa-2028/` | Kommende valg: presidentvalget i USA 2028. Prognosemodell som simulerer valgmannskollegiet fra målingssnittet av tenkte oppgjør, resultatene per delstat i 2020 og 2024 og nominasjonskursene på Polymarket, med snitt for primærvalgene og sammenligning med markedet. Oppdateres daglig av GitHub Actions. |
@@ -241,6 +242,19 @@ node tests/portugal.test.mjs
 ```
 
 Testen sjekker antall seter og kretser i hvert valg, at d'Hondt i hver valgkrets gjenskaper setene i alle 18 valg, kjente tall for 1987–2025, utenlandskretsene, og at kommunene omtrent summerer seg til kretsene.
+
+## Data for Irland
+
+Resultatene per valgkrets og kandidat 1923–2024 er fra ElectionsIreland.org (Christopher Took og Seán Donnelly): én side per krets og valg med førstepreferanser, parti, status og kjønn. Oversiktssidene for valgene fra 1973 er avkortet, så skriptet finner kretsene ved å følge lenkene mellom resultatsidene. Sidene for Galway i 1927 og 1932 mangler, og sidene for Mayo 1997 og 2002, Meath East 2020 og Cork North-Central 2024 er ufullstendige; de kretsene er hentet fra Wikipedia. Noen partifolk står som uavhengige hos ElectionsIreland (National League 1927, Clann na Talmhan 1943–54, National Labour 1944–48); for valgte kandidater rettes partiet etter Wikipedia-artiklene om hver Dáil. Manntallet mangler hos ElectionsIreland før 1992, så valgdeltakelsen for de valgene er fra infoboksen i Wikipedia-artiklene om valgene. Kretsgrensene er i Irish Transverse Mercator og regnes om til lengde- og breddegrad i kartskriptet. Tellingene med overføringer 2016–2024 er fra Wikipedia-artiklene om valgkretsene (CC BY-SA). Kretsgrensene 2013, 2017 og 2023 er fra Tailte Éireann (CC BY 4.0).
+
+```bash
+python3 scripts/irland/hent_data.py
+python3 scripts/irland/bygg_data.py
+cd scripts/kart && npm run irland && cd ../..
+node tests/irland.test.mjs
+```
+
+Testen sjekker antall seter og kretser i hvert valg, at de valgte og førstepreferansene summerer riktig og kvoten er Droop-kvoten i hver krets, de offisielle setetallene for flere valg, overføringene og at kartet har alle kretsene.
 
 ## Prognose: Frankrike 2027
 

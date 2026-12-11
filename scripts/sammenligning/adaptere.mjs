@@ -95,6 +95,18 @@ export const ADAPTERE = {
       valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnoutHome })),
     };
   },
+  372: () => {
+    const D = load("land/irland/data/irland.json");
+    return {
+      system: { type: "PRD", seter: 174, kretser: 43, metode: "Overførbar enkeltstemme (STV, Droop-kvote)", sperregrense: null, utjevning: "ingen", effektivTerskel: taagepera(174, 43), tekst: "43 valgkretser med 3–5 seter. Velgerne rangerer kandidatene, og setene fordeles med overførbar enkeltstemme (STV). Ingen lister, sperregrense eller utjevning. Stemmene er førstepreferansene." },
+      perioder: [
+        { fra: 1923, til: 1944, type: "PRD", tekst: "STV i kretser med 3–9 seter, universitetskretser til 1933" },
+        { fra: 1948, til: null, type: "PRD", tekst: "STV i kretser med 3–5 seter" },
+      ],
+      partier: meta(D.parties), andre: ["IND", "OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
   826: () => {
     const D = load("land/storbritannia/data/uk.json");
     return {
