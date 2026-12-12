@@ -4,7 +4,7 @@
   * wiki_<navn>.html     Wikipedia (CC BY-SA), gjengitt HTML (action=render):
                          nasjonale og delstatsvise målinger for valget, og målingene for nominasjonene i begge partier
   * polymarket/<slug>.json            Polymarket Gamma API: markedene i hver hendelse (kurs, omsetning, likviditet)
-  * polymarket/historikk_<slug>.json  Polymarket CLOB API: daglig kurshistorikk for «Ja»-andelen
+  * polymarket/historikk_<slug>.json  Polymarket Data API: daglig kurshistorikk for «Ja»-andelen
 
 Rådataene lagres i data/prognose/usa-2028/raw/ (ikke sjekket inn) med SHA-256 og tidspunkt i kilder.json.
 Skriptet kjøres daglig av .github/workflows/prognose_usa.yml.
@@ -18,7 +18,7 @@ import time
 import urllib.parse
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "frankrike_2027"))
-from hent_data import fetch, price, GAMMA, CLOB  # noqa: E402
+from hent_data import fetch, price, historikk, GAMMA, CLOB  # noqa: E402
 
 OUT = pathlib.Path(__file__).resolve().parents[3] / "data" / "prognose" / "usa-2028" / "raw"
 WIKI = {
@@ -60,7 +60,7 @@ def main():
             if m.get("closed") or price(m) < HISTORY_MIN:
                 continue
             token = json.loads(m["clobTokenIds"])[0]
-            hist[m["groupItemTitle"]] = json.loads(fetch(CLOB.format(token)))["history"]
+            hist[m["groupItemTitle"]] = historikk(token)
             time.sleep(0.3)
         save(f"polymarket/historikk_{slug}.json", json.dumps(hist, separators=(",", ":")).encode(), CLOB.format("<token>"))
     meta = {"hentet": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "filer": files}

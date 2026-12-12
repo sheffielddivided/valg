@@ -4,7 +4,8 @@
   * wikipedia.html       Wikipedia (CC BY-SA), «Opinion polling for the 2027 French presidential election»,
                          gjengitt HTML (action=render) med alle enkeltmålinger for første og andre runde
   * polymarket/<slug>.json            Polymarket Gamma API: markedene i hver hendelse (kurs, omsetning, likviditet)
-  * polymarket/historikk_<slug>.json  Polymarket CLOB API: daglig kurshistorikk for «Ja»-andelen til kandidatene
+  * polymarket/historikk_<slug>.json  Polymarket Data API (v2/prices-history): daglig kurshistorikk for «Ja»-andelen
+                                      til kandidatene, lagret som [{"t": unix-tid, "p": kurs}] (formatet til det gamle CLOB-API-et)
 
 Rådataene lagres i data/prognose/frankrike-2027/raw/ (ikke sjekket inn) med SHA-256 og tidspunkt i kilder.json.
 Skriptet kjøres daglig av .github/workflows/prognose.yml.
@@ -22,7 +23,8 @@ UA = {"User-Agent": "valg-studie/1.0 (statisk nettsted om valg; daglig henting)"
 WIKI = "https://en.wikipedia.org/w/index.php?" + urllib.parse.urlencode(
     {"title": "Opinion_polling_for_the_2027_French_presidential_election", "action": "render"})
 GAMMA = "https://gamma-api.polymarket.com/events?slug={}"
-CLOB = "https://clob.polymarket.com/prices-history?market={}&interval=max&fidelity=1440"
+# CLOB-API-ets prices-history ble lagt ned i desember 2026 (HTTP 410); Data API-et har tatt over.
+CLOB = "https://data-api.polymarket.com/v2/prices-history?token_id={}&interval=max&bucket_seconds=86400"
 EVENTS = {
     "vinner": "next-french-presidential-election",
     "andre_runde": "next-french-presidential-election-who-will-advance-to-the-2nd-round",
@@ -40,6 +42,19 @@ def fetch(url):
             print("  feil", e, "- prøver igjen")
             time.sleep(10 * (attempt + 1))
     raise RuntimeError(url)
+
+
+def historikk(token):
+    """Daglig kurshistorikk for én andel som [{"t": unix-tid, "p": kurs}], med alle sidene i svaret."""
+    ut, url = [], CLOB.format(token)
+    for _ in range(50):
+        d = json.loads(fetch(url))
+        ut += [{"t": int(x["timestamp"]), "p": float(x["price"])} for x in d.get("data", [])]
+        nxt = (d.get("pagination") or {}).get("next_cursor")
+        if not (d.get("pagination") or {}).get("has_more") or not nxt:
+            break
+        url = CLOB.format(token) + "&cursor=" + urllib.parse.quote(str(nxt))
+    return ut
 
 
 def price(m):
@@ -75,7 +90,7 @@ def main():
             if m.get("closed") or price(m) < HISTORY_MIN:
                 continue
             token = json.loads(m["clobTokenIds"])[0]
-            hist[m["groupItemTitle"]] = json.loads(fetch(CLOB.format(token)))["history"]
+            hist[m["groupItemTitle"]] = historikk(token)
             time.sleep(0.3)
         save(f"polymarket/historikk_{slug}.json", json.dumps(hist, separators=(",", ":")).encode(), CLOB.format("<token>"))
     meta = {"hentet": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "filer": files}
