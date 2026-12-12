@@ -50,19 +50,23 @@ for (const e of D.elections) {
 const wrong = D.elections.filter((e) => e.tpp && (e.tpp.ALP > 50 ? "ALP" : "COA") !== e.gov).map((e) => e.year);
 check(same(Object.fromEntries(wrong.map((y) => [y, 1])), Object.fromEntries(WRONG.map((y) => [y, 1]))), `taperen på TPP dannet regjering: ${wrong.join(", ")}`);
 
-// Kretsene 2004–2025: én vinner, vinnerne summerer til setene, TCP-vinneren er den valgte.
+// Kretsene 1949–2025 (AEC fra 2004, Wikipedia før): én vinner, vinnerne summerer til setene, TCP-vinneren er den valgte.
 for (const [id, kk] of Object.entries(D.divisions).filter(([, kk]) => kk.length)) {
   const e = E[id];
   const one = kk.every((k) => k.c.filter((c) => c[3]).length === 1);
   check(kk.length === SEATS[e.year] && one && new Set(kk.map((k) => k.n)).size === kk.length, `${id}: ${kk.length} kretser med én vinner hver`);
   check(same(preferentialWins(kk), e.seats), `${id}: kretsvinnerne gir setene`);
-  check(kk.every((k) => k.tcp.length === 2 && k.c[k.tcp[0][0]][3] === 1 && k.tcp[0][1] > k.tcp[1][1]), `${id}: vinneren har flest stemmer i to-kandidat-preferert`);
+  const aec = e.year >= 2004;
+  // Wikipedia oppgir ofte ikke to-kandidat-tallene når vinneren fikk flertall på førstepreferansene.
+  check(kk.every((k) => (!aec && !k.tcp.length) || (k.tcp.length === 2 && k.c[k.tcp[0][0]][3] === 1 && k.tcp[0][1] > k.tcp[1][1])), `${id}: vinneren har flest stemmer i to-kandidat-preferert`);
+  if (!aec && e.year >= 1984) check(kk.filter((k) => k.tcp.length === 2).length >= kk.length - 6, `${id}: to-kandidat-tall for nesten alle kretsene`);
   check(kk.every((k) => !k.bak || k.pref), `${id}: alle vunnet bakfra er også avgjort på preferanser`);
   const fv = kk.reduce((n, k) => n + k.fv, 0);
-  check(fv === sum(e.votes), `${id}: førstepreferansene summerer til landstallet`);
+  check(aec || e.year >= 1983 ? fv === sum(e.votes) : Math.abs(fv / sum(e.votes) - 1) < 0.008, `${id}: førstepreferansene summerer til landstallet`);
   check(sum(simulate(e, kk, { system: "fptp" }).seats) === kk.length && sum(pluralityWins(kk)) === kk.length, `${id}: flertallsvalg gir ${kk.length} seter`);
   const st = byState(kk);
-  check(sum(simulate(e, kk, { system: "state", method: "sainte-lague", threshold: 0 }).seats) === kk.length && Object.keys(st).length === 8, `${id}: forholdstall per delstat gir ${kk.length} seter i 8 delstater og territorier`);
+  check(sum(simulate(e, kk, { system: "state", method: "sainte-lague", threshold: 0 }).seats) === kk.length && Object.keys(st).length === 8 && kk.filter((k) => !k.uc).every((k) => k.c.reduce((n, c) => n + c[2], 0) > 0), `${id}: forholdstall per delstat gir ${kk.length} seter i 8 delstater og territorier`);
+  if (!aec) continue;
   // Opptellingen: siste telling har to kandidater, og vinneren har flest.
   const op = OP[id];
   check(kk.every((k) => { const r = op[k.n]; if (!r) return false; const last = r.at(-1); const w = k.c.findIndex((c) => c[3]); return last.filter((v) => v > 0).length === 2 && last[w] === Math.max(...last); }), `${id}: opptellingen ender med vinneren`);
@@ -77,7 +81,8 @@ for (const [id, kk] of Object.entries(D.divisions).filter(([, kk]) => kk.length)
   const s = e.senate;
   check(s && sum(s.seats) === s.total && s.total === (e.year === 2016 ? 76 : 40), `${id}: ${s?.total} senatorer`);
 }
-// Simulatoren uten kretsdata (før 2004) gjenskaper resultatet.
+check(Object.values(D.divisions).every((kk) => kk.length), "alle 30 valg har kretsresultater");
+// Simulatoren uten kretsdata gjenskaper resultatet.
 check(same(simulate(E["1990"], [], { system: "pref" }).seats, E["1990"].seats), "1990: preferansevalg uten kretsdata gir de faktiske setene");
 check(sum(simulate(E["1990"], [], { system: "pr", method: "sainte-lague", threshold: 0 }).seats) === 148, "1990: forholdstallsvalg i hele landet gir 148 seter");
 

@@ -46,8 +46,10 @@ export function byState(kretser) {
 export function simulate(e, kretser, rules) {
   if (rules.system === "fptp") return { seats: pluralityWins(kretser), total: kretser.length };
   if (rules.system === "state") {
+    // Kretser uten motkandidat (vanlig før 1970) hadde ingen stemmegivning; vinneren beholder setet.
     const seats = {};
-    for (const s of Object.values(byState(kretser))) {
+    for (const k of kretser.filter((k) => k.uc)) { const p = k.c.find((c) => c[3])[1]; seats[p] = (seats[p] || 0) + 1; }
+    for (const s of Object.values(byState(kretser.filter((k) => !k.uc)))) {
       for (const [k, v] of Object.entries(proportional(s.votes, s.seats, rules))) seats[k] = (seats[k] || 0) + v;
     }
     return { seats, total: sum(seats) };

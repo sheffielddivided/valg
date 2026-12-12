@@ -19,6 +19,7 @@ Lagres i data/australia/raw/ med SHA-256 i kilder.json. Kjør med seksjonsnavn f
 """
 import hashlib
 import json
+import os
 import pathlib
 import re
 import sys
@@ -126,16 +127,32 @@ def main():
         for t, (tekst, url) in wiki_sider(titler).items():
             save(f"wiki_valg/{t[:4]}.txt", tekst.encode(), url)
         skriv_kilder()
-        # Alle sidene «Electoral results for the Division of …».
-        q = API + "?" + urllib.parse.urlencode({"action": "query", "list": "allpages", "apprefix": "Electoral results for the Division of",
-                                               "aplimit": 500, "apfilterredir": "nonredirects", "format": "json", "formatversion": 2})
-        sider = [p["title"] for p in json.loads(fetch(q))["query"]["allpages"]]
+        # Alle sidene «Electoral results for the Division of …». Lista kan også gis som fil (ett kretsnavn per linje)
+        # med miljøvariabelen KRETSLISTE, hvis Wikipedia avviser listekallet.
+        prefiks = "Electoral results for the Division of "
+        if os.environ.get("KRETSLISTE"):
+            sider = [prefiks + n.strip() for n in pathlib.Path(os.environ["KRETSLISTE"]).read_text().splitlines() if n.strip()]
+        else:
+            q = API + "?" + urllib.parse.urlencode({"action": "query", "list": "allpages", "apprefix": prefiks,
+                                                   "aplimit": 500, "apfilterredir": "nonredirects", "format": "json", "formatversion": 2})
+            sider = [p["title"] for p in json.loads(fetch(q))["query"]["allpages"]]
+        sider = [t for t in sider if "(state" not in t]  # Tasmanias delstatskretser
         print(len(sider), "kretssider", flush=True)
-        mangler = [t for t in sider if not (OUT / f"wiki_div/{t.removeprefix('Electoral results for the Division of ')}.txt").exists()]
-        for t, (tekst, url) in wiki_sider(mangler).items():
-            save(f"wiki_div/{t.removeprefix('Electoral results for the Division of ')}.txt", tekst.encode(), url)
-            if len(kilder) % 40 == 0:
-                skriv_kilder()
+        mangler = [t for t in sider if not (OUT / f"wiki_div/{t.removeprefix(prefiks)}.txt").exists()]
+        for i in range(0, len(mangler), 20):  # lagres etter hver bolk, så et avbrudd ikke koster det som er hentet
+            for t, (tekst, url) in wiki_sider(mangler[i:i + 20]).items():
+                save(f"wiki_div/{t.removeprefix(prefiks)}.txt", tekst.encode(), url)
+            skriv_kilder()
+
+    if not only or "wiki_ekstra" in only:
+        # Kretsresultater som ikke har egen side «Electoral results for …»: Namadgi (ACT, 1996–1998) står i
+        # kretsartikkelen, og Dickson 1993 (utsatt valg etter et dødsfall) på siden om det utsatte valget.
+        ekstra = {"Namadgi": "Division of Namadgi", "Dickson 1993": "1993 Dickson supplementary election"}
+        titler = [t for n, t in ekstra.items() if not (OUT / f"wiki_ekstra/{n}.txt").exists()]
+        hentet = wiki_sider(titler)
+        for n, t in ekstra.items():
+            if t in hentet:
+                save(f"wiki_ekstra/{n}.txt", hentet[t][0].encode(), hentet[t][1])
         skriv_kilder()
 
     if not only or "wiki_res" in only:

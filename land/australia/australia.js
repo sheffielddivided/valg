@@ -65,7 +65,7 @@ function buildPickers() {
     host.addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (b) on(b.dataset.year); });
   };
   mk("main", ids(), (y) => setYear(y));
-  mk("dist", MAP_YEARS, (y) => { state.distYear = y; sync(); renderDistricts(); });
+  mk("dist", ids(), (y) => { state.distYear = y; sync(); renderDistricts(); });
   mk("map", MAP_YEARS, (y) => { state.mapYear = y; state.map.sel = null; sync(); drawMap(); });
   mk("senate", MAP_YEARS, (y) => { state.senateYear = y; sync(); renderSenateTable(); });
 }
@@ -83,7 +83,7 @@ function sync() {
 }
 function setYear(y) {
   state.year = y;
-  if (MAP_YEARS.includes(y)) { state.distYear = y; renderDistricts(); }
+  state.distYear = y; renderDistricts();
   if (MAP_YEARS.includes(y)) {
     if (state.mapYear !== y) { state.mapYear = y; state.map.sel = null; drawMap(); }
     if (state.senateYear !== y) { state.senateYear = y; renderSenateTable(); }
@@ -261,7 +261,9 @@ function renderPref() {
   document.getElementById("pref-legend").innerHTML = `<span><i class="key" style="background:${cssVar("--accent")}"></i>Vinneren under 50 % av førstepreferansene</span><span><i class="key" style="background:${cssVar("--warn")}"></i>Vinneren lå bak etter førstepreferansene</span>`;
   // Ikke-klassiske dueller, stablet på vinnerens parti.
   const el = document.getElementById("nonclassic-chart");
-  const rows = list().map((a) => { const o = { y: a.e.id }; for (const k of a.nonClassic) if (k.wp) o[k.wp] = (o[k.wp] || 0) + 1; return o; });
+  // Før 1984 mangler to-kandidat-tallene for mange kretser, så figuren starter da.
+  const ncIds = ids().filter((id) => +id >= 1984);
+  const rows = list().filter((a) => a.e.year >= 1984).map((a) => { const o = { y: a.e.id }; for (const k of a.nonClassic) if (k.wp) o[k.wp] = (o[k.wp] || 0) + 1; return o; });
   const keys = order(new Set(rows.flatMap((r) => Object.keys(r).filter((k) => k !== "y"))));
   for (const r of rows) for (const k of keys) r[k] ||= 0;
   const stack = d3.stack().keys(keys)(rows);
@@ -269,12 +271,12 @@ function renderPref() {
   const h = 260;
   const m = { l: 30, r: 8, t: 8, b: 26 };
   const svg = svgIn(el, w, h);
-  const x = d3.scaleBand().domain(ids()).range([m.l, w - m.r]).padding(0.18);
+  const x = d3.scaleBand().domain(ncIds).range([m.l, w - m.r]).padding(0.18);
   const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => d3.sum(keys, (k) => r[k])) || 1]).nice().range([h - m.b, m.t]);
   svg.append("g").attr("class", "grid").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(w - m.l - m.r)).tickFormat(""));
   svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5)).call((g) => g.select(".domain").remove());
-  const step = w < 520 ? 6 : 3;
-  svg.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(ids().filter((_, i) => i % step === 0 || i === ids().length - 1)));
+  const step = w < 520 ? 4 : 2;
+  svg.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(ncIds.filter((_, i) => i % step === 0 || i === ncIds.length - 1)));
   svg.append("g").selectAll("g").data(stack).join("g").attr("fill", (s) => color(s.key)).selectAll("rect").data((s) => s.map((d) => ({ ...d, key: s.key }))).join("rect")
     .attr("x", (d) => x(d.data.y)).attr("width", x.bandwidth()).attr("y", (d) => y(d[1])).attr("height", (d) => y(d[0]) - y(d[1])).attr("stroke", cssVar("--surface")).attr("stroke-width", 0.6).style("cursor", "pointer")
     .on("pointerenter pointermove", (ev, d) => {
@@ -351,7 +353,8 @@ function renderDistricts() {
   }
   const a = A.get(y);
   const marg = kk.filter((k) => k.m != null && k.m < 6).length;
-  document.getElementById("dist-desc").textContent = `${kk.length} kretser. ${marg} marginale (under 6 poeng), ${a.prefN} avgjort på preferanser, ${a.bakN} vunnet bakfra (merket B)${a.nonClassic.length ? `, ${a.nonClassic.length} der de to siste ikke var Labor og koalisjonen` : ""}. Sortert etter margin, de jevneste først.`;
+  const utenM = kk.filter((k) => k.m == null && !k.uc).length;
+  document.getElementById("dist-desc").textContent = `${kk.length} kretser. ${marg} marginale (under 6 poeng), ${a.prefN} avgjort på preferanser, ${a.bakN} vunnet bakfra (merket B)${a.nonClassic.length ? `, ${a.nonClassic.length} der de to siste ikke var Labor og koalisjonen` : ""}. Sortert etter margin, de jevneste først.${utenM ? ` ${utenM} ${utenM === 1 ? "krets" : "kretser"} har ingen kjent to-kandidat-preferert telling (oftest fordi vinneren fikk flertall på førstepreferansene, og preferansene da ikke ble fordelt). De står sist, uten margin.` : ""}`;
   const rows = [...kk].sort((p, q) => (p.m ?? 1e9) - (q.m ?? 1e9));
   document.getElementById("dist-table").innerHTML = `<table class="data el-table"><thead><tr><th>Krets</th><th>Vinner</th><th class="num">1. pref.</th><th>Nummer to</th><th class="num">Margin</th></tr></thead><tbody>${rows.map((k) => `<tr class="${k.bak ? "bak" : ""}"><td>${escapeHtml(k.n)}${k.st ? ` <span class="muted small">${k.st}</span>` : ""}</td><td>${swatch(k.wp)}${escapeHtml(k.w || "")}</td><td class="num">${k.pw != null ? `${fmt.dec1(k.pw)} %` : "–"}</td><td>${k.ru ? swatch(k.ru) : ""}${escapeHtml(k.r || (k.uc ? "ingen motkandidat" : ""))}</td><td class="num">${k.m != null ? fmt.dec1(k.m) : "–"}</td></tr>`).join("")}</tbody></table>`;
 }

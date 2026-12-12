@@ -222,60 +222,96 @@ def malfelt(mal):
     return navn.lower(), felt
 
 
+DELSTAT = {"New South Wales": "NSW", "Victoria": "VIC", "Queensland": "QLD", "Western Australia": "WA", "South Australia": "SA",
+           "Tasmania": "TAS", "the Australian Capital Territory": "ACT", "Australian Capital Territory": "ACT",
+           "the Northern Territory": "NT", "Northern Territory": "NT"}
+
+
+# Åpenbare skrivefeil i Wikipedia-tabellene, rettet mot summen av gyldige stemmer.
+RETTELSER = {("Farrer", 1951, "Daniel Byrnes"): 16744}  # 26,744 på siden; 21 678 + 16 744 = 38 422 gyldige
+
+# Kretser uten egen resultatside (se hent_data.py, avsnittet wiki_ekstra): fil -> (krets, delstat).
+WIKI_EKSTRA = {"Namadgi": ("Namadgi", "ACT"), "Dickson 1993": ("Dickson", "QLD")}
+
+
 def wiki_kretser():
-    """{år: [krets]} fra alle sidene «Electoral results for the Division of …»."""
+    """{år: [krets]} for 1949–2001 fra sidene «Electoral results for the Division of …», i samme form som AEC-kretsene."""
     ut = defaultdict(list)
-    for p in sorted((RAW / "wiki_div").glob("*.txt")):
-        divisjon = p.stem
+    sider = [(p, None) for p in sorted((RAW / "wiki_div").glob("*.txt"))]
+    sider += [(RAW / "wiki_ekstra" / f"{fil}.txt", v) for fil, v in WIKI_EKSTRA.items()]
+    for p, fast in sider:
         tekst = p.read_text()
-        for m in re.finditer(r"\{\{\s*Election box begin", tekst):
-            blokk_start = m.start()
-            slutt = tekst.find("{{Election box end", blokk_start)
-            if slutt < 0:
-                slutt = re.search(r"\{\{\s*[Ee]lection box end", tekst[blokk_start:])
-                slutt = blokk_start + slutt.start() if slutt else len(tekst)
-            blokk = tekst[blokk_start:slutt]
+        # Bare føderale kretser: sidene har navigasjonsmalen for delstatens føderale kretser.
+        ms = re.search(r"\{\{Electoral results for the Australian federal divisions (?:of|in) ([^}|]+)\}\}", tekst)
+        divisjon = re.sub(r"\s*\(.*\)$", "", p.stem)
+        if fast:
+            divisjon, st = fast
+        elif ms and "Capital and Northern" in ms.group(1):  # felles navigasjonsmal for territoriene
+            st = "NT" if divisjon in {"Northern Territory", "Solomon", "Lingiari"} else "ACT"
+        elif ms and ms.group(1).strip() in DELSTAT:
+            st = DELSTAT[ms.group(1).strip()]
+        else:
+            continue
+        for m in re.finditer(r"\{\{\s*[Ee]lection box begin", tekst):
+            ms2 = re.search(r"\{\{\s*[Ee]lection box end", tekst[m.start():])
+            blokk = tekst[m.start():m.start() + ms2.start()] if ms2 else tekst[m.start():]
             _, f0 = malfelt(balansert(blokk, 0))
             tittel = rens(f0.get("title", ""))
             ma = re.search(r"\b(19[4-9]\d|20[0-2]\d)\b", tittel)
-            if not ma or "by-election" in tittel.lower() or "by election" in tittel.lower():
+            # Et «supplementary election» er hovedvalget utsatt i én krets fordi en kandidat døde; det teller med.
+            if not ma or re.search(r"by.election|state election", tittel, re.I):
                 continue
             aar = int(ma.group(1))
-            if aar not in AAR or aar >= 2004:
+            if aar not in AAR or aar >= 2004 or not re.search(r"federal election|supplementary election", tittel, re.I):
                 continue
-            k = {"n": divisjon, "c": [], "tcp": [], "src": "wiki"}
-            fase = "first"
-            vinnerparti = None
-            for mm in re.finditer(r"\{\{\s*Election box", blokk):
-                mal = balansert(blokk, mm.start())
-                navn, f = malfelt(mal)
-                if "two party preferred" in navn or "two candidate preferred" in navn or "2pp" in navn or "2cp" in navn:
+            # Noen kretser har både to-kandidat-preferert (2cp, de to siste i opptellingen) og topartipreferert (2pp).
+            c, seksjoner, fase, vinnerparti, inf, to = [], [], "first", None, None, None
+            for mm in re.finditer(r"\{\{\s*[Ee]lection box", blokk):
+                navn, f = malfelt(balansert(blokk, mm.start()))
+                if re.search(r"2pp|2cp|two (party|candidate) preferred", navn):
                     fase = "tcp"
-                    continue
-                if "candidate" in navn:
-                    parti = rens(f.get("party", f.get("0", "")))
-                    kand = rens(f.get("candidate", f.get("1", "")))
-                    stemmer = tall(f.get("votes", f.get("2", "")) or "")
-                    rad = [kand, wiki_gruppe(parti), stemmer, 0, 0, parti]
-                    if fase == "first":
-                        k["c"].append(rad)
-                    else:
-                        k["tcp"].append(rad)
-                elif "total" in navn and fase == "first":
-                    k["total"] = tall(f.get("votes", f.get("0", "")) or "")
+                    seksjoner.append(("2cp" in navn or "candidate" in navn, []))
+                elif "candidate" in navn:
+                    rad = [rens(f.get("candidate", "")), wiki_gruppe(rens(f.get("party", ""))), tall(f.get("votes", "") or "")]
+                    (c if fase == "first" else seksjoner[-1][1]).append(rad)
                 elif "informal" in navn:
-                    k["inf"] = tall(f.get("votes", f.get("0", "")) or "")
+                    inf = tall(f.get("votes", "") or "")
                 elif "turnout" in navn:
-                    k["to"] = tall(f.get("votes", f.get("0", "")) or "")
-                elif re.search(r"(hold|gain|win|unopposed)", navn):
-                    vinner = rens(f.get("winner", f.get("0", "")))
-                    vinnerparti = vinner
-                    if "unopposed" in navn:
-                        k["uc"] = True
-            if vinnerparti is not None:
-                k["wp"] = wiki_gruppe(vinnerparti)
-            if not k["c"]:
+                    to = tall(f.get("votes", "") or "")
+                elif re.search(r"hold|gain|win", navn):
+                    vinnerparti = wiki_gruppe(rens(f.get("winner", "")))
+            if not c:
                 continue
+            for x in c:
+                x[2] = RETTELSER.get((divisjon, aar, x[0]), x[2])
+            k = {"n": divisjon, "st": st, "c": [[x[0], x[1], x[2] or 0, 0, 0] for x in c], "tcp": []}
+            nk = [norm(x[0]) for x in c]
+            tcp = next((r for er_cp, r in seksjoner if er_cp), seksjoner[0][1] if seksjoner else [])
+            for navn_, g, v in tcp[:2]:
+                j = nk.index(norm(navn_)) if norm(navn_) in nk else next((i for i, x in enumerate(c) if x[1] == g), None)
+                if j is not None and v:
+                    k["tcp"].append([j, v])
+            k["tcp"].sort(key=lambda x: -x[1])
+            for _, r in seksjoner:  # topartipreferert: Labor mot koalisjonen
+                v = {g: x for _, g, x in r[:2] if x}
+                if "ALP" in v and len(v) == 2 and set(v) - {"ALP"} <= KOALISJON:
+                    k["tpp"] = round(v["ALP"] / sum(v.values()) * 100, 2)
+            if len(c) == 1 or not any(x[2] for x in c):
+                w = 0
+                k["uc"] = True
+            elif len(k["tcp"]) == 2:
+                w = k["tcp"][0][0]
+            else:
+                w = max(range(len(c)), key=lambda j: c[j][2] or 0)
+            k["c"][w][3] = 1
+            if vinnerparti == "IND" and k["c"][w][1] != "IND":
+                k["c"][w][1] = "IND"  # Pauline Hanson (Oxley 1996) stod som liberal på seddelen, men ble fratatt nominasjonen
+            elif vinnerparti and vinnerparti != k["c"][w][1]:
+                k["avvik"] = vinnerparti
+            if to:
+                k["to"] = to
+            if inf is not None:
+                k["inf"] = inf
             ut[aar].append(k)
     return ut
 
@@ -463,6 +499,10 @@ def avled(k):
         k["r"] = c[b][0]
         par = {c[a][1], c[b][1]}
         k["klass"] = 1 if "ALP" in par and par & KOALISJON else 0
+    elif len(c) > 1:  # uten to-kandidat-tall (Wikipedia før 1984): nummer to på førstepreferanser
+        b = max((j for j in range(len(c)) if j != w), key=lambda j: c[j][2] or 0)
+        k["ru"] = c[b][1]
+        k["r"] = c[b][0]
 
 
 def nasjonalt(aar, kk, ekstra=None):
@@ -513,12 +553,29 @@ def main():
             k.pop("inf", None)
         data["elections"].append(e)
         print(aar, len(kk), "kretser", e["seats"], e["tpp"], e["turnout"], e["informal"], e["senate"]["seats"])
+    wk = wiki_kretser()
     for aar in AAR:
         if aar >= 2004:
             continue
         e = wiki_nasjonal(aar)
         data["elections"].append(e)
-        data["divisions"][str(aar)] = []
+        kk = wk.get(aar, [])
+        for k in kk:
+            avled(k)
+        # Kretsene brukes bare når alle er med og vinnerne gir de offisielle setene.
+        vinnere = Counter(k["wp"] for k in kk if k.get("wp"))
+        if len(kk) == e["seatsTotal"] and dict(vinnere) == e["seats"]:
+            if e.get("sharesOnly"):
+                e["votes"] = dict(nasjonalt(aar, kk)["votes"])
+                del e["sharesOnly"]
+            for k in kk:
+                k.pop("inf", None)
+                k.pop("avvik", None)
+            data["divisions"][str(aar)] = kk
+        else:
+            if kk:
+                print(f"  {aar}: {len(kk)} kretser fra Wikipedia, {e['seatsTotal']} seter; vinnere {dict(vinnere)} mot {e['seats']} - kretsene utelates")
+            data["divisions"][str(aar)] = []
         print(aar, e["seatsTotal"], e["seats"], e.get("tpp"), e.get("turnout"), e.get("informal"), "andeler" if e.get("sharesOnly") else "")
     data["elections"].sort(key=lambda e: e["year"])
     (OUT / "australia.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))

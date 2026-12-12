@@ -297,10 +297,10 @@ node tests/sammenligning.test.mjs
 
 ## Data for Australia
 
-Valgene 2004–2025 er fra Australian Electoral Commission (CC BY 4.0), nedlastingene på results.aec.gov.au: førstepreferanser per kandidat, to-kandidat-preferert og topartipreferert stemme per krets, hele opptellingen, manntall, valgdeltakelse, ugyldige stemmer, preferanseflyt per parti og Senatet. Valgene 1949–2001 er bare med på landsnivå, fra Wikipedia (CC BY-SA), artikkelen om hvert valg: partitabellen til og med 1980, ellers prosentandelene i stolpediagrammet og setene fra figuren over de valgte (1983 og 1987 fra infoboksen), samt topartipreferert stemme og valgdeltakelse. Skriptet kan også hente Wikipedia-sidene for hver krets («Electoral results for the Division of …»), men Wikipedia svarte «too many requests» på nedlastingen, så de er ikke brukt. Kretsgrensene er fra Australian Bureau of Statistics (CC BY 4.0), CED i ASGC 2004/2007 og ASGS 2011/2016/2018/2021/2024; grensene fra 2011 brukes for 2010 og 2013.
+Valgene 2004–2025 er fra Australian Electoral Commission (CC BY 4.0), nedlastingene på results.aec.gov.au: førstepreferanser per kandidat, to-kandidat-preferert og topartipreferert stemme per krets, hele opptellingen, manntall, valgdeltakelse, ugyldige stemmer, preferanseflyt per parti og Senatet. Valgene 1949–2001 er fra Wikipedia (CC BY-SA). Landstallene kommer fra artikkelen om hvert valg: partitabellen til og med 1980, ellers prosentandelene i stolpediagrammet og setene fra figuren over de valgte (1983 og 1987 fra infoboksen), samt topartipreferert stemme og valgdeltakelse. Kretsresultatene kommer fra sidene «Electoral results for the Division of …», og for Namadgi 1996 og Dickson 1993 fra artikkelen om kretsen og om det utsatte valget (`wiki_ekstra`). For hvert år brukes kretsene bare når antallet og vinnernes partier stemmer med det offisielle resultatet; det gjør de for alle årene. For 1983–2001 er førstepreferansene summen av kretsene. Hvis Wikipedia avviser listekallet med «too many requests», kan lista over kretssider gis som fil med `KRETSLISTE=fil`, ett kretsnavn per linje. Kretsgrensene er fra Australian Bureau of Statistics (CC BY 4.0), CED i ASGC 2004/2007 og ASGS 2011/2016/2018/2021/2024; grensene fra 2011 brukes for 2010 og 2013.
 
 ```bash
-python3 scripts/australia/hent_data.py aec kart wiki
+python3 scripts/australia/hent_data.py aec kart wiki wiki_ekstra wiki_res
 python3 scripts/australia/bygg_data.py
 cd scripts/kart && npm run australia && cd ../..
 node tests/australia.test.mjs

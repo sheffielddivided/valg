@@ -514,6 +514,1341 @@
   "sha256": "f3e3fdf88c8951669873d30bd6936411206e3db6bcc8549c2c365138836edb68",
   "bytes": 1458724
  },
+ "wiki_div/Adelaide.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Adelaide",
+  "sha256": "ebb29c5ee2c15539e6cab7061b7240551ea6bb8c28901cb1aa617df25da8e529",
+  "bytes": 64856
+ },
+ "wiki_div/Angas (1903–1934).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Angas_%281903%E2%80%931934%29",
+  "sha256": "83518afef95577ca85c12f49f22ca513f5fbfc89507d90f7a4649a4b7bb26459",
+  "bytes": 10341
+ },
+ "wiki_div/Angas (1949–1977).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Angas_%281949%E2%80%931977%29",
+  "sha256": "0f2d34ef0282abad0f01b4ac9345a401bc7b514b4c63e703eb264c1a3e151abf",
+  "bytes": 17346
+ },
+ "wiki_div/Angas.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Angas",
+  "sha256": "8e2cf2fe915d182de1e1a0ae4314d8564628a9b7d8d7fe7d8fb1692fd99eb3af",
+  "bytes": 203
+ },
+ "wiki_div/Aston.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Aston",
+  "sha256": "af6d61be1d4b9e6ef28178543e9bf36ed9816f4f7711a99992984024301c4376",
+  "bytes": 18079
+ },
+ "wiki_div/Australian Capital Territory.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Australian_Capital_Territory",
+  "sha256": "ade6ee61ca0b757f3bc4c25d083c38edb71312a6e9915faee62cdef21d93d355",
+  "bytes": 16750
+ },
+ "wiki_div/Balaclava.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Balaclava",
+  "sha256": "50ef113e9f5a3f2ec747017beff1d0257bdf6ecfeb4d7d6793734dd7674539fd",
+  "bytes": 35329
+ },
+ "wiki_div/Ballarat.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Ballarat",
+  "sha256": "69d23a9eb477cf852478d374697fa8c359cfd0cbdca3ee8e9a17536095df418c",
+  "bytes": 52190
+ },
+ "wiki_div/Banks.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Banks",
+  "sha256": "8610e193b7ec30588c8cc1c293ac4a7d9ba90fdba0c94d853090179b6949a610",
+  "bytes": 41522
+ },
+ "wiki_div/Barker.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Barker",
+  "sha256": "172334ed45a447331fc7ff765b3350340699c890ec8100eaf2cc9fa3ae2c0e35",
+  "bytes": 51293
+ },
+ "wiki_div/Barrier.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Barrier",
+  "sha256": "b2c65c5b80e414df8bb552136703200f9f9ab7ad4fa985fb09975d2dc6f88713",
+  "bytes": 8022
+ },
+ "wiki_div/Barton.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Barton",
+  "sha256": "e8cd7abca209121dfc1b4b74b415656547d2fee22637f9ad8b5998ef98639513",
+  "bytes": 45936
+ },
+ "wiki_div/Bass.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bass",
+  "sha256": "43a310281935fb65ab9210aed024708683c714654487bfc4b666b30ded50602b",
+  "bytes": 65228
+ },
+ "wiki_div/Batman.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Batman",
+  "sha256": "11d37ae0954316da3de709717c8dfb39863d7e2dca9e13916ea14c45b3092c02",
+  "bytes": 50395
+ },
+ "wiki_div/Bean.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bean",
+  "sha256": "b288f4c19ba28f2d4a682dce8210f483aca2b40a71a87594404a6f90451d0ecb",
+  "bytes": 1355
+ },
+ "wiki_div/Bendigo.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bendigo",
+  "sha256": "5faa006afdd613ef932430cff02c5cffdc587e556047a5d0ef4cafc698b02319",
+  "bytes": 54283
+ },
+ "wiki_div/Bennelong.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bennelong",
+  "sha256": "b7f2c10c9b447886e8a0b414d8ba1f6a0f149a2ecffcf058b70acab76906a4aa",
+  "bytes": 43624
+ },
+ "wiki_div/Berowra.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Berowra",
+  "sha256": "e15d444f691c31be9e8327a0068c969441631c9e91e1fb3ef62cc81a50710a86",
+  "bytes": 25040
+ },
+ "wiki_div/Blair.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Blair",
+  "sha256": "235a93ece43b95e8c5955c06e0da47ab80f63ceccb0f0e5d2e1e1403378f9a72",
+  "bytes": 10758
+ },
+ "wiki_div/Bland.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bland",
+  "sha256": "7cdf4534181abe99ccbefadc5321271ad9cb6fdfa4631f0122b1ac4d4684736d",
+  "bytes": 2464
+ },
+ "wiki_div/Blaxland.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Blaxland",
+  "sha256": "9c6b51f46974ba4b3e5caf1a3f6b06909872289d4012556d44e26e1e83eb6acf",
+  "bytes": 44136
+ },
+ "wiki_div/Bonner.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bonner",
+  "sha256": "41447df3ac3c2bcd15b8f558c572d8c266dfba901b33108290496425d79c6d5a",
+  "bytes": 5409
+ },
+ "wiki_div/Bonython.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bonython",
+  "sha256": "a1b5db73917ac93fcfef701dd4f67c316d405120a2ad984430a0a2202bb7c91f",
+  "bytes": 25912
+ },
+ "wiki_div/Boothby.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Boothby",
+  "sha256": "919b2da92f23afa6066ddc353c995a6921577177bbab58e0ac22a89d6b61be80",
+  "bytes": 52840
+ },
+ "wiki_div/Bourke.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bourke",
+  "sha256": "c858a379f44e825d74fd73c4ba77b72b3bbbdfcae8591f0f078ae6e7c9fae7b9",
+  "bytes": 18087
+ },
+ "wiki_div/Bowman.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bowman",
+  "sha256": "d1a6375e601de06699aed6151d588d1fe4ee825c5a62237c100f68754e898372",
+  "bytes": 40818
+ },
+ "wiki_div/Braddon.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Braddon",
+  "sha256": "472d54246467c0ef861e179f42600259f89d8e52d75812fb63a7fbf994b82535",
+  "bytes": 35256
+ },
+ "wiki_div/Bradfield.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bradfield",
+  "sha256": "2fce4ed6d80ac9ee2416183ad9a64505a2833cc467e697449305bead7e54ad0c",
+  "bytes": 45031
+ },
+ "wiki_div/Brand.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Brand",
+  "sha256": "1e3424a4d7244d65c648b7d6fa3faf1e2bfc2f20bc60a3d3088038961973ae86",
+  "bytes": 17880
+ },
+ "wiki_div/Brisbane.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Brisbane",
+  "sha256": "dd445e64461c066c586014ec18312fc8a769543257fe5dc1b7eb0b5d81468da8",
+  "bytes": 56494
+ },
+ "wiki_div/Bruce.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bruce",
+  "sha256": "0bc7b61f1fab66fb1bb8f241d958690747cf69c3b930fe2d11458cefe320db81",
+  "bytes": 31532
+ },
+ "wiki_div/Bullwinkel.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Bullwinkel",
+  "sha256": "1cdc6673537f13ccb4b959b8dc1697364f5e7d1ae27442ba827d6f63036e54d3",
+  "bytes": 902
+ },
+ "wiki_div/Burke (1949–1955).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Burke_%281949%E2%80%931955%29",
+  "sha256": "9cdccf8a815733bd662f29012872b052b5985a7f4296c6894798164ead016157",
+  "bytes": 5026
+ },
+ "wiki_div/Burke (1969–2004).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Burke_%281969%E2%80%932004%29",
+  "sha256": "b0928c4f0cec5f48ccd134cac7042860acf7ca8901f43358778afcd24f8d05ab",
+  "bytes": 20065
+ },
+ "wiki_div/Burke.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Burke",
+  "sha256": "eec9b5b9be9f82f796066dc87bb6e9d5b15577b088493f910cbeaa50359734b2",
+  "bytes": 205
+ },
+ "wiki_div/Burt.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Burt",
+  "sha256": "1c81f3f260697f611379fb1b5b1f3c8473d294c4a8646ec890e346f44ccdb7e5",
+  "bytes": 1202
+ },
+ "wiki_div/Calare.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Calare",
+  "sha256": "ebb319e5ecc0a916625dd214b8fb38095673ad3ddb1ae777710e1eb556aaa06f",
+  "bytes": 57428
+ },
+ "wiki_div/Calwell.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Calwell",
+  "sha256": "1102ac2568f9f67a3fda34d048f81dc24d7c42190cfebb7d77c62a8268acaa9f",
+  "bytes": 16115
+ },
+ "wiki_div/Canberra.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Canberra",
+  "sha256": "2b9bd5bbe9fda14020a05fa66fb2d8273e515bc915ed0fd93cecaa43082c345d",
+  "bytes": 27945
+ },
+ "wiki_div/Canning.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Canning",
+  "sha256": "9c65966ff76edb054c11f6e679f2cf1c92f2e7e59b7b4b4957127f084cc4916a",
+  "bytes": 42248
+ },
+ "wiki_div/Canobolas.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Canobolas",
+  "sha256": "7bf6d1fb48578b91a6f21f1c40b5395887ef9aa3e42ec88e9f2342deb30b8070",
+  "bytes": 2407
+ },
+ "wiki_div/Capricornia.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Capricornia",
+  "sha256": "d3f3bde756d27eeb27e9a21d13bf674f02240d3649b043fcdc9daf1bf3a0ba77",
+  "bytes": 54835
+ },
+ "wiki_div/Casey.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Casey",
+  "sha256": "482ab8a6c8e077a973cf64d7c174a46c0344ef1168b79f2c6eff77e7742a531a",
+  "bytes": 28071
+ },
+ "wiki_div/Charlton.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Charlton",
+  "sha256": "0f15a204da598a9592199839dd5abe15012f6951671efbd5b68d2dd080f68f73",
+  "bytes": 15694
+ },
+ "wiki_div/Chifley.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Chifley",
+  "sha256": "42ec09086fcbd7a38bca3d8357a54b5a312f4e6c37b39bde6101e550292b18fd",
+  "bytes": 25938
+ },
+ "wiki_div/Chisholm.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Chisholm",
+  "sha256": "79cca708d3551b161de216bed32058361ba04dd23f8a3d2bd59873ca100f6dd6",
+  "bytes": 34310
+ },
+ "wiki_div/Clark.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Clark",
+  "sha256": "f85bd2f5549731bdfeb2f5aa2eedde43191ba3ffbfd33d3ed828671f3c377142",
+  "bytes": 1386
+ },
+ "wiki_div/Cook (1906–1955).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Cook_%281906%E2%80%931955%29",
+  "sha256": "b0fc4359caa239af2e20e7484579efa96bd91c51f66235c75e31275885279d35",
+  "bytes": 22412
+ },
+ "wiki_div/Cook.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Cook",
+  "sha256": "703f06612f4f04f3a9e300864c753f79ced8a43e04f491aca045ca42547d2d3d",
+  "bytes": 26087
+ },
+ "wiki_div/Coolgardie.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Coolgardie",
+  "sha256": "e3f415cb88e0684b930f42c1dc41bf5e74f3d1f0e8881867e0355114a4775970",
+  "bytes": 3343
+ },
+ "wiki_div/Cooper.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Cooper",
+  "sha256": "b6ce351d1bd918628bddf56ae1cded168f03e609d5a9bc92b6c6ac0a71813b54",
+  "bytes": 1254
+ },
+ "wiki_div/Corangamite.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Corangamite",
+  "sha256": "fff3cdac8463ad12485c919cf1522793ef191532c535fcb30b4ae9c9c549f1d7",
+  "bytes": 51393
+ },
+ "wiki_div/Corinella (1901–1906).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Corinella_%281901%E2%80%931906%29",
+  "sha256": "88f1de78fd9dd2dbfc547d4a59ecbd092dcb380481540133f50df6ffc2703733",
+  "bytes": 2154
+ },
+ "wiki_div/Corinella (1990–1996).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Corinella_%281990%E2%80%931996%29",
+  "sha256": "c81e0a6ba2fa19104e82134be0c197be00178574efd9fbfbc0484e9fd8fc9b10",
+  "bytes": 4082
+ },
+ "wiki_div/Corinella.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Corinella",
+  "sha256": "e50eb014c3592905cd8ec60d76ae539796792b383430fed0b238d7ca9c89d10a",
+  "bytes": 215
+ },
+ "wiki_div/Corio.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Corio",
+  "sha256": "0a10e96a6db54b68170b839ba6bb0d0b2f3a6f2f220a370c1ffbc941e8151a11",
+  "bytes": 63702
+ },
+ "wiki_div/Cowan.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Cowan",
+  "sha256": "ca815d5811ba838c8958f1a3206613d9483692978262a6003ca68ad3c3507bcd",
+  "bytes": 16416
+ },
+ "wiki_div/Cowper.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Cowper",
+  "sha256": "6e53b7a39d4e7c612d9f9fb2444e73563c5d0c8345545e5eec9c06a59f2dffc5",
+  "bytes": 49358
+ },
+ "wiki_div/Cunningham.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Cunningham",
+  "sha256": "9f82f228ed891634263fa4523c8498fb67e5ca0fdf8d7be28a7447a4998a6730",
+  "bytes": 46291
+ },
+ "wiki_div/Curtin.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Curtin",
+  "sha256": "582882913f487bf1ccd0962f86610aec260f46d0c41f2adab271e500bad99089",
+  "bytes": 32327
+ },
+ "wiki_div/Dalley.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Dalley",
+  "sha256": "10a710ff15b1d1b8e8fcc29a82c14738a3ae88b4503f7657f96de5462048aad7",
+  "bytes": 28109
+ },
+ "wiki_div/Dampier.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Dampier",
+  "sha256": "6970e432817043aaa9dacd3759d69ecc50f69ed048c02cf2d5eebe5f0366c5c3",
+  "bytes": 4457
+ },
+ "wiki_div/Darebin.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Darebin",
+  "sha256": "f844e43d5a14073db73c21e832a5ae99dc43472d7b7935167e87167eb9925194",
+  "bytes": 9575
+ },
+ "wiki_div/Darling Downs.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Darling_Downs",
+  "sha256": "348176fb574e30084d484dd965828291edcc4cef85cbe45b085013978a3da788",
+  "bytes": 34664
+ },
+ "wiki_div/Darling.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Darling",
+  "sha256": "9fc5209aff115283fe0f28f3d84e33f732905ce9f7e0d7b5ebf7a563ef6f7f9c",
+  "bytes": 29604
+ },
+ "wiki_div/Darwin.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Darwin",
+  "sha256": "1e949a345e6aad5fe10cca610e51fd2a341507e187ab388c8f101858841c563c",
+  "bytes": 25663
+ },
+ "wiki_div/Dawson.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Dawson",
+  "sha256": "d9e6c323ebfc09b9b1236dd83a9b4dcce851392dc7cc1792542508eb0e68a23c",
+  "bytes": 33290
+ },
+ "wiki_div/Deakin.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Deakin",
+  "sha256": "c8b3b76e74f62e2d775f545efe8987e9130b85d7b46dd51d3f90f6649e6976aa",
+  "bytes": 39859
+ },
+ "wiki_div/Denison.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Denison",
+  "sha256": "e0696bed22b6cf94fd25247ef888dbbea2e92ec2f83675e1f149245d63f158c6",
+  "bytes": 63345
+ },
+ "wiki_div/Derwent.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Derwent",
+  "sha256": "39acbfae4c506473a19cbb4a7921e34e691f6d7fc1f92cb9d168d0ae1ff64366",
+  "bytes": 2305
+ },
+ "wiki_div/Diamond Valley.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Diamond_Valley",
+  "sha256": "2ef03a540535e44ea332ec2385cbf96f2cfff2afbb4a486503539c534bb9ad05",
+  "bytes": 11727
+ },
+ "wiki_div/Dickson.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Dickson",
+  "sha256": "575cc47bf03de3492379d03e0e3d956d94a31780f99ff957f99a0088506f0dfb",
+  "bytes": 11940
+ },
+ "wiki_div/Dobell.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Dobell",
+  "sha256": "a69733f45d713bfc558621938bf70e68ff84e6e9f5886143bc3aa2bb9518e338",
+  "bytes": 17049
+ },
+ "wiki_div/Dundas.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Dundas",
+  "sha256": "472dc780e12e6df730b4a55b8f3397080f54132cf972e34d73e31832bd2c4ad5",
+  "bytes": 8560
+ },
+ "wiki_div/Dunkley.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Dunkley",
+  "sha256": "68f748eb5639705d7b9850d7280fed6eb013222162c831ebcfd37bf7616354c6",
+  "bytes": 16911
+ },
+ "wiki_div/Durack.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Durack",
+  "sha256": "ce3314184da72937dfe3c852f0f15fcd821a401fa924cdad209ae2fad6db36ed",
+  "bytes": 1739
+ },
+ "wiki_div/East Sydney.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_East_Sydney",
+  "sha256": "874017078ca1574b589cd9e239bad46c1557c3ea47984319b65dda911615335e",
+  "bytes": 28056
+ },
+ "wiki_div/Echuca.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Echuca",
+  "sha256": "5e9b888a0ce1ff2f479c8de88a8d2eb964a1d827ddaa6814370aa21d21855ee9",
+  "bytes": 16887
+ },
+ "wiki_div/Eden-Monaro.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Eden-Monaro",
+  "sha256": "7715ef284e8eeac835f979ca0da99434fd3423a1179a4eff84937c40ef4aebea",
+  "bytes": 53476
+ },
+ "wiki_div/Elwick.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Elwick",
+  "sha256": "8fea5bcd32ceb7c203fb348167248a55dc6abb0e95fec6c7d54aa74b89ec1208",
+  "bytes": 926
+ },
+ "wiki_div/Evans.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Evans",
+  "sha256": "f80e87e974ec2bcd22b2702e93e0ac0fbf28baabd4a9db6e1d09cec33a14154f",
+  "bytes": 18813
+ },
+ "wiki_div/Fadden.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fadden",
+  "sha256": "7cb7e1d91ff073a28ec45085223ddbcdcdae983d047d01594c232e5ee04e0a0a",
+  "bytes": 20699
+ },
+ "wiki_div/Fairfax.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fairfax",
+  "sha256": "0fcaaa9c02df8389782423bd3b40cdadd811516ca8b8e0fc731a4afb78fb0592",
+  "bytes": 16334
+ },
+ "wiki_div/Farrer.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Farrer",
+  "sha256": "d18e9b5b5bba993a6406971d4963a0efaea32b46649ce524399d97f679a85511",
+  "bytes": 40006
+ },
+ "wiki_div/Fawkner.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fawkner",
+  "sha256": "6e99fdc045cf685ba81ba28df73038d79f3d8699cee1f06aee14b139e1535583",
+  "bytes": 29236
+ },
+ "wiki_div/Fenner.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fenner",
+  "sha256": "c66f89c3169ecfa1a14d7ca668d74ec44a35deeb95b172720b7d7df3f8c2b841",
+  "bytes": 1218
+ },
+ "wiki_div/Fisher.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fisher",
+  "sha256": "21eb93c2a7e80379a96fde266b35e3133e2239375ac62ef2c733a1f09a2d1b33",
+  "bytes": 32503
+ },
+ "wiki_div/Flinders.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Flinders",
+  "sha256": "8b70d81cf41cd726e9f90ff6d9e144732dd8c0993a72690690bbfdb2df3a9911",
+  "bytes": 53530
+ },
+ "wiki_div/Flynn.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Flynn",
+  "sha256": "d4764f64784c038293ec9c8d346edf0514443da5aaa637e4cfcd86fe2756dbc7",
+  "bytes": 3749
+ },
+ "wiki_div/Forde.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Forde",
+  "sha256": "caca22408cc4b0ced64afd42103a49021583b5722c7251e47bd4609b1052d92c",
+  "bytes": 16679
+ },
+ "wiki_div/Forrest.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Forrest",
+  "sha256": "1707700ec3b1b4df1602047671823906ae747074a63609ae2e27424359d32fad",
+  "bytes": 41582
+ },
+ "wiki_div/Fowler.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fowler",
+  "sha256": "797ec9703e062f882afb79a12ac8926f5fb4ff4d152e8fe3708fbe32c14493e7",
+  "bytes": 14695
+ },
+ "wiki_div/Franklin.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Franklin",
+  "sha256": "0f1cb7e3cdc5754b6570718bd722222161d3af5fa9d6c913e1de7047af94ad44",
+  "bytes": 58272
+ },
+ "wiki_div/Fraser (Australian Capital Territory).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fraser_%28Australian_Capital_Territory%29",
+  "sha256": "f9d004116329c23e69fa777ada0b78790a6d1bc4b3c4ce6e156125da3cb34ed7",
+  "bytes": 22629
+ },
+ "wiki_div/Fraser (Victoria).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fraser_%28Victoria%29",
+  "sha256": "aec8600aae13ce0f6de5d00fb170da9b05d19e1398712d4d902138b6fa6cd625",
+  "bytes": 1296
+ },
+ "wiki_div/Fraser.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fraser",
+  "sha256": "06ddc55782be607a289c81e13b6a83faaa12f26f626a01123953f667b04ef94c",
+  "bytes": 368
+ },
+ "wiki_div/Fremantle.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Fremantle",
+  "sha256": "27930a6493cefdb1addebfec3b9886968ac7a09c61a85a6571d66d9ae12b071e",
+  "bytes": 54240
+ },
+ "wiki_div/Gellibrand.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Gellibrand",
+  "sha256": "687a02c45a2654fb22fc1be7de630623bab02070fa5723652662c684a615a1bb",
+  "bytes": 35431
+ },
+ "wiki_div/Gilmore.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Gilmore",
+  "sha256": "6b1059247190f7668519c3964cb28a3a70b5cd5575f9d729acefe560d7998480",
+  "bytes": 16911
+ },
+ "wiki_div/Gippsland.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Gippsland",
+  "sha256": "17021e706ceddbca6b04cbd032572bd426679ce08bb33b5e4c8166bdca3fcc72",
+  "bytes": 52788
+ },
+ "wiki_div/Goldstein.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Goldstein",
+  "sha256": "318d67eaa68501d05aadb1e8695a0fe19a9b4d720b86f93e4eee3f2ac6917024",
+  "bytes": 16551
+ },
+ "wiki_div/Gorton.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Gorton",
+  "sha256": "538eed894ac05fa91d85efb8ac10e3fab47549c6f84e8791bbb1f75990560858",
+  "bytes": 4632
+ },
+ "wiki_div/Grampians.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Grampians",
+  "sha256": "c1dcddfbfa7454ce4f4d5e98d69be60f8ad32c32756b32876f8587fd7642616b",
+  "bytes": 9838
+ },
+ "wiki_div/Grayndler.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Grayndler",
+  "sha256": "7d86f8e56939ba01dd41d1585eecdf0e9f6da4a41c3f898c298fb5f66d518876",
+  "bytes": 43917
+ },
+ "wiki_div/Greenway.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Greenway",
+  "sha256": "b98f5087e14c125c65c51b67262e4b965c1fa78b8ac301d459676abbc90ea71a",
+  "bytes": 16666
+ },
+ "wiki_div/Grey.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Grey",
+  "sha256": "7c00fd67940e3278ca0b4ddf4e31022c7e44d8cf8c185f649cea1755547d0b38",
+  "bytes": 47239
+ },
+ "wiki_div/Griffith.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Griffith",
+  "sha256": "7e0a67695f238ff1c5c2c7af1980ffb95ae3816c8884fb10ca46fca45eb40c63",
+  "bytes": 42324
+ },
+ "wiki_div/Groom.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Groom",
+  "sha256": "4cf912116ab5999311fe29b9330a8707dd46e82d953429eff50725540da2262e",
+  "bytes": 18647
+ },
+ "wiki_div/Gwydir.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Gwydir",
+  "sha256": "e2e1a3170be1ece389f0cf09c1fba6c44e99479172d96cdb2f36da9e3e0d4a54",
+  "bytes": 49382
+ },
+ "wiki_div/Hasluck.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hasluck",
+  "sha256": "7254c4409a21727fe0d3da84555b440bd30c79f310d4a4af354483f126c41877",
+  "bytes": 7910
+ },
+ "wiki_div/Hawke.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hawke",
+  "sha256": "208d6618f61af6224c15a4b05fbc8f4f255eb6a6a6aed672ea22964253eb4f7f",
+  "bytes": 1145
+ },
+ "wiki_div/Hawker.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hawker",
+  "sha256": "a5ed9bd16833be35e7b90662ddeaac8d886cd33d156538ecd79a05f8c6d015f8",
+  "bytes": 14836
+ },
+ "wiki_div/Henty.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Henty",
+  "sha256": "f6551f3b4591092eb0788c034b3436188a6e04dbb4f70b52e787725625b8453f",
+  "bytes": 39497
+ },
+ "wiki_div/Herbert.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Herbert",
+  "sha256": "86e59e23de94e4dffa91e1afdd94a078dffeb1c1c2a8e149a8d566123705cb12",
+  "bytes": 53498
+ },
+ "wiki_div/Higgins.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Higgins",
+  "sha256": "f1396c318a7eebb82ac047faffce9c11be8f8026f89041fab638dfab596939e4",
+  "bytes": 32884
+ },
+ "wiki_div/Higinbotham.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Higinbotham",
+  "sha256": "074ac491810a41baaf9875a028c3d9cc661e827a9970406322fe94274bc66192",
+  "bytes": 11489
+ },
+ "wiki_div/Hindmarsh.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hindmarsh",
+  "sha256": "8ef5408b434234d8cd933d77088895759c678fcf806035ce283b9b97ecd59d2c",
+  "bytes": 47286
+ },
+ "wiki_div/Hinkler.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hinkler",
+  "sha256": "dc4ab2cab04bfb5b9ccff7a938deec3bf601ef1ab62a84bab0854e900d607e40",
+  "bytes": 16183
+ },
+ "wiki_div/Hobart.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hobart",
+  "sha256": "0ef732d978d611ed83473ee3e15b9d9fc3040ff5204217c4f0f0bcd2000f973f",
+  "bytes": 1265
+ },
+ "wiki_div/Hoddle.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hoddle",
+  "sha256": "85e9ec9e274dedf5f2c16e971dba4322caa5a073ce2c98ed7a30ea6e46ef9afa",
+  "bytes": 4588
+ },
+ "wiki_div/Holt.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Holt",
+  "sha256": "6a6bea7e07114f568e47d2106bbc0e648250ffa76092bd07c7c8fb334f6b19df",
+  "bytes": 26556
+ },
+ "wiki_div/Hotham.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hotham",
+  "sha256": "1bda47d3a434670a6d092eeb9a12ea10843f5058294e777ffba22f8da23b2bae",
+  "bytes": 24713
+ },
+ "wiki_div/Hughes.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hughes",
+  "sha256": "bd4941f62c38c2cf263efd8a8771dc9def2f2f0bb3cd7137f2d193d899929671",
+  "bytes": 31510
+ },
+ "wiki_div/Hume.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hume",
+  "sha256": "7dcc80085ccbfcf50972dedf376b2c21b8164a97dca95eaa58129b005551ad13",
+  "bytes": 52075
+ },
+ "wiki_div/Hunter.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Hunter",
+  "sha256": "4c9de94bf1ce9f3d3ab8ed253abc6580fe452fb2557dba3c5d5a78a35470bb7d",
+  "bytes": 46697
+ },
+ "wiki_div/Huon.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Huon",
+  "sha256": "e3f25a8ec992a86ac9aa643d68bc6b12a800014fa8e217eff084916b9ff7ce2d",
+  "bytes": 974
+ },
+ "wiki_div/Illawarra.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Illawarra",
+  "sha256": "6fc4f14d4811e7cec172e67c5f264237d16ae888e791d7b064271beb3c192380",
+  "bytes": 8117
+ },
+ "wiki_div/Indi.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Indi",
+  "sha256": "13e172ada1334590f59773cc177f2e1b273e5abf4dfce2160d89ee46ea7e09f3",
+  "bytes": 53321
+ },
+ "wiki_div/Isaacs (1949–1969).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Isaacs_%281949%E2%80%931969%29",
+  "sha256": "344c5f923a4f274fd42fab2955ce54665f5e7889baee3c98d5f6214bc49ab0f6",
+  "bytes": 9496
+ },
+ "wiki_div/Isaacs.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Isaacs",
+  "sha256": "d877ddb220b215270e7ceff1a87c97e93381d90b929f89cf1762adff090c5637",
+  "bytes": 26425
+ },
+ "wiki_div/Jagajaga.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Jagajaga",
+  "sha256": "9138e4eb2602be61d83f35ccd5e3bfff2f23f0b41508416f35661bd835f11e54",
+  "bytes": 16587
+ },
+ "wiki_div/Kalgoorlie.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Kalgoorlie",
+  "sha256": "d5c01c089a0d4f677455427ce862e77a34352e590b8fbb4570d942ce6d93f7b0",
+  "bytes": 50481
+ },
+ "wiki_div/Kennedy.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Kennedy",
+  "sha256": "8c9f671b7d2505cd6fe0f80ffc220f9e2c87fb4ed2d7059143155adba9238e8b",
+  "bytes": 48328
+ },
+ "wiki_div/Kingsford Smith.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Kingsford_Smith",
+  "sha256": "6ad91570433197fb978859aad7b702e94480a7390397bf8dfc4fc14bd0c31ef3",
+  "bytes": 40012
+ },
+ "wiki_div/Kingston.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Kingston",
+  "sha256": "292af0fe6c263607af85e92105cd349c94572814f6addaa54243d90c84340a4d",
+  "bytes": 34508
+ },
+ "wiki_div/Kooyong.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Kooyong",
+  "sha256": "406b07354119d1c7133a7d993384069e481e9bdd0f6414e093f93b36eb2d980c",
+  "bytes": 56145
+ },
+ "wiki_div/La Trobe.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_La_Trobe",
+  "sha256": "405ff6b5fbe02cf7de5f00bded6cb40c8f8cea27fb9698d86809cbd818c898f5",
+  "bytes": 37728
+ },
+ "wiki_div/Laanecoorie.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Laanecoorie",
+  "sha256": "505893b73c881276b9fa33a2ca1693e449a69d622a59736e708f0b850af0ffcb",
+  "bytes": 4151
+ },
+ "wiki_div/Lalor.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Lalor",
+  "sha256": "a3fa6129a8059e26b1fd6d75b8d6d21d372267eccd1dc5ebb5efbbe4d5fe4ef4",
+  "bytes": 32731
+ },
+ "wiki_div/Lang.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Lang",
+  "sha256": "b43752535d2a6098f3eb13f13372e9be5d01f2cc46c13da2854f3b4d27853dff",
+  "bytes": 33704
+ },
+ "wiki_div/Launceston.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Launceston",
+  "sha256": "1ad4aea968002b136bd54b84082b18518ba3ab1a26223ae611a2efef05b6394c",
+  "bytes": 1134
+ },
+ "wiki_div/Lawson.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Lawson",
+  "sha256": "a52c342bd10c21c185db17b1ef787cc3cdcbea8aa7e0e38d65610d34f6ea18a4",
+  "bytes": 11501
+ },
+ "wiki_div/Leichhardt.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Leichhardt",
+  "sha256": "1ae6f46ddde2651753f10f8116b7bf28ad99e9e5a185f09817be79b13c12f80a",
+  "bytes": 36759
+ },
+ "wiki_div/Lilley.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Lilley",
+  "sha256": "9e3e9960446f3e7cda06cdc2182d5229c80bfd99b3f91f53032843717ddce092",
+  "bytes": 47404
+ },
+ "wiki_div/Lindsay.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Lindsay",
+  "sha256": "d2529b225e29c56b32ad01599d1207ea5a2c6480f02547c30bc9a435974a39d7",
+  "bytes": 20236
+ },
+ "wiki_div/Lingiari.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Lingiari",
+  "sha256": "a0913647788a5c02a3de5c54919247933cbf64934992ee06dbfa7fa3687e1a2d",
+  "bytes": 6091
+ },
+ "wiki_div/Longman.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Longman",
+  "sha256": "9fb5d84a7cdc5cc0b7aea5c44763e4e4c7d1bc06c32e0e60ca44b9178fa929aa",
+  "bytes": 10372
+ },
+ "wiki_div/Lowe.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Lowe",
+  "sha256": "fd575821509e856aac0ac240a98931d0770dda62c4828627ba9627de21c43b7b",
+  "bytes": 42797
+ },
+ "wiki_div/Lyne.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Lyne",
+  "sha256": "28d3b40b531114512e95d7fa65d3a97305c40a282b63b270edd95c699f43859d",
+  "bytes": 42113
+ },
+ "wiki_div/Lyons.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Lyons",
+  "sha256": "652e17846f4323169e08cc51f1431144ff8d494e52043559107f1dddb1585a4d",
+  "bytes": 18137
+ },
+ "wiki_div/Macarthur.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Macarthur",
+  "sha256": "fab608e8ad33c7c41208b7c691d4c6b1e1c1f14be9e2572c9de4dfb564c7a50d",
+  "bytes": 39972
+ },
+ "wiki_div/Mackellar.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Mackellar",
+  "sha256": "9ab1840695af9c40c6ce91ba5285df4369479f15a99d6d1b841268d6727e4aa7",
+  "bytes": 40993
+ },
+ "wiki_div/Macnamara.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Macnamara",
+  "sha256": "e75446c122e30ccfb22454d51ee063795abddfae60dcb10b4e0a273308b90399",
+  "bytes": 1366
+ },
+ "wiki_div/Macquarie.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Macquarie",
+  "sha256": "714ed12d8f063e2b5ba49b1df2783eb4727bcd616b1c2f9a723ebbf684df77bc",
+  "bytes": 54442
+ },
+ "wiki_div/Makin.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Makin",
+  "sha256": "c5261ea84b63fed0438b960658d0a3f67ef159e16d5c6553a11292d778a1b967",
+  "bytes": 16807
+ },
+ "wiki_div/Mallee.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Mallee",
+  "sha256": "a782a16605c2c3a4d6658d9163f10d9586e5bfad0c04bc6f6707e2b468c99000",
+  "bytes": 32022
+ },
+ "wiki_div/Maranoa.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Maranoa",
+  "sha256": "25a58d7bc64a0eeecb11560d7c3248961384b4c649c31ba32467d40705c0a9c4",
+  "bytes": 49812
+ },
+ "wiki_div/Maribyrnong.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Maribyrnong",
+  "sha256": "382379a94b7d3400cffae71bca6bc201eaf212c7b4a7e1755f4b0a21da8334da",
+  "bytes": 48566
+ },
+ "wiki_div/Martin.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Martin",
+  "sha256": "60f5bafaaf1d65cfeeadc0314c172442145096d7ef6f5e33de3488dc46813176",
+  "bytes": 18278
+ },
+ "wiki_div/Mayo.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Mayo",
+  "sha256": "d88b3cfb47ca76e968dc1ee63762ea6800e36099b36f74a7c136d279095697df",
+  "bytes": 17013
+ },
+ "wiki_div/McEwen.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_McEwen",
+  "sha256": "c8e4537ec8431b63534569b81505b491a1b1be84fedf841e95d12a90e37396b3",
+  "bytes": 22279
+ },
+ "wiki_div/McMahon.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_McMahon",
+  "sha256": "0ea0aa3d97448481943557559fb8d71caef0c0238d9efd2a7a679e2e7cf6640a",
+  "bytes": 1585
+ },
+ "wiki_div/McMillan.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_McMillan",
+  "sha256": "393af0ac921b85004c88566cf09bfcb39d1041bcb7621aa6e8f337089b0ef7b1",
+  "bytes": 46975
+ },
+ "wiki_div/McPherson.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_McPherson",
+  "sha256": "6a72c482ab7a3f6682f4b628d4f19021c9a829ed365160195ca01c13dbb0e2b7",
+  "bytes": 37482
+ },
+ "wiki_div/Melbourne Ports.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Melbourne_Ports",
+  "sha256": "9ea0b8370dcbb5422f66474a4fd64257acd6e9f4950cca7184751b9593575934",
+  "bytes": 46925
+ },
+ "wiki_div/Melbourne.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Melbourne",
+  "sha256": "90c41511a88097d4210f18b5db954f2e5d9231e41d85a520fa4d03406a4ada3b",
+  "bytes": 52077
+ },
+ "wiki_div/Menzies.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Menzies",
+  "sha256": "b2fbb74084696aa04e30b78d152ad9eac4b5238ca598ddcfc92e5181dc453aff",
+  "bytes": 16554
+ },
+ "wiki_div/Mernda.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Mernda",
+  "sha256": "47fc9552092eb24e71efa76d857c8a18a79677c5d6e82161dd65980216c5a0ef",
+  "bytes": 5234
+ },
+ "wiki_div/Mersey.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Mersey",
+  "sha256": "884b333b7ae15330cf381731d22f87198d43ef5a0080769cf76e8f7eed33f621",
+  "bytes": 884
+ },
+ "wiki_div/Mitchell.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Mitchell",
+  "sha256": "9b9f5b293d8e3e7025bef22d3a0a5ae45bd674a96882b5b997f06e3f7432f3b7",
+  "bytes": 41355
+ },
+ "wiki_div/Moira.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Moira",
+  "sha256": "821b020906897670d48df632cb45154b0c20ebf94811eee79df43ee59c12c33a",
+  "bytes": 2519
+ },
+ "wiki_div/Monash.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Monash",
+  "sha256": "19945f6177f930e1d705cf502c96837b5276917f08ced63dc2e9aaa259fbf60f",
+  "bytes": 1434
+ },
+ "wiki_div/Moncrieff.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Moncrieff",
+  "sha256": "55394c80a3717df123020cd8e54c5fb0a2cd14b54d6e97bd5f3128c50b3f9aa1",
+  "bytes": 17019
+ },
+ "wiki_div/Montgomery.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Montgomery",
+  "sha256": "295f94084f22a5e327b52995b9a190eb0cfb816c4aa8643aafffe7bafc9bf165",
+  "bytes": 1010
+ },
+ "wiki_div/Moore.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Moore",
+  "sha256": "a4df5a44d316359d70af9715ffff57489ee4f6f10d9e0e9131bf12f2258348ea",
+  "bytes": 33682
+ },
+ "wiki_div/Moreton.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Moreton",
+  "sha256": "687c32ed93e0fcaed8a2ac938dbdb116a0377756e58cd02ff10aa22562d391c5",
+  "bytes": 52997
+ },
+ "wiki_div/Murchison.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Murchison",
+  "sha256": "0cf41b31e95adc930cbd1286b54246e5d3b9cdfd0e837353b5ea6b06fa156e79",
+  "bytes": 1004
+ },
+ "wiki_div/Murray.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Murray",
+  "sha256": "5bf4c16cb0ec4dcbbaff4817844ecd731e151d3e6671606ecca7d36aed4baad8",
+  "bytes": 32232
+ },
+ "wiki_div/Nelson (Tasmania).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Nelson_%28Tasmania%29",
+  "sha256": "648126e5a1b5378a0709f2db4db82ad80c545813d248849fb90bbdaf9b96b3b2",
+  "bytes": 1037
+ },
+ "wiki_div/Nepean.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Nepean",
+  "sha256": "cd2c5e181c951c1203d0d6d5ecbc84cca1396af141e12d912a6b837de3baf67e",
+  "bytes": 6691
+ },
+ "wiki_div/New England.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_New_England",
+  "sha256": "cc9ed2a186477a42f6ba87b9c8b15b6be4c7f5b92fe50fa957f634d2bf2e8c0a",
+  "bytes": 49574
+ },
+ "wiki_div/Newcastle.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Newcastle",
+  "sha256": "f856dedc7df36ad41240d1bab41475dfcdca862f9164c20456c6d51318de7d2c",
+  "bytes": 66500
+ },
+ "wiki_div/Nicholls.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Nicholls",
+  "sha256": "17308dd0dfcce0a57b36d52f166a6e15f61ce806097d79698b099bb3c5041363",
+  "bytes": 1337
+ },
+ "wiki_div/North Sydney.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_North_Sydney",
+  "sha256": "50ee7f961f1192f9e5a87a226921820598df058fec23c218aa6b2e8aa6cf8a45",
+  "bytes": 54613
+ },
+ "wiki_div/Northern Melbourne.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Northern_Melbourne",
+  "sha256": "ea8adf366dd933ca6afdc071b0a81eecd903a75554301cf0381f209698c682bd",
+  "bytes": 2704
+ },
+ "wiki_div/Northern Territory.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Northern_Territory",
+  "sha256": "58827b304ac0ae7739f602ea91bbf15c6e8703de797bf626471bb3c920367950",
+  "bytes": 47683
+ },
+ "wiki_div/O'Connor.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_O%27Connor",
+  "sha256": "7218d56daa926ccaf2b638b8f01ab58a074336013a65e998311ef6df6b7b5ec2",
+  "bytes": 21296
+ },
+ "wiki_div/Oxley (1901–1934).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Oxley_%281901%E2%80%931934%29",
+  "sha256": "f852c0d0f3a51c9c5b133ef06002314bba7691e817afcd6c0969f9083b1ddcee",
+  "bytes": 12385
+ },
+ "wiki_div/Oxley.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Oxley",
+  "sha256": "0fbb6d0075f36cc0d8800a80f302dbbed5f0313fbec3b568337b130111d3fec9",
+  "bytes": 34830
+ },
+ "wiki_div/Page.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Page",
+  "sha256": "32b492f3bc32d78af290d36823151300f170414c752ce5265e0c1a5152f68315",
+  "bytes": 18819
+ },
+ "wiki_div/Parkes (1901–1969).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Parkes_%281901%E2%80%931969%29",
+  "sha256": "3f476332b49eede8533033df61db2f9a3b452bf5f096a301d14f7136c715564d",
+  "bytes": 27943
+ },
+ "wiki_div/Parkes.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Parkes",
+  "sha256": "f0bf66c2a48278044dddf27dfc4755f8c8e68c489a9d87fe560bd9561cc3d750",
+  "bytes": 15489
+ },
+ "wiki_div/Parramatta.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Parramatta",
+  "sha256": "0db8d960fdf9b42f74711c24922a3eaa753ec2a74480115a5b293d3fe7c7ab6f",
+  "bytes": 72025
+ },
+ "wiki_div/Paterson.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Paterson",
+  "sha256": "a65571c1b099f825966bf7f7bad683028b65dca269d3197052b75bc0a38d3b36",
+  "bytes": 37391
+ },
+ "wiki_div/Pearce.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Pearce",
+  "sha256": "a0672fa0fda252250351034921b5e7b26c892282c6c3ed84bb4c1542ffa625da",
+  "bytes": 13802
+ },
+ "wiki_div/Pembroke.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Pembroke",
+  "sha256": "fd387f2106105e2e02baec674aa82be2b44baebe8b7e5b49262a48e07f053cb8",
+  "bytes": 1220
+ },
+ "wiki_div/Perth.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Perth",
+  "sha256": "965f8a7574340b9eeddfdfb2f4b102670bba55397e57dabd66e5364809f16c3b",
+  "bytes": 56448
+ },
+ "wiki_div/Petrie.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Petrie",
+  "sha256": "92b260de53ec3989321852c878f881b7d3df662489435b5c0bb02fcd99300b6f",
+  "bytes": 34598
+ },
+ "wiki_div/Phillip.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Phillip",
+  "sha256": "d9c82fd71b87d207385f6e8bd03f37e73730cf0e6a291a3879874159c82f8b6e",
+  "bytes": 29966
+ },
+ "wiki_div/Port Adelaide.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Port_Adelaide",
+  "sha256": "8fc3a429a03ffd104796efa7b0e41184657254d04c36ecdb65186ac4ea722861",
+  "bytes": 35503
+ },
+ "wiki_div/Prospect.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Prospect",
+  "sha256": "460778764d3d7baf914bea42c5b37a2114f2732b781da7fe87fcc835d5e73dd6",
+  "bytes": 22826
+ },
+ "wiki_div/Prosser.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Prosser",
+  "sha256": "425b5d6fa8982cb9647d8037797da5d207a98f7fdc506cfc57b3a61faf0afd48",
+  "bytes": 1081
+ },
+ "wiki_div/Rankin.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Rankin",
+  "sha256": "2bb0a78af0c25534a6a482b19ad887e9ca3616a76d2905db79ba06374d27ed96",
+  "bytes": 16546
+ },
+ "wiki_div/Reid.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Reid",
+  "sha256": "781cf1a6cc77f1ee08db6d2586e3dac61e3691dd00576c0c58381a0e8311f0c0",
+  "bytes": 46588
+ },
+ "wiki_div/Richmond.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Richmond",
+  "sha256": "14b493d690decde07d9ebcbf51187c2f0a29ead5ad68b20e6f8b52e53cf6978d",
+  "bytes": 50574
+ },
+ "wiki_div/Riverina-Darling.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Riverina-Darling",
+  "sha256": "dc9a16d519d2f13ae53eace7df8c7917a2d069e4efc79a876f7fa314030f4dd8",
+  "bytes": 4412
+ },
+ "wiki_div/Riverina.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Riverina",
+  "sha256": "15f1630a50ad051281673e970a4d3aa636dbd7959ebefc8c6f5d811f63648e94",
+  "bytes": 51075
+ },
+ "wiki_div/Robertson.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Robertson",
+  "sha256": "67cdd9d2915d4d6ddaf5c0423588231e37505297d21ab06f5407d6a0dd3e99d0",
+  "bytes": 55015
+ },
+ "wiki_div/Rosevears.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Rosevears",
+  "sha256": "c6df1c93ac5b9e73502b42bbe91a374f63c90b641828125a50877816ff66f8c6",
+  "bytes": 899
+ },
+ "wiki_div/Rumney.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Rumney",
+  "sha256": "02728ef1dd08c557f7bcfe6699fda73d068ef9d61edcf7eda000f38f60d34442",
+  "bytes": 986
+ },
+ "wiki_div/Ryan.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Ryan",
+  "sha256": "71d69b7b5f3333166f78afe617416c66d8b841a5541a09d02edf90bf10f1bcd9",
+  "bytes": 34712
+ },
+ "wiki_div/Scullin (1955–1969).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Scullin_%281955%E2%80%931969%29",
+  "sha256": "5b1b7de7dc3dc77b3a3f313b53973e15ae05f625721b71a1d2276ee2680351d0",
+  "bytes": 7168
+ },
+ "wiki_div/Scullin.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Scullin",
+  "sha256": "b91f1eb2b7791c22cf175aef26ca33e7b3d94bf690ea4f3abeb90e9ba88ec44d",
+  "bytes": 23494
+ },
+ "wiki_div/Shortland.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Shortland",
+  "sha256": "1a5b8999b1ec4cac267f1c7d2f5d40a02eb626dc515795b37dfd5a92aa65cdef",
+  "bytes": 41386
+ },
+ "wiki_div/Solomon.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Solomon",
+  "sha256": "2311206563390cb382c03812aa5a2a0350b0b4b8f43b00dbe83729f58a839ed8",
+  "bytes": 6878
+ },
+ "wiki_div/South Sydney.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_South_Sydney",
+  "sha256": "d1d3c6d701f7f1f6a8125aca15e599a86fb60d9df9411de0c85ec295b7b48c68",
+  "bytes": 12552
+ },
+ "wiki_div/Southern Melbourne.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Southern_Melbourne",
+  "sha256": "c8c8078eba8d65e2381d59211b2e9b402e33d4a3cc784a488616ec69c6a67d63",
+  "bytes": 3117
+ },
+ "wiki_div/Spence.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Spence",
+  "sha256": "f85a278443e5ffccb273379efab282cbb9a0a4a80abfb97e88bb75c4f163bf5f",
+  "bytes": 1323
+ },
+ "wiki_div/St George.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_St_George",
+  "sha256": "293f769b30c9e7cea40f8ae0b399d6a95920134efab92cd5633957734a1d8f97",
+  "bytes": 29286
+ },
+ "wiki_div/Stirling.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Stirling",
+  "sha256": "0540c1ba72f3a91f403a59c7e51ee3b51a529f260da7349e17f9937d45ea7d10",
+  "bytes": 32131
+ },
+ "wiki_div/Streeton.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Streeton",
+  "sha256": "819a37a74fe16d3e7cc2819fe5013bf803584640688a7427a55874c6343ddcea",
+  "bytes": 3728
+ },
+ "wiki_div/Sturt.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Sturt",
+  "sha256": "a574172c249e73b85fbfcc4a1a8cb975ae215d50d4e99333b0758bf3e584951b",
+  "bytes": 33625
+ },
+ "wiki_div/Swan.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Swan",
+  "sha256": "e915189839490e32cd825c3293768de12bad106d6140432796bf3cd69020f4e0",
+  "bytes": 53528
+ },
+ "wiki_div/Sydney.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Sydney",
+  "sha256": "d04760eb3e608da1b91078977d158f272b7ea7e215241d921be63bae98bd0f96",
+  "bytes": 28270
+ },
+ "wiki_div/Tangney.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Tangney",
+  "sha256": "f5965aa29f353f10aecd433e7f53188014aa32b34601e45891392b9ea0845573",
+  "bytes": 22945
+ },
+ "wiki_div/Tasmania.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Tasmania",
+  "sha256": "bab3c43cb585fe5b6e20dfb7eec27c9dacaabbe6e1ca918ad0c7c04d1ff2ee7f",
+  "bytes": 5133
+ },
+ "wiki_div/Throsby.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Throsby",
+  "sha256": "81d4d320dc53b9f850424c1aab8e02209c84f01c775dfc397180939fad3d82b3",
+  "bytes": 18912
+ },
+ "wiki_div/Wakefield.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Wakefield",
+  "sha256": "8835f51fddab6b1001faae5aa9987a7cfe5efadc8410c0dab610befd4bf447af",
+  "bytes": 50096
+ },
+ "wiki_div/Wannon.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Wannon",
+  "sha256": "eb197d78afa67dba1f1335bd20130156ab67239605d92d0c030d807a165e2e34",
+  "bytes": 50950
+ },
+ "wiki_div/Warringah.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Warringah",
+  "sha256": "f35f5fc33fddb17c4d82ad2879bac1431b5d17f53b4433b9c1f6a1f928f266e4",
+  "bytes": 45896
+ },
+ "wiki_div/Watson (1934–1969).txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Watson_%281934%E2%80%931969%29",
+  "sha256": "9e4b1328e410f20af91e2fd2098bf7ab33d7a655f47ff7161fe530990fcf0469",
+  "bytes": 16353
+ },
+ "wiki_div/Watson.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Watson",
+  "sha256": "24f8df9d645cc3ce53c375f1f1a4f7526ec2415d47e16b992db50e8beb8f1a12",
+  "bytes": 11366
+ },
+ "wiki_div/Wentworth.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Wentworth",
+  "sha256": "95bfd1ab2d858fd0885fb04bdcbe29825152e5dffa04da011d91384618c1c0c1",
+  "bytes": 57540
+ },
+ "wiki_div/Werriwa.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Werriwa",
+  "sha256": "b875eaf86c7f48d8049d02a6f010384fe3c1b4dbd435dc2682ecc58e46e83888",
+  "bytes": 53335
+ },
+ "wiki_div/West Sydney.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_West_Sydney",
+  "sha256": "cd5d91cf6ab034cf9b4d957d2ecce46101cf6c62bd36da6d9aeaeb7f724107c0",
+  "bytes": 31024
+ },
+ "wiki_div/Whitlam.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Whitlam",
+  "sha256": "01143f03d25fedfaf544fd96578878b66a27f49988c02c8fe1afbfe956730907",
+  "bytes": 1527
+ },
+ "wiki_div/Wide Bay.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Wide_Bay",
+  "sha256": "6cb7c140b13af50ffb35f1768ffc53ad5ad58d0b017a1ee73522bab6b05f7c2b",
+  "bytes": 50700
+ },
+ "wiki_div/Wills.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Wills",
+  "sha256": "47c83839436cf42d908fd2c204396235f2eeae626f6cb824871c0e823be387e2",
+  "bytes": 38689
+ },
+ "wiki_div/Wilmot.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Wilmot",
+  "sha256": "87afd8bb03925b8539cd0079e652a693d71a500565bd90aeb743b3a7f2e3f861",
+  "bytes": 44630
+ },
+ "wiki_div/Wimmera.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Wimmera",
+  "sha256": "ffc4efb3d24a49b3746bb3b0fc19c0592a1817b4769c3607484bad258da5dad5",
+  "bytes": 36448
+ },
+ "wiki_div/Windermere.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Windermere",
+  "sha256": "572d94e054ebc1f48cd6b6df8ef8fe152bb340e283abb05b5d537370dd67f463",
+  "bytes": 904
+ },
+ "wiki_div/Wright.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Wright",
+  "sha256": "5f73986b985059871fce51e34f722534ea70c7b028f46acbd2c1ab93aa22937d",
+  "bytes": 1541
+ },
+ "wiki_div/Yarra.txt": {
+  "url": "https://en.wikipedia.org/wiki/Electoral_results_for_the_Division_of_Yarra",
+  "sha256": "2fc80b12243c6659114da5cead52bf5a08126d307578b80ce1ef829da8403ad1",
+  "bytes": 27308
+ },
+ "wiki_ekstra/Dickson 1993.txt": {
+  "url": "https://en.wikipedia.org/wiki/1993_Dickson_supplementary_election",
+  "sha256": "dc874175bbc1917851bb1ad03a241f9c033592775a304ccf3ddbe02432dbe26d",
+  "bytes": 5239
+ },
+ "wiki_ekstra/Namadgi.txt": {
+  "url": "https://en.wikipedia.org/wiki/Division_of_Namadgi",
+  "sha256": "53993a61a6faf3c6654353b2b03d66ddf38c03dfe2205ff7dd5a176b3bf88a20",
+  "bytes": 4649
+ },
+ "wiki_res/1949.txt": {
+  "url": "https://en.wikipedia.org/wiki/1949_Australian_House_of_Representatives_election",
+  "sha256": "8152f36a96c8b1f73ba3dd70fc944167dc4d64b230719da9cccf38fa7744f5df",
+  "bytes": 41375
+ },
+ "wiki_res/1951.txt": {
+  "url": "https://en.wikipedia.org/wiki/1951_Australian_House_of_Representatives_election",
+  "sha256": "ed7e646a76050f47f9b3694bc230354c4732c736df9ad33e2c998edc9bc28fc1",
+  "bytes": 43217
+ },
+ "wiki_res/1954.txt": {
+  "url": "https://en.wikipedia.org/wiki/1954_Australian_House_of_Representatives_election",
+  "sha256": "3722ccdc36ce345108006ff16a96bd23052454626c53d6c78e0798eb382be8e3",
+  "bytes": 44240
+ },
+ "wiki_res/1955.txt": {
+  "url": "https://en.wikipedia.org/wiki/1955_Australian_House_of_Representatives_election",
+  "sha256": "f702288c547a2f8cd57ccab05543a05d4a33fdf40613f547d9d9d76c20d15633",
+  "bytes": 42233
+ },
+ "wiki_res/1958.txt": {
+  "url": "https://en.wikipedia.org/wiki/1958_Australian_House_of_Representatives_election",
+  "sha256": "19700b4b275855f769345ae16725e33568c74fae46b7f494cd80b32bcf25dc86",
+  "bytes": 42045
+ },
+ "wiki_res/1961.txt": {
+  "url": "https://en.wikipedia.org/wiki/1961_Australian_House_of_Representatives_election",
+  "sha256": "35eda0e6ce005f0ad28e0888adc43300ae2c758e98bf96303ddb640e5162d059",
+  "bytes": 41920
+ },
+ "wiki_res/1963.txt": {
+  "url": "https://en.wikipedia.org/wiki/1963_Australian_House_of_Representatives_election",
+  "sha256": "00aa0aec90c0d3b1418ea7f0714f7ce7fa16b7155c81931ad9981d9259c122ca",
+  "bytes": 41468
+ },
+ "wiki_res/1966.txt": {
+  "url": "https://en.wikipedia.org/wiki/1966_Australian_House_of_Representatives_election",
+  "sha256": "0cc2213750f25c4cec1f2c8e5c810281560330655d6ee680aeee4d2acd02efdb",
+  "bytes": 43015
+ },
+ "wiki_res/1969.txt": {
+  "url": "https://en.wikipedia.org/wiki/1969_Australian_House_of_Representatives_election",
+  "sha256": "c4521d140e1d4aac0befb4607274b7c4e6c9bb7956c5c12990b6f859a1a2717e",
+  "bytes": 41966
+ },
+ "wiki_res/1972.txt": {
+  "url": "https://en.wikipedia.org/wiki/1972_Australian_House_of_Representatives_election",
+  "sha256": "7cbba99ff532dfd007dab36fa09aeb53a2d0c290a0f2b518a968aea1a1ece932",
+  "bytes": 42049
+ },
+ "wiki_res/1974.txt": {
+  "url": "https://en.wikipedia.org/wiki/1974_Australian_House_of_Representatives_election",
+  "sha256": "be21792e4eb0c9aaec1e86d7fcec2c3922413cb43d93a043235d6c4b5fa63d1d",
+  "bytes": 42757
+ },
+ "wiki_res/1975.txt": {
+  "url": "https://en.wikipedia.org/wiki/1975_Australian_House_of_Representatives_election",
+  "sha256": "7261a38bda4a81d0b0bbe5c3c4df38ca7e765898ae08356f033fac3cc2ddf2e4",
+  "bytes": 42643
+ },
+ "wiki_res/1977.txt": {
+  "url": "https://en.wikipedia.org/wiki/1977_Australian_House_of_Representatives_election",
+  "sha256": "b878bb26da3a80f42b1f44be33def191de4acfc5b4d0e7049a9e9f1dc9c6adff",
+  "bytes": 42016
+ },
+ "wiki_res/1980.txt": {
+  "url": "https://en.wikipedia.org/wiki/1980_Australian_House_of_Representatives_election",
+  "sha256": "722a48ea067d6d2e4cc2acdd9785dcda16aba31cdc2f70369ffca31f35877229",
+  "bytes": 42267
+ },
+ "wiki_res/1983.txt": {
+  "url": "https://en.wikipedia.org/wiki/1983_Australian_House_of_Representatives_election",
+  "sha256": "f76577f0d28f71baf3a939f6ee859a800f0602e1d368f64c67317b79f6aea065",
+  "bytes": 49465
+ },
+ "wiki_res/1984.txt": {
+  "url": "https://en.wikipedia.org/wiki/1984_Australian_House_of_Representatives_election",
+  "sha256": "982fe471d0f8f5e7cec3b45b9b9d63a54fe6d3ebbb568c8fb1884bc09b2c2936",
+  "bytes": 8602
+ },
+ "wiki_res/1987.txt": {
+  "url": "https://en.wikipedia.org/wiki/1987_Australian_House_of_Representatives_election",
+  "sha256": "4ef5ffdaebeac766e8a773e9a22a6b6c431a33321b5aa26fdadc41b3860b1c2c",
+  "bytes": 10157
+ },
+ "wiki_res/1990.txt": {
+  "url": "https://en.wikipedia.org/wiki/1990_Australian_House_of_Representatives_election",
+  "sha256": "04dde799d4df1ba08268aef1a271ae81c94c8ea0c919fd8a9e24b8c82baa97b7",
+  "bytes": 14532
+ },
+ "wiki_res/1993.txt": {
+  "url": "https://en.wikipedia.org/wiki/1993_Australian_House_of_Representatives_election",
+  "sha256": "10deed5e55cbb914f47a915917303166fd1518a613b0224950744355eebb04a1",
+  "bytes": 11822
+ },
+ "wiki_res/1996.txt": {
+  "url": "https://en.wikipedia.org/wiki/1996_Australian_House_of_Representatives_election",
+  "sha256": "e1a5d205ec3dbe4a890a1b07bc2e261593a93170b43de9d987a64a30beff957e",
+  "bytes": 11465
+ },
+ "wiki_res/1998.txt": {
+  "url": "https://en.wikipedia.org/wiki/1998_Australian_House_of_Representatives_election",
+  "sha256": "461cbc3298621e2701aa70c2317bbf9b992cb4114117e1c32485383425626a4a",
+  "bytes": 12167
+ },
+ "wiki_res/2001.txt": {
+  "url": "https://en.wikipedia.org/wiki/2001_Australian_House_of_Representatives_election",
+  "sha256": "0f1c782162ba963c4e0b1dcb01015ac559d7986f11457eb203b9325de6a55fa7",
+  "bytes": 14363
+ },
  "wiki_valg/1949.txt": {
   "url": "https://en.wikipedia.org/wiki/1949_Australian_federal_election",
   "sha256": "11d4d37788f2726ac33ab203098058e937f444dd4f7252aac39fa21f80f432cc",

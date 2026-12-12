@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Australia · Preferansevalg og stemmeplikt</title>
-  <meta name="description" content="Valgene til Australias Representantenes hus 1949–2025: preferansevalg i enmannskretser, topartipreferert stemme (TPP), seter vunnet bakfra, stemmeplikt, Senatets STV, alle valgkretsene, kretskart 2004–2025 og simulator.">
+  <meta name="description" content="Valgene til Australias Representantenes hus 1949–2025: preferansevalg i enmannskretser, topartipreferert stemme (TPP), seter vunnet bakfra, stemmeplikt, Senatets STV, alle valgkretsene 1949–2025, kretskart 2004–2025 og simulator.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -45,7 +45,7 @@
       <div class="narrow">
         <div class="eyebrow"><a href="../../">Alle studier</a> · Australia · Representantenes hus 1949–2025 · <a href="../../sammenligning/">Sammenlign landene</a></div>
         <h1>Enmannskretser med rangering</h1>
-        <p class="lead muted">Australia velger Representantenes hus i enmannskretser, som Storbritannia, men velgerne rangerer alle kandidatene: 1, 2, 3 og så videre. Får ingen over halvparten av førstepreferansene, strykes den svakeste og stemmene går videre til neste valg på seddelen, helt til én kandidat har flertall. Det kalles preferansevalg (<em>preferential voting</em>, internasjonalt <em>instant-runoff</em>). Det er stemmeplikt, og nesten alle kretser ender som en duell mellom Labor og den liberal-nasjonale koalisjonen. Studien dekker alle 30 valg fra 1949 til 2025, og hver valgkrets med hele opptellingen og kart for de åtte valgene 2004–2025.</p>
+        <p class="lead muted">Australia velger Representantenes hus i enmannskretser, som Storbritannia, men velgerne rangerer alle kandidatene: 1, 2, 3 og så videre. Får ingen over halvparten av førstepreferansene, strykes den svakeste og stemmene går videre til neste valg på seddelen, helt til én kandidat har flertall. Det kalles preferansevalg (<em>preferential voting</em>, internasjonalt <em>instant-runoff</em>). Det er stemmeplikt, og nesten alle kretser ender som en duell mellom Labor og den liberal-nasjonale koalisjonen. Studien dekker alle 30 valg fra 1949 til 2025 med resultatet i hver valgkrets, og hele opptellingen og kart for de åtte valgene 2004–2025.</p>
       </div>
       <div class="kpis" id="hero-kpis"></div>
     </section>
@@ -134,7 +134,7 @@
             <div class="legend-row small" id="pref-legend"></div>
           </figure>
           <figure class="card fig">
-            <figcaption><h3>Kretser som ikke var Labor mot koalisjonen</h3><p class="small muted">Antall kretser der de to siste kandidatene i opptellingen ikke var én fra Labor og én fra koalisjonen, fordelt på hvem som vant.</p></figcaption>
+            <figcaption><h3>Kretser som ikke var Labor mot koalisjonen</h3><p class="small muted">Antall kretser der de to siste kandidatene i opptellingen ikke var én fra Labor og én fra koalisjonen, fordelt på hvem som vant. Figuren starter i 1984: før det mangler to-kandidat-tallene for mange kretser.</p></figcaption>
             <div id="nonclassic-chart"></div>
             <div class="legend-row small" id="nonclassic-legend"></div>
           </figure>
@@ -158,7 +158,7 @@
 
     <section class="section" id="kretser" aria-labelledby="krets-tittel">
       <div class="wrap">
-        <div class="eyebrow">Valgkretsene 2004–2025</div>
+        <div class="eyebrow">Valgkretsene 1949–2025</div>
         <h2 id="krets-tittel">Marginale og trygge kretser</h2>
         <p class="narrow muted">Australske valganalytikere ordner kretsene i en «pendel» etter vinnerens margin i to-kandidat-preferert stemme (TCP): prosentpoeng over 50. Under 6 poeng regnes som marginalt, 6–10 som ganske trygt og over 10 som trygt.</p>
         <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
@@ -242,7 +242,7 @@
       <div class="wrap">
         <div class="eyebrow">Hva om?</div>
         <h2 id="sim-tittel">Andre regler, samme stemmer</h2>
-        <p class="narrow muted">Simulatoren bruker førstepreferansene og kretsvinnerne fra hvert valg. «Flertallsvalg» og «forholdstallsvalg per delstat» krever kretsresultatene og finnes derfor bare for 2004–2025. «Flertallsvalg» gir kretsen til kandidaten med flest førstepreferanser, som i Storbritannia. Velgerne ville trolig ha stemt annerledes, og koalisjonspartiene ville sjelden ha stilt mot hverandre, så det er bare en pekepinn. «Forholdstallsvalg per delstat» fordeler like mange seter som delstaten har kretser, på førstepreferansene i delstaten. Uavhengige og samlegruppen «andre partier» får ingen seter ved forholdstallsvalg.</p>
+        <p class="narrow muted">Simulatoren bruker førstepreferansene og kretsvinnerne fra hvert valg. «Flertallsvalg» gir kretsen til kandidaten med flest førstepreferanser, som i Storbritannia. Velgerne ville trolig ha stemt annerledes, og koalisjonspartiene ville sjelden ha stilt mot hverandre, så det er bare en pekepinn. «Forholdstallsvalg per delstat» fordeler like mange seter som delstaten har kretser, på førstepreferansene i delstaten. Uavhengige og samlegruppen «andre partier» får ingen seter ved forholdstallsvalg.</p>
         <div class="sim-layout">
           <form class="card sim-controls" onsubmit="return false">
             <label>Valg <select id="sim-year"></select></label>
@@ -284,7 +284,8 @@
         <h3>Data</h3>
         <ul id="metode-data">
           <li><strong>Resultater 2004–2025:</strong> Australian Electoral Commission (AEC, CC BY 4.0), nedlastingene fra results.aec.gov.au: førstepreferanser for hver kandidat, to-kandidat-preferert og topartipreferert stemme per krets, hele opptellingen (<em>distribution of preferences</em>), manntall, valgdeltakelse, ugyldige stemmer, preferanseflyt per parti og senatsvalget.</li>
-          <li><strong>Resultater 1949–2001:</strong> Wikipedia (CC BY-SA), artikkelen om hvert valg: partienes førstepreferanser og seter, topartipreferert stemme, valgdeltakelse og ugyldige stemmer. For 1983–2001 viser artiklene partitabellen bare som utdrag fra en annen side, så førstepreferansene er hentet som prosentandeler fra stolpediagrammet og setene fra figuren over de valgte medlemmene (for 1983 og 1987 fra infoboksen). Kretsresultatene for disse valgene er ikke med: Wikipedia avviste den automatiske nedlastingen av sidene for hver krets («too many requests»). Kretsanalysene, kartet, opptellingene og Senatet gjelder derfor 2004–2025.</li>
+          <li><strong>Resultater 1949–2001:</strong> Wikipedia (CC BY-SA), artikkelen om hvert valg: partienes førstepreferanser og seter, topartipreferert stemme, valgdeltakelse og ugyldige stemmer. For 1983–2001 viser artiklene partitabellen bare som utdrag fra en annen side, så førstepreferansene er hentet som prosentandeler fra stolpediagrammet og setene fra figuren over de valgte medlemmene (for 1983 og 1987 fra infoboksen). </li>
+          <li><strong>Kretsresultater 1949–2001:</strong> Wikipedia (CC BY-SA), sidene «Electoral results for the Division of …» for hver krets: førstepreferanser for hver kandidat, to-kandidat-preferert og topartipreferert stemme der de er oppgitt, ugyldige stemmer og valgdeltakelse. Namadgi (ACT, 1996) er hentet fra artikkelen om kretsen. Dickson 1993 og Newcastle 1998 er hentet fra de utsatte valgene («supplementary elections») som ble holdt fordi en kandidat døde. Antallet kretser og vinnernes partier stemmer med det offisielle resultatet for hvert valg. Ett stemmetall er rettet: Labor-kandidaten i Farrer i 1951 fikk 16 744 stemmer, ikke 26 744 som på siden, ellers stemmer ikke summen med de gyldige stemmene. Pauline Hanson (Oxley 1996) regnes som uavhengig, fordi Liberal trakk nominasjonen hennes etter at stemmesedlene var trykket. For 1983–2001 er partienes førstepreferanser summen av kretsene. For 1949–1980 kommer landstallene fra valgartikkelen og avviker med under 0,8 prosent fra summen av kretsene. Før 1984 oppgir sidene sjelden to-kandidat-preferert stemme når vinneren fikk flertall på førstepreferansene, og da har kretsen ingen margin. Opptellingene, kartet og Senatet gjelder 2004–2025.</li>
           <li><strong>Kart:</strong> Australian Bureau of Statistics (CC BY 4.0), «Commonwealth Electoral Divisions» i ASGC 2004 og 2007 og ASGS 2011, 2016, 2018, 2021 og 2024. Grensene fra 2011 brukes for både 2010 og 2013; Sør-Australia fikk nye grenser før 2013-valget, så kartet er der omtrentlig det året. Små øyer langt fra fastlandet er utelatt.</li>
         </ul>
         <h3>Partier</h3>
