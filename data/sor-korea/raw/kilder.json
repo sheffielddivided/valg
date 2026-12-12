@@ -1,0 +1,932 @@
+{
+ "nec/19880426/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=19880426",
+  "sha256": "05517c5dc19b10176c95bfbc7cc6a20fd29425390fe472de7ab1606fa0250b92",
+  "bytes": 593
+ },
+ "nec/19880426/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "d6133b9bc7d1faaed4fba2efca444fae151895bd23ab8b2f6fb42f554ce849ef",
+  "bytes": 201439
+ },
+ "nec/19880426/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "810e9372047d46bb3831398c2d1b40cfe8619cff3eb349a284c376f7faac9b14",
+  "bytes": 101378
+ },
+ "nec/19880426/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "f9a5cb6d88b6764d7e9ac51aa4ddb6950174c238f394726d8faabe4434f31752",
+  "bytes": 78757
+ },
+ "nec/19880426/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "524e7497950a9f226917d8c7844bf921ac8b6685e2af696af94177acb46dc7ed",
+  "bytes": 79787
+ },
+ "nec/19880426/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "187312badc40be41b3a260b69a3e39c2142ea7162d0275b231a5f1ff9065f5db",
+  "bytes": 67926
+ },
+ "nec/19880426/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "878876e1cff49b54d253243e9a7110ecf52f4539b97f473f3d23ba82e35d1cc1",
+  "bytes": 176772
+ },
+ "nec/19880426/krets_4200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=4200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "930ce1c107e099e157ceb8cf620a1c98ea4737cc1599e492f326bff399837821",
+  "bytes": 124336
+ },
+ "nec/19880426/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "f5beb3f2ab2c6b114e081b10237e2fb7e98064b6e539ae81cb6f0063c0184f4b",
+  "bytes": 95509
+ },
+ "nec/19880426/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a1d4cda3aa3e9344e295e4976cec597a2c40aa387b23a94ead31e4914603f04b",
+  "bytes": 131631
+ },
+ "nec/19880426/krets_4500.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=4500&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "11b8d9d95dbb0d5fe44fee559748606e6d90419ac594323d85f587b98a2a4019",
+  "bytes": 116723
+ },
+ "nec/19880426/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "650e629f50d17e18260863ddc27e40bf8b73171163e2e25159a357c55cb9c263",
+  "bytes": 137064
+ },
+ "nec/19880426/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "7e819c97e32357c8d93154baf6bc77b8b7b50f5faf5bed5e43e3a12ee3cd3d48",
+  "bytes": 167998
+ },
+ "nec/19880426/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "4a8f9ec4fe60f8d2167c493b0e0e3e01b08d4d839e11d4766927597f401ef696",
+  "bytes": 153273
+ },
+ "nec/19880426/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19880426&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "4ba62a20c1e298a3b0cffa131400a98f99980507d8ce918ee38f62582e4b2424",
+  "bytes": 67377
+ },
+ "nec/19880426/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%2391&oldElectionType=0&electionType=2&electionName=19880426&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "2dbb84b509de5742727216f698431c6cae8d030d382fa276563ee13bef271018",
+  "bytes": 95526
+ },
+ "nec/19920324/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=19920324",
+  "sha256": "4ee2b89a00e151ddeccc52a9c626c926b7ef58a366be0b66a2b37809d7947c35",
+  "bytes": 632
+ },
+ "nec/19920324/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "de48498bde5c4897548b27b15f4cbf4f4ce571da99f11a7ca52950c1e2de22fb",
+  "bytes": 196249
+ },
+ "nec/19920324/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "24a069df44e24d40b2acb413027572b57abd81673a442d47e63dc1fef96b2349",
+  "bytes": 103753
+ },
+ "nec/19920324/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "2dd79988d82f0e58130a4f6fb74aa00bd5e23a0f8390161642b55984bbfaefa7",
+  "bytes": 86531
+ },
+ "nec/19920324/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "b4e2dde0e5332923919cf475bf529a27a6e64ed6494651ec55b4b3e81eb3aaef",
+  "bytes": 79667
+ },
+ "nec/19920324/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "213d30c6d46fbf2ec35f870f5147355256c0888c2b60b66ecd5686e5c06fef7b",
+  "bytes": 72801
+ },
+ "nec/19920324/krets_3000.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=3000&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "0088fe2896aea69ee304883c60fb6322a5f8d09fc8a5b3dc5e244bfe9b6cfeff",
+  "bytes": 76800
+ },
+ "nec/19920324/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "407b475c544f6aec474f0c2b12389b355827654d95f80065ec130965f2ecb4cd",
+  "bytes": 217614
+ },
+ "nec/19920324/krets_4200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=4200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "930078e02ec0f321ae5fd0a126cbec7184086af82ede6a59797861a1b6dd0713",
+  "bytes": 124856
+ },
+ "nec/19920324/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "0b2cbfe2d336b4b5b2a73400cd1c8f907239f2c9dab4d5caa2b6fa65b4693140",
+  "bytes": 101747
+ },
+ "nec/19920324/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "16ec526d94dea9ac42ec802ae75451e55a8b04f4155e49e11a562318b23d532d",
+  "bytes": 121097
+ },
+ "nec/19920324/krets_4500.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=4500&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "551e5a8af549c1673f1e33ebfec906af7a8b1292125861164b4858cae3732d50",
+  "bytes": 120626
+ },
+ "nec/19920324/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "856552803f6136f7284982cff7ed71892e71417e867770703217737e362a7e4b",
+  "bytes": 133945
+ },
+ "nec/19920324/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "bd98a0fd486362dd5930af57d88be805b2af2ac9607ffd7b9678bf0c0c6dd278",
+  "bytes": 170783
+ },
+ "nec/19920324/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "b088eccd5f3395c6360dd77ab5b733396091dcb60b2c5bfaeafcba40fbddb66c",
+  "bytes": 171664
+ },
+ "nec/19920324/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19920324&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a3eb47eee4369ffac3a623968115702c87c0a896542081cb6ee2e881a20e9920",
+  "bytes": 66359
+ },
+ "nec/19920324/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%2391&oldElectionType=0&electionType=2&electionName=19920324&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "f104020346ac70f1915fca9c28bd990013330e4d0a7ae534db3d5e3cfefa953a",
+  "bytes": 86491
+ },
+ "nec/19960411/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=19960411",
+  "sha256": "5e407dcd279770f1ecf44b86e61d7c8bfde66d3eb69d79301d3b56f2f482004e",
+  "bytes": 632
+ },
+ "nec/19960411/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a97e712fa0861cdd5b33fa86d7e2264e675407c5d10e2a5e90ebb673a4a1fdc6",
+  "bytes": 217130
+ },
+ "nec/19960411/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "400c5ca86659a47d51a039527530d17ebe00bc967126aeaf15639c6a85707a9e",
+  "bytes": 132164
+ },
+ "nec/19960411/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "10e37a3bfb980846f2c453292b194ddf710c11ce62d019c56babbab9c24a1fa1",
+  "bytes": 106769
+ },
+ "nec/19960411/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a2a9677c1b0a80d6a29fc620ac8cba89241915b311b0bff1340404ccb00cc1a4",
+  "bytes": 93340
+ },
+ "nec/19960411/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "235ef7a032759716df2bd73aac9c5e98a86eee1e937c8ebe86fd9e611fe107f4",
+  "bytes": 72889
+ },
+ "nec/19960411/krets_3000.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=3000&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "bb8be48ec12eb0dac3b698e51e0c284929ebb2979137d6076fd8cf1fb0106269",
+  "bytes": 80313
+ },
+ "nec/19960411/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "1455cd8873d91e28a48877f4dd8a63c8a6917e7040a9e27f3d23cab98f3dbe40",
+  "bytes": 214959
+ },
+ "nec/19960411/krets_4200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=4200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "9639220c79da54267760ac84cc4d4300f90513d9b83b491e5ee81cff64531064",
+  "bytes": 140367
+ },
+ "nec/19960411/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "bd220f4415b33c574df83a4dabb3c0ffbfc3144fd630c614a366f399b7ee8c2b",
+  "bytes": 97735
+ },
+ "nec/19960411/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "38e638e7bb2f1f97ccd8cce7f55a6b06d35c03b4acae0bb9e2133ef61785a64e",
+  "bytes": 121110
+ },
+ "nec/19960411/krets_4500.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=4500&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "96cec3fd967b62e0d6dd673301f8d104517845c7882a631e91a96ed430370b4f",
+  "bytes": 108669
+ },
+ "nec/19960411/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "92e3cb740f69adaca6f1e73d337e90a1ab11bc52a2a75c2791ea6a85ef96259d",
+  "bytes": 134838
+ },
+ "nec/19960411/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "c8fffd8349b070b7e8a3293860fd7abc93af4f08567fbad6473ba10c43da7637",
+  "bytes": 181149
+ },
+ "nec/19960411/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "5d151acccc0803b2c4b472e3673cd9f80eb7587d2b10871e839e0819823d852e",
+  "bytes": 164713
+ },
+ "nec/19960411/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=19960411&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "e0bf7411e3eca4b27d83aa8de7ca00ad8ebd873bbb471ffb42dccbcc5485fb4e",
+  "bytes": 68520
+ },
+ "nec/19960411/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%2391&oldElectionType=0&electionType=2&electionName=19960411&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "561b2168150517457fb954f8ffa85bb00db53e33a6d8d464b0c5838c4ccb608e",
+  "bytes": 78587
+ },
+ "nec/20000413/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=20000413",
+  "sha256": "3a84746eff250f340385fa23bc29ee8bc19623f8e528f775a3e8360368c4a776",
+  "bytes": 671
+ },
+ "nec/20000413/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "16556a86515b7d4a623c8944eb23263d62e716f1eb270635611bff5420bad50d",
+  "bytes": 210034
+ },
+ "nec/20000413/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a9d27d2c84d43d3ced8f6540c7ee4895be46f44a7e7d4a06c2b239511666a149",
+  "bytes": 111348
+ },
+ "nec/20000413/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "b32137b86722619b623e4c6db75f0b931448626019e4eb9b8f3cca20b0f222fe",
+  "bytes": 91471
+ },
+ "nec/20000413/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "1ab5643de7978a0b217c7cac427bb75d3a3fe02f3ddffec69c3392b2fdd5c16f",
+  "bytes": 92648
+ },
+ "nec/20000413/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "35f4bd05dbb9dca6a58b56436271d9e7e9a50178d42d2b8f3afd57bc46e5d1ef",
+  "bytes": 73919
+ },
+ "nec/20000413/krets_3000.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=3000&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "96dc49252857b42a1b2f663494a029679cc4136308565f7e2230159e55c3bd61",
+  "bytes": 74256
+ },
+ "nec/20000413/krets_3100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=3100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "b68444d74eafeb1d21674c428a1486a8d39dc03d09f488b731060d711612ebd1",
+  "bytes": 69039
+ },
+ "nec/20000413/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "1bba71d56a706b94c23a7840f13f64c46dbf7a2de8070d9b0de2a01a6f6305a3",
+  "bytes": 199799
+ },
+ "nec/20000413/krets_4200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=4200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "0b1cf7f416aebe9cdd99f4daaccce2bb2b95a2a9fcc55dc841f753aad2cb05be",
+  "bytes": 110480
+ },
+ "nec/20000413/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "65b477530c2e7b8beca80360dad83a73611d53613e1ed26763e30cfc947e2af8",
+  "bytes": 88944
+ },
+ "nec/20000413/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "40b401f3c9c5641e12fcd5c6fd0c3888141ea06bd0ae5339268adf998e7057a6",
+  "bytes": 120657
+ },
+ "nec/20000413/krets_4500.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=4500&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "e5956bc4d6cee5219e27477b03426982268c91195cc334a1c5b77f7e73c16a78",
+  "bytes": 104986
+ },
+ "nec/20000413/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a422f51c12b6123e5e5576ca65e29ce4ec1fe019cfa52cdb8ef20c6e1bd6bd56",
+  "bytes": 139939
+ },
+ "nec/20000413/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "d08c5c59effd19ab96cbee7f1744830c68c7171b0dbe42738fd887f28e55dcff",
+  "bytes": 135033
+ },
+ "nec/20000413/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "ea69d86335126be0d08ef73d3eab4e82d6ebbfb88fab19080e71501f385fb6fb",
+  "bytes": 124895
+ },
+ "nec/20000413/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20000413&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "c909b8458819d7a95a7a857925e642d9dd54241a1efd1b9eef2e91a9dc8b37bd",
+  "bytes": 66480
+ },
+ "nec/20000413/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%2391&oldElectionType=0&electionType=2&electionName=20000413&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "95d61a4f49aced3919b462d5bf98d595493912a78209586933aad692b3a8dfa2",
+  "bytes": 79192
+ },
+ "nec/20040415/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=20040415",
+  "sha256": "3a84746eff250f340385fa23bc29ee8bc19623f8e528f775a3e8360368c4a776",
+  "bytes": 671
+ },
+ "nec/20040415/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "e66c50b162f4b857acdcaafd89db74e50681cf204b813b93d876430da9b9c15d",
+  "bytes": 219578
+ },
+ "nec/20040415/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a6d55570e6677ed80a098c9e6f0bec388b1ccc04d0311f11bca3cbd381001257",
+  "bytes": 114451
+ },
+ "nec/20040415/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "ec3ed08ded0044719736b78c289feb102e588e03b27c61f786c2af22d545e45b",
+  "bytes": 94187
+ },
+ "nec/20040415/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "837d3c9733738cd4b2f0b701ed15d6daadcf5b158a998f33216e2e0e0a19e7b5",
+  "bytes": 96047
+ },
+ "nec/20040415/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "2c7c3af8be3790717fc9e299481c56310ecf095fd13891184173cbdb13447d22",
+  "bytes": 77204
+ },
+ "nec/20040415/krets_3000.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=3000&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "2cb8c72e8e8335fa3bd3f9797ab3d44e986cb2cf121a7a65b121ecae4b5dacde",
+  "bytes": 74331
+ },
+ "nec/20040415/krets_3100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=3100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "7dc40981e65d75b34352185289e46ad3440cb6e221c5fe6dd23c17261ee6a7ea",
+  "bytes": 72953
+ },
+ "nec/20040415/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "9ae3c65f074aa36befa47b6899c68720e96348fa099e5ea94df5eafc51f47651",
+  "bytes": 245837
+ },
+ "nec/20040415/krets_4200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=4200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "5ee7bc68bba1a1dfb9f35bd4a7dda15415859706d055a7ebd0a710be7dd66cba",
+  "bytes": 111555
+ },
+ "nec/20040415/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "769ecf7fc739a1f21d616cb0a4e8acd0da65c9b91fa05865a546bdf9b3d6c21b",
+  "bytes": 96188
+ },
+ "nec/20040415/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "6dc394ba44b90c87d28b0dac006220f62d1318c55349bb6b4fd23210da98b70a",
+  "bytes": 117584
+ },
+ "nec/20040415/krets_4500.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=4500&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "76b9e295673194ad289fe36b64f01d51d3657e7b65143d00427a8d52d8a29a9b",
+  "bytes": 117253
+ },
+ "nec/20040415/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "42d1867cab2b8718928f27acf4771523a567b7085d6f5b737bd25a9fbf33baa6",
+  "bytes": 129567
+ },
+ "nec/20040415/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "7483b67fd33c7c06d8ea1457f99c978e3269799a0a5c61310eaf59c0ec725cc8",
+  "bytes": 139698
+ },
+ "nec/20040415/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "baad2c2de35dbb1098063fc92cf40bc3304788b062eb499c8e8c588ce36053ae",
+  "bytes": 136858
+ },
+ "nec/20040415/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=0&electionType=2&electionName=20040415&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "da7f3cac79bce6e32a6efd5bfe9cf0ca9940ebd71836f1a8890cf32e37f56d6c",
+  "bytes": 67447
+ },
+ "nec/20040415/liste.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%237&oldElectionType=0&electionType=2&electionName=20040415&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "61f93893e8557db6d483dd2186ac17c7f84fc479cddccde8666806551a41e3da",
+  "bytes": 92867
+ },
+ "nec/20040415/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%2391&oldElectionType=0&electionType=2&electionName=20040415&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "dec3c8b43d210bd60e1138444e3842341196e833e5089fe97b3f44dae1d63b33",
+  "bytes": 84735
+ },
+ "nec/20080409/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=20080409",
+  "sha256": "9612450d4cd314a729f791c8b8c1a7b18254bf078de889aab119ee9173f27234",
+  "bytes": 683
+ },
+ "nec/20080409/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "ff9d66140b8cd8e5774f0029e64e19effe258111cd6ab47df3bd048491ee72ca",
+  "bytes": 201503
+ },
+ "nec/20080409/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "3db26bb0344638a2da335fddfa5a2995b11a0a08978db4fa29ede3b7527ed3a2",
+  "bytes": 110692
+ },
+ "nec/20080409/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a09d1c8d49fb406b1730cc691576b3d4d3746a49fce88e7b5c888a152ea87e90",
+  "bytes": 95938
+ },
+ "nec/20080409/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "c83f238c04ff61a6d66e43eda0d5ff5269280ee760c205ac8031bde547440fec",
+  "bytes": 98776
+ },
+ "nec/20080409/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "dc1b26e02955b10e028fa116d19e0b4d8f5172a7b3ca4184a67b62e99fa626a6",
+  "bytes": 78851
+ },
+ "nec/20080409/krets_3000.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=3000&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "f2c563a56b92bba32665b1c6a320b1f0545d901c141364c04db2c8ff7c6e79db",
+  "bytes": 73414
+ },
+ "nec/20080409/krets_3100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=3100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "64a431bc0b0ac75aad636765eaa996c2cc8240f683f15e80702d800a1d416d4c",
+  "bytes": 70711
+ },
+ "nec/20080409/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "73596e659ba7222cd5d20ec00d13f0f4b99d2fd72998be2d3ff80034261b68b3",
+  "bytes": 241799
+ },
+ "nec/20080409/krets_4200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=4200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a2e8221bf4f6c2c4abdfbf618e70d046d18bde37e674992977d523aab46909f5",
+  "bytes": 111915
+ },
+ "nec/20080409/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "65135eca85484cf3948c0b1b5c0387c28d8a5490c7efe9d89ac8f79735be52a7",
+  "bytes": 96703
+ },
+ "nec/20080409/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "70b216086e36d0b1fca84d3df67ca6f7ab3c3a31f0b9d153bd364ca2125c9fcd",
+  "bytes": 113708
+ },
+ "nec/20080409/krets_4500.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=4500&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "38c09c333bb970c79f4b1d0aa1ba3e0bfdf3873409759cb89325bbb0d4ca58ac",
+  "bytes": 110459
+ },
+ "nec/20080409/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a1ff3eee6b3dcec02dde0a4a4df25cfe041118a1fa7e78aa16596577c87792c3",
+  "bytes": 125193
+ },
+ "nec/20080409/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "e001c1ff130c8519b574846a5ef49b454568fe5fb49ba6d50fc76f98019ff8cf",
+  "bytes": 124203
+ },
+ "nec/20080409/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "6b0f07d13e985b0f64b5621b3bc073662858d38b4d2c814111db531bfa047269",
+  "bytes": 132569
+ },
+ "nec/20080409/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20080409&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "c7bf01b9348a7807ceebf288213d45c8aa2db2ba1dcf71b178ce1e4880ce58f5",
+  "bytes": 64785
+ },
+ "nec/20080409/liste.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%237&oldElectionType=1&electionType=2&electionName=20080409&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "d70d0e21446f919825256db7068e3ef968bf024d19e5545ad46650cf2c2c8667",
+  "bytes": 94649
+ },
+ "nec/20080409/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20080409&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "b4dc07308d50e0893f9bf64e82cdf0a7040ef09c5587d9908efc50b0eafd9cd4",
+  "bytes": 85813
+ },
+ "nec/20120411/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=20120411",
+  "sha256": "1dd05849e39cd829951709119bd8f5cccb87b37da35b077b8fa00e79cf8ab9b0",
+  "bytes": 728
+ },
+ "nec/20120411/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "924ae296f71bbd20d9a54fbb0a79fbc6f5f5d44c76359cdc26529ac9390c24e6",
+  "bytes": 206883
+ },
+ "nec/20120411/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "ead2c5bd3271db5ec7f5546b3161331c1f4c8c7392106444dd8abc540b92aae5",
+  "bytes": 110136
+ },
+ "nec/20120411/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "50ab3751348c6316df1e75db847b9fee0a76005a6431ed4de5219c5c4135b62b",
+  "bytes": 96544
+ },
+ "nec/20120411/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "ad3214434d0cb1d51b974889d9e1153d3b3ba88a46f0e52f0dfec20d76d0c17f",
+  "bytes": 92426
+ },
+ "nec/20120411/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "25cd39288c069c2080cf6aaf8b89d0b67b2cd6cd6a63e09858d0c54e3e756450",
+  "bytes": 81556
+ },
+ "nec/20120411/krets_3000.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=3000&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "0e97f51194db33c418675c54d24b0f26ff22d2d9480d690ce60f4930e0757bb4",
+  "bytes": 71917
+ },
+ "nec/20120411/krets_3100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=3100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "701ad7d3e5b3fbfd58e6b37ad7f7d2bf8cf0a242faf8b1430b0982b42d374863",
+  "bytes": 71722
+ },
+ "nec/20120411/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "7e269ff19fc7371f6e2a8c6a294bee3b4a1cfc888ca00c087b0bd780c271c09c",
+  "bytes": 217511
+ },
+ "nec/20120411/krets_4200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=4200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "2b6d615938ce2e5df7ce9de6a68183484b80706eeccef9934fda8d83bbeafc0d",
+  "bytes": 110178
+ },
+ "nec/20120411/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "33101553b80f622b1da6b789907fc2bba29d93d3c7d098778de420bf403add28",
+  "bytes": 90285
+ },
+ "nec/20120411/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "60e788f2b7e1e5515bb8b0b073521a046a5f0b31429cba5528be0edbfb804609",
+  "bytes": 112473
+ },
+ "nec/20120411/krets_4500.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=4500&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a8f11e2feb8bd909063b51427682b06ed5efa7258af0afc515500444e4c9edd3",
+  "bytes": 106423
+ },
+ "nec/20120411/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "95d60ec051b1a87e4085b9ecbcc85882f15a135e57fea3c2c3fec0dddee16454",
+  "bytes": 140776
+ },
+ "nec/20120411/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "937a289157bdca283b7d67c97644ce9297020cfe0662f3f7d7ee031760eebe0c",
+  "bytes": 129273
+ },
+ "nec/20120411/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "4d90e2901e3dad370d72cb6456375609c0eb9decd38a9e8c43f5c204c2378efb",
+  "bytes": 130723
+ },
+ "nec/20120411/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "125f89a41db42e19b98fdc8c38ee89afe1748ccaa5808bc5349cdbb21ba555d0",
+  "bytes": 63460
+ },
+ "nec/20120411/krets_5100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20120411&electionCode=2&cityCode=5100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a0b92d7731f741f0dde68ba9f750b345ee02650c08d278d09fa53b16eb840757",
+  "bytes": 59182
+ },
+ "nec/20120411/liste.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%237&oldElectionType=1&electionType=2&electionName=20120411&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "ffa3cf77b7f8cc1c54ba01a0f701892deb53a0bbebdac402c1c3017316592f01",
+  "bytes": 105292
+ },
+ "nec/20120411/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20120411&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "66cdba0356ed2a81a0a1fd615f49613f4ac3496ffdb06999d32bf2396a8aae09",
+  "bytes": 88109
+ },
+ "nec/20160413/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=20160413",
+  "sha256": "1dd05849e39cd829951709119bd8f5cccb87b37da35b077b8fa00e79cf8ab9b0",
+  "bytes": 728
+ },
+ "nec/20160413/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "fe936db6f47926e35cdfe8cd3261363e377627693630a42acd7be3540f2906a2",
+  "bytes": 229619
+ },
+ "nec/20160413/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "e0dbd3b5689527fa5fcc269e3bc8dbcbaecb2d1faef032f16bf6284d3157d0b2",
+  "bytes": 113698
+ },
+ "nec/20160413/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "ff304600cecb34dbe8801d6aef76344f9acd160b6b31531b134f335cae05e5ec",
+  "bytes": 90652
+ },
+ "nec/20160413/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "82ee3e5050104b512d7a87b9345e986c41ca885e17ba7706260997e7c1561bc5",
+  "bytes": 94084
+ },
+ "nec/20160413/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "6ee232f24504e1d4956970e2e4cfadb090d40d64b9f4076f914db1746742e479",
+  "bytes": 79164
+ },
+ "nec/20160413/krets_3000.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=3000&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "1976ba39af6f012991d244b365c7f8b2826c7a7ce62cfe3154f68f09f113ae06",
+  "bytes": 74584
+ },
+ "nec/20160413/krets_3100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=3100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "509b7d8650d8f6f6d7ad4b471fafb3454c967e5ce69767825514836e9129a7e2",
+  "bytes": 71737
+ },
+ "nec/20160413/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "534142c72278da63ddfc96e068e33b1efb5734b226cb886cb6d1401eb2b5ee8d",
+  "bytes": 226291
+ },
+ "nec/20160413/krets_4200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=4200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "07986c887718890be6379d03a254972485462465cd2bdc143867ccfeeda785bd",
+  "bytes": 100191
+ },
+ "nec/20160413/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "f70c8701fba1649d6d2185dc8d9b78fd9ca9f91f388376a5ef00f3b59cc2d5ef",
+  "bytes": 93104
+ },
+ "nec/20160413/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "572dac90d554e6881d6d2727973fd438f30c9b5e386d6e45acce98d8c3d96618",
+  "bytes": 106288
+ },
+ "nec/20160413/krets_4500.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=4500&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "e0412cf369c8ed0b5c6fe09b2380a075318d97778ab185b9a36693c806da02c8",
+  "bytes": 112934
+ },
+ "nec/20160413/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "59be2c82fc141446392e7dcbaa0da9150cc9b39c37bbcbc5b4eacbde1e3fd863",
+  "bytes": 130980
+ },
+ "nec/20160413/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "04f3504e9f94473f25a9098c89be69f6eb599d4a829b754b820bf2c112659866",
+  "bytes": 116644
+ },
+ "nec/20160413/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "9ce345d60285bf93e45102d5fc7da320749a9bad679978d2956533f86cc1d289",
+  "bytes": 115649
+ },
+ "nec/20160413/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "f8bb7b0ec93332a1139ae9a05ed78d2ec8d15ae0108d7ff9da5dcc85bb7a0180",
+  "bytes": 63427
+ },
+ "nec/20160413/krets_5100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=5100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "f3e62519f429ccf5ab40b87a23d600ead7c745ac96f8961fff603f80a9910289",
+  "bytes": 58974
+ },
+ "nec/20160413/liste.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%237&oldElectionType=1&electionType=2&electionName=20160413&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "d4969ca28783022436be601e1da075c577c6f983ef88ae5a359f511453f91c51",
+  "bytes": 106917
+ },
+ "nec/20160413/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20160413&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "f580252305ea97246d0a3beb02fc4fa515595f44dba4f854036d2feabb23d914",
+  "bytes": 83043
+ },
+ "nec/20200415/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=20200415",
+  "sha256": "1dd05849e39cd829951709119bd8f5cccb87b37da35b077b8fa00e79cf8ab9b0",
+  "bytes": 728
+ },
+ "nec/20200415/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "5d0b9f179df74b237172bb0607fac0232e9389a8c70d2e8b8b42a4f9413089b9",
+  "bytes": 240351
+ },
+ "nec/20200415/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "75d8d28270c3b30df72fda21c461ae49923def6d82c8bf55f6df24bc3497845b",
+  "bytes": 114714
+ },
+ "nec/20200415/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "1dfe9d302662ab5e59689f5cc7a07bd71212659d1cf7cbc57b9f444e947a60fa",
+  "bytes": 96900
+ },
+ "nec/20200415/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "6a13a2b06277c9af44eda4a42aedd5664734f810f5e2fc0f72f13f7bc718ff2c",
+  "bytes": 99464
+ },
+ "nec/20200415/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "ea4508fe285d702488c54142d092bb432b36e0ce58a906c7a09101ade7891c58",
+  "bytes": 82159
+ },
+ "nec/20200415/krets_3000.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=3000&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "6a12b276b4be91cc6610c31d25a378ad343eb2b6e300b876ed2fe9f8af3ed676",
+  "bytes": 74676
+ },
+ "nec/20200415/krets_3100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=3100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "b8303eceb26e5f860806e18ac3c45fc33d453bcf4343b6e306e9259e947331bf",
+  "bytes": 74433
+ },
+ "nec/20200415/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "9afb85854ce57abf710b43ea487fd60a39b090f9a17ec099292b9470190a6a25",
+  "bytes": 249934
+ },
+ "nec/20200415/krets_4200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "8fb3854783d64465de9715a93fab1d8c96c11389e80c50a656d6a658b223d701",
+  "bytes": 110252
+ },
+ "nec/20200415/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "c5ba144623a29390c7875a701df365e6c1d03f7d6bd2e93942bc82dc3d2963c2",
+  "bytes": 93494
+ },
+ "nec/20200415/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "97dc53ec79ad058c4db7d632840ee5c3f05efb7d21ed1ff529d4b4a9439047de",
+  "bytes": 110551
+ },
+ "nec/20200415/krets_4500.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4500&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a8b1c37cfc4bca623e3c136ff6c467538a9757937471dda8c7be084c422d05df",
+  "bytes": 109329
+ },
+ "nec/20200415/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "7b0c79f1375ac4522989b658fd83f267df3468315aa709cc1605568cd5801697",
+  "bytes": 130704
+ },
+ "nec/20200415/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "1187f12501cfbea21b23aee060fcabd3b469ade218125420953ab1c86d74ba47",
+  "bytes": 130198
+ },
+ "nec/20200415/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "e648297bd3c14081e752063aa0d01bd56669fcf459a114a0b86b676bd974aefd",
+  "bytes": 132006
+ },
+ "nec/20200415/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "b30911c52b50a3aee083a0dc3bade4a4e37d3da98647b6d0bcd29655b49f4592",
+  "bytes": 65441
+ },
+ "nec/20200415/krets_5100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=5100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "b9d57fe4c3c8c5dce6c79d023d29d26b77faef2ff2402ff19823a0c9bea7d5d4",
+  "bytes": 62081
+ },
+ "nec/20200415/liste.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%237&oldElectionType=1&electionType=2&electionName=20200415&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "60fd9eaebc1e2b26c625d12a014174d3860cc403eb60f7723ffcb8898fd33c55",
+  "bytes": 130349
+ },
+ "nec/20200415/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20200415&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "d381c1d11e6e52ecb252f9666d4d91ec1d8c90ab5ad444a46400ebd4deca4187",
+  "bytes": 84644
+ },
+ "nec/20240410/byer.json": {
+  "url": "http://info.nec.go.kr/bizcommon/selectbox/selectbox_cityCodeBySgJson_Old.json?electionId=0000000000&subElectionCode=2&electionCode=20240410",
+  "sha256": "91cd34aa6e8a4542e08d163218f0bdd9f2d149b5e6fe4b6516f1092e6bb006bd",
+  "bytes": 749
+ },
+ "nec/20240410/krets_1100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=1100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "6eff38364968887f4dd4a25b0bc1f3174ce0f3cd2edf411430185ab7bcf27824",
+  "bytes": 195966
+ },
+ "nec/20240410/krets_2600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=2600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "99affe0712449c466a8bc348fdb9d549f5060e2cc3a2c0a8b133314d64fbfc1c",
+  "bytes": 101186
+ },
+ "nec/20240410/krets_2700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=2700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "0133732264dfea8c7043f39e1fec941d94abc11bf25a108a8e264e449dcd8e49",
+  "bytes": 91287
+ },
+ "nec/20240410/krets_2800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=2800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a547bf2d78c54f52dcc81ea37178fbb7655ebcf4e122d1488c03d93b3ccb98f1",
+  "bytes": 97648
+ },
+ "nec/20240410/krets_2900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=2900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "e15e12bbd49b9e3ff399935c9a13161a1eeeacdea9c1e3cecd06445c7d4eec94",
+  "bytes": 78832
+ },
+ "nec/20240410/krets_3000.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=3000&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "fc0a4ac0d54cf68b854f552f813380b2a5067829952bba9789025544af0f317d",
+  "bytes": 72982
+ },
+ "nec/20240410/krets_3100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=3100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "2b2ff8663c0a741e83048b1a2ec8d815a3b6572e367cddb55ea57c62fe2344aa",
+  "bytes": 70416
+ },
+ "nec/20240410/krets_4100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=4100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "14b373f7a0908ac986705d9841c604dbd8fe5eed86936bab96ad0dd2afc1c1f4",
+  "bytes": 210816
+ },
+ "nec/20240410/krets_4300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=4300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "fee89e82d1cc97abcf09e9bcac5f9c06685f5457cc185054034eaf5ba01785f9",
+  "bytes": 90106
+ },
+ "nec/20240410/krets_4400.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=4400&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "7adc44ca1ead8dbf439b330993e64ce53240662ae391859a76a9b1f0ed0b24b3",
+  "bytes": 102194
+ },
+ "nec/20240410/krets_4600.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=4600&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "edd762a9d584d58d38d1e43cc4dae2af37b994f81a0b85f64055dd7c21fdce87",
+  "bytes": 121027
+ },
+ "nec/20240410/krets_4700.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=4700&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "b64c4ce534da67d996aeb62d55025af54864a778bd524b6975d54978d239588f",
+  "bytes": 121977
+ },
+ "nec/20240410/krets_4800.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=4800&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a46453a41e42bbdf37b9e312392c5374fb9b231235b1c524b37607a76632a62a",
+  "bytes": 110558
+ },
+ "nec/20240410/krets_4900.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=4900&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "a40762e5e3045e46cd11f4191fd61101234819681dac1b1d6a0f5b462025ae37",
+  "bytes": 62798
+ },
+ "nec/20240410/krets_5100.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=5100&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "ec5207c80b139f8047a9e035509c532388d1ecb3beecd57a819aee3f65570b11",
+  "bytes": 61526
+ },
+ "nec/20240410/krets_5200.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=5200&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "77dfa13abbc9448b7e098453153c470c24adbf07de9a42d849169dc630863337",
+  "bytes": 101660
+ },
+ "nec/20240410/krets_5300.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%232&oldElectionType=1&electionType=2&electionName=20240410&electionCode=2&cityCode=5300&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "fa914696746ea35834be02f1b3876e26c9214d1873c332afe548febc0ff3c69e",
+  "bytes": 101919
+ },
+ "nec/20240410/liste.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fvc%2Fvccp09.jsp&topMenuId=VC&secondMenuId=VCCP09&menuId=VCCP09&statementId=VCCP09_%237&oldElectionType=1&electionType=2&electionName=20240410&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&x=0&y=0",
+  "sha256": "13baebc0f83f4e310ae0c6afc77959b8d35eb5e5fd30fda3ea1b796c46aebe4c",
+  "bytes": 135198
+ },
+ "nec/20240410/listevalgte.html": {
+  "url": "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20240410&electionCode=7&cityCode=0&sggCityCode=-1&townCode=-1&sggTownCode=-1&proportionalRepresentationCode=-1&x=0&y=0",
+  "sha256": "07b86f9864c9eb7b971c904681c3201164a648774199822454347295074b7a0a",
+  "bytes": 83473
+ }
+}

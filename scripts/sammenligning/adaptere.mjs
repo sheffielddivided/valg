@@ -25,6 +25,8 @@ const periode = (perioder, år) => perioder.find((p) => år >= p.fra && år <= (
 // Effektiv terskel (Taagepera): 75 % / (M + 1), der M er gjennomsnittlig kretsstørrelse.
 // Med nasjonal utjevning eller én landsdekkende krets brukes den lovfestede grensen (eller én kvote).
 const taagepera = (seter, kretser) => 75 / (seter / kretser + 1);
+// Partier som vant kretsseter uten å stille liste, får 0 listestemmer (blandede systemer).
+const medNull = (stemmer, mandater) => ({ ...Object.fromEntries(Object.keys(mandater).map((k) => [k, 0])), ...stemmer });
 
 export const ADAPTERE = {
   // ---------------- Norden ----------------
@@ -287,6 +289,41 @@ export const ADAPTERE = {
       ],
       partier: meta(D.parties), andre: ["IND", "OTH"],
       valg: D.elections.map((e) => ({ id: e.id, år: e.year, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
+  // ---------------- Øst-Asia ----------------
+  158: () => {
+    const D = load("land/taiwan/data/taiwan.json");
+    return {
+      system: { type: "MIX", seter: 113, kretser: 76, metode: "Enmannskretser og landsliste (parallelt, Hare)", sperregrense: 5, utjevning: "ingen (parallelt system)", effektivTerskel: (79 / 113) * 37.5 + (34 / 113) * 5, tekst: "73 enmannskretser, 6 urfolksseter valgt med SNTV i to landsdekkende kretser og 34 listeseter fordelt med Hare blant partier over 5 %. Listesetene kompenserer ikke for kretsene. Effektiv terskel er et vektet snitt av de to delene." },
+      perioder: [
+        { fra: 1992, til: 2004, type: "MIX", tekst: "SNTV i flermannskretser, landsliste fordelt etter kretsstemmene" },
+        { fra: 2008, til: null, type: "MIX", tekst: "Enmannskretser og parallell landsliste (5 %)" },
+      ],
+      partier: meta(D.parties), andre: ["IND", "OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: medNull(e.votes, e.seats), mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
+  392: () => {
+    const D = load("land/japan/data/japan.json");
+    return {
+      system: { type: "MIX", seter: 465, kretser: 300, metode: "Enmannskretser og d'Hondt i 11 blokker (parallelt)", sperregrense: null, utjevning: "ingen (parallelt system)", effektivTerskel: (289 / 465) * 37.5 + (176 / 465) * taagepera(176, 11), tekst: "289 enmannskretser og 176 listeseter fordelt med d'Hondt i 11 regionale blokker, uten sperregrense. Listesetene kompenserer ikke for kretsene. Effektiv terskel er et vektet snitt av de to delene." },
+      perioder: [{ fra: 1996, til: null, type: "MIX", tekst: "Enmannskretser og parallelle listeblokker" }],
+      partier: meta(D.parties), andre: ["IND", "OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: medNull(e.votes, e.seats), mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
+  410: () => {
+    const D = load("land/sor-korea/data/sor-korea.json");
+    return {
+      system: { type: "MIX", seter: 300, kretser: 255, metode: "Enmannskretser og halvt kompenserende landsliste", sperregrense: 3, utjevning: "halvt kompenserende (omgått med satellittpartier)", effektivTerskel: (254 / 300) * 37.5 + (46 / 300) * 3, tekst: "254 enmannskretser og 46 listeseter. Et parti får halvparten av differansen mellom det listestemmene tilsier og kretssetene sine. 3 % eller 5 kretsseter. De store partiene stilte satellittpartier på listene i 2020 og 2024. Effektiv terskel er et vektet snitt av de to delene." },
+      perioder: [
+        { fra: 1988, til: 2000, type: "MIX", tekst: "Enmannskretser, nasjonale seter fordelt etter kretsresultatet" },
+        { fra: 2004, til: 2016, type: "MIX", tekst: "Enmannskretser og parallell landsliste (to stemmer)" },
+        { fra: 2020, til: null, type: "MIX", tekst: "Enmannskretser og halvt kompenserende landsliste" },
+      ],
+      partier: meta(D.parties), andre: ["IND", "OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: medNull(e.votes, e.seats), mandater: e.seats, deltakelse: e.turnout })),
     };
   },
 };

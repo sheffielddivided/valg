@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sør-Korea · Kretser, lister og satellittpartier</title>
+  <meta name="description" content="Valgene til Sør-Koreas nasjonalforsamling 1988–2024: enmannskretser og partilister, to stemmer fra 2004, den halvt kompenserende reformen og satellittpartiene i 2020 og 2024, regionale skiller, alle valgkretsene, kart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <link rel="stylesheet" href="../../assets/css/blandet.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#satellitter" class="hide-sm">Satellitter</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Sør-Korea · Nasjonalforsamlingen 1988–2024 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Kretser, lister og satellittpartier</h1>
+        <p class="lead muted">Sør-Korea velger nasjonalforsamlingen (국회) i to deler: de fleste i enmannskretser der den med flest stemmer vinner, og en mindre del fra partilister. I 1988–2000 hadde velgerne én stemme, og listesetene ble fordelt etter kretsresultatet. Fra 2004 har de hatt to. En reform i 2019 skulle gjøre listesetene delvis kompenserende, men de to store partiene stilte egne «satellittpartier» på listene og fikk beholde fordelen. Studien dekker alle ti valg 1988–2024 med resultatet for hver kandidat i hver valgkrets.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid" id="svar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Nasjonalforsamlingen</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: like mange seter fordelt med Sainte-Laguë på partistemmene i hele landet, uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Partistemmer og seter</h3><p class="small muted">Lys stolpe viser andelen av partistemmene, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til ren forholdstallsfordeling.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Partistemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Valgets to deler</h3><p class="small muted">Stemmeandel og seter i kretsene og på listene. Før 2004 fantes ingen egen listestemme.</p></figcaption>
+          <div class="table-wrap" id="tier-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1988–2024</div>
+        <h2 id="tid-tittel">To store partier og et skiftende sentrum</h2>
+        <p class="narrow muted">Partiene har skiftet navn mange ganger. Her er de konservative (fra Det demokratiske rettferdighetspartiet i 1988 til Folkemaktpartiet) og demokratene (fra Fredspartiet for demokrati til Det demokratiske partiet) samlet i hver sin linje. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="gD" aria-pressed="false">Gallagher i kretsene</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="enp" aria-pressed="false">Antall partier</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av partistemmene, kretsstemmene eller setene. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Partistemmer</button>
+              <button type="button" data-v="district" aria-pressed="false">Kretsstemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Kretsstemmer og kretsseter</h3><p class="small muted">Demokratene og de konservatives andel av stemmene og setene i enmannskretsene. Et lite forsprang i stemmer blir et stort forsprang i seter.</p></figcaption>
+          <div id="tier-chart" class="chart"></div>
+          <div class="legend-row small" id="tier-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="satellitter" aria-labelledby="sat-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Reformen i 2019</div>
+        <h2 id="sat-tittel">Satellittpartiene og regionene</h2>
+        <p class="narrow muted">Etter reformen i 2019 får et parti halvparten av differansen mellom det listestemmene tilsier og kretssetene det har vunnet. Et parti med mange kretsseter får derfor få eller ingen kompenserende seter. Både Demokratene og de konservative lot være å stille egen liste og ba velgerne stemme på et nytt parti uten kretsseter: Borgerplattformen og Fremtidens Korea-partiet i 2020, Den demokratiske alliansen og Folkets fremtid i 2024. Satellittene ble slått sammen med morpartiene etter valget.</p>
+        <figure class="card fig">
+          <figcaption><h3>Listesetene i 2020 og 2024</h3><p class="small muted">«Listeseter» er det offisielle resultatet. «Formelen» er setene regnet ut med valglovens formel slik partiene stilte. «Uten satellitter» er den samme formelen når satellittenes stemmer regnes til morpartiet. Uavhengige og partier uten liste beholder kretssetene sine.</p></figcaption>
+          <div class="table-wrap" id="sat-table"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Regionale høyborger</h3><p class="small muted">De konservatives andel av kretsstemmene (stiplet) og kretsene (heltrukket) i Yeongnam i sørøst (Busan, Daegu, Ulsan og Gyeongsang-provinsene), og demokratenes i Honam i sørvest (Gwangju og Jeolla-provinsene).</p></figcaption>
+          <div id="region-chart" class="chart"></div>
+          <div class="legend-row small" id="region-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1988–2024</div>
+        <h2 id="krets-tittel">Jevne kretser og trygge kretser</h2>
+        <p class="narrow muted">Kretsene tegnes om før hvert valg. Tallet har variert mellom 224 (1988) og 254 (2024).</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Marginene, <span class="dist-year">2024</span></h3><p class="small muted">Antall kretser etter vinnerens margin i prosentpoeng, fordelt på vinnerens parti.</p></figcaption>
+            <div id="maj-chart"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Kretsene, <span class="dist-year">2024</span></h3><p class="small muted" id="dist-desc"></p></figcaption>
+            <div class="table-wrap" id="dist-table" style="max-height: 420px; overflow-y: auto"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kart</div>
+        <h2 id="kart-tittel">Et land delt i øst og vest</h2>
+        <p class="narrow muted">Kartet viser provinsene og storbyene. Sejong ble egen by i 2012; før det hørte området til Sør-Chungcheong. Klikk på en provins for å se resultatet. Fra 2004 kan kartet også vise listestemmene.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg-stack">
+            <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+              <button type="button" data-v="seats" aria-pressed="true">Flest kretsseter</button>
+              <button type="button" data-v="list" aria-pressed="false">Størst parti</button>
+              <button type="button" data-v="duel" aria-pressed="false">Demokratene mot konservative</button>
+            </div>
+            <div class="seg" role="group" aria-label="Zoom" data-seg="mapzoom">
+              <button type="button" data-v="all" aria-pressed="true">Hele landet</button>
+              <button type="button" data-v="seoul" aria-pressed="false">Seoul-området</button>
+            </div>
+          </div>
+        </div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="map" style="aspect-ratio: 4 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en provins</h3><p class="small muted" id="map-sub">Klikk i kartet.</p></figcaption>
+            <div id="map-detail" class="table-wrap"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Andre regler, samme stemmer</h2>
+        <p class="narrow muted">Simulatoren bruker partistemmene og kretsvinnerne fra hvert valg, med satellittpartiene regnet til morpartiene. «Kompenserende» gjør listesetene til fulle utjevningsseter som i Tyskland: hele forsamlingen fordeles på partistemmene, og kretssetene trekkes fra. Partier som har vunnet flere kretser enn de har krav på, beholder dem (overheng). «Bare kretser» gir bare kretssetene. Uavhengige og samlegruppen «andre partier» får bare de setene de vant direkte.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Faktisk resultat</option>
+                <option value="mmp">Kompenserende (som Tyskland)</option>
+                <option value="pr">Rent forholdstallsvalg</option>
+                <option value="smd">Bare kretser</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="hare">Største brøk (Hare)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="dhondt">d'Hondt</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">ingen</output>
+              <input type="range" id="sim-thr" min="0" max="8" step="0.5" value="3">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1988–2024</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Resultater:</strong> Den nasjonale valgkommisjonen (중앙선거관리위원회, NEC), valgstatistikksystemet info.nec.go.kr: stemmene til hver kandidat i hver krets med manntall, frammøte og ugyldige stemmer, listestemmene per provins (fra 2004) og de valgte fra partilistene, for alle valg 1988–2024.</li>
+          <li><strong>Kart:</strong> Natural Earth (offentlig eie), første administrative nivå: provinsene og storbyene.</li>
+        </ul>
+        <h3>Partier</h3>
+        <ul>
+          <li><strong>Konservative:</strong> Det demokratiske rettferdighetspartiet (1988), Det demokratiske liberale partiet (1992), Det nye Korea-partiet (1996), Det store nasjonale partiet (2000–2008), Saenuri (2012–2016), Det forente fremtidspartiet (2020) og Folkemaktpartiet (2024), med satellittene Fremtidens Korea-partiet (2020) og Folkets fremtid (2024).</li>
+          <li><strong>Demokratene:</strong> Fredspartiet for demokrati (1988), Det demokratiske partiet (1992), Det nye folkekongresspartiet (1996), Millenniumdemokratene (2000), Uri-partiet (2004), Det forente demokratiske partiet (2008, 2012) og Det demokratiske partiet (2016–2024), med satellittene Borgerplattformen (2020) og Den demokratiske alliansen (2024). I 2004 var Millenniumdemokratene et lite parti etter at flertallet hadde brutt ut og dannet Uri-partiet. De regnes, sammen med Det forente demokratiske partiet (1996) og Det demokratiske folkepartiet (2000), som «mindre utbryterpartier».</li>
+          <li><strong>Venstrepartiene:</strong> Det demokratiske arbeiderpartiet (2004, 2008), Det forente progressive partiet (2012), Justispartiet (2016–2024) og Det progressive partiet (2024).</li>
+          <li>Partier med ett sete eller færre over hele perioden er samlet som «andre partier». Uavhengige er kandidater uten parti.</li>
+        </ul>
+        <h3>Mål</h3>
+        <ul>
+          <li>Partistemmene er listestemmene fra 2004 og summen av kretsstemmene før det. Gallagher-indeksen er regnet mellom partistemmene og alle setene. «Gallagher i kretsene» bruker bare kretsene.</li>
+          <li>Marginen er vinnerens andel minus andelen til nummer to, i prosent av de gyldige stemmene i kretsen.</li>
+          <li>Formelen for 2020 og 2024 er valglovens § 189: partier med minst 3 prosent av listestemmene eller fem kretsseter deltar. Uavhengige og kretsvinnere fra andre partier trekkes fra de 300 setene før fordelingen.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/sor-korea.test.mjs</code> kontrollerer setene per parti mot de offisielle tallene for alle ti valgene, at hver krets har én vinner, at kretsvinnerne og listesetene summerer til setene, at formelen fra 2019 gir de offisielle listesetene i 2020 og 2024, og at simulatoren gir riktig antall seter.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Den nasjonale valgkommisjonen i Sør-Korea (NEC), Natural Earth.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="sor-korea.js"></script>
+</body>
+</html>

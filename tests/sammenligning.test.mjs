@@ -20,7 +20,8 @@ assert.deepEqual(D, JSON.parse(JSON.stringify(bygg())), "sammenligning.json er u
 for (const l of D.land) {
   assert.ok(TYPER[l.system.type], `${l.navn}: ukjent systemtype`);
   assert.ok(l.system.effektivTerskel > 0 && l.system.effektivTerskel <= 50, `${l.navn}: terskel`);
-  assert.ok(l.valg.length >= 10, `${l.navn}: for få valg`);
+  // Japan (2009–2026) og Taiwan (1995–2024) har færre valg i de offisielle kildene enn de andre landene.
+  assert.ok(l.valg.length >= 7, `${l.navn}: for få valg`);
   assert.equal(l.perioder.at(-1).til, null, `${l.navn}: siste periode skal være åpen`);
   let forrige = 0;
   for (const e of l.valg) {

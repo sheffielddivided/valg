@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taiwan · Fra enkeltstemme til enmannskretser</title>
+  <meta name="description" content="Valgene til Taiwans lovgivende yuan 1995–2024: én stemme i flermannskretser (SNTV) fram til 2004, parallelt system med enmannskretser og partilister fra 2008, blå og grønn leir, alle valgkretsene, kart over fylkene og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <link rel="stylesheet" href="../../assets/css/blandet.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#leirene" class="hide-sm">Leirene</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Taiwan · Den lovgivende yuan 1995–2024 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Fra enkeltstemme til enmannskretser</h1>
+        <p class="lead muted">Fram til 2004 valgte Taiwan nasjonalforsamlingen sin, Den lovgivende yuan, i kretser med opptil 13 seter der hver velger bare hadde én stemme. Det kalles enkelt ikke-overførbar stemme (SNTV) og ble ellers brukt i Japan fram til 1993. I 2005 ble grunnloven endret: setene ble halvert til 113, og de fleste velges nå i enmannskretser, mens en tredjedel fordeles på partilister uavhengig av kretsene. Det er et parallelt system, ikke et kompenserende som i Tyskland. Studien dekker de ni valgene 1995–2024 med resultatet for hver kandidat i hver valgkrets.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid" id="svar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Den lovgivende yuan</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: like mange seter fordelt med Sainte-Laguë på partistemmene i hele landet, uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Partistemmer og seter</h3><p class="small muted">Lys stolpe viser andelen av partistemmene, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til ren forholdstallsfordeling.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Partistemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Valgets deler</h3><p class="small muted">Stemmeandel og seter i hver del av valget: kretsene, urfolkskretsene, landslisten og (før 2008) utlandssetene. Før 2008 fantes ingen egen listestemme; listesetene ble fordelt på kretsstemmene.</p></figcaption>
+          <div class="table-wrap" id="tier-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1995–2024</div>
+        <h2 id="tid-tittel">Reformen som gjorde valgene skjevere</h2>
+        <p class="narrow muted">Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="gD" aria-pressed="false">Gallagher i kretsene</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="enp" aria-pressed="false">Antall partier</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av partistemmene, kretsstemmene eller setene. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Partistemmer</button>
+              <button type="button" data-v="district" aria-pressed="false">Kretsstemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Kretsstemmer og kretsseter</h3><p class="small muted">DPP og KMT sin andel av stemmene og setene i de regionale kretsene. Med SNTV fulgte setene stemmene tett; med enmannskretser forsterkes forskjellen mellom de to partiene.</p></figcaption>
+          <div id="tier-chart" class="chart"></div>
+          <div class="legend-row small" id="tier-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="leirene" aria-labelledby="leir-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Blått og grønt</div>
+        <h2 id="leir-tittel">To leirer, mange partier</h2>
+        <p class="narrow muted">Taiwansk politikk er delt i to leirer etter synet på forholdet til Kina. Den blå leiren er KMT og partiene som har brutt ut av det: Det nye partiet (1993), Folkets første parti (2000) og Den ikke-partitilknyttede solidaritetsunionen. Den grønne leiren er DPP, Taiwans solidaritetsunion, Det nye kraftpartiet, Taiwans statsbyggingsparti og De grønne. Taiwans folkeparti (TPP), stiftet i 2019, regnes ikke til noen av leirene.</p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Leirenes stemmer og seter</h3><p class="small muted">Andel av partistemmene (stiplet) og setene (heltrukket).</p></figcaption>
+            <div id="camp-chart" class="chart"></div>
+            <div class="legend-row small" id="camp-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer som ikke valgte noen</h3><p class="small muted">Andelen av kretsstemmene, inkludert urfolkskretsene, som gikk til kandidater som tapte. Med SNTV kunne store partier miste seter ved å fordele stemmene dårlig på kandidatene sine. Med enmannskretser blir alle stemmene til andre enn vinneren bortkastet.</p></figcaption>
+            <div id="waste-chart" class="chart"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1995–2024</div>
+        <h2 id="krets-tittel">Fra 13 seter til ett</h2>
+        <p class="narrow muted">Før 2008 var hvert fylke og hver storby én eller flere kretser med mellom ett og 13 seter, og de som fikk flest stemmer ble valgt. Fra 2008 er landet delt i 73 enmannskretser. De seks urfolkssetene velges fortsatt med SNTV i to landsdekkende kretser (fjellurfolk og sletteurfolk).</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Kretsene, <span class="dist-year">2024</span></h3><p class="small muted">Enmannskretser: antall kretser etter vinnerens margin. Flermannskretser: antall kretser etter andelen av stemmene som gikk til kandidater som tapte. Fargen er vinnerens parti.</p></figcaption>
+            <div id="maj-chart"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Kretsene, <span class="dist-year">2024</span></h3><p class="small muted" id="dist-desc"></p></figcaption>
+            <div class="table-wrap" id="dist-table" style="max-height: 420px; overflow-y: auto"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kart</div>
+        <h2 id="kart-tittel">Nord er blått, sør er grønt</h2>
+        <p class="narrow muted">Kartet viser fylkene og de store byene. Kretsene følger fylkesgrensene, så resultatet i hvert fylke er summen av kretsene der. Lienchiang (Matsu) er ikke med i kartet. Klikk på et fylke for å se resultatet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg-stack">
+            <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+              <button type="button" data-v="seats" aria-pressed="true">Flest kretsseter</button>
+              <button type="button" data-v="list" aria-pressed="false">Størst parti</button>
+              <button type="button" data-v="duel" aria-pressed="false">DPP mot KMT</button>
+            </div>
+            <div class="seg" role="group" aria-label="Zoom" data-seg="mapzoom">
+              <button type="button" data-v="all" aria-pressed="true">Med øyene</button>
+              <button type="button" data-v="main" aria-pressed="false">Taiwan</button>
+              <button type="button" data-v="nord" aria-pressed="false">Taipei-området</button>
+            </div>
+          </div>
+        </div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="map" style="aspect-ratio: 4 / 5"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg et fylke</h3><p class="small muted" id="map-sub">Klikk i kartet.</p></figcaption>
+            <div id="map-detail" class="table-wrap"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Andre regler, samme stemmer</h2>
+        <p class="narrow muted">Simulatoren bruker partistemmene og kretsvinnerne fra hvert valg. «Kompenserende» gjør listesetene til utjevningsseter som i Tyskland og New Zealand: hele forsamlingen fordeles på partistemmene, og kretssetene trekkes fra. Partier som har vunnet flere kretser enn de har krav på, beholder dem (overheng). «Bare kretser» gir bare kretssetene. Uavhengige og samlegruppen «andre partier» får bare de setene de vant direkte.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Faktisk resultat</option>
+                <option value="mmp">Kompenserende (som Tyskland)</option>
+                <option value="pr">Rent forholdstallsvalg</option>
+                <option value="smd">Bare kretser</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="hare">Største brøk (Hare)</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="dhondt">d'Hondt</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">ingen</output>
+              <input type="range" id="sim-thr" min="0" max="8" step="0.5" value="5">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1995–2024</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Resultater:</strong> Den sentrale valgkommisjonen (中央選舉委員會, CEC), valgdatabasen på data.cec.gov.tw: kandidatene, partiene og stemmene i hver krets, partilistestemmene per fylke, manntall, frammøte og ugyldige stemmer for valgene i 1995, 1998, 2001, 2004, 2008, 2012, 2016, 2020 og 2024. Valget i 1992 finnes ikke i databasen.</li>
+          <li><strong>Landsliste og utlandsseter før 2008:</strong> Databasen har ikke fordelingen av disse setene. De er regnet ut etter reglene i valgloven: partiene med minst 5 prosent av kretsstemmene (regionale kretser og urfolkskretser) får seter etter største brøk. Resultatet stemmer med de offisielle setetallene for alle partiene.</li>
+          <li><strong>Kart:</strong> Natural Earth (offentlig eie), første administrative nivå. Kartet har dagens inndeling, der Taipei fylke er New Taipei og Taichung, Tainan og Kaohsiung er slått sammen med fylkene rundt. Før 2010 er by og fylke regnet sammen.</li>
+        </ul>
+        <h3>Partier</h3>
+        <ul>
+          <li>Partistemmene er listestemmene fra 2008. Før det hadde velgerne bare én stemme, og partistemmene er partienes kretsstemmer (regionale kretser og urfolkskretser).</li>
+          <li>Uavhengige er kandidater uten partitilknytning eller uten partiets nominasjon. Partier som aldri har fått mer enn ett sete, er samlet som «andre partier».</li>
+          <li>Blå leir: KMT, Det nye partiet, Folkets første parti og Den ikke-partitilknyttede solidaritetsunionen. Grønn leir: DPP, Taiwans solidaritetsunion, Det nye kraftpartiet, Taiwans statsbyggingsparti og De grønne.</li>
+        </ul>
+        <h3>Mål</h3>
+        <ul>
+          <li>Gallagher-indeksen er regnet mellom partistemmene og alle setene. «Gallagher i kretsene» bruker bare de regionale kretsene.</li>
+          <li>Marginen er vinnerens andel minus andelen til nummer to, i prosent av de gyldige stemmene i kretsen.</li>
+          <li>Effektivt antall partier er Laakso–Taagepera-indeksen. Uavhengige og andre partier telles som hver sin gruppe.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/taiwan.test.mjs</code> kontrollerer setene per parti mot de offisielle tallene for alle ni valgene, at kretsvinnerne summerer til kretssetene, at simulatoren gir riktig antall seter, og at kartet har alle fylkene som har kretser.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Den sentrale valgkommisjonen i Taiwan (CEC), Natural Earth.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="taiwan.js"></script>
+</body>
+</html>

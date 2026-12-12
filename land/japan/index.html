@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Japan · Kretser, blokker og skred</title>
+  <meta name="description" content="Valgene til Japans underhus 2009–2026: 289 enmannskretser og 176 listeseter i elleve blokker, parallelt system, LDPs skredseire, seter tapt fordi listene var tomme, alle valgkretsene, kart over prefekturene og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <link rel="stylesheet" href="../../assets/css/blandet.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#blokkene" class="hide-sm">Blokkene</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Japan · Underhuset 2009–2026 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Kretser, blokker og skred</h1>
+        <p class="lead muted">Japans underhus (衆議院) har 465 medlemmer. 289 velges i enmannskretser der den med flest stemmer vinner, og 176 fra partilister i elleve regionale blokker. Velgerne har to stemmer, og de to delene telles hver for seg. Systemet gir store utslag: Demokratene vant et skred i 2009, LDP tok makten tilbake i 2012, mistet flertallet i 2024 og vant sitt største flertall i 2026. Studien dekker de sju valgene 2009–2026 med resultatet for hver kandidat i hver valgkrets.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid" id="svar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2026</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Underhuset</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: like mange seter fordelt med Sainte-Laguë på listestemmene i hele landet, uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Listestemmer og seter</h3><p class="small muted">Lys stolpe viser andelen av listestemmene, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til ren forholdstallsfordeling.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Listestemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Valgets to deler</h3><p class="small muted">Stemmeandel og seter i kretsene og på listene.</p></figcaption>
+          <div class="table-wrap" id="tier-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 2009–2026</div>
+        <h2 id="tid-tittel">Skred i begge retninger</h2>
+        <p class="narrow muted">Demokratene (DPJ) ble splittet i 2017. Her følger linjen Det konstitusjonelle demokratiske partiet (CDP) fra 2017; i 2026 stilte CDP og Komeito sammen som Sentrumsreformalliansen. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="gD" aria-pressed="false">Gallagher i kretsene</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="enp" aria-pressed="false">Antall partier</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av listestemmene, kretsstemmene eller setene. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Listestemmer</button>
+              <button type="button" data-v="district" aria-pressed="false">Kretsstemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Kretsstemmer og kretsseter</h3><p class="small muted">LDP og demokratenes andel av stemmene og setene i enmannskretsene.</p></figcaption>
+          <div id="tier-chart" class="chart"></div>
+          <div class="legend-row small" id="tier-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Regjeringsblokken</h3><p class="small muted">LDP og Komeito styrte sammen fra 2012 til 2025. Komeito gikk ut av regjeringen i 2025, og LDP styrte med støtte fra Ishin ved valget i 2026. Andel av listestemmene (stiplet) og setene (heltrukket).</p></figcaption>
+          <div id="gov-chart" class="chart"></div>
+          <div class="legend-row small" id="gov-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="blokkene" aria-labelledby="blokk-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Listeblokkene</div>
+        <h2 id="blokk-tittel">Elleve blokker og tomme lister</h2>
+        <p class="narrow muted">Listesetene fordeles med d'Hondt i hver av de elleve blokkene, fra 6 seter i Shikoku til 28 i Kinki. Partiene kan sette kretskandidatene sine på listen, og de som vinner kretsen, strykes. Vinner et parti mange kretser, kan listen bli tom, og setene går da til andre partier.</p>
+        <figure class="card fig">
+          <figcaption><h3>Seter som gikk videre</h3><p class="small muted">Forskjellen mellom de offisielle listesetene og en ren d'Hondt-fordeling på listestemmene i hver blokk.</p></figcaption>
+          <div class="table-wrap" id="lost-table"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Listesetene per blokk</h3><p class="small muted">Offisielle listeseter. Tall i parentes er d'Hondt-fordelingen når den er annerledes.</p></figcaption>
+            <label class="kom-search">Valg <select id="block-year"></select></label>
+          </div>
+          <div class="table-wrap" id="block-table"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 2009–2026</div>
+        <h2 id="krets-tittel">Jevne kretser og trygge kretser</h2>
+        <p class="narrow muted">Antallet kretser ble redusert fra 300 til 295 i 2014 og til 289 i 2017, og grensene ble tegnet om før valget i 2024.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Marginene, <span class="dist-year">2026</span></h3><p class="small muted">Antall kretser etter vinnerens margin i prosentpoeng, fordelt på vinnerens parti.</p></figcaption>
+            <div id="maj-chart"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Kretsene, <span class="dist-year">2026</span></h3><p class="small muted" id="dist-desc"></p></figcaption>
+            <div class="table-wrap" id="dist-table" style="max-height: 420px; overflow-y: auto"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kart</div>
+        <h2 id="kart-tittel">Prefekturene</h2>
+        <p class="narrow muted">Kartet viser de 47 prefekturene. Kretsene ligger innenfor prefekturgrensene. Klikk på en prefektur for å se resultatet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg-stack">
+            <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+              <button type="button" data-v="seats" aria-pressed="true">Flest kretsseter</button>
+              <button type="button" data-v="list" aria-pressed="false">Størst parti</button>
+              <button type="button" data-v="duel" aria-pressed="false">LDP mot største opposisjonsparti</button>
+            </div>
+            <div class="seg" role="group" aria-label="Zoom" data-seg="mapzoom">
+              <button type="button" data-v="all" aria-pressed="true">Hele landet</button>
+              <button type="button" data-v="main" aria-pressed="false">Uten Okinawa</button>
+              <button type="button" data-v="kanto" aria-pressed="false">Kanto</button>
+              <button type="button" data-v="kansai" aria-pressed="false">Kansai</button>
+            </div>
+          </div>
+        </div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="map" style="aspect-ratio: 1 / 1"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en prefektur</h3><p class="small muted" id="map-sub">Klikk i kartet.</p></figcaption>
+            <div id="map-detail" class="table-wrap"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Andre regler, samme stemmer</h2>
+        <p class="narrow muted">Simulatoren bruker listestemmene og kretsvinnerne fra hvert valg. «Kompenserende» gjør listesetene til utjevningsseter som i Tyskland: hele forsamlingen fordeles på listestemmene i hele landet, og kretssetene trekkes fra. Partier som har vunnet flere kretser enn de har krav på, beholder dem (overheng). «Bare kretser» gir bare kretssetene. Uavhengige og samlegruppen «andre partier» får bare de setene de vant direkte.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Faktisk resultat</option>
+                <option value="mmp">Kompenserende (som Tyskland)</option>
+                <option value="pr">Rent forholdstallsvalg</option>
+                <option value="smd">Bare kretser</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="hare">Største brøk (Hare)</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">ingen</output>
+              <input type="range" id="sim-thr" min="0" max="8" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 2009–2026</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og med det faktiske resultatet (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Resultater:</strong> Innenriks- og kommunikasjonsdepartementet (総務省, MIC), «衆議院議員総選挙・最高裁判所裁判官国民審査結果調» for det 45. til det 51. valget: stemmene til hver kandidat per kommune og krets, partienes listestemmer per prefektur, de valgte per parti og prefektur, fordelingen av listesetene i hver blokk, og manntall og frammøte per prefektur. MIC har ikke tabeller på nett for valgene før 2005, og kandidattabellen for 2005 er en PDF uten tegnkoding, så studien starter i 2009.</li>
+          <li><strong>Rettelser:</strong> I tre kretser stemmer ikke kommunefilene med MICs tabell over de valgte. I 2017 står Genba Kōichirō (Fukushima 3) som demokrat, men han stilte som uavhengig, og i Shiga 3 står stemmetallene under feil kandidat (vinneren var Takemura Nobuhide, LDP). I 2021 er partiene byttet for de to kandidatene i Yamagata 2. Disse er rettet. Etter rettelsene stemmer kretsvinnerne med MICs tabell for hver prefektur, og setene per parti med det offisielle resultatet.</li>
+          <li><strong>Kart:</strong> Natural Earth (offentlig eie), første administrative nivå: de 47 prefekturene.</li>
+        </ul>
+        <h3>Partier</h3>
+        <ul>
+          <li><strong>Demokratene:</strong> Det demokratiske partiet (DPJ, 2009–2014) og Det konstitusjonelle demokratiske partiet (CDP, 2017–2024). I 2017 stilte mange tidligere DPJ-politikere for Håpets parti (Kibō) eller som uavhengige. I 2026 stilte CDP og Komeito sammen som Sentrumsreformalliansen, som er vist for seg.</li>
+          <li><strong>Ishin:</strong> Det japanske gjenreisningspartiet (2012), Gjenreisningspartiet (2014) og Nippon Ishin (2017–).</li>
+          <li>Partier som ikke er nevnt i forklaringen, er samlet som «andre partier». Uavhengige er kandidater uten parti.</li>
+        </ul>
+        <h3>Mål</h3>
+        <ul>
+          <li>Gallagher-indeksen er regnet mellom listestemmene og alle setene. «Gallagher i kretsene» bruker bare kretsene.</li>
+          <li>Marginen er vinnerens andel minus andelen til nummer to, i prosent av de gyldige stemmene i kretsen.</li>
+          <li>Setene som gikk videre fra tomme lister, er forskjellen mellom de offisielle listesetene og en d'Hondt-fordeling på listestemmene i hver blokk.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/japan.test.mjs</code> kontrollerer setene per parti mot de offisielle tallene for alle sju valgene, at hver krets har én vinner med flest stemmer, at kretsvinnerne og listesetene summerer til setene, at listesetene per blokk summerer til blokkenes størrelse, og at simulatoren gir riktig antall seter.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Innenriks- og kommunikasjonsdepartementet i Japan (MIC), Natural Earth.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="japan.js"></script>
+</body>
+</html>

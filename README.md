@@ -19,6 +19,9 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
 | `land/australia/` | Valg til Representantenes hus 1949–2025: preferansevalg i enmannskretser, førstepreferanser og seter for alle 30 valg, topartipreferert stemme og de fem valgene der taperen dannet regjering, stemmeplikt og valgdeltakelse, kretser avgjort på preferanser og vunnet bakfra, preferanseflyt og hele opptellingen per krets 2004–2025, kretskart 2004–2025, Senatet (STV) mot huset og simulator (flertallsvalg, forholdstall per delstat og i hele landet). |
 | `land/new-zealand/` | Valg til Representantenes hus 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og MMP fra 1996, stemmer og seter for alle 30 valg, hver valgkrets med vinner og flertall, sperregrensen og hale-regelen (ett kretssete), overheng, splittede stemmer, Māori-kretsene, kretskart 2008–2023 og simulator (MMP på FPP-valgene og omvendt). |
+| `land/taiwan/` | Valg til Den lovgivende yuan 1995–2024: overgangen fra SNTV i flermannskretser til parallelt system med enmannskretser i 2008, stemmer og seter for alle 9 valg, blå og grønn leir, stemmer bak tapende kandidater, kretskart per fylke og simulator (parallelt, kompenserende, rent forholdstall og flertallsvalg). |
+| `land/japan/` | Valg til Underhuset 2009–2026: parallelt system med 289–300 enmannskretser og 11 listeblokker med d'Hondt, stemmer og seter for alle 7 valg, regjeringsblokkens bonus, listeseter partiene mistet fordi lista var tom, blokkene, prefekturkart og simulator. |
+| `land/sor-korea/` | Valg til nasjonalforsamlingen 1988–2024: enmannskretser med listetillegg, den halvkompenserende formelen fra 2020 og satellittpartiene som tømte den, stemmer og seter for alle 10 valg, regionale bastioner (Yeongnam og Honam), provinskart og simulator. |
 | `sammenligning/` | Valgsystemene i alle landstudiene side om side: Gallagher-indeks, effektivt antall partier, setebonus til største parti, stemmer uten sete og valgdeltakelse ved siste valg og over tid, effektiv terskel, skapte flertall og «feil vinner», og en oversikt over systemene. |
 | `prognose/frankrike-2027/` | Kommende valg: presidentvalget i Frankrike 2027. Vektet snitt av meningsmålingene for første og andre runde (med alle kandidatoppsett), Polymarket-kursene med historikk og en sammenligning av de to. Oppdateres daglig av GitHub Actions. |
 | `prognose/usa-2028/` | Kommende valg: presidentvalget i USA 2028. Prognosemodell som simulerer valgmannskollegiet fra målingssnittet av tenkte oppgjør, resultatene per delstat i 2020 og 2024 og nominasjonskursene på Polymarket, med snitt for primærvalgene og sammenligning med markedet. Oppdateres daglig av GitHub Actions. |
@@ -321,9 +324,53 @@ node tests/new-zealand.test.mjs
 
 Testen sjekker antall seter, kretser og Māori-kretser i hvert valg, at kretsvinnerne summerer til setene (FPP) eller kretssetene (MMP), de offisielle setetallene per parti, at MMP-reglene gjenskaper setene for alle valgene 1996–2023 og at kartet har alle kretsene.
 
+## Data for Taiwan
+
+Valgene til Den lovgivende yuan 1995–2024 er fra Central Election Commission (中央選舉委員會, Open Government Data License, Taiwan 1.0), arkivet `votedata.zip` på data.cec.gov.tw med stemmene per stemmested. Skriptet summerer kandidatstemmene per valgkrets (flermannskretser med SNTV til og med 2004, enmannskretser fra 2008, pluss urfolkskretsene) og partistemmene per fylke. Før 2008 ble listesetene fordelt etter kandidatstemmene, fra 2008 etter den egne partistemmen med 5 % sperregrense og Hare. Valget i 1992 finnes ikke i arkivet. Fylkesgrensene er fra Natural Earth 10m admin-1 (fritt i offentlig eie).
+
+```bash
+python3 scripts/taiwan/hent_data.py
+python3 scripts/kart/hent_naturalearth.py
+python3 scripts/taiwan/bygg_data.py
+cd scripts/kart && npm run taiwan && cd ../..
+node tests/taiwan.test.mjs
+```
+
+Testen sjekker setene per parti mot de offisielle tallene, at krets-, urfolks- og listesetene summerer til setene, at hver krets har riktig antall valgte, at simulatoren gir riktig antall seter og at kartet har alle fylkene med kretser.
+
+## Data for Japan
+
+Valgene til Underhuset 2009–2026 er fra Ministry of Internal Affairs and Communications (総務省), tabellene på soumu.go.jp: kretsvalget per prefektur og krets, listevalget per prefektur og blokk, samt sammendragene over valgte per parti, listesetene med rekkefølge og valgdeltakelsen. Tabellene for valgene før 2009 er ikke på nett i maskinlesbar form. Partiene slås sammen etter navn (se `PARTIER` i `bygg_data.py`), og tre kjente feil i tabellene er rettet (`RETTELSER`). Kretsvinnerne stemmer med MICs tabell per prefektur, bortsett fra Aichi 2024, der MIC fører Det konservative partiet som «andre». Prefekturgrensene er fra Natural Earth (Ogasawara og de fjerne øyene er utelatt).
+
+```bash
+python3 scripts/japan/hent_data.py
+python3 scripts/kart/hent_naturalearth.py
+python3 scripts/japan/bygg_data.py
+cd scripts/kart && npm run japan && cd ../..
+node tests/japan.test.mjs
+```
+
+Testen sjekker setene per parti mot de offisielle tallene, antall kretser og listeseter, at hver krets har én vinner med flest stemmer, at kretsvinnerne og blokkene summerer til setene, at alle 47 prefekturene har listestemmer, at simulatoren gir riktig antall seter og at kartet har alle prefekturene.
+
+## Data for Sør-Korea
+
+Valgene til nasjonalforsamlingen 1988–2024 er fra National Election Commission (중앙선거관리위원회), valgstatistikken på info.nec.go.kr: kandidatstemmene per krets, partistemmene per provins (fra 2004) og de valgte fra listene. Satellittpartiene i 2020 og 2024 er slått sammen med morpartiene i analysen; siden viser også de faktiske navnene. Én krets i 2016 (Tongyeong-Goseong) hadde bare én kandidat og ble avgjort uten valg. Den halvkompenserende formelen fra 2020 (valgloven § 189) er implementert i `assets/js/blandetsystem.js` og gjenskaper de offisielle listesetene i 2020 og 2024. Provinsgrensene er fra Natural Earth.
+
+```bash
+python3 scripts/sor-korea/hent_data.py
+python3 scripts/kart/hent_naturalearth.py
+python3 scripts/sor-korea/bygg_data.py
+cd scripts/kart && npm run sor-korea && cd ../..
+node tests/sor-korea.test.mjs
+```
+
+Testen sjekker setene per parti mot de offisielle tallene, antall kretser, at hver krets har én vinner med flest stemmer, at krets- og listesetene summerer til setene, at formelen gir de offisielle listesetene, at simulatoren gir riktig antall seter og at kartet har alle provinsene med kretser.
+
+Felles for de tre landene er motoren `assets/js/blandet.js`, som tegner sidene ut fra en konfigurasjon per land, og `assets/js/blandetsystem.js` med parallell- og kompensasjonsreglene.
+
 ## Kartet
 
-`assets/geo/verden.json` er et forenklet utsnitt av Natural Earth (world-atlas 50m), og `assets/geo/oseania.json` er Australia og New Zealand til innfeltet på forsidekartet. Bygg dem på nytt med:
+`assets/geo/verden.json` er et forenklet utsnitt av Natural Earth (world-atlas 50m), `assets/geo/oseania.json` er Australia og New Zealand til innfeltet på forsidekartet, og `assets/geo/ostasia.json` er Japan, Sør-Korea og Taiwan med nabolandene til det andre innfeltet (`npm run ostasia`). Bygg dem på nytt med:
 
 ```bash
 cd scripts/kart && npm install && npm run bygg

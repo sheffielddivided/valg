@@ -34,3 +34,9 @@ data/australia/raw/wiki_div/
 data/australia/raw/kart/
 data/australia/raw/wiki_res/
 data/australia/raw/wiki_ekstra/
+data/taiwan/raw/votedata.zip
+data/taiwan/raw/cec/
+data/japan/raw/soumu/
+data/sor-korea/raw/nec/
+data/ne/raw/*
+!data/ne/raw/kilder.json

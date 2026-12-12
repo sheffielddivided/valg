@@ -239,6 +239,42 @@
         "Stemmeplikt",
         "STV i Senatet"
       ]
+    },
+    {
+      "id": "392",
+      "navn": "Japan",
+      "url": "land/japan/",
+      "periode": "2009–2026",
+      "ingress": "Japan velger underhuset i 289 enmannskretser og 176 listeseter som fordeles uavhengig av kretsene. Hvorfor svinger setene så kraftig, hvorfor mistet LDP 14 listeseter i 2026 fordi listene var tomme, og hva ville et kompenserende system gitt?",
+      "tags": [
+        "Parallelt system",
+        "Enmannskretser",
+        "Listeblokker"
+      ]
+    },
+    {
+      "id": "410",
+      "navn": "Sør-Korea",
+      "url": "land/sor-korea/",
+      "periode": "1988–2024",
+      "ingress": "Sør-Korea velger de fleste i enmannskretser og resten fra partilister. Hvordan omgikk de store partiene reformen i 2019 med satellittpartier, og hvor dypt er skillet mellom øst og vest?",
+      "tags": [
+        "Parallelt system",
+        "Satellittpartier",
+        "Regionale skiller"
+      ]
+    },
+    {
+      "id": "158",
+      "navn": "Taiwan",
+      "url": "land/taiwan/",
+      "periode": "1995–2024",
+      "ingress": "Taiwan gikk i 2008 fra én stemme i flermannskretser (SNTV) til enmannskretser og en parallell partiliste. Hvor mye skjevere ble valgene, og hvordan fordeler setene seg mellom den blå og den grønne leiren?",
+      "tags": [
+        "SNTV",
+        "Parallelt system",
+        "Blå og grønn leir"
+      ]
     }
   ]
 }

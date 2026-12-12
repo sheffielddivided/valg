@@ -1,0 +1,3152 @@
+{
+ "soumu/45/deltakelse.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000037612.xls",
+  "sha256": "a63e4e0190c806d7bc9e9998b65b0fa073f46ae5c4feec58e05e55d7db9dd7b1",
+  "bytes": 29696
+ },
+ "soumu/45/index.html": {
+  "url": "https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin45/index.html",
+  "sha256": "e908ba3a8885601b0042ad9df09d9879843a7f66617ce9b71da55d511f11e3cf",
+  "bytes": 42122
+ },
+ "soumu/45/listeseter.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000037639.xls",
+  "sha256": "f60f3faa8cd75f902989cdc7cc940802eb56f14b344d7943cdbf43f9d8d56d65",
+  "bytes": 135168
+ },
+ "soumu/45/partistemmer.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000037629.xls",
+  "sha256": "375c255ab86dd0ce6f02bd0a0843517179c72473fdd9c1788aac4a2e4635ec10",
+  "bytes": 19968
+ },
+ "soumu/45/pr_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697983.xls",
+  "sha256": "26049e524b0086dcfddb9da46d002904deea3bb75f1e1ef87162cd546484c6a7",
+  "bytes": 76800
+ },
+ "soumu/45/pr_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697985.xls",
+  "sha256": "10af321ba3ed10d4aea0bdb7af09266b21173f4ef94d4ec4adf5e8133047607a",
+  "bytes": 39936
+ },
+ "soumu/45/pr_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697987.xls",
+  "sha256": "22dcb98d77073d0705150f3a45547fe593bc254778d2816f4b7601fa54adfcfb",
+  "bytes": 38912
+ },
+ "soumu/45/pr_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697989.xls",
+  "sha256": "c54115c3b67a9f276ee37c3b3ec01198edfd5a5383810f05e5c0aefa2048b9b2",
+  "bytes": 39936
+ },
+ "soumu/45/pr_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697991.xls",
+  "sha256": "9503b099cd83f142407b03459982ad56f91ffe0ec865eecd115acb77fd6656fb",
+  "bytes": 38400
+ },
+ "soumu/45/pr_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697993.xls",
+  "sha256": "bfe7231d7cdba59a91cc0f5aefa605298e18e76e7b98559b46076fc004f2f015",
+  "bytes": 39424
+ },
+ "soumu/45/pr_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697995.xls",
+  "sha256": "142c3bcffeb008685b4b48dd99addd1e2b5bf0e7930b8232b612124b0ae90271",
+  "bytes": 42496
+ },
+ "soumu/45/pr_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697997.xls",
+  "sha256": "9c36dc8de12d118c1b508a7982d3ca9e5b4f1e0418f2c983a74a485393e4e5cc",
+  "bytes": 41984
+ },
+ "soumu/45/pr_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697999.xls",
+  "sha256": "66c4b524182911d7c45c7c27c676830f2983dc55d2dca3fd71e4fb16939a36ad",
+  "bytes": 38912
+ },
+ "soumu/45/pr_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698001.xls",
+  "sha256": "5431363a59f708aa7a715977b2c7f73834708c0cbe00230b0b011427d3c2bcdb",
+  "bytes": 41472
+ },
+ "soumu/45/pr_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698003.xls",
+  "sha256": "cf011f15104da46195c87256fe17160cbe6f2c4de8ff9ab213898bc5ba69f0d0",
+  "bytes": 47104
+ },
+ "soumu/45/pr_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698005.xls",
+  "sha256": "0337fd3292fa7fccfe13b9b5fe351328e38adc9accb156869e7d682aeb233d04",
+  "bytes": 44032
+ },
+ "soumu/45/pr_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698007.xls",
+  "sha256": "6e84fb457ac4c84c7219322d7c38baf1759b9c60eec5807c34c2d72f0907101c",
+  "bytes": 44544
+ },
+ "soumu/45/pr_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698009.xls",
+  "sha256": "0fe52bca2b6afc9f305dbb9e0f13651ce3d0a515b568ce0c959a5f01c6931ca4",
+  "bytes": 45056
+ },
+ "soumu/45/pr_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698011.xls",
+  "sha256": "cc59e72346c0357e23e42261013a97ae0a49cc963400707dbde26739431f3d61",
+  "bytes": 48640
+ },
+ "soumu/45/pr_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698013.xls",
+  "sha256": "1364df149baf7f833d93f4285f467558dc0bbb5e51c41352c80b1124e1a4e406",
+  "bytes": 36864
+ },
+ "soumu/45/pr_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698015.xls",
+  "sha256": "2710e0f0d997f3aaaaef781cc7dd4d53e9f2d3495e4311ee8d5989bbf3fe2a88",
+  "bytes": 37376
+ },
+ "soumu/45/pr_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698017.xls",
+  "sha256": "10238d9e6d6df6807f8c5a61cc5715a0ddd89d4e58282decb25fa9057f396efc",
+  "bytes": 37376
+ },
+ "soumu/45/pr_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698019.xls",
+  "sha256": "a45f1a4ad893914e2917d4e84eba1c85fa2806f16e956e0af14ac8f77df92d4b",
+  "bytes": 38912
+ },
+ "soumu/45/pr_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698021.xls",
+  "sha256": "0cd811e43d5fd2efc31cdd893659e6fe315ff8659b71a8563a7006103617ffb9",
+  "bytes": 49152
+ },
+ "soumu/45/pr_21.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698023.xls",
+  "sha256": "dc0229cc3e9cc456ba11ca5d1e8efed04903bd4e6bd9dd69deeffd367c413e90",
+  "bytes": 40448
+ },
+ "soumu/45/pr_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698025.xls",
+  "sha256": "849141b3c39fd92bf6bb6a6b7d82004892b2cc8bcf4b713d3702dda669198574",
+  "bytes": 41984
+ },
+ "soumu/45/pr_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698027.xls",
+  "sha256": "8da9e64f1a3f436e2742c5f809f3d08eb20cf4f994e25bad15e6c4321a5dfddb",
+  "bytes": 47104
+ },
+ "soumu/45/pr_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698029.xls",
+  "sha256": "afeb50cad18960aae420ac4217eafda270f7c77a28f73592a26b7058851bdf38",
+  "bytes": 40448
+ },
+ "soumu/45/pr_25.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698031.xls",
+  "sha256": "c00c542eca68b4d93fc629e0a1f1162b0b0e475f752457091f78e6bb1ef68e56",
+  "bytes": 37888
+ },
+ "soumu/45/pr_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698033.xls",
+  "sha256": "5b829844bd6dc5a8982c39692f435ce2a1f62396df79b863c534961c039a5e1b",
+  "bytes": 39936
+ },
+ "soumu/45/pr_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698035.xls",
+  "sha256": "47587a7913d990d1f59a870817ff667a2d8462a7466537ef2456b1297f32a4d5",
+  "bytes": 45568
+ },
+ "soumu/45/pr_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698037.xls",
+  "sha256": "4f33338dada45d576abfd35131b702da6efdd5e60cb9c29b09f6f08283f56f69",
+  "bytes": 41984
+ },
+ "soumu/45/pr_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698039.xls",
+  "sha256": "418bc18796f7dfcec24537c6f9396388f5a60168cf5d09dbe7d9fe0a2c709898",
+  "bytes": 39936
+ },
+ "soumu/45/pr_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698041.xls",
+  "sha256": "367b5cf0d9a31b6e4dd435980e03a5e8049398c68f58b3fa30e1492e41e4c4b0",
+  "bytes": 38912
+ },
+ "soumu/45/pr_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698043.xls",
+  "sha256": "1515202518f8e870d50e8d35f2d3d50a00ade510c675cf1eba0ddac3d05bdb7a",
+  "bytes": 37888
+ },
+ "soumu/45/pr_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698045.xls",
+  "sha256": "e16712b0c0c5d6c7a92bd7a45cc8e4ceb841779bec5093919d5084f003e0b761",
+  "bytes": 37376
+ },
+ "soumu/45/pr_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698047.xls",
+  "sha256": "583153ffc2855978e36a08b960e93faf53021c71681a30c0544772f28ef03f9a",
+  "bytes": 36864
+ },
+ "soumu/45/pr_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698049.xls",
+  "sha256": "ce0b72d6df172a4b4719817867c319536182963ff8b04225d569fdd8296e00d8",
+  "bytes": 39936
+ },
+ "soumu/45/pr_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698051.xls",
+  "sha256": "73edf58745b35cba87d209d905929f6387bcfffe1f5cf5a1c5066d8a8e163af6",
+  "bytes": 37376
+ },
+ "soumu/45/pr_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698053.xls",
+  "sha256": "09b461aaa8d91f42d0f90def8aed6ceec61232da9e291d5c8f38c7a611c3559d",
+  "bytes": 37888
+ },
+ "soumu/45/pr_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698055.xls",
+  "sha256": "647407dfda50827ae92d49656c21f4d489279fedbf7fb1828db54e073c68f37a",
+  "bytes": 36864
+ },
+ "soumu/45/pr_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698057.xls",
+  "sha256": "ef5be24ca78da947e9f5ad346030dc883a67e18098c8798f04c918561687b9cb",
+  "bytes": 37888
+ },
+ "soumu/45/pr_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698059.xls",
+  "sha256": "31ef754ff9417c6df836a3d039a317ef6c51580614616988ed43fc6cae2862b5",
+  "bytes": 38912
+ },
+ "soumu/45/pr_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698061.xls",
+  "sha256": "6f00e62d87e01419596c1838a74922b10c42cbfc5ed9ad3a119c3738058159ef",
+  "bytes": 47616
+ },
+ "soumu/45/pr_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698063.xls",
+  "sha256": "8ec806a3da7258244eb62e71af6b6af162d4ec11c0e904a1d1f17a9c1e86ea76",
+  "bytes": 38400
+ },
+ "soumu/45/pr_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698065.xls",
+  "sha256": "6c29d54121cbb7a9b61a09652bd89c23d2e6b4c59a3691a260d23fdb700ee607",
+  "bytes": 38400
+ },
+ "soumu/45/pr_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698067.xls",
+  "sha256": "04fea9a2db34e6aa5c8f83a955af6795abf6046d338c8f09d87a9dd49ec9559b",
+  "bytes": 41472
+ },
+ "soumu/45/pr_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698069.xls",
+  "sha256": "ebb7627b4faa7273a03d316412afec0ea644c1db044a054c814e7d66fc6dd6b6",
+  "bytes": 36864
+ },
+ "soumu/45/pr_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698071.xls",
+  "sha256": "3b9803076ad8c44bc49270aeb039a9aad3fbf7cdc76dd43e5f758821132b1374",
+  "bytes": 38912
+ },
+ "soumu/45/pr_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698073.xls",
+  "sha256": "bf75826f3c9a2c47b8a6c38cc8d493bb2944065ac7707beb60ca0636e9eab644",
+  "bytes": 41472
+ },
+ "soumu/45/pr_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698075.xls",
+  "sha256": "9eb86e632376db6d4e2402ea5c7b93914cd8c8d113f8beaedb05c7fe48f423d2",
+  "bytes": 40960
+ },
+ "soumu/45/smd_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697982.xls",
+  "sha256": "6e33307bd77a33d529a386e727110876c4ca04be5649b34ceb8a989bb7b0404e",
+  "bytes": 136192
+ },
+ "soumu/45/smd_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697984.xls",
+  "sha256": "d7b9bd084508d7ff3a71773b44f34bbb71910b4d07e3c5c63341b014a30e4d5f",
+  "bytes": 55296
+ },
+ "soumu/45/smd_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697986.xls",
+  "sha256": "2b34dc05693d0f5ecace6c715f772a1fdcd310711aa978a1ae38f2b5250bc042",
+  "bytes": 56832
+ },
+ "soumu/45/smd_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697988.xls",
+  "sha256": "fbdb41e547c56584ca263957f9907893ee8fbfbdc9ecac2f51c2def31205a07f",
+  "bytes": 69120
+ },
+ "soumu/45/smd_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697990.xls",
+  "sha256": "72119c796faaac9d5bbe61d7e662bb09dd9b242a4fac274edfe5af8bb7c84c59",
+  "bytes": 47616
+ },
+ "soumu/45/smd_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697992.xls",
+  "sha256": "7ace405e03a79b57fcf330600d2c23b89fd6dd73c637997daeded02f45e2a9c5",
+  "bytes": 48128
+ },
+ "soumu/45/smd_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697994.xls",
+  "sha256": "8673c533b8f7374964c5dbb48e1efd5157239b2edcfcdbc67569241a07d0557a",
+  "bytes": 64512
+ },
+ "soumu/45/smd_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697996.xls",
+  "sha256": "a878e76b5cf454fb10aec15986f4028ce936f6af69df88c6457417e436424fda",
+  "bytes": 77824
+ },
+ "soumu/45/smd_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000697998.xls",
+  "sha256": "be13500d2892ea8d7304890386eba4c59dcda141513404b99f0d8642360862e1",
+  "bytes": 61440
+ },
+ "soumu/45/smd_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698000.xls",
+  "sha256": "85862dc812656e5cfc2baa28d61ba6955bf55a1f6b7b81bb440f49059517e4f5",
+  "bytes": 62464
+ },
+ "soumu/45/smd_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698002.xls",
+  "sha256": "d4e42fea340b8fcb6277b45f3229dddce55ae3f9c3369314b8684df5de4a8dec",
+  "bytes": 137728
+ },
+ "soumu/45/smd_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698004.xls",
+  "sha256": "616019b4c24f914b335db1c6e62e356853995cd35e2ce52621b96c1b79aaa0f9",
+  "bytes": 121344
+ },
+ "soumu/45/smd_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698006.xls",
+  "sha256": "2fb895ee8038e17dc78489c6b60c193e2842fc311c66d32902d8122388634158",
+  "bytes": 208896
+ },
+ "soumu/45/smd_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698008.xls",
+  "sha256": "8bb3b1da760ff19c030545cf8acc98195a448bfb422742ea2a68ed8449456089",
+  "bytes": 156672
+ },
+ "soumu/45/smd_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698010.xls",
+  "sha256": "c95ecb2295bdeb37c411da7b03379a7dbe488103ae03e5d25d3ceb2adfd9ec0a",
+  "bytes": 70656
+ },
+ "soumu/45/smd_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698012.xls",
+  "sha256": "37cf078604362a3e71524568c3dceab9bb5c19b275c52a883f72b6ea0e705fc6",
+  "bytes": 45056
+ },
+ "soumu/45/smd_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698014.xls",
+  "sha256": "d1252e48a6b4293c0b4341b10ce74da478f7520f24e515d1b765aeed7bf0daab",
+  "bytes": 46080
+ },
+ "soumu/45/smd_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698016.xls",
+  "sha256": "a7a851b1888a82a9e6bd8636df2eff288ef161e694ed10744b6ae67d5c0ca003",
+  "bytes": 46080
+ },
+ "soumu/45/smd_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698018.xls",
+  "sha256": "478b085ba19538b77ee173ac5bc07a72d830acebc80b1e4a6ba8f5c026a0c74c",
+  "bytes": 47616
+ },
+ "soumu/45/smd_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698020.xls",
+  "sha256": "cfb216a51c4af164bce62114373478bfc1fcd8405d1ffbf089aca21666a89719",
+  "bytes": 70144
+ },
+ "soumu/45/smd_21.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698022.xls",
+  "sha256": "d33e2010fef310240a501432d8d263238a129fb6588e6d04372333f60dc1e786",
+  "bytes": 61440
+ },
+ "soumu/45/smd_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698024.xls",
+  "sha256": "c5fbef56fcfd9892bf0a076b95bea467418c37b928e3126d1bb2de8074f98eb3",
+  "bytes": 84992
+ },
+ "soumu/45/smd_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698026.xls",
+  "sha256": "1c8acdcdbb611607f486ccafb304f36dce1216c1dcfc75e20d0253c23ea023a3",
+  "bytes": 138240
+ },
+ "soumu/45/smd_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698028.xls",
+  "sha256": "769145ea7bef17a916cdba696ba83163dce1ea3d2e0bf5c1252e815c5e847ea4",
+  "bytes": 61952
+ },
+ "soumu/45/smd_25.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698030.xls",
+  "sha256": "e010d8309d0ad65a232932596e4d88e44d50afc4d78b3b5d25346a039abea0d9",
+  "bytes": 53248
+ },
+ "soumu/45/smd_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698032.xls",
+  "sha256": "819b292af2292ca709e0cfff7e9d51d644ff59848f5d599c511b53ab03bb1215",
+  "bytes": 69632
+ },
+ "soumu/45/smd_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698034.xls",
+  "sha256": "8167f0670f803ad4dbe2cab1432d2c94d4b40cafb32f501c3e3a43ddd1866315",
+  "bytes": 163840
+ },
+ "soumu/45/smd_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698036.xls",
+  "sha256": "040bd99cc3b726a6b2884c5ded0bc3acfe9d96993278ea80417ef68ca569deb1",
+  "bytes": 111104
+ },
+ "soumu/45/smd_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698038.xls",
+  "sha256": "5506f9011bec285c87d0382aa8ee615195713a4f7acc0a86af5ddacaddf9a3cf",
+  "bytes": 54784
+ },
+ "soumu/45/smd_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698040.xls",
+  "sha256": "5f2e6e45542fea901994d560bf16245cdcc33ad16cceac4cf5c836e48cabf52b",
+  "bytes": 47616
+ },
+ "soumu/45/smd_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698042.xls",
+  "sha256": "f8abfd0ddd6870a7ff471db074e026c7cb5600b0d7d3d0f9676cdebe215ae184",
+  "bytes": 38912
+ },
+ "soumu/45/smd_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698044.xls",
+  "sha256": "78b761759adef4bf5161f37f0f57bf058204dd1422e903f670a96613d4f2687d",
+  "bytes": 39424
+ },
+ "soumu/45/smd_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698046.xls",
+  "sha256": "7f8f2b98cede6cfc1db0b9400bc396ccba4fc081ecedc4a27622ce428c24cd5a",
+  "bytes": 61440
+ },
+ "soumu/45/smd_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698048.xls",
+  "sha256": "31b80b05d5d60ba9ee690dfa9515f6f28df38e77732387abe41f4f6fb143b23c",
+  "bytes": 75264
+ },
+ "soumu/45/smd_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698050.xls",
+  "sha256": "8b0233a1cec2d5053b90258a4344b2ec8566a35244bc02581716cee82f412bc9",
+  "bytes": 52736
+ },
+ "soumu/45/smd_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698052.xls",
+  "sha256": "d8b77cb66a6855d2fc64c7440f461d2ac3900cc1bf0e44892db8e11273f2ad26",
+  "bytes": 46592
+ },
+ "soumu/45/smd_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698054.xls",
+  "sha256": "9bed1bf580f16598c2eb0df5a229cdb170f667e07bf9149824ea27d4dc7097d5",
+  "bytes": 45568
+ },
+ "soumu/45/smd_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698056.xls",
+  "sha256": "ed98387dbbfcdcbc0968c45d87dac8172db4e57954b09bad0159cd1ba6f9215a",
+  "bytes": 53248
+ },
+ "soumu/45/smd_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698058.xls",
+  "sha256": "9f85b59d3faa39745ce95e0b95e54ee07f616aa8932fcedf21e2cf0cb00c8b18",
+  "bytes": 47616
+ },
+ "soumu/45/smd_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698060.xls",
+  "sha256": "7e9f63e14f9518862f35f5e439db8b3cd6d30f6b3e58fd276049a09baf30247a",
+  "bytes": 110592
+ },
+ "soumu/45/smd_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698062.xls",
+  "sha256": "10d96e5a426fcc07a3059b01f09483e6b862cb2f3dfd481ff67015c3678f06f5",
+  "bytes": 46080
+ },
+ "soumu/45/smd_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698064.xls",
+  "sha256": "adea74a07b3ea7154dd7e30b4f4f7f3f609a825a77381278d70a997f50fd2b4c",
+  "bytes": 53760
+ },
+ "soumu/45/smd_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698066.xls",
+  "sha256": "dff4949fdd7f92f3629a9fe8c13b790ce135385628c24949afe21014ff627d01",
+  "bytes": 63488
+ },
+ "soumu/45/smd_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698068.xls",
+  "sha256": "62a964ecd628017f70e13261cd654293d506de775f9ecab5e50fde2693b4ea4d",
+  "bytes": 45568
+ },
+ "soumu/45/smd_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698070.xls",
+  "sha256": "3af97c33f01e33efbec26183f02d055e6e26ca6cb18e0194facb04792b6ecf95",
+  "bytes": 47616
+ },
+ "soumu/45/smd_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698072.xls",
+  "sha256": "865228f400b479a672868a3806423b9aeb8a232de7cf9d0a5e7c57383b84d8c3",
+  "bytes": 63488
+ },
+ "soumu/45/smd_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000698074.xls",
+  "sha256": "43237100c68643be756751ce6acc4d13b822107568f2424cfbb3751cf78a098a",
+  "bytes": 56320
+ },
+ "soumu/45/valgte.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000037622.xls",
+  "sha256": "78c8f83f900b879072cfe63a20ce5594c3302b7cfe4492eafd2fcc666e4bdbea",
+  "bytes": 27648
+ },
+ "soumu/45/valgte_pref.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000037623.xls",
+  "sha256": "3f379f75b7d5e34e40f4874f1c969847b02add0afd9473745a97c14938961268",
+  "bytes": 47104
+ },
+ "soumu/46/deltakelse.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000194180.xls",
+  "sha256": "f82f7d2c875dae18758763c6876b7670ce5d6822f95156cbe1e560f5947a8994",
+  "bytes": 31232
+ },
+ "soumu/46/index.html": {
+  "url": "https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin46/index.html",
+  "sha256": "adca521a237a34b47c860e11cfe3db00937da69b8f5e40b67dfc8ffe02c55942",
+  "bytes": 42943
+ },
+ "soumu/46/listeseter.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000194198.xls",
+  "sha256": "df792cd790ab6bcc92cb82ec2112ea1e9fb60f08de1dfdac84a2e741ec8cc087",
+  "bytes": 161280
+ },
+ "soumu/46/partistemmer.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000194187.xls",
+  "sha256": "50b21a817236f209a224099fc73675f77f40a429c651617e7675557e8b459d0c",
+  "bytes": 18944
+ },
+ "soumu/46/pr_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205178.xls",
+  "sha256": "44c0881c10b9b73e4c6d328030ffb570bee61839f81cd44979a77cd4ca481751",
+  "bytes": 80896
+ },
+ "soumu/46/pr_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205180.xls",
+  "sha256": "2ac5018126928e6b1fb276c807875fb70a208d02dda7d37ac0038f5b717af858",
+  "bytes": 37888
+ },
+ "soumu/46/pr_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205182.xls",
+  "sha256": "976136c59c4cbc60e3e33a074ba02a4e6c8592ce0511045d0236f29d261e0218",
+  "bytes": 36864
+ },
+ "soumu/46/pr_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205184.xls",
+  "sha256": "2877d0009d4e79fb6b7360e178e91e71c9fdc144bb7fd6edeb4968d1e6ce1d95",
+  "bytes": 37888
+ },
+ "soumu/46/pr_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205186.xls",
+  "sha256": "5fb6221dcc3a2106aa440322e78e683b03fd459d76bf7e08b51a4684d6a9e4f2",
+  "bytes": 36352
+ },
+ "soumu/46/pr_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205188.xls",
+  "sha256": "c381ee22de873be50f1c41b1685218446bbb38ee48558d5076b9b93c86de2844",
+  "bytes": 36864
+ },
+ "soumu/46/pr_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205190.xls",
+  "sha256": "7a43156f46a291be989062758fa7e44166861bd80ebdf77706faa7c8252b1b4f",
+  "bytes": 40448
+ },
+ "soumu/46/pr_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205192.xls",
+  "sha256": "29673dc9fbcaaa1d115e254a7486c2fec638e9b85e6b128b3cfbc498d95e845f",
+  "bytes": 39424
+ },
+ "soumu/46/pr_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205194.xls",
+  "sha256": "483f631f928ff92ad33167da00f1b4a2ea6b168a9b706c61ad9a305c1248728c",
+  "bytes": 36352
+ },
+ "soumu/46/pr_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205196.xls",
+  "sha256": "3a11c10bb024532f9a95b2ec1868f87965814775a4bdade9c6e2a47a9f0aff43",
+  "bytes": 37888
+ },
+ "soumu/46/pr_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205198.xls",
+  "sha256": "4da22fd101b62041976f4d0201cbe42a65078578479280b5cbc9f78f113c8212",
+  "bytes": 44032
+ },
+ "soumu/46/pr_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205200.xls",
+  "sha256": "1500cf02d4b99e876f49bec0879570511da1adce309b7e18b3aa808fae4c9ce1",
+  "bytes": 41472
+ },
+ "soumu/46/pr_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205202.xls",
+  "sha256": "31ecd3558fa00830318d02f4b1f83c3ad8338af25c0dc5c207743f4d3d62442f",
+  "bytes": 41984
+ },
+ "soumu/46/pr_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205204.xls",
+  "sha256": "0bcc1f89733e6ca5e7c8cc21b77fcbb3a8db14bd5895e9840a6b965e9f1247cf",
+  "bytes": 41984
+ },
+ "soumu/46/pr_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205206.xls",
+  "sha256": "124fab83f6b6c7ae03b4a803d483e341b538a97c90e873519425e257780104fd",
+  "bytes": 38400
+ },
+ "soumu/46/pr_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205208.xls",
+  "sha256": "54964686bd83599f230b2675187e94d641d06a545026995dac1257c5fead7431",
+  "bytes": 34816
+ },
+ "soumu/46/pr_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205210.xls",
+  "sha256": "07d6e806dc8ae8299fef94f7408fbd5f5a8e04f7739e62c1fb998f6280ca239e",
+  "bytes": 35328
+ },
+ "soumu/46/pr_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205212.xls",
+  "sha256": "6c51253f1e7a2be9b3fcbc11fde779643fd04f919e7d6f0df45676ba5e4e2c31",
+  "bytes": 35328
+ },
+ "soumu/46/pr_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205214.xls",
+  "sha256": "04696c58dba4e52f1579498b955368a7acfe79e578876ddd8c2a97740b26e9b2",
+  "bytes": 36864
+ },
+ "soumu/46/pr_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205216.xls",
+  "sha256": "6b9ac81789c07d1cb4a03755117045c40a6bf259b6a8bf7a9a8632ffcd58c0d7",
+  "bytes": 45568
+ },
+ "soumu/46/pr_21.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205218.xls",
+  "sha256": "2bb76d991155f7ac859bf2ea222fa0b7445650617040880b21c5c4fa6b6da092",
+  "bytes": 38400
+ },
+ "soumu/46/pr_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205220.xls",
+  "sha256": "5ccbe4560e73f78f320d97025d01093b3ed2542c54b6bd1244053e1f408e6ccc",
+  "bytes": 39936
+ },
+ "soumu/46/pr_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205222.xls",
+  "sha256": "dd0a763943246db893eb0ba7ebcda2485d7d36d4e41f3d7575162e4a96fd6a2e",
+  "bytes": 43008
+ },
+ "soumu/46/pr_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205224.xls",
+  "sha256": "3a5aa4c206e673ce36b6ebadfa06e12c2da186da0fab5fbf38c5762859748590",
+  "bytes": 37376
+ },
+ "soumu/46/pr_25.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205226.xls",
+  "sha256": "03f41b85be56f56c6db29305edf1e4c36d8ac0af3e04b5f09c21ae7d51fff8cd",
+  "bytes": 35328
+ },
+ "soumu/46/pr_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205228.xls",
+  "sha256": "25285e9e01fb673ec645af28bbc6f87d4f5f5cfabb81968704a1a1015410a1c9",
+  "bytes": 37888
+ },
+ "soumu/46/pr_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205230.xls",
+  "sha256": "aa9bde66fe265d7ae192e31fc3bb02ce722921bb1575f0dc344e82f7ee4ee304",
+  "bytes": 42496
+ },
+ "soumu/46/pr_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205232.xls",
+  "sha256": "08760f9002304a50be3e139f1bb1c55bd0acb0dd8cce60be67c6ef0a9fd56ac6",
+  "bytes": 39936
+ },
+ "soumu/46/pr_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205234.xls",
+  "sha256": "0ac1ed19fde671d71b934bd1deb7177e4ccc9573ca2522a689c66ba98cc094c9",
+  "bytes": 37888
+ },
+ "soumu/46/pr_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205236.xls",
+  "sha256": "06ced01bf82e62b56744efc80313afb7b37e71e536ef61baa813dec761761e6c",
+  "bytes": 36864
+ },
+ "soumu/46/pr_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205238.xls",
+  "sha256": "5858c475cdb42e95711e9a9ffba206d76aba0b0f330cb08656f550e895a2a9bd",
+  "bytes": 34816
+ },
+ "soumu/46/pr_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205240.xls",
+  "sha256": "18342151adf5ba2282072875c8974e9dae26be951a75eb260dc5d07687720a22",
+  "bytes": 34816
+ },
+ "soumu/46/pr_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205242.xls",
+  "sha256": "572ebc57b1a2db96a1d93198cd84193bdf89499ce23ba19c846f477227776522",
+  "bytes": 37376
+ },
+ "soumu/46/pr_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205244.xls",
+  "sha256": "cf7667003e2ed19de9f9563e88ac8d6b5e324c959159216bda643f4ec3225789",
+  "bytes": 37376
+ },
+ "soumu/46/pr_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205246.xls",
+  "sha256": "d5c9f97b927f0ec5e6dcff6c2e61a05e3b7e1a81b2481b8cf07463b0250572e1",
+  "bytes": 35328
+ },
+ "soumu/46/pr_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205248.xls",
+  "sha256": "5432f820ebfe19467f057ae6bac6f1f50caa0aa43b7cbdaa3f40e8adb208c889",
+  "bytes": 35840
+ },
+ "soumu/46/pr_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205250.xls",
+  "sha256": "11af7754bffbf685306427cfe52f7f33e57ce622d79cf1bdaa22d51a37e2acfd",
+  "bytes": 34816
+ },
+ "soumu/46/pr_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205252.xls",
+  "sha256": "4c25a798a14a24d9468247c98aacc72284719589aaf1ff144e5e2ed6c85dd0c9",
+  "bytes": 35840
+ },
+ "soumu/46/pr_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205254.xls",
+  "sha256": "166c5e034fba8b8bb1d19057b1e1ba048acd263102a553a261391b70e753dd18",
+  "bytes": 37376
+ },
+ "soumu/46/pr_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205256.xls",
+  "sha256": "150918f06ea34c82bfb3df020d837ada628689fbaea7d7723213b69d6f060b8c",
+  "bytes": 42496
+ },
+ "soumu/46/pr_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205258.xls",
+  "sha256": "0b802697306323ce7c544bcb74c71940845c1007f65a345264f386fd17c3be39",
+  "bytes": 35840
+ },
+ "soumu/46/pr_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205260.xls",
+  "sha256": "99a1f2a09f63c2e250d038eb62d7ed92ad887fc6a0bbc0c7306c6d975c3d29e4",
+  "bytes": 36352
+ },
+ "soumu/46/pr_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205262.xls",
+  "sha256": "3e6e8b6a073add6c32dc09c2275ed8adef5547eea5e040156dc1a59a9a3f406a",
+  "bytes": 39936
+ },
+ "soumu/46/pr_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205264.xls",
+  "sha256": "1666552bfa660f9f5ac64bf96409edc412188e426de1de4091bcd32737563349",
+  "bytes": 34816
+ },
+ "soumu/46/pr_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205266.xls",
+  "sha256": "dbd370302fc95589628ced0f9e3e466ef59a65368124a4e634ec768fd6356f03",
+  "bytes": 36864
+ },
+ "soumu/46/pr_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205268.xls",
+  "sha256": "81070959706c0862b218ab9a2a94f5be5b5bdb12f41bdd7af6aa4a2f8c12efe5",
+  "bytes": 38400
+ },
+ "soumu/46/pr_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205270.xls",
+  "sha256": "afd1629d8599c345385d9593e2376608e561b4397bfddacae6121c4a47f22831",
+  "bytes": 37888
+ },
+ "soumu/46/smd_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205177.xls",
+  "sha256": "24a0ba9c9305205802eaa808dd2fd56643abebf3cc82b82fdf3b804048811bce",
+  "bytes": 107008
+ },
+ "soumu/46/smd_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205179.xls",
+  "sha256": "02eac83b01bc89e234f6705ec120603bb9588da6a4c74191651227e927676923",
+  "bytes": 46592
+ },
+ "soumu/46/smd_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205181.xls",
+  "sha256": "0d32202ad40b7918c509b79c3e95f2e48c4a1d18389bd9095ccc86e7132500d7",
+  "bytes": 44544
+ },
+ "soumu/46/smd_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205183.xls",
+  "sha256": "8c4f6a84dc102e7a99af40c0628face369b7c3dc64f9a347bbfb0fd3e8bfca4f",
+  "bytes": 54272
+ },
+ "soumu/46/smd_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205185.xls",
+  "sha256": "45890eacd0a4af73972cdaf288952528ae6289a7ab07be5c25dd0a1cb1bfa974",
+  "bytes": 40448
+ },
+ "soumu/46/smd_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205187.xls",
+  "sha256": "ca7724aed51636977899b54806c5847bedbca6126a5f13325b285b6d022d934c",
+  "bytes": 40960
+ },
+ "soumu/46/smd_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205189.xls",
+  "sha256": "9ab7aecafd3fc0c41dbe856055597b3bcf5547437356145ce06d943240e2b505",
+  "bytes": 52736
+ },
+ "soumu/46/smd_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205191.xls",
+  "sha256": "eefe686c68f57013a54e178a0e9b8ae4d316e473e53db3fc8a15b7be17dcdc4f",
+  "bytes": 60928
+ },
+ "soumu/46/smd_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205193.xls",
+  "sha256": "5b90d9a9b067fa7b85c9b6dc17dc6c81d22a8e62573fa739bc61c3c3a790b8ca",
+  "bytes": 48640
+ },
+ "soumu/46/smd_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205195.xls",
+  "sha256": "8ca53870454bbda5002791bb0493830323f74f5e1294403134e79e3a5efa11ad",
+  "bytes": 50176
+ },
+ "soumu/46/smd_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205197.xls",
+  "sha256": "395288b1ab97c2847bf89496de8e1f5b01112906f2096e666562d85b701bcdf5",
+  "bytes": 100864
+ },
+ "soumu/46/smd_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205199.xls",
+  "sha256": "1c2858fda457b6dc4c11d85ba437a74ec6fc9e533bf0413f8558e5c9f4c1fef2",
+  "bytes": 90624
+ },
+ "soumu/46/smd_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205201.xls",
+  "sha256": "9e044869a379d9aa4767803840661510a59f2dd5161fe4550923cdc08164ed86",
+  "bytes": 146432
+ },
+ "soumu/46/smd_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205203.xls",
+  "sha256": "cfcc3c1206e40f1db24d778ed956feb6300ead80308b75f34e1be3cb65eee4d8",
+  "bytes": 113664
+ },
+ "soumu/46/smd_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205205.xls",
+  "sha256": "e55c7ceb25201641888c7a0c1431fbec7f1263017c8f201e1dc1f3ed2782e990",
+  "bytes": 55296
+ },
+ "soumu/46/smd_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205207.xls",
+  "sha256": "33b3d195a773c5bb274ceca41735f093d826ea3f7b14140f1efb0aa18af6570c",
+  "bytes": 41984
+ },
+ "soumu/46/smd_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205209.xls",
+  "sha256": "0a33f90d60727887573375b74b8f974cafe450e96aaa8bb1d8994891f25e7d2b",
+  "bytes": 43008
+ },
+ "soumu/46/smd_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205211.xls",
+  "sha256": "bcbc41e58765b8b69e78b289375c45c80ebebf086e5ad03ef797008fcf9ad538",
+  "bytes": 38912
+ },
+ "soumu/46/smd_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205213.xls",
+  "sha256": "4d2b75290ee106e485525c1bad2fa09a4b825c7b3dc20d81aa691e68f3e42558",
+  "bytes": 40448
+ },
+ "soumu/46/smd_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205215.xls",
+  "sha256": "cb22f3a29e4ea7b467b3508348c650a4555ff452d1cb55361367c56933cf5337",
+  "bytes": 56832
+ },
+ "soumu/46/smd_21.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205217.xls",
+  "sha256": "8028772aa6da72885b64384c1b90bfc28f520b0a724954250676ccb17083f5ea",
+  "bytes": 50688
+ },
+ "soumu/46/smd_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205219.xls",
+  "sha256": "bb8f7821c2634d2ab215cc4eb9ab7ab5a8a485bec4dc235d168cdfbde7493946",
+  "bytes": 76800
+ },
+ "soumu/46/smd_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205221.xls",
+  "sha256": "8df34be196f74198b41608e939298c36778479029e98d1cac80d4aa3168bbd26",
+  "bytes": 100864
+ },
+ "soumu/46/smd_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205223.xls",
+  "sha256": "1963df9f8f6d6eb35f7e50c69b12c8d909b3f851bad208cdad0d0b9b94bbee54",
+  "bytes": 49664
+ },
+ "soumu/46/smd_25.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205225.xls",
+  "sha256": "0ce4afea7ac342f267cd054b692c47f5dc5b39d87bc6e517a49c733f349b0b88",
+  "bytes": 43520
+ },
+ "soumu/46/smd_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205227.xls",
+  "sha256": "eb6625c9578797bc2284c4d100ab888f2db37a0a8b71c37a7ad5b4827b558691",
+  "bytes": 54272
+ },
+ "soumu/46/smd_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205229.xls",
+  "sha256": "178f33af79859d6bcfde67bd3308c050ba0e1602114df6e525fab51bd97a5242",
+  "bytes": 116224
+ },
+ "soumu/46/smd_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205231.xls",
+  "sha256": "44d91ba7e0e059fdb3585baf41c15dceadeaf5e8132db30d4e234c26c56ccf2b",
+  "bytes": 82944
+ },
+ "soumu/46/smd_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205233.xls",
+  "sha256": "6f7ee9a5f728b95ea287ab959291ba41c0295390c307442ada4cda2d8792f968",
+  "bytes": 45568
+ },
+ "soumu/46/smd_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205235.xls",
+  "sha256": "83f756235377b94cab383bb5fc8170b778643e7e6a15303f2657208bd96c4905",
+  "bytes": 40448
+ },
+ "soumu/46/smd_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205237.xls",
+  "sha256": "2839c8bb2e97bb57f3e6481ce1ed8b179f6408feed4cfc1e67b9bc6a426242d8",
+  "bytes": 33792
+ },
+ "soumu/46/smd_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205239.xls",
+  "sha256": "a6ba28270d975e2c122eeb14da02c24f928c12c1c9d5337969d5d65bfd47d270",
+  "bytes": 33792
+ },
+ "soumu/46/smd_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205241.xls",
+  "sha256": "acc2134365517e0324c573be5f6a8efd505c7e6bb0c4e32fa8df347629442503",
+  "bytes": 50176
+ },
+ "soumu/46/smd_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205243.xls",
+  "sha256": "856f809e9d4474781a93fd547f2289f10698e1385370e9531e5b272f96c3b12a",
+  "bytes": 58368
+ },
+ "soumu/46/smd_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205245.xls",
+  "sha256": "c260d25ddd1ebd9830f6a49a1f7a997a989f111b5b5e749cf238c8d5e6451cc2",
+  "bytes": 43008
+ },
+ "soumu/46/smd_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205247.xls",
+  "sha256": "1e81cc291f251c117a59bd0e0d901cad9968565fd69fb0e536cffcc6bfbf43f4",
+  "bytes": 39424
+ },
+ "soumu/46/smd_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205249.xls",
+  "sha256": "3f60f891077e5180eea0001f119714b44e77b7712ff5ca71490588141034fb82",
+  "bytes": 38400
+ },
+ "soumu/46/smd_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205251.xls",
+  "sha256": "90b7f7e0145ffad9fd6ed41da4d52072ce9fb6c7d7dbe2d500e3bc6344b0f82d",
+  "bytes": 43520
+ },
+ "soumu/46/smd_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205253.xls",
+  "sha256": "35043c5d11a5a60f6b1a693cee85ed397113a514277aa15468893cc2aa382e76",
+  "bytes": 39936
+ },
+ "soumu/46/smd_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205255.xls",
+  "sha256": "9809da0a0223ca1d4c6038601e09ed5b72f26efafd0f1a1efea6e6afedc6f295",
+  "bytes": 81408
+ },
+ "soumu/46/smd_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205257.xls",
+  "sha256": "311195e468732cf11c4679775cdbcb0614cb0e683638dfd143cd77b6e9196772",
+  "bytes": 38912
+ },
+ "soumu/46/smd_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205259.xls",
+  "sha256": "477fcb79556e0e78af63a450f7c7b1e2168e8a48be36d96747763c1f102e999a",
+  "bytes": 44032
+ },
+ "soumu/46/smd_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205261.xls",
+  "sha256": "3062dead809872a622a8a6ca946bc27fa6d352b9d85f38435fb23ae9b64db96d",
+  "bytes": 51712
+ },
+ "soumu/46/smd_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205263.xls",
+  "sha256": "a3c40c16ceb104aa08bf173e9d60971100bb5fc795e9f9b8ef17a0a3c6f4c69d",
+  "bytes": 38400
+ },
+ "soumu/46/smd_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205265.xls",
+  "sha256": "fa31881566e80dc4b372569e1d744091b39d0780b3096a2369e30af21b742118",
+  "bytes": 40960
+ },
+ "soumu/46/smd_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205267.xls",
+  "sha256": "94c4a7b695bc1aa7235fa609f781e047554305467c0233855851c55f88ad4fb8",
+  "bytes": 50176
+ },
+ "soumu/46/smd_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000205269.xls",
+  "sha256": "a99a8d47f6dec5921f92bb362755fcd76d0131c41c86c66b1bf023ebaabf0c23",
+  "bytes": 47616
+ },
+ "soumu/46/valgte.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000194183.xls",
+  "sha256": "c2a86f26449b8ce17e4e1fd617b1d66678e4cb4f878de68e2089c7c72d741f97",
+  "bytes": 29184
+ },
+ "soumu/46/valgte_pref.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000194184.xls",
+  "sha256": "45cadb5ec2604d4e72e25f3fd47f9ed5e5af28aacf523413e5bdc057f357fe8a",
+  "bytes": 52736
+ },
+ "soumu/47/deltakelse.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000328940.xls",
+  "sha256": "6d16eb791e5e6c5d1be42536ab0c35a1d128cb28f379d2af1aaf2a8faf2e0737",
+  "bytes": 42496
+ },
+ "soumu/47/index.html": {
+  "url": "https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin47/index.html",
+  "sha256": "84f8bdf1f23ec6f9f3e964bf3f3b6ddbed80f9e8679a2396014f183892f4357c",
+  "bytes": 42713
+ },
+ "soumu/47/listeseter.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000328954.xls",
+  "sha256": "cd15df1a5ebd3fbb9f6cf4e2281f52f1ce7c9eae1090aaaeb3f342de81d1761c",
+  "bytes": 160256
+ },
+ "soumu/47/partistemmer.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000328947.xls",
+  "sha256": "4e52ef1862bca802c56e2b4429d97a8f87c86fa87e7d595f78469e58ec9fe3ca",
+  "bytes": 30208
+ },
+ "soumu/47/pr_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343205.xls",
+  "sha256": "46e36f3acb2d095d1ecd0ba0f241cff57941254a92f37cb5e61ce961cc4a60e6",
+  "bytes": 80384
+ },
+ "soumu/47/pr_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343207.xls",
+  "sha256": "d6b924a56a753c0ee4e2ab827ef64b93c9dadb643022f6d0db2db2ea7e90c913",
+  "bytes": 38912
+ },
+ "soumu/47/pr_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343209.xls",
+  "sha256": "c5acbcde21e5e1291dc1f3d2678738e84793088473416b71d1cdba2781d9b1f6",
+  "bytes": 37888
+ },
+ "soumu/47/pr_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343211.xls",
+  "sha256": "204451c32b4514957a07c448770b4b1d871445a9731b4c1ac61a42bb9d0e2f74",
+  "bytes": 37376
+ },
+ "soumu/47/pr_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343213.xls",
+  "sha256": "62430f41779a3d50a216ffc62602c1a5139ed858361a1a0cd01bc439d39991bd",
+  "bytes": 37376
+ },
+ "soumu/47/pr_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343215.xls",
+  "sha256": "3b61d760e2c73885e7a9dd0ee018ea2a338ba6fefa2f49cbe9af1a3d810a5d57",
+  "bytes": 38400
+ },
+ "soumu/47/pr_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343217.xls",
+  "sha256": "b4303f5fb7b4af90febf3e7d2b02bfa0e7ebce522e25e1e63e48fa05c3e4855f",
+  "bytes": 41472
+ },
+ "soumu/47/pr_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343219.xls",
+  "sha256": "04ef487fa4a2095417cf93cba53636a9ae90c864ba720919aaed9c7d638e9843",
+  "bytes": 40448
+ },
+ "soumu/47/pr_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343221.xls",
+  "sha256": "1a4f1792fd9503fb419bb486380b46c1d341a84331c56778d01506502ae3d0f3",
+  "bytes": 37376
+ },
+ "soumu/47/pr_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343223.xls",
+  "sha256": "b334fd334bbd02282a9d4082c7392123914c044dab9445a1d5c1214a426a6356",
+  "bytes": 38912
+ },
+ "soumu/47/pr_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343225.xls",
+  "sha256": "35d8a4b0f67a77076a29f23676e317c81eae90576cd0e6b722f5db2ea82b221e",
+  "bytes": 45056
+ },
+ "soumu/47/pr_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343227.xls",
+  "sha256": "8edfa3e126b3bfa84002f93fc18710b4f8e07470877e357ebebc3479587b785f",
+  "bytes": 43008
+ },
+ "soumu/47/pr_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343229.xls",
+  "sha256": "099df1d86c122752e70dc06bc8cfc3213a3b073f939899e4ac22a3ac53701155",
+  "bytes": 44032
+ },
+ "soumu/47/pr_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343231.xls",
+  "sha256": "8d6d913da3d8adc617c3d7ba73e4ab527de31c138584caa902658ef4ec67c949",
+  "bytes": 44032
+ },
+ "soumu/47/pr_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343233.xls",
+  "sha256": "bea3b92611957fb646f7762a8ad67e1776003244be14c976da5ab52f00fcb4e4",
+  "bytes": 39936
+ },
+ "soumu/47/pr_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343235.xls",
+  "sha256": "1050d352569e12080215550538a820254903064e3ece620452ec8d9099892a11",
+  "bytes": 35840
+ },
+ "soumu/47/pr_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343240.xls",
+  "sha256": "c0110a5da2b0dd65c299590dde6e1a427a26518b05e982a47b8258b2f3d036be",
+  "bytes": 36352
+ },
+ "soumu/47/pr_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343242.xls",
+  "sha256": "5884503a027a3b5117e9d1d713d7633883c8f2ebd7af704008bb0a0cf8c4fd35",
+  "bytes": 35840
+ },
+ "soumu/47/pr_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343244.xls",
+  "sha256": "8ad6aa317cb40817c5d593c45f3dc2137d009a4b9a255c44666dc42d42575657",
+  "bytes": 36864
+ },
+ "soumu/47/pr_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343246.xls",
+  "sha256": "3d57c488db3d1efc0644828e15f092cf070478e820a8c0ea06ad9064c0f3ee97",
+  "bytes": 47616
+ },
+ "soumu/47/pr_21.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343248.xls",
+  "sha256": "0c73fd40ad3b831b8dd295c1afb46a24220cb2688b0d23c7ee7b68579929ecaa",
+  "bytes": 37888
+ },
+ "soumu/47/pr_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343250.xls",
+  "sha256": "ef21bf4fe998414fa7ec1e76dddea54ea41496e0e698a9426f20a5ff7218f126",
+  "bytes": 40448
+ },
+ "soumu/47/pr_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343252.xls",
+  "sha256": "b51a07e902dda4542fc5b475afca51578f4951568998eb57715018f0fb93a1db",
+  "bytes": 44544
+ },
+ "soumu/47/pr_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343254.xls",
+  "sha256": "deef7c2759d17bd87ae3dfe0848aeed29cc37cc55538d9cb5918485a411f2918",
+  "bytes": 38400
+ },
+ "soumu/47/pr_25.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343256.xls",
+  "sha256": "e5e66999db63228c46ce00abae7e6d253c5a3be83037c703f8e7e9dcf3843b2f",
+  "bytes": 34304
+ },
+ "soumu/47/pr_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343258.xls",
+  "sha256": "e278bf2e9d7f35d8d2d2223b28429ef6efc7cab40a68473361eb8b322cca4e7c",
+  "bytes": 38912
+ },
+ "soumu/47/pr_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343260.xls",
+  "sha256": "a89391c210dbd9555b917d341c1a398c9e95c71030fd40771b202586322ed3e5",
+  "bytes": 44544
+ },
+ "soumu/47/pr_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343262.xls",
+  "sha256": "9a48c0b11b0f9abae9b17ff48dbe006c1e742b9b95bbbe7b5f2c1985b040df37",
+  "bytes": 38912
+ },
+ "soumu/47/pr_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343264.xls",
+  "sha256": "a7e9fb8c2265cf4d3455d53fd360a519fd36627d2a612ad1feaab22836db3809",
+  "bytes": 38912
+ },
+ "soumu/47/pr_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343266.xls",
+  "sha256": "2a9792f6574a91012dc700c9c281478d33272a7834257ea924874c39a6c4a4ee",
+  "bytes": 37888
+ },
+ "soumu/47/pr_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343268.xls",
+  "sha256": "d482ce728c77fe55127ed806a9dbfb9a08735041a6fa8642a5f357612c2f4324",
+  "bytes": 35840
+ },
+ "soumu/47/pr_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343278.xls",
+  "sha256": "8b8eb277a69a5467c55fe891676d6b7864c7e4fa132aef8fa6cb7d2ca105837b",
+  "bytes": 35840
+ },
+ "soumu/47/pr_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343280.xls",
+  "sha256": "6f18719fde6c2522045bbee94162a10f7ca3894eae37c18a38571cbc45fc935c",
+  "bytes": 38400
+ },
+ "soumu/47/pr_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343282.xls",
+  "sha256": "8b99111bab7260d95143c5b2e5e7a0a869ed0921b4ded7f21f51be116e227699",
+  "bytes": 38400
+ },
+ "soumu/47/pr_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343284.xls",
+  "sha256": "9f291e55c15e87f2338f1cc950560b04d1b56f939dcfdc8b7f51fc3fd22d2015",
+  "bytes": 35840
+ },
+ "soumu/47/pr_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343286.xls",
+  "sha256": "c2b803f7387ad421809e128040bfcf4e3a340d8849d85f0c62be7f4f869d1b72",
+  "bytes": 36352
+ },
+ "soumu/47/pr_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343288.xls",
+  "sha256": "393dfef17179996c0f4c50faf2140516883b69b89e11c028ba94b27522524452",
+  "bytes": 34304
+ },
+ "soumu/47/pr_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343290.xls",
+  "sha256": "15082073bfc113d7231e502e9bfc7d5bc1627560491ecacb1244ff87af98c80a",
+  "bytes": 36864
+ },
+ "soumu/47/pr_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343292.xls",
+  "sha256": "b37a75f1149ebff324151dd8fed77fa99747a987bdeb7d0bc4867cc9a1d51662",
+  "bytes": 37888
+ },
+ "soumu/47/pr_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343294.xls",
+  "sha256": "b992b86f42256a4d047dcb5448c2c6638adca49cfb028ae893de6a8640a89535",
+  "bytes": 44032
+ },
+ "soumu/47/pr_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343296.xls",
+  "sha256": "763287c08b937a1ed0fd2795e78d232af021d4edeee9df3f1cfeb272b4009a47",
+  "bytes": 35840
+ },
+ "soumu/47/pr_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343298.xls",
+  "sha256": "e328cbdaa1b47f936f1fea9f8ebb85bd5fd1280c5033bdceec46b0a91fdcb319",
+  "bytes": 37376
+ },
+ "soumu/47/pr_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343300.xls",
+  "sha256": "12262de97fc579279b7638884d321186dc7b200cd40c6d0943ffa3c4e24b792f",
+  "bytes": 40960
+ },
+ "soumu/47/pr_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343302.xls",
+  "sha256": "9d8453f78e5bdbf0535162f7fb3f9fa4e771445b21fb8a9fe8b71612277305b2",
+  "bytes": 35840
+ },
+ "soumu/47/pr_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343304.xls",
+  "sha256": "22dfe8adc9717da793b2b545cef3ca07ee8063485bd0a4f7931cb9d2148e5131",
+  "bytes": 37888
+ },
+ "soumu/47/pr_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343306.xls",
+  "sha256": "382c460c21d8e72eb6bc69b4ec9a5e21f0996f11fe5a43937e274ebdd8c78360",
+  "bytes": 38400
+ },
+ "soumu/47/pr_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343308.xls",
+  "sha256": "47c57227e9552c48e918c665c4e87f70593f235354df99706dd70c31fd8925d8",
+  "bytes": 39424
+ },
+ "soumu/47/smd_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343204.xls",
+  "sha256": "e8b7c7046a0844bb3ee2a99486a74b05dda6e9e0a30c171f79fa050ff5790f4b",
+  "bytes": 118784
+ },
+ "soumu/47/smd_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343206.xls",
+  "sha256": "e788305a42dae877abd45177ad62d8bb4c9ba9e2450d21725274d492ef706102",
+  "bytes": 49664
+ },
+ "soumu/47/smd_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343208.xls",
+  "sha256": "6a20cb17aa389e84d1eaf0154ce4ad039e15469537b8280b17b72b5e116e3b35",
+  "bytes": 49152
+ },
+ "soumu/47/smd_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343210.xls",
+  "sha256": "6a74def4ce8bd711b09c6057e8a192d1bf11998d083839d4b8fea2e1ac26d245",
+  "bytes": 60928
+ },
+ "soumu/47/smd_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343212.xls",
+  "sha256": "9001c02ca0dbea478308ba8a2a71b19908667d534d1daf2580cd01311616f5d7",
+  "bytes": 43008
+ },
+ "soumu/47/smd_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343214.xls",
+  "sha256": "255b29b509593a0b710c989534b31e517d599be4b277b2e7ad6f9bded9456077",
+  "bytes": 44032
+ },
+ "soumu/47/smd_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343216.xls",
+  "sha256": "edb5aa911f9fcddebe0bc85b4072d03c3bfb29b32aa995848238124c253c8130",
+  "bytes": 57856
+ },
+ "soumu/47/smd_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343218.xls",
+  "sha256": "114fef6edce9284c2620570e2320325c17565b49f06c7fb3bb0d4af1ff7374de",
+  "bytes": 68608
+ },
+ "soumu/47/smd_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343220.xls",
+  "sha256": "db359faa9369a48cb1689d32243bef17d1898aaca0ab51fd815c68e338af05d6",
+  "bytes": 54272
+ },
+ "soumu/47/smd_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343222.xls",
+  "sha256": "4f400ceba43929e2eee55e737dcfac26350acef52922cc0ea5b8f5ba8801b468",
+  "bytes": 55808
+ },
+ "soumu/47/smd_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343224.xls",
+  "sha256": "9c2a576781f6543891e9ebbf0ad3acd01d64370de6b1929a447f4f028c84e370",
+  "bytes": 115712
+ },
+ "soumu/47/smd_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343226.xls",
+  "sha256": "8486dab0903be94d8c91d56bef0aed295f52a795deda774c4c8af2fbbaed0e73",
+  "bytes": 104960
+ },
+ "soumu/47/smd_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343228.xls",
+  "sha256": "1936d17b7556e231d2b33b91ec17c88520101512d5fff6d447db55f009833ead",
+  "bytes": 174080
+ },
+ "soumu/47/smd_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343230.xls",
+  "sha256": "a968aba434a5e2ad661e585ff1c41153acf1b2e4806ed8f50dd1d1f1b9e923f7",
+  "bytes": 133632
+ },
+ "soumu/47/smd_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343232.xls",
+  "sha256": "d0b4b623e384f7f030a3539688d3795fb16aa74bb1753465d8a184db6c951dd6",
+  "bytes": 61952
+ },
+ "soumu/47/smd_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343234.xls",
+  "sha256": "dae0782588bc01abefa79fc1bfc5d592f59e07dd5bde9806d99e7ea1083bb591",
+  "bytes": 41472
+ },
+ "soumu/47/smd_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343239.xls",
+  "sha256": "ec6d3809fe0c560c2addd02502b002b9cf8da654022a1ca707a6b14d0ae946de",
+  "bytes": 42496
+ },
+ "soumu/47/smd_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343241.xls",
+  "sha256": "4459fb257499088ea30aac980ec07dd22f18d6a99382a08df80c2c2b1e843f76",
+  "bytes": 35840
+ },
+ "soumu/47/smd_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343243.xls",
+  "sha256": "a6286cc8c24e129177e9b4dfc223d99fcb23f392f1b80e2f6a8fb0297b7b2939",
+  "bytes": 36864
+ },
+ "soumu/47/smd_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343245.xls",
+  "sha256": "c9ff524eda5fb037af6127cb3bc11c49fc2910e0ea59f951ec1c9637df7bc5be",
+  "bytes": 61952
+ },
+ "soumu/47/smd_21.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343247.xls",
+  "sha256": "fbe03540103c50bda5aeacbfa6bfa4a95561dbf52e88f2e038259a30b66d1969",
+  "bytes": 55808
+ },
+ "soumu/47/smd_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343249.xls",
+  "sha256": "ca9c59b5a6b726ee444b6b6aa341dfcbbf3c623322bf131da7f2fa0d0c7c2194",
+  "bytes": 74240
+ },
+ "soumu/47/smd_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343251.xls",
+  "sha256": "1c3d3bf7eb88890a5c4eb31ce15b60d42c5e1d4f816243043a79c889e70cc17c",
+  "bytes": 117248
+ },
+ "soumu/47/smd_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343253.xls",
+  "sha256": "24ac456c32fc71641161e9844ac026a07393dc7fd51e2e1b091397d8d97f1d45",
+  "bytes": 55296
+ },
+ "soumu/47/smd_25.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343255.xls",
+  "sha256": "21850b6e15983a9017c519b1bb5f6b1f449d7e5018972078ed77e67e5e7475bf",
+  "bytes": 47616
+ },
+ "soumu/47/smd_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343257.xls",
+  "sha256": "7fd51b5c7fd077ddb87bec51418efd9868bbb71a2c27eef7e8dfb1a8cc610bc7",
+  "bytes": 61440
+ },
+ "soumu/47/smd_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343259.xls",
+  "sha256": "19f91016371d1fb7e47fdb0a9c8b62fe29fa9b1ff375f9a8d1e623cd3d486597",
+  "bytes": 138240
+ },
+ "soumu/47/smd_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343261.xls",
+  "sha256": "1378bc95f5fd12f021d48fb78274ec4a1af02f9647eb14448e3ab471dda88e2f",
+  "bytes": 96256
+ },
+ "soumu/47/smd_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343263.xls",
+  "sha256": "8c90b4589940427c9e720bcaa9b51e65dffdeb9799b91adde26b0cbe1db5a565",
+  "bytes": 49664
+ },
+ "soumu/47/smd_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343265.xls",
+  "sha256": "eb87942995504032b0a20a05a68a3ed99bda55dcb2fd98566decca2297639caa",
+  "bytes": 43520
+ },
+ "soumu/47/smd_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343267.xls",
+  "sha256": "7fbb17d5c7930fc8f1051d658457718a02f3a7df003cd4494b6bf6071861d861",
+  "bytes": 35840
+ },
+ "soumu/47/smd_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343277.xls",
+  "sha256": "8aaf51ffe1742ee80574a55a008b325f49ab7f5d919632b9308d4144a2e6954a",
+  "bytes": 36352
+ },
+ "soumu/47/smd_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343279.xls",
+  "sha256": "ba2815a2f2a8f7b1b5b704889d73a67e8defbc5858a09fd742a0c4397d2bd39f",
+  "bytes": 55296
+ },
+ "soumu/47/smd_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343281.xls",
+  "sha256": "df95e12fb7c0be198604d97cd61501b5d820c702b966aa9bce3ad887d9e6ffd3",
+  "bytes": 67072
+ },
+ "soumu/47/smd_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343283.xls",
+  "sha256": "7074601f6023e7ecb299d7ed6d7af525929aaeea9e922abba4d09da4eb46f9b8",
+  "bytes": 47616
+ },
+ "soumu/47/smd_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343285.xls",
+  "sha256": "ac0675cc62a82f014e3914b1cb7d983539efeabd7b6304a30a9fe02702a9463c",
+  "bytes": 36352
+ },
+ "soumu/47/smd_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343287.xls",
+  "sha256": "61c60b0f0ecbe7b480c9361e4ea249137532a0ba83deb8d3bb2330b64a2ebc91",
+  "bytes": 41984
+ },
+ "soumu/47/smd_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343289.xls",
+  "sha256": "1155df5a9669834bc0c49f0287cd277f69fdd71d608a764b662cba4c0cd95b34",
+  "bytes": 47616
+ },
+ "soumu/47/smd_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343291.xls",
+  "sha256": "d435d0ca860d51ff32d2ea3e8a0cf750d110df03a59f0ac43c3ea21d3fb9b19b",
+  "bytes": 37888
+ },
+ "soumu/47/smd_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343293.xls",
+  "sha256": "a5fd7cc11e9ea68a8e7f090c3a07516ff87dc75a80990ac9dc0dda611b69ce82",
+  "bytes": 94720
+ },
+ "soumu/47/smd_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343295.xls",
+  "sha256": "e1fe0336eb88a36883d78a4405b80dfdf51a4c0315b06e8d68e3062d760ab0a5",
+  "bytes": 36864
+ },
+ "soumu/47/smd_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343297.xls",
+  "sha256": "be237fe320c9009ee07853c6454140f9bfc6a0ed42282556f856275f63c9c382",
+  "bytes": 49152
+ },
+ "soumu/47/smd_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343299.xls",
+  "sha256": "3bb412366f991959c22402ca7ceaea15b0e3e7431c25eececf7c7d927ff0cfd2",
+  "bytes": 56832
+ },
+ "soumu/47/smd_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343301.xls",
+  "sha256": "0efa0e22e917cb721ae94e0fa04df5274f264f7d4674f81e28b50ac6b06ed494",
+  "bytes": 41472
+ },
+ "soumu/47/smd_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343303.xls",
+  "sha256": "74ca624ecb13e4c8d2944b40a99c50cecc8dfe8ee6e8482f38173f4399b3e094",
+  "bytes": 46080
+ },
+ "soumu/47/smd_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343305.xls",
+  "sha256": "285f039b75ffe1c8ea190ef5336da5cae9fce8cbe615f136239166e03490909f",
+  "bytes": 55808
+ },
+ "soumu/47/smd_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000343307.xls",
+  "sha256": "3112ca6d04578fb419b1a66976c837adaf1b783c40ab7548fcc1489840e6a483",
+  "bytes": 50688
+ },
+ "soumu/47/valgte.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000328943.xls",
+  "sha256": "1055388f5c5de36883807084ae5b5656d11ae560d25812ba4d8eddbd38ddbf61",
+  "bytes": 40448
+ },
+ "soumu/47/valgte_pref.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000328944.xls",
+  "sha256": "573a2ac0729b43bf59679ffefa700ee7ed80bf699580bdec60b449beb978e46c",
+  "bytes": 53760
+ },
+ "soumu/48/deltakelse.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000516715.xls",
+  "sha256": "c4e226efc736f1b93a605a7f6922db5487824da180795a19e43b5028b57de3e5",
+  "bytes": 43008
+ },
+ "soumu/48/index.html": {
+  "url": "https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin48/index.html",
+  "sha256": "e39da176eb4d6f64df6eb5de41bd3742a012494d8cfe153746112d4acfb2a8ea",
+  "bytes": 42803
+ },
+ "soumu/48/kandidater.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000516731.xls",
+  "sha256": "5d7a6b262e092500ba1ac40c68a1692b91a63486a4aeec00b2c3f3d8022daf6a",
+  "bytes": 404480
+ },
+ "soumu/48/listeseter.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000516730.xls",
+  "sha256": "cbf8f9df744369c79772be950ba3f77c62a3a1e26389ad166555c14587d05f2d",
+  "bytes": 162304
+ },
+ "soumu/48/partistemmer.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000516723.xls",
+  "sha256": "ade5dc3ae00e507fe60203ba7e9e250ec8658d210af55ec3b5cd0fe692315be1",
+  "bytes": 30720
+ },
+ "soumu/48/pr_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520875.xls",
+  "sha256": "5f5d2a9fd58e0583391c49589c3a81f71d8611ed6b70c2b99a6c5626deac23b3",
+  "bytes": 82432
+ },
+ "soumu/48/pr_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520877.xls",
+  "sha256": "7a4bb0d368384630fa60e511679a2bde64656ea619caf469a76a7218ca8e8c76",
+  "bytes": 39936
+ },
+ "soumu/48/pr_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520879.xls",
+  "sha256": "f59cfcbc8276410300bcccd752145f4e2d02216c4f2cbf70b2a41f8d009a581d",
+  "bytes": 38912
+ },
+ "soumu/48/pr_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520881.xls",
+  "sha256": "80c5b8dd0ff58f954579ce80704f30b7cc851dde2c2778607d80348d5de391d5",
+  "bytes": 40448
+ },
+ "soumu/48/pr_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520883.xls",
+  "sha256": "e7b369c31204e5b59cd58828e9466924cd02ae09e3a3a1092975ac53d85530a9",
+  "bytes": 38400
+ },
+ "soumu/48/pr_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520885.xls",
+  "sha256": "81febc3eae3a07f5c2828c0d3f785ba1712ae5e17fa33ac660572b17fac7b884",
+  "bytes": 39424
+ },
+ "soumu/48/pr_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520887.xls",
+  "sha256": "9c386a3bd7e34b7c7365b3a389479e31a228b7d26ec2641f4cce31e1c5d65e09",
+  "bytes": 43008
+ },
+ "soumu/48/pr_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520889.xls",
+  "sha256": "8d9e56244ec30030667d7dc2d7deecf711a42552196632e36ae930695feb745c",
+  "bytes": 45056
+ },
+ "soumu/48/pr_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520891.xls",
+  "sha256": "d3efa99565ddd9e872ff8882a0130d646c30afbd4b47690656e8fa0dc1062e9a",
+  "bytes": 38912
+ },
+ "soumu/48/pr_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520893.xls",
+  "sha256": "8bb6f67ba54ed1a3c584eca258ad5ced06296d90347a4099b31b4f86bd5df2ad",
+  "bytes": 40960
+ },
+ "soumu/48/pr_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520895.xls",
+  "sha256": "6a9ca0540d9f25d0dc7d7c5aadcbda83bacdf902381e0e5e960f62dfe8021cf5",
+  "bytes": 44032
+ },
+ "soumu/48/pr_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520897.xls",
+  "sha256": "2ab6d5ec5173ede41b5d01ac201612cd8b112b42d92d166fcb2a0b004ffedbb7",
+  "bytes": 44032
+ },
+ "soumu/48/pr_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520899.xls",
+  "sha256": "98a9029384454e35b298e11e03a1a803c2c355c59441c975dc392cdb5b9be31c",
+  "bytes": 48640
+ },
+ "soumu/48/pr_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520901.xls",
+  "sha256": "9932228e4ef077e34793bf913afabb8f0444eb5fd7f2b1d2c130bcce1f1e6cc5",
+  "bytes": 45056
+ },
+ "soumu/48/pr_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520903.xls",
+  "sha256": "6f4391a9b8fcf46eb2e395c5197f098dd45a4382e04d858b7aa4a972c4f604d7",
+  "bytes": 63488
+ },
+ "soumu/48/pr_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520905.xls",
+  "sha256": "fb9132c379f54913ccbf931ef3adaf46886c070e444c5ddd06076c8c9f3f8a7c",
+  "bytes": 36864
+ },
+ "soumu/48/pr_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520907.xls",
+  "sha256": "ef3dba143b5ac2edd61595a89005e97699adfac8e935da851b6e59964c0c3e7c",
+  "bytes": 37888
+ },
+ "soumu/48/pr_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520909.xls",
+  "sha256": "c3b7e27319cdef0dbf3d1d8541fcbc1ff6c6a1ceb28bc768ce6ece168f87e35e",
+  "bytes": 37376
+ },
+ "soumu/48/pr_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520911.xls",
+  "sha256": "3ae1e2a2a222b9312312ef88f1e3f927db391f51a02ea5a2552d7a989497ebdc",
+  "bytes": 37888
+ },
+ "soumu/48/pr_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520913.xls",
+  "sha256": "67f72ffb488c501e9856efb4fc746cc19d40e3f4856f92ba8cfa0e4a89b7cad3",
+  "bytes": 48640
+ },
+ "soumu/48/pr_21.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520915.xls",
+  "sha256": "4c841954b42fc8785b53fbc937832cebdd1be3b4d35bd3fe5b1507d02013cd28",
+  "bytes": 40448
+ },
+ "soumu/48/pr_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520917.xls",
+  "sha256": "666a660e7c7398d10015be800eba571a43eca74f19d807f8408440d894c91868",
+  "bytes": 40448
+ },
+ "soumu/48/pr_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520919.xls",
+  "sha256": "e52096d6553ee9eedf5081816f456afe2f71949c10cd72741fa226f7c57babd4",
+  "bytes": 44032
+ },
+ "soumu/48/pr_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520921.xls",
+  "sha256": "e02ffa9d1b585ef0238d428efab4eaab2b936c84d77c397c6146d0da9524fd77",
+  "bytes": 39424
+ },
+ "soumu/48/pr_25.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000965537.xlsx",
+  "sha256": "2f6a01815867ac40922a620f5d2a9985febd62f0ee902e89e9252b230a9bb86e",
+  "bytes": 14384
+ },
+ "soumu/48/pr_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520925.xls",
+  "sha256": "816f44545ee5496809d06fc70082ae300d6752181f24c3fe84b64d152375856c",
+  "bytes": 39936
+ },
+ "soumu/48/pr_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520927.xls",
+  "sha256": "66e639c43b30af0313ca4202a310c198294dd0f7e108919d118f9ffcf2b4b7e3",
+  "bytes": 45568
+ },
+ "soumu/48/pr_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520929.xls",
+  "sha256": "ed8c94b71df7cd9b9694c4ea5aefebd9e2f75c781d13829a3a4f2018c3d11cf4",
+  "bytes": 39424
+ },
+ "soumu/48/pr_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520931.xls",
+  "sha256": "d24cfd0257db7b81c3807ea6bc170fa61eec37fec7726e502a7e37b6d994ff72",
+  "bytes": 39936
+ },
+ "soumu/48/pr_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520933.xls",
+  "sha256": "8290eccc5ba6d6c4136ca4b9b0e0709c6af65437cf3690bdb0495d13ccc5c76f",
+  "bytes": 38912
+ },
+ "soumu/48/pr_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520935.xls",
+  "sha256": "cc1893d0d5be719aac222bd00bd93f35fc8d903c20987c6af981578b7fca6f9c",
+  "bytes": 37376
+ },
+ "soumu/48/pr_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520937.xls",
+  "sha256": "3e9d0de2af9b160d4b41c22a2aec8bc524909970531169a72f5a74515980f34e",
+  "bytes": 37376
+ },
+ "soumu/48/pr_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520939.xls",
+  "sha256": "d80f47a3b961f5213040719da7dcfc05233554c53791abbb9ab09f82e172e235",
+  "bytes": 39936
+ },
+ "soumu/48/pr_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520941.xls",
+  "sha256": "272b5560656ea687c53cba000bdf565a1119f7d5cdd1884f99f44cb03b42b804",
+  "bytes": 39936
+ },
+ "soumu/48/pr_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520943.xls",
+  "sha256": "ea0c3539d6025dcbc492b12559ed7d495e38cb3580b33a6d246e5a7eca76c366",
+  "bytes": 37376
+ },
+ "soumu/48/pr_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520945.xls",
+  "sha256": "439f1f293c71f7a6b8bd94b039108bff1e28073a6ec81ed94bbf0cadade5984e",
+  "bytes": 37888
+ },
+ "soumu/48/pr_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520947.xls",
+  "sha256": "40f0472e1bfbb0580f8296edce0c6e5a08e888ab73c7b68b2cd4cd29e6408ce0",
+  "bytes": 36864
+ },
+ "soumu/48/pr_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520949.xls",
+  "sha256": "fb2520fedfe67bf7cce52e43393b15885bce9bc331555f0b3c1f12b4f6006b20",
+  "bytes": 37888
+ },
+ "soumu/48/pr_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520951.xls",
+  "sha256": "4778a84cb7272814724aeb6333ff65b3dc6c4abf62a2750e2d0890222fba2a19",
+  "bytes": 39424
+ },
+ "soumu/48/pr_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520953.xls",
+  "sha256": "8d73031434fb0df7cadaf37d3eff060892c9ff2d0b2b2c3e65d9505838011e5c",
+  "bytes": 47104
+ },
+ "soumu/48/pr_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520955.xls",
+  "sha256": "ef120b4602c7fc78dd160ceb79963c8ece28f7c523994be4d185787d200b49ba",
+  "bytes": 37376
+ },
+ "soumu/48/pr_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520957.xls",
+  "sha256": "48a0a2a16f01dc0263f575c2e5e6a1e194960253cbe173167aa287582415a949",
+  "bytes": 39424
+ },
+ "soumu/48/pr_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520959.xls",
+  "sha256": "8e0739037f5778721fb817b262e33e70187c2d02686c735febda15717a5b2a46",
+  "bytes": 41984
+ },
+ "soumu/48/pr_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520961.xls",
+  "sha256": "74d004aa6a4e2dd72a4a8fe92db1aebcb1dac48b145f8adebd4b2cad0f1e44bd",
+  "bytes": 36864
+ },
+ "soumu/48/pr_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520963.xls",
+  "sha256": "57725fbff63b6703c46c83a5112df4196e57f487f74509bd467840aaddce958f",
+  "bytes": 38912
+ },
+ "soumu/48/pr_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520965.xls",
+  "sha256": "e0e322315a920e90a36c7a6fcc328f0d837751ec3643e4191446cce288f7312e",
+  "bytes": 40960
+ },
+ "soumu/48/pr_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520967.xls",
+  "sha256": "e163365f992b86bbed89164c73ad0cbd781c04a24ff0faef011cbeb0c4d0f0e6",
+  "bytes": 40448
+ },
+ "soumu/48/smd_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520874.xls",
+  "sha256": "3ec0b82ea5c5c0d01b389a357af48b400955e9ea259349e96d26ad836fe244af",
+  "bytes": 132608
+ },
+ "soumu/48/smd_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520876.xls",
+  "sha256": "0e60e18c8175d2b354832699abebe00dbe629081a497b0779484d0f527a9b162",
+  "bytes": 48128
+ },
+ "soumu/48/smd_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520878.xls",
+  "sha256": "2b117f4f766cb3fd49c6d97284e8e93d60c9d5a15985b73ed34e15cc4f7492a9",
+  "bytes": 48640
+ },
+ "soumu/48/smd_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520880.xls",
+  "sha256": "3c8bc222e5cfbd29bd334a379b5bb5a317184ccc93cbbb3621000dab7952fb43",
+  "bytes": 69120
+ },
+ "soumu/48/smd_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520882.xls",
+  "sha256": "2b4550d98dd58ed281fe7a3e06506688077fdb02c02652c9b654afaeb988106c",
+  "bytes": 46592
+ },
+ "soumu/48/smd_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520884.xls",
+  "sha256": "a729a2613f2683a51c6bff944b473abe4e64e37d799ec59610563707ae521fe5",
+  "bytes": 47616
+ },
+ "soumu/48/smd_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520886.xls",
+  "sha256": "95769e7e2a8aa7d214cf88f891c21819f6c54f80f3b3bfe60068f146717a1317",
+  "bytes": 65536
+ },
+ "soumu/48/smd_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520888.xls",
+  "sha256": "d3c80016ec17d6a3afda726fc715f712781f093cfe66734ce74b13cb9e8dc29b",
+  "bytes": 77312
+ },
+ "soumu/48/smd_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520890.xls",
+  "sha256": "385aaa7ea46d2020b04bea24596eb1b96ea43a89fa6882b40c80a690fe41b089",
+  "bytes": 61440
+ },
+ "soumu/48/smd_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520892.xls",
+  "sha256": "8282f637d122e951596ef2ffb8a279be1f55db2ca982a1131bf4ec7ed7ae1d65",
+  "bytes": 61952
+ },
+ "soumu/48/smd_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520894.xls",
+  "sha256": "eeb3fb8b6a53df651f10d66c8c5162834212b9762678ac7638350eaa29882f19",
+  "bytes": 136704
+ },
+ "soumu/48/smd_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520896.xls",
+  "sha256": "24912f7da781299b430f280a528799c422aa0ddbbb1245156215df60129b5549",
+  "bytes": 120832
+ },
+ "soumu/48/smd_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520898.xls",
+  "sha256": "3b5899988f885a63c5137bdeeb9eb9b5334d99e24a3fbd3fe181fb0833be1d9a",
+  "bytes": 210944
+ },
+ "soumu/48/smd_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520900.xls",
+  "sha256": "a4bad29c4fea0935ef5ef4802f708b26b599e6eb88e70684167388d6ae6afd7e",
+  "bytes": 155648
+ },
+ "soumu/48/smd_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520902.xls",
+  "sha256": "bba1bc5b44a8b8df0789146b4ef2d8606015c56ea57f164084c65bc9c3779020",
+  "bytes": 69632
+ },
+ "soumu/48/smd_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520904.xls",
+  "sha256": "085c3d7e8548e4de0b19b1f865ee277a503a118d0ca29a7350be2e80e1f21547",
+  "bytes": 45568
+ },
+ "soumu/48/smd_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520906.xls",
+  "sha256": "b4da0e26fac8807cd001d5639fdb8c41c35cb8ddd47d849165dddbf9567f16bc",
+  "bytes": 46080
+ },
+ "soumu/48/smd_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520908.xls",
+  "sha256": "384e694cec64d9f7e24dc992fb2d9ba7a8c328204cdc626088e19e9f1ff5d31a",
+  "bytes": 38912
+ },
+ "soumu/48/smd_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520910.xls",
+  "sha256": "0b76c06807a47302c84f924d26992d416657a9b0029b0bb14d63c6fa62662f8b",
+  "bytes": 39936
+ },
+ "soumu/48/smd_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520912.xls",
+  "sha256": "03eefc2d36f4db6d5af2c0ee4f54bf97982aa2dfb19370c9bb54e436d2b04ad3",
+  "bytes": 69120
+ },
+ "soumu/48/smd_21.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520914.xls",
+  "sha256": "e87d2bcd3f7f0aeddbd1209177a08953885ef61e8a95afdaad845af3c6b880ab",
+  "bytes": 59392
+ },
+ "soumu/48/smd_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520916.xls",
+  "sha256": "07fe346f1ac0ab8414937141c34d6983b7fc3f19a3a1cecb5ff17a7454ac951c",
+  "bytes": 84992
+ },
+ "soumu/48/smd_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520918.xls",
+  "sha256": "793dd8391ada6f2820a87e9f1bc2ebced3ef0fc26e011caa78a8e5dad23e4011",
+  "bytes": 135680
+ },
+ "soumu/48/smd_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520920.xls",
+  "sha256": "651172e10e106033eb694858211af430b38a05fbe4f8f9f8f86a94ff242b3889",
+  "bytes": 54784
+ },
+ "soumu/48/smd_25.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520922.xls",
+  "sha256": "6d781a2b2c46b3bd00f3227d133c14eea94911250a69447b87c63e69dade37e5",
+  "bytes": 52736
+ },
+ "soumu/48/smd_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520924.xls",
+  "sha256": "db3a33d0a372124c933dc8e1c9969854a9ae27c619e2a52a7e95dd08863bb629",
+  "bytes": 69120
+ },
+ "soumu/48/smd_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520926.xls",
+  "sha256": "51c0c5fd45a8e9ed9820cd8811cf9e915bca2627eb30616b8ac3c4177289f365",
+  "bytes": 162304
+ },
+ "soumu/48/smd_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520928.xls",
+  "sha256": "f66d60add987675a203cc8e109383456769d3e65a4ff0a6fd3e296fd31b2a950",
+  "bytes": 111616
+ },
+ "soumu/48/smd_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520930.xls",
+  "sha256": "1b71eeba1ac24488309468a88a50393fb0b86a39c767012fdcea29bdb337422f",
+  "bytes": 48128
+ },
+ "soumu/48/smd_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520932.xls",
+  "sha256": "719f4bab6a957045ffde5aa308e7ffe717846632d1fa7cd68629ea3709c219d6",
+  "bytes": 47616
+ },
+ "soumu/48/smd_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520934.xls",
+  "sha256": "f07e531d78def1e2f0c334311d23f4a57706a3113caf40935bda0ef62cb6d19f",
+  "bytes": 38400
+ },
+ "soumu/48/smd_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520936.xls",
+  "sha256": "115f5a3ff403535fbae1f4cf2e95e489847b2a7a9da5f7824fd42e65b87452ab",
+  "bytes": 38400
+ },
+ "soumu/48/smd_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520938.xls",
+  "sha256": "431fa618dfdc4aaeb7f17e7f153f78eef02c510863f2438af7a0d66f67478855",
+  "bytes": 61952
+ },
+ "soumu/48/smd_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520940.xls",
+  "sha256": "f5ce311304f6de9a841cd52af0432d65c06533f2f87ccf7cd1df7e704263c8c3",
+  "bytes": 75776
+ },
+ "soumu/48/smd_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520942.xls",
+  "sha256": "28f559372a6d14387cdb0c45c59dd771a8975b2f88b9ad3d447c0e8d0aaf2db6",
+  "bytes": 52736
+ },
+ "soumu/48/smd_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520944.xls",
+  "sha256": "5327950517021f57a141676a7e9c8da3700bab55093ada915ebf53d806e5763b",
+  "bytes": 39424
+ },
+ "soumu/48/smd_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520946.xls",
+  "sha256": "8628d1584eba2473d71a979e55c1b95d989d2a500268b2eee0ffa3ed39a7db62",
+  "bytes": 45568
+ },
+ "soumu/48/smd_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520948.xls",
+  "sha256": "87a3fb9f21901bab2aca35eee6790b2f14fc7cf38000d2ddec358b3ea9aa012a",
+  "bytes": 53760
+ },
+ "soumu/48/smd_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520950.xls",
+  "sha256": "1291334c48260835422cb8a14ef11758e29791e626ee218207b777aa50eaf753",
+  "bytes": 40448
+ },
+ "soumu/48/smd_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520952.xls",
+  "sha256": "2b50b358269968556150f07e75797e1eb9541c1a5a0c61c4aebc790abc22e228",
+  "bytes": 110080
+ },
+ "soumu/48/smd_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520954.xls",
+  "sha256": "4e85cfef7740c09ea782f5797275bc4c4bd34eb7cefa470ee25c396bb3afcfd4",
+  "bytes": 39424
+ },
+ "soumu/48/smd_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520956.xls",
+  "sha256": "d858e4744a4455c6481034f777e56fa8a4a28521ef5d1db8dcb2ce1763790ac7",
+  "bytes": 54272
+ },
+ "soumu/48/smd_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520958.xls",
+  "sha256": "1277957c44f8f33476fc153177aea9978b643a5477eed6acb2a313a597e0f6b3",
+  "bytes": 56320
+ },
+ "soumu/48/smd_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520960.xls",
+  "sha256": "e18567a88b0501259b58b1a4c0d57afbcd6ed1be135798e3c221116f6a454d62",
+  "bytes": 45568
+ },
+ "soumu/48/smd_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520962.xls",
+  "sha256": "3c7303d8f1b140776fb933f5c4700d1c36a9ea0921670d3850fc5617575a5f7d",
+  "bytes": 47104
+ },
+ "soumu/48/smd_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520964.xls",
+  "sha256": "c4c4532f72047154f413cf4da0b9c0aa086076ecfda2e5b9684995332a351c05",
+  "bytes": 56320
+ },
+ "soumu/48/smd_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000520966.xls",
+  "sha256": "f91c6b5cde895b4bdbc18822ea3ad05ae15d410a6f70b2ef1c4acac425c6202c",
+  "bytes": 56320
+ },
+ "soumu/48/valgte.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000516719.xls",
+  "sha256": "cf5f41823da6b90ee014d35c186c0daf4ef9243e1f410f7f9841fabcf2512c5a",
+  "bytes": 40448
+ },
+ "soumu/48/valgte_pref.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000516720.xls",
+  "sha256": "a7c608b321597ff08efdb82630b8c131374883417921ceb51e079af28a446a26",
+  "bytes": 54272
+ },
+ "soumu/49/deltakelse.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000776963.xls",
+  "sha256": "6c5b05672b5f5eda01528b43f515ed7b089c7dd70a0b4812a0e16d2fef440d27",
+  "bytes": 47104
+ },
+ "soumu/49/index.html": {
+  "url": "https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin49/index.html",
+  "sha256": "76792fee9bef8b8e773cf44be68122fa58c18b3981306c86d76622a337686d39",
+  "bytes": 43958
+ },
+ "soumu/49/listeseter.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000776978.xlsx",
+  "sha256": "ec36656d1be5fd14c2cced585179de3aefe8f9bf19399f6bf64aed08211e42a1",
+  "bytes": 86052
+ },
+ "soumu/49/partistemmer.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000776971.xlsx",
+  "sha256": "9470f386a2ae0b86fa851c075806f60771dc0c08193f3a8a580c8e9397f096e7",
+  "bytes": 15995
+ },
+ "soumu/49/pr_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785194.xls",
+  "sha256": "06866b386a72f252bc4469dbe1e5aa2631475ee7b0b1db74c6ba572e54e07e4c",
+  "bytes": 83456
+ },
+ "soumu/49/pr_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785196.xls",
+  "sha256": "a16ddc28859bc2a89765080bd2ee32e2f3913165836884df125c3922994fc042",
+  "bytes": 41472
+ },
+ "soumu/49/pr_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785198.xls",
+  "sha256": "6c0af36443448a901818e3675d5bdb19c64238e09e1bd8b8064c1d38621c2fc3",
+  "bytes": 37376
+ },
+ "soumu/49/pr_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785200.xls",
+  "sha256": "d0dfb3528b94c3ad02109dba18706b43030cf60313049bd8540b8adb89c4d6d3",
+  "bytes": 39424
+ },
+ "soumu/49/pr_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785202.xls",
+  "sha256": "f7b01507b4ccbb5e861f9e0ddf0b7e8d60c3773e19fdc39a48693b82425e6a11",
+  "bytes": 36864
+ },
+ "soumu/49/pr_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785204.xls",
+  "sha256": "7c7a40687615d6f763555bb0417a7106ddc3435d920fbb39051df526c323e8de",
+  "bytes": 37888
+ },
+ "soumu/49/pr_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785206.xls",
+  "sha256": "6fd8df4326ed84297018d6935790f9777b92957dbf9f0d89ee09b3adca951b64",
+  "bytes": 42496
+ },
+ "soumu/49/pr_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785208.xls",
+  "sha256": "236db038bfc3a631825302c0bf0ccc0f509cd74e10316a5fac7784898de18a1c",
+  "bytes": 39936
+ },
+ "soumu/49/pr_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785210.xls",
+  "sha256": "54e63198991358cbd18ee2de6d808345af740b7bc8b0d03076da57fe81c4534f",
+  "bytes": 36864
+ },
+ "soumu/49/pr_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785212.xls",
+  "sha256": "7780d2a8afc9e853f357ea6b03c248deea9ac83e8738c5b51614b215730b0ef3",
+  "bytes": 39424
+ },
+ "soumu/49/pr_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785214.xls",
+  "sha256": "24bfe929f11de53da555ab12afbb84ccee64142f4daa6eaa5dc4b04b8c0fc616",
+  "bytes": 47616
+ },
+ "soumu/49/pr_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785216.xls",
+  "sha256": "d8c0baac674f9900ffef3c09391a0ed9d44a466d53258e536f4523df6a0f8297",
+  "bytes": 43520
+ },
+ "soumu/49/pr_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785218.xls",
+  "sha256": "1ce47b0aef9114a6457af877389ec4d0bf6e3cf1406c046040f8814c5811f411",
+  "bytes": 57344
+ },
+ "soumu/49/pr_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785220.xls",
+  "sha256": "9604bb5f77eb7387ceb9087c742dd46ad4d16c48ee67e1f486577f1887379170",
+  "bytes": 45056
+ },
+ "soumu/49/pr_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785222.xls",
+  "sha256": "0fa4f92fded90e38f6a98ced1fd7a67ac3859fca7803748fff96b79d9432d5bc",
+  "bytes": 39424
+ },
+ "soumu/49/pr_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785224.xls",
+  "sha256": "cdac8976700760dc05cfb61b3c837108f35bb0b55baebd29af4296092e880e35",
+  "bytes": 34816
+ },
+ "soumu/49/pr_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785226.xls",
+  "sha256": "cb4aeee37577a8d5ff3882c92f1fd130781d6b1e4316e5cf1971bc40eeed77ca",
+  "bytes": 34816
+ },
+ "soumu/49/pr_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785228.xls",
+  "sha256": "964cf3deb92779519079229c959f7fb045e5584e0ebfa50b917b33711c2440ba",
+  "bytes": 35328
+ },
+ "soumu/49/pr_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785230.xls",
+  "sha256": "c29d855b806baf8e61044aa8963a1936ef11ad39645c0e699f3e8dbf2f427a10",
+  "bytes": 36352
+ },
+ "soumu/49/pr_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785232.xls",
+  "sha256": "cca66729a52cd63df19ea9e66004a31781a4fe3738617bf17d40687ec990b51e",
+  "bytes": 47616
+ },
+ "soumu/49/pr_21.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000785234.xlsx",
+  "sha256": "6da7829f77f9b933f2133b56555d4cb881ca52add94c9ae8bc2a98720e1b40ea",
+  "bytes": 16257
+ },
+ "soumu/49/pr_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785236.xls",
+  "sha256": "be95d1cd0f04bd2c8790e5abe8dba2144ac6870708389d8952c210e96081fa95",
+  "bytes": 41472
+ },
+ "soumu/49/pr_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785238.xls",
+  "sha256": "188d640628f50524ce5e118071aaf1d7b6c215b71da68888934cbb638edc539a",
+  "bytes": 45568
+ },
+ "soumu/49/pr_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785240.xls",
+  "sha256": "b033567c82a719de88806166ad11df460d98c3793c5d962eb3060f8c99ec4353",
+  "bytes": 37888
+ },
+ "soumu/49/pr_25.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785242.xls",
+  "sha256": "47e91f82deda0527a1b4628eb72a7cd235f1c612cea6c19e23966091ecc0585b",
+  "bytes": 34816
+ },
+ "soumu/49/pr_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785244.xls",
+  "sha256": "5ef0dbc7a81ecdb27c21294b2b1818f28394b67d75b18d30832347d2293ea83a",
+  "bytes": 37888
+ },
+ "soumu/49/pr_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785246.xls",
+  "sha256": "dea568a4fa369bc211e8b6b3ad3b55d0888fd4a83bfe3b8823a3c5857e667850",
+  "bytes": 45056
+ },
+ "soumu/49/pr_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785248.xls",
+  "sha256": "f18c1e65774e5cab33fd4394abf52787c07a15db8950dc973173007eb166f9e2",
+  "bytes": 40960
+ },
+ "soumu/49/pr_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785250.xls",
+  "sha256": "bfe0e39f3992b69d6bb921c5555c3d45e9c5bb0c29104e47aa3c936a6309c6a2",
+  "bytes": 38400
+ },
+ "soumu/49/pr_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785252.xls",
+  "sha256": "186d7ccdecb5f94e3d8403282e350a70ad2227339258cb18f987aeac6d45366a",
+  "bytes": 37376
+ },
+ "soumu/49/pr_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785254.xls",
+  "sha256": "0bf170b6fb734e1556d7b44fa4211c04076d8623daf05a8dc97d100fee10f748",
+  "bytes": 35328
+ },
+ "soumu/49/pr_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785256.xls",
+  "sha256": "27d30f9fcb81f12d770acb90dab8ca0de885573d83b62480f3d46cf09285a149",
+  "bytes": 35328
+ },
+ "soumu/49/pr_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785258.xls",
+  "sha256": "b6ea96e1c5180a476f85db766ef7c4ded785b160693af8a0eeee18032d88b747",
+  "bytes": 37888
+ },
+ "soumu/49/pr_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785260.xls",
+  "sha256": "1299e8b4fc6a080e014e3df290da4428e940d92f5aa5524d552abfd2267a8d50",
+  "bytes": 37888
+ },
+ "soumu/49/pr_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785262.xls",
+  "sha256": "e5d6e1dfe100f71d223e9564036931e9cde7144e63f29a4201d6c837b518efdc",
+  "bytes": 35328
+ },
+ "soumu/49/pr_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785264.xls",
+  "sha256": "d168cfd7ef559a2e35d80595e26b5eaf1ed9a6b4320318042a5a5c08fa17e3f0",
+  "bytes": 35840
+ },
+ "soumu/49/pr_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000893071.xls",
+  "sha256": "3ba1b77e36e3f37df7ebef06d96909326f97fbe72c9adefe965662ef23ebfbe8",
+  "bytes": 35328
+ },
+ "soumu/49/pr_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785268.xls",
+  "sha256": "2c7c53ccf66865073c4d7b17c9d1e3b7a1324f9e75c6ba8ff9e80e84762b5a6a",
+  "bytes": 36352
+ },
+ "soumu/49/pr_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785270.xls",
+  "sha256": "c024e9adf5868630df67a2444339097d0d0268671140ce4a7be14e8057923cf0",
+  "bytes": 46592
+ },
+ "soumu/49/pr_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785272.xls",
+  "sha256": "42c5f72de8436f1036f8a7a5614d0176caf7ef29781ca73b6ccb522f04aaab09",
+  "bytes": 47104
+ },
+ "soumu/49/pr_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785274.xls",
+  "sha256": "e265df5b715f53f00b663950cbac3d107a91a33bdb962eba5cddc322ee1f95e9",
+  "bytes": 35840
+ },
+ "soumu/49/pr_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785276.xls",
+  "sha256": "b59503b5b48a0af7543641ac484bbd0530a0ab59d88823b6e2ee01b66d050758",
+  "bytes": 36352
+ },
+ "soumu/49/pr_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785278.xls",
+  "sha256": "b7462dea0ad5469fd7a86b9063157fb7255c478c63609c8ed3ca26fa64c4f22e",
+  "bytes": 40960
+ },
+ "soumu/49/pr_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785280.xls",
+  "sha256": "a1f2090f6cb768b5d458790d1595691fa40dcbc6b669f70529e13845a9068460",
+  "bytes": 34816
+ },
+ "soumu/49/pr_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785282.xls",
+  "sha256": "18681bdbef53eaa90a5e490e4f12feef94f575acda905544253b60e896e6da1a",
+  "bytes": 36864
+ },
+ "soumu/49/pr_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785284.xls",
+  "sha256": "2d2d6aeddebd677dc4e75d58bf11286f7e5e8086c0a7957f0ae36811ee4fa328",
+  "bytes": 40448
+ },
+ "soumu/49/pr_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785286.xls",
+  "sha256": "b9dbeaa70066dffac725cf7c50d0d756111cdc688020a9ad4641d2de6daab31a",
+  "bytes": 39424
+ },
+ "soumu/49/smd_01.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785193.xls",
+  "sha256": "af502f62e1ff94e9135135f0c7305003e825ad0005297d0a672275a9f93a2756",
+  "bytes": 97280
+ },
+ "soumu/49/smd_02.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785195.xls",
+  "sha256": "2b8a320e24f4ad1db5197728e35fe4e92accbeb3122aff5a0e17c9c03ee4c1f6",
+  "bytes": 39424
+ },
+ "soumu/49/smd_03.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785197.xls",
+  "sha256": "e03c4bc6228181208fb3f0381392e1e76afe5b06400094b37de3ebe871cc8352",
+  "bytes": 43008
+ },
+ "soumu/49/smd_04.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785199.xls",
+  "sha256": "1adc594cf88150cdecdff561e49235bc4cee53b4e1164182711ed7460b57a30d",
+  "bytes": 51712
+ },
+ "soumu/49/smd_05.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785201.xls",
+  "sha256": "86b19a73486406bcd195248719ec80c705d5b5067923ff01a929311c9518651b",
+  "bytes": 37376
+ },
+ "soumu/49/smd_06.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785203.xls",
+  "sha256": "b983868652010077fc1887b6d41155bdd8f9e545cc124e231cdc0e4ea25b5308",
+  "bytes": 38400
+ },
+ "soumu/49/smd_07.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785205.xls",
+  "sha256": "27ce82f8d9dd062a6241d51a5fa12acacfc60dd0e572456ca9b0b3a123f8aa39",
+  "bytes": 49664
+ },
+ "soumu/49/smd_08.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785207.xls",
+  "sha256": "66f0ee0cb5f6c0bebb5e5636073672850894b93f523471f4e2c23b9407e71e36",
+  "bytes": 56832
+ },
+ "soumu/49/smd_09.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785209.xls",
+  "sha256": "3ad6034cebee5fc2f01f4e5f914935a30cec22002c35fbbd04e7081416263914",
+  "bytes": 46592
+ },
+ "soumu/49/smd_10.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785211.xls",
+  "sha256": "ab9315de6f4bc1db89d7a25041bc057362962560c3c4ddff5f718b81843fe2e6",
+  "bytes": 47616
+ },
+ "soumu/49/smd_11.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785213.xls",
+  "sha256": "d7dea00302a90e36888a294a303915d97333f6b40641960174ad3dd323e99f20",
+  "bytes": 92160
+ },
+ "soumu/49/smd_12.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785215.xls",
+  "sha256": "9789343ff85cb2fa5f71aa7d9d39d2d5a131f40cf4b968200d81f5adfc64d80f",
+  "bytes": 83456
+ },
+ "soumu/49/smd_13.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785217.xls",
+  "sha256": "21a7ed2ae48facf71a40e1a58adc1c8aa900cf61be80a863e3b4006dc32adda0",
+  "bytes": 143360
+ },
+ "soumu/49/smd_14.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785219.xls",
+  "sha256": "29c7e1b03f4d0dbc8ddb661bb162df72e2636d4d2e7e57f1e6b0baf48c263c95",
+  "bytes": 102400
+ },
+ "soumu/49/smd_15.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785221.xls",
+  "sha256": "ce4ef7c283db0bb7e8f659a3934d2616ef308c12a1cc83b42c806abd8ffdce34",
+  "bytes": 51712
+ },
+ "soumu/49/smd_16.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785223.xls",
+  "sha256": "6ae9a082f6065caebf4b93bfac6e1562a3941aed000bcd7152863aff0082bd84",
+  "bytes": 36352
+ },
+ "soumu/49/smd_17.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785225.xls",
+  "sha256": "c84bb98351d4912e33ab20b6ae829aad6c3f25a8e8301c62104288fe7369db1b",
+  "bytes": 37376
+ },
+ "soumu/49/smd_18.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785227.xls",
+  "sha256": "72b86c9634fc1ed45859f37bcc76e1cb99c96f06967c6749df8c299b88ffec3d",
+  "bytes": 32768
+ },
+ "soumu/49/smd_19.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785229.xls",
+  "sha256": "2d70615ea0be7c182740b28e1511f8a26242f75a36d7b04b449786294b14cb4c",
+  "bytes": 33792
+ },
+ "soumu/49/smd_20.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785231.xls",
+  "sha256": "96c221c2babc0daf0a7ef2eab8774e286e59b4324d65eae6fb6412cb5daf8f1c",
+  "bytes": 53248
+ },
+ "soumu/49/smd_21.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785233.xls",
+  "sha256": "feaa31505bfaa3f4b347c62b2c48f7f757957114ad54f455e3a3d24a75243ec5",
+  "bytes": 47616
+ },
+ "soumu/49/smd_22.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785235.xls",
+  "sha256": "aee534ef4f70b8c73d316b3815030e9f85e955d9e2692e51a5d141d48d8e76c9",
+  "bytes": 60928
+ },
+ "soumu/49/smd_23.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785237.xls",
+  "sha256": "10713a46433cf82660f2febb3e937b50b4d3204288530ced51950778d090f903",
+  "bytes": 90624
+ },
+ "soumu/49/smd_24.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785239.xls",
+  "sha256": "d11608d00743bdb922de2755cc262c57fe2b345509ddba807cddbeef002dccad",
+  "bytes": 43008
+ },
+ "soumu/49/smd_25.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785241.xls",
+  "sha256": "84c20d42d069232f48a2e5ba7a632972fd9db99eeadfa4f856f86402daf531d4",
+  "bytes": 40960
+ },
+ "soumu/49/smd_26.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785243.xls",
+  "sha256": "e451b9e96f4e95c27f0f1ec5a7bc8ddef50ef29e147e581446ebffe2d1c559e4",
+  "bytes": 51200
+ },
+ "soumu/49/smd_27.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785245.xls",
+  "sha256": "1e2672781271e7ce32bfbb87e6391a4f24dbcfdbe92188d0c53f7d666cb5b592",
+  "bytes": 107008
+ },
+ "soumu/49/smd_28.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785247.xls",
+  "sha256": "e0fb32d5319292ea62d4269d6707958b21cce3868f818bd28f3106d73b471d04",
+  "bytes": 77312
+ },
+ "soumu/49/smd_29.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785249.xls",
+  "sha256": "848e59faea2c97fe705de8612e704b51b91a61f6185a7080b2670651322809ba",
+  "bytes": 39936
+ },
+ "soumu/49/smd_30.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785251.xls",
+  "sha256": "823d607a3f8d697bb686144df49205a3dc055cb835d19467470e70c02d3911b7",
+  "bytes": 38912
+ },
+ "soumu/49/smd_31.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785253.xls",
+  "sha256": "545ec6e441598ab1319d8e7476cf3ef0281f44fc6f8ec7d7c224551fc6a2775b",
+  "bytes": 32768
+ },
+ "soumu/49/smd_32.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785255.xls",
+  "sha256": "36c86e3d7df5db8b866e93dddd5df459cf5c322dc4a97e70e014e6a8736f629a",
+  "bytes": 33280
+ },
+ "soumu/49/smd_33.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785257.xls",
+  "sha256": "0527579367da752cba94fc9c8d148a135be9d7f52a7cdef88295227d598a205c",
+  "bytes": 47104
+ },
+ "soumu/49/smd_34.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785259.xls",
+  "sha256": "92b9129310839f45f75f5531b1d18ad10719c0a0e4e6b544996c6d4724168160",
+  "bytes": 55296
+ },
+ "soumu/49/smd_35.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785261.xls",
+  "sha256": "a7f99d8cf2dd56bf6186305e1e0d5f67b0d081f30539c1c58108708b9488c4ac",
+  "bytes": 40960
+ },
+ "soumu/49/smd_36.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785263.xls",
+  "sha256": "3b20d1377142fe6d7ba8a4216537608310b52e15a75620f79789e8328ee9e2f9",
+  "bytes": 33280
+ },
+ "soumu/49/smd_37.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785265.xls",
+  "sha256": "88cb1ebc6b77a219f7d437e4d3e76a31de0ec748a3c5a35d9effde79081aa891",
+  "bytes": 36352
+ },
+ "soumu/49/smd_38.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785267.xls",
+  "sha256": "930352abd1e8192fe5c87437b45e1f52bc37cc64ec2b91676b70f23beb93bd78",
+  "bytes": 41984
+ },
+ "soumu/49/smd_39.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785269.xls",
+  "sha256": "bd6ea44b0edc03f38e39d30e2e56df5597a2444d81f8b72f9a542c174fa8eeea",
+  "bytes": 35328
+ },
+ "soumu/49/smd_40.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785271.xls",
+  "sha256": "79a5e99843ffcce176b7e3d94bd2f46cf69f205e4eb4c75940334140708f8388",
+  "bytes": 77824
+ },
+ "soumu/49/smd_41.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785273.xls",
+  "sha256": "fbe01e00736931ddea5415f59bbe259965bf12bece9f5fb43148f3ee2b2e0d87",
+  "bytes": 33280
+ },
+ "soumu/49/smd_42.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785275.xls",
+  "sha256": "88ff8231d78d9af640151544494cb505e36e87701c55eccc1f69a484c4b9c001",
+  "bytes": 43008
+ },
+ "soumu/49/smd_43.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785277.xls",
+  "sha256": "786180ab80427c53255d14bb3f0be9f8bfbf7d6a40476712a8074b17a191aa18",
+  "bytes": 45056
+ },
+ "soumu/49/smd_44.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785279.xls",
+  "sha256": "808e265bdf9377a18fa4d0b2e4fb97cd867577b3ab4932af7c302a85f4817786",
+  "bytes": 36864
+ },
+ "soumu/49/smd_45.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785281.xls",
+  "sha256": "7c4dd78ae070e5c0a900f49b6c63c9a1bbbe292085e3f47ac8cc5f4638d73ed8",
+  "bytes": 38400
+ },
+ "soumu/49/smd_46.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785283.xls",
+  "sha256": "2424abc69a7af85ab407572b2b72fa1ebc34ee3694071006bf1fbeaa12d4bd8d",
+  "bytes": 45056
+ },
+ "soumu/49/smd_47.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000785285.xls",
+  "sha256": "bc40aa8e9f09f17b95ddc84cd570a3d67ca80fa58a07c7e4d5ba8c51a71f2336",
+  "bytes": 44544
+ },
+ "soumu/49/valgte.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000776967.xls",
+  "sha256": "d203497625d4593c6b414e99a8148f405f5684e99302a2a456ddad6ae44b692c",
+  "bytes": 46592
+ },
+ "soumu/49/valgte_pref.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000776968.xls",
+  "sha256": "4cbb680ce206dda0c28d27abe8ca93177c4b1cb1079add4d0a2ed287603f7874",
+  "bytes": 65024
+ },
+ "soumu/50/deltakelse.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000979118.xls",
+  "sha256": "53ac463ac93e09cb65f568060496dad3b0b67ae51c3016a99866574c6e376e8c",
+  "bytes": 47104
+ },
+ "soumu/50/index.html": {
+  "url": "https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin50/index.html",
+  "sha256": "9d4d994685322357a6e11d1264ab9b8ce11a70079cbc3eb3da9695f3323767cc",
+  "bytes": 44663
+ },
+ "soumu/50/listeseter.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000979133.xls",
+  "sha256": "304c675e4254622de2371d2e419539f8fbb4b127d150526ef3083f31e4f347a8",
+  "bytes": 166912
+ },
+ "soumu/50/partistemmer.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000979126.xls",
+  "sha256": "895d4993736f7107dca65793d5c6e1df1724b161e865bfea0959c70b2987e1af",
+  "bytes": 35840
+ },
+ "soumu/50/pr_中国選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979629.xlsx",
+  "sha256": "d74c858d2ec831a36432336a9fb342214a42c471811b89255c817a7fafa7ec1e",
+  "bytes": 41242
+ },
+ "soumu/50/pr_九州選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000987139.xlsx",
+  "sha256": "9092aaff04cfa56fd5360b076f0bbdda1c59e436a210ca4723aedbcd9c939e77",
+  "bytes": 74775
+ },
+ "soumu/50/pr_北海道選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979620.xlsx",
+  "sha256": "eabf8787d4953519689d581211ddc0023206110113f16f892c0300387cbf395f",
+  "bytes": 29448
+ },
+ "soumu/50/pr_北関東選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979622.xlsx",
+  "sha256": "2c4c85789e61accfefe52692cc99458ad6b79efcd809b35c89fe1d1ce8b46b25",
+  "bytes": 43387
+ },
+ "soumu/50/pr_北陸信越選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979626.xlsx",
+  "sha256": "90c870496c8333c8b9215ca644b799d73bbe45bc26ce249c5e78882110acb9a9",
+  "bytes": 46445
+ },
+ "soumu/50/pr_南関東選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979623.xlsx",
+  "sha256": "a55d11b8cefaff886f6c2f6522f9a78a311ee52dfd06193481290ed66a234bf7",
+  "bytes": 35732
+ },
+ "soumu/50/pr_四国選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979630.xlsx",
+  "sha256": "4403fcd8db17d5ac868348209e2b4fa05fa0db7007ebbe05bb5197deee39b57d",
+  "bytes": 35160
+ },
+ "soumu/50/pr_東京都選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979624.xlsx",
+  "sha256": "0872e746b3b9bd85920ec9f6f3462a5560198326cd6a6d8763123e8b4fb5e8b5",
+  "bytes": 19530
+ },
+ "soumu/50/pr_東北選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979621.xlsx",
+  "sha256": "8ad664dabf12212d04d70b1ffd365ff3ff1241b0861db2891f118fc784c67313",
+  "bytes": 55790
+ },
+ "soumu/50/pr_東海選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979627.xlsx",
+  "sha256": "8d360b8baa99e2a092397788eb7df0b125bceceb795256280ccfe0fe6eb584f4",
+  "bytes": 43726
+ },
+ "soumu/50/pr_近畿選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979628.xlsx",
+  "sha256": "9359f98a3abb2f1e27d435495a15237167901c810a4568fa7fac8f67071fe373",
+  "bytes": 59366
+ },
+ "soumu/50/smd_.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979538.xlsx",
+  "sha256": "bce1e6126068c6e686b60ed8c0a200adc5c351a593b7768a5bd6620178072b77",
+  "bytes": 46801
+ },
+ "soumu/50/smd_三重県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979568.xlsx",
+  "sha256": "4d947a649b3f9aa406bd5c041b178b246f1febead426b2613190934c85f42728",
+  "bytes": 19429
+ },
+ "soumu/50/smd_京都府.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979570.xlsx",
+  "sha256": "b4e2d08e2088c49fe12e0fc49368b2579b69fe4b942f9e1c0a44578809e9c770",
+  "bytes": 25444
+ },
+ "soumu/50/smd_佐賀県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979590.xlsx",
+  "sha256": "8bf4058cc7aa85f423b7dbfb0e689b499b0ca54aa5243e2367a9b58e8fbdbd7a",
+  "bytes": 13676
+ },
+ "soumu/50/smd_兵庫県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979573.xlsx",
+  "sha256": "a10faaa802205aec570f5a3ed00fc146d6ebc9072b4255e9cf0f4ca00312afd6",
+  "bytes": 42020
+ },
+ "soumu/50/smd_北海道.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979538.xlsx",
+  "sha256": "bce1e6126068c6e686b60ed8c0a200adc5c351a593b7768a5bd6620178072b77",
+  "bytes": 46801
+ },
+ "soumu/50/smd_千葉県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979549.xlsx",
+  "sha256": "d93982421a08f3fe038d2fb3ab5cbf00bd71b38edd892753a20790c83a21374e",
+  "bytes": 47263
+ },
+ "soumu/50/smd_和歌山県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979575.xlsx",
+  "sha256": "ab92e7f795f25e9ed5fe4f3a4b086ca4ebf184271ad731a25fb6c9a2335a4508",
+  "bytes": 14710
+ },
+ "soumu/50/smd_埼玉県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979548.xlsx",
+  "sha256": "1d6a175a5e18197466c5982f304a1c30f0638157cbef85e471da06014a2f8b0b",
+  "bytes": 49562
+ },
+ "soumu/50/smd_大分県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000987140.xlsx",
+  "sha256": "ba30d5a093d8414fd0d0843d7a2da062f795ebf3b1ce0e76180dc7241357c3b0",
+  "bytes": 16587
+ },
+ "soumu/50/smd_大阪府.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979571.xlsx",
+  "sha256": "fd3195e4fed6f9dc82b1a304185d23686b3783055cf030f19761e94fd1d330b7",
+  "bytes": 60881
+ },
+ "soumu/50/smd_奈良県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979574.xlsx",
+  "sha256": "8d602c1098bb5b6349e901a743508356b7fa435d0824609ac5aa97adb53fb700",
+  "bytes": 17438
+ },
+ "soumu/50/smd_宮城県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979541.xlsx",
+  "sha256": "f59e07f7c149e5a91250ed797275c49a2bbeeb8931c1d817a80a536cdc33b98b",
+  "bytes": 22016
+ },
+ "soumu/50/smd_宮崎県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979596.xlsx",
+  "sha256": "5849d2b845302e2a5c68402076651ec1df660af7db4bfbcb771c866f181dc748",
+  "bytes": 16599
+ },
+ "soumu/50/smd_富山県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979553.xlsx",
+  "sha256": "18c3e049686f2573d717260f37b1ae0db504db41d119328dead49d60bbef8502",
+  "bytes": 16116
+ },
+ "soumu/50/smd_山口県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979582.xlsx",
+  "sha256": "f1d8cc46ff7910a21d2928152816b8209652c2ee523014407b163092e4d0e8d9",
+  "bytes": 15920
+ },
+ "soumu/50/smd_山形県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979543.xlsx",
+  "sha256": "e00b9364ad661af7c5a1d9509ee73dd91b6ce3b32216c3ff2839911ef3cc987b",
+  "bytes": 17005
+ },
+ "soumu/50/smd_山梨県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979558.xlsx",
+  "sha256": "02f958ed1f8a0b3db1bed695aa75eb8652e4589c50f260e9f37a517549d35ac2",
+  "bytes": 13790
+ },
+ "soumu/50/smd_岐阜県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979562.xlsx",
+  "sha256": "e4f49d2d58b586cea3f757d0fe1ea4f8ec7b8c552661361463a49e782f67afb0",
+  "bytes": 21915
+ },
+ "soumu/50/smd_岡山県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979580.xlsx",
+  "sha256": "479dde207ed86f528d844d8dd272b1d42cb5ab02f2b0c493b14a60030c770cf6",
+  "bytes": 19222
+ },
+ "soumu/50/smd_岩手県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979540.xlsx",
+  "sha256": "20a0941a5660326a1b2209a62d11514c96cf1a835f864ef91063d21a202e4fe6",
+  "bytes": 16516
+ },
+ "soumu/50/smd_島根県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979579.xlsx",
+  "sha256": "a1874a7378823b81de77a866b48c8f26e8601c45272b83fc064c6feac462d094",
+  "bytes": 13335
+ },
+ "soumu/50/smd_広島県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979581.xlsx",
+  "sha256": "309083ec1425cd85c985dd78c196ca8c2860f80eb48797b007f99b31f693a81a",
+  "bytes": 24320
+ },
+ "soumu/50/smd_徳島県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979585.xlsx",
+  "sha256": "faeaf213b9638f4e7a8a5f110b3078ba87a9cff5f83dc6caffa5f9efc16f78a0",
+  "bytes": 14087
+ },
+ "soumu/50/smd_愛媛県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979587.xlsx",
+  "sha256": "3056ed82f12af50462dad16afff7cecfd0e4c70860d9e52feb730cf59b5ca428",
+  "bytes": 16367
+ },
+ "soumu/50/smd_愛知県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979564.xlsx",
+  "sha256": "ba0ff139a07a817d790602456d5b0feb763fb8bc016997877219809a98fc63ef",
+  "bytes": 52423
+ },
+ "soumu/50/smd_新潟県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979552.xlsx",
+  "sha256": "9b70bec147c2882d6ec5a0b9b0cc4baa51a8de47e0aeacf138cfed1800f083c4",
+  "bytes": 22441
+ },
+ "soumu/50/smd_東京都.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979550.xlsx",
+  "sha256": "fc76343db9f8a28cca3976cbc2c0e71850912852c320e104564e277141468766",
+  "bytes": 91038
+ },
+ "soumu/50/smd_栃木県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979546.xlsx",
+  "sha256": "82e1c7a76317e1f7166509881e8b154338620f8d3512103b84e53e08cc5eb85b",
+  "bytes": 21411
+ },
+ "soumu/50/smd_沖縄県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979598.xlsx",
+  "sha256": "d6a769b2ec256510733a1d611d32a70083fdfe1295609b9e1f0404f0e5abc513",
+  "bytes": 20564
+ },
+ "soumu/50/smd_滋賀県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979569.xlsx",
+  "sha256": "59bc8d33e90cab4825e5b072864d38983874759050fe6c3ac6f439e90adc7ccb",
+  "bytes": 16097
+ },
+ "soumu/50/smd_熊本県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979594.xlsx",
+  "sha256": "bec01756e30ae5e4610e0b8257ed98c3c6cf1242de5f89ea2adaaaf47a234a87",
+  "bytes": 20128
+ },
+ "soumu/50/smd_石川県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979555.xlsx",
+  "sha256": "76bafd8b072a58f605742d96300df7555073bfef6e656a56b2c59466dddf436b",
+  "bytes": 16495
+ },
+ "soumu/50/smd_神奈川県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979551.xlsx",
+  "sha256": "87987950783ef28e2be180d984c25ce50a458b4330c4aca5ab2896f6ffe4c270",
+  "bytes": 62704
+ },
+ "soumu/50/smd_福井県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979556.xlsx",
+  "sha256": "579e160c6524bb261793df8e94ff0b0f8c26ef84aefb1c53de3b364e179dd516",
+  "bytes": 14009
+ },
+ "soumu/50/smd_福岡県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979589.xlsx",
+  "sha256": "2d1fb3e50d63ebc46a3aa6584985bb87c3ad29bb8456d5ba885110bdabe114b3",
+  "bytes": 40873
+ },
+ "soumu/50/smd_福島県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979544.xlsx",
+  "sha256": "1905b68a28ebb7b42dd5e5a9cc7379bb218d8bfbedab1fc303062d155272f239",
+  "bytes": 20267
+ },
+ "soumu/50/smd_秋田県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979542.xlsx",
+  "sha256": "da5b048779d07193927f38bf9f7ba2f09e78c05869c54072f13c1d0f7af85ff9",
+  "bytes": 16566
+ },
+ "soumu/50/smd_群馬県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979547.xlsx",
+  "sha256": "fd02dd7dd1bc679628fa19ac10d2e37cfae8cd65d02aea19e8e055967343df17",
+  "bytes": 21916
+ },
+ "soumu/50/smd_茨城県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979545.xlsx",
+  "sha256": "496009e699146e92d86e7816a7ef47eeaee3e623478741c1aa27b6eb2fd1dfc8",
+  "bytes": 27924
+ },
+ "soumu/50/smd_長崎県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979592.xlsx",
+  "sha256": "d5b93bf9403e92b6c8481fdc811300e0987bfd66d454cbb217fe9f2c95f228fb",
+  "bytes": 16554
+ },
+ "soumu/50/smd_長野県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979561.xlsx",
+  "sha256": "5cdb5a63b24a7d8a1fd70029b44ebdaf009ed512667b090d46557929bdbf4300",
+  "bytes": 23869
+ },
+ "soumu/50/smd_青森県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979539.xlsx",
+  "sha256": "3bc21ae34735eff6e7fbf11e08f8fafb571e7191cf76e19e8214ce686981e6cd",
+  "bytes": 17187
+ },
+ "soumu/50/smd_静岡県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979563.xlsx",
+  "sha256": "dce28b84dc1949cfca846b973b173af7129353aed497ff9425579e652beac6d1",
+  "bytes": 30213
+ },
+ "soumu/50/smd_香川県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979586.xlsx",
+  "sha256": "7c01523aef1e6d45cfda467138dab1d9e0d27d3ac421e178bc348fb36e95a38f",
+  "bytes": 16302
+ },
+ "soumu/50/smd_高知県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979588.xlsx",
+  "sha256": "dfe3163254dd382c7dec46f23c545f65939e32ce80ca236c14fcecf821ee411c",
+  "bytes": 13763
+ },
+ "soumu/50/smd_鳥取県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979578.xlsx",
+  "sha256": "8ea2088b9a4bdac4ce36220107e28a37d196b8173e52823473245d79829480f2",
+  "bytes": 13408
+ },
+ "soumu/50/smd_鹿児島県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/000979597.xlsx",
+  "sha256": "5dea8e46740b483707e4ad948d59661d2b3f6acd92943020153b90487e7728cb",
+  "bytes": 19734
+ },
+ "soumu/50/valgte.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000979122.xls",
+  "sha256": "420dd060d9be7556fede8ac34b4980d5f229806244f3fba4e5cff463133f643b",
+  "bytes": 45056
+ },
+ "soumu/50/valgte_pref.xls": {
+  "url": "https://www.soumu.go.jp/main_content/000979123.xls",
+  "sha256": "0057aa51e4e80a9c7620f3678f7296af9cdcd6bf8fd3e1904cd6896a17ee5f04",
+  "bytes": 65024
+ },
+ "soumu/51/deltakelse.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001061471.xlsx",
+  "sha256": "63a6d06714bab8d5b0d8c97e4df719429059ba8494444034190e5788f78b4de6",
+  "bytes": 20689
+ },
+ "soumu/51/index.html": {
+  "url": "https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin51/index.html",
+  "sha256": "210b2690476791555f5e41addff9ba20c273a29de64d70fec34d39ae241c195d",
+  "bytes": 43919
+ },
+ "soumu/51/listeseter.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001061486.xlsx",
+  "sha256": "9adaac2ff5dea74dc26f4aaf6a5b7ed03973740776881b4ea5c5f0d63a734612",
+  "bytes": 86038
+ },
+ "soumu/51/partistemmer.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001061479.xlsx",
+  "sha256": "4b30706b5ac45e642c5036885584f70783cd21527f7149ef9b8561ff80a654b5",
+  "bytes": 13261
+ },
+ "soumu/51/pr_中国選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062201.xlsx",
+  "sha256": "8e9ea68097ce76077ebfbfaa352db77f0637e77a0b8a9479ca5315cb5ebe1505",
+  "bytes": 68768
+ },
+ "soumu/51/pr_九州選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062203.xlsx",
+  "sha256": "ebf72c4a3d8ad321da9b57c001a084b48a7e3d06a168157af082a75d5da093aa",
+  "bytes": 128475
+ },
+ "soumu/51/pr_北海道選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062189.xlsx",
+  "sha256": "be645716489e1a689fe6aa3b7c007ef66d5e00498ca68cbfe98eb75f70bc1f98",
+  "bytes": 63274
+ },
+ "soumu/51/pr_北関東選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062191.xlsx",
+  "sha256": "ef0e5345b872d224fe7a0d3cf3fd39003738681c00a4c8717f3a934665b2fe15",
+  "bytes": 80635
+ },
+ "soumu/51/pr_北陸信越選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062198.xlsx",
+  "sha256": "65f0ef3c3ac66bbdcab1fdc97574d2d3637eaf31c6f0d112fa2baf901c8ddbc2",
+  "bytes": 82086
+ },
+ "soumu/51/pr_南関東選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062192.xlsx",
+  "sha256": "217f5c58329c5d71409b0a901fb0cc8e30acb98ef56ec93be8920dcb8e371f77",
+  "bytes": 67487
+ },
+ "soumu/51/pr_四国選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062202.xlsx",
+  "sha256": "261b0bd180e44969bcdc1edeeb36bdc7e20d0a436c7819f7746f1451e19983bb",
+  "bytes": 59564
+ },
+ "soumu/51/pr_東京都選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062193.xlsx",
+  "sha256": "aae2ab4cbb00b0415777f59be89354b27e79045606f6853a9a769270dff5053d",
+  "bytes": 38764
+ },
+ "soumu/51/pr_東北選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062190.xlsx",
+  "sha256": "6d330a42ae7ae57961a901036d791bd6db7e280dcdeb39b90281adf7fd55cec4",
+  "bytes": 103696
+ },
+ "soumu/51/pr_東海選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062199.xlsx",
+  "sha256": "f3173452b442deac433cdc7dcb9f76ecb8b4da12649b59ebcba6653e1004d260",
+  "bytes": 82569
+ },
+ "soumu/51/pr_近畿選挙区.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062200.xlsx",
+  "sha256": "4e3afa6ba1fae6ee1c93f58571a9d6a1a486f02c03b8a615b78803a6b4dcc2b4",
+  "bytes": 106736
+ },
+ "soumu/51/smd_三重県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062227.xlsx",
+  "sha256": "7b620d73ed9ec7dcf1411d51fc4508d24796d0ed4b1a36bf434c92b6d46ae2b3",
+  "bytes": 23135
+ },
+ "soumu/51/smd_京都府.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062229.xlsx",
+  "sha256": "1e9255131962a385e2c92ac5e19a083d9fbfd9d518363b6ee42640b5423edcce",
+  "bytes": 28370
+ },
+ "soumu/51/smd_佐賀県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062248.xlsx",
+  "sha256": "74752251d7e4be2998b7cdfbee72b1e1768f46ab8563432762b6def7a58a5a77",
+  "bytes": 18943
+ },
+ "soumu/51/smd_兵庫県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062231.xlsx",
+  "sha256": "6b02c0d2423edc47e24c6ee7c16008537bf34ca2eb656f3644f97eafd3aa43e5",
+  "bytes": 37998
+ },
+ "soumu/51/smd_北海道.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062204.xlsx",
+  "sha256": "41ffcc897cb924032c25d81b94e949bfa1e31034b1b41ec1385969bc6c996f3e",
+  "bytes": 47502
+ },
+ "soumu/51/smd_千葉県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062215.xlsx",
+  "sha256": "6a626714dc080ab9676c660cb5ecb2c8e35cc58c646802b8dee996d77cb06e71",
+  "bytes": 41674
+ },
+ "soumu/51/smd_和歌山県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062233.xlsx",
+  "sha256": "16123d2958ce969d3c99e9a1cfd9edb42fbd08495a23b2650ba46c2687e1a7e7",
+  "bytes": 20072
+ },
+ "soumu/51/smd_埼玉県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062214.xlsx",
+  "sha256": "7306ae1bda4b88712e84b4f25da6b1ccd9d6d3f994666c6284165938190e85c7",
+  "bytes": 40449
+ },
+ "soumu/51/smd_大分県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062251.xlsx",
+  "sha256": "94b34b7b9bf48409f148643a6a080a629d75905b151f16fe15f5214ea60dc4ff",
+  "bytes": 20275
+ },
+ "soumu/51/smd_大阪府.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062230.xlsx",
+  "sha256": "07c9decae8d2dfeefbb93844a1eeffd7b22b9892c7024b1e8c1e690e5e0229c9",
+  "bytes": 52450
+ },
+ "soumu/51/smd_奈良県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062232.xlsx",
+  "sha256": "7ee2547ef40c3356a3d545fabcb9494fb83275719b8b43712d7f0f877e2013d8",
+  "bytes": 22154
+ },
+ "soumu/51/smd_宮城県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062207.xlsx",
+  "sha256": "e6d75bfa3d15a42d7496d64f80c4684b4998ca598b8a0b24a51c44046ae6ad2d",
+  "bytes": 25733
+ },
+ "soumu/51/smd_宮崎県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062252.xlsx",
+  "sha256": "cd2bec92c38af87c4121ef39591d3f3200f227f95060b0fe29c9089fa00ca81c",
+  "bytes": 21006
+ },
+ "soumu/51/smd_富山県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062220.xlsx",
+  "sha256": "4ec52a4ceca72882018c7e2a51c5a22620fa1823ad1dc981646c34f31ae3c1dc",
+  "bytes": 19944
+ },
+ "soumu/51/smd_山口県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062242.xlsx",
+  "sha256": "089dd6d557aaba29bd87e0595981c5d250f17d2ae728ad0caf79fbd7f152d770",
+  "bytes": 14817
+ },
+ "soumu/51/smd_山形県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062209.xlsx",
+  "sha256": "00b17bcc0a86fb8e2299ee7637521dec8d53f032d3c56e7b3b8b3e24b836fd6c",
+  "bytes": 21924
+ },
+ "soumu/51/smd_山梨県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062217.xlsx",
+  "sha256": "71b5061d77958803fe59775e2881d5c39761d86ec5869de5b4f84981e11d65c9",
+  "bytes": 19461
+ },
+ "soumu/51/smd_岐阜県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062224.xlsx",
+  "sha256": "eb0dccb5e3e18c713d0d074dfd5395d4e7d62fedb0695d6982e63cec41ee5514",
+  "bytes": 25838
+ },
+ "soumu/51/smd_岡山県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062240.xlsx",
+  "sha256": "10902a95fd4fd35f149e7104b76403b71fe3a89ef2dfca35d27b30262701f84c",
+  "bytes": 23336
+ },
+ "soumu/51/smd_岩手県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062206.xlsx",
+  "sha256": "ed66964e3c6fd08ca775758acb84d6492ee8fdb88c4a38393f6c0eb99f546b3f",
+  "bytes": 21882
+ },
+ "soumu/51/smd_島根県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062235.xlsx",
+  "sha256": "eec66ffb3d009cbb4a4f1ec7f10f2de5cbdcc67a2dac94be35afe5bcade39040",
+  "bytes": 18816
+ },
+ "soumu/51/smd_広島県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062241.xlsx",
+  "sha256": "6357fe97185eac0fba6461a6166252d1bc365b1554798a08cf718d74bc7ba546",
+  "bytes": 27259
+ },
+ "soumu/51/smd_徳島県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062243.xlsx",
+  "sha256": "f98d0a71ab266e973d3c8c5cf10284646b12f9fe696ad167d4c66c1348edb7f8",
+  "bytes": 19433
+ },
+ "soumu/51/smd_愛媛県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062245.xlsx",
+  "sha256": "06816ad6f13c094235669021e83411cde98c2c258a42698ec6c34ea9640ebbc2",
+  "bytes": 20615
+ },
+ "soumu/51/smd_愛知県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062226.xlsx",
+  "sha256": "6bee093a1fda94ed3125b2a4a5b02fdb1632a1968ba50b9e00e1d9b91c1ddd4e",
+  "bytes": 47691
+ },
+ "soumu/51/smd_新潟県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062219.xlsx",
+  "sha256": "bb8d9b6b9bb0e7002efde713611305d1dd56f936b6a2433790f3fba8b64659ba",
+  "bytes": 25650
+ },
+ "soumu/51/smd_東京都.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062218.xlsx",
+  "sha256": "8288b77b2f34fded9e9dd5f4dcf112f2cee6a480ae0b3b4ca7ada858aa829222",
+  "bytes": 72152
+ },
+ "soumu/51/smd_栃木県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062212.xlsx",
+  "sha256": "f013d2436f2fcba921866bb935aba5b9d9bab6740e03f3679d00af9790d92c65",
+  "bytes": 24857
+ },
+ "soumu/51/smd_沖縄県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062254.xlsx",
+  "sha256": "d28c28ec565c784b03d4fd78dae49cf12103d397baa6ab22d305d378cf3210c5",
+  "bytes": 23933
+ },
+ "soumu/51/smd_滋賀県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062228.xlsx",
+  "sha256": "4076fc62b0b2864d579dce0a58a00d26dd7ba9ea78d4cea29891141f61cfb634",
+  "bytes": 21225
+ },
+ "soumu/51/smd_熊本県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062250.xlsx",
+  "sha256": "cf4e3bde193451fd44db7948469fb6f7243ea5e8c8da738e21bda9ca348cbd69",
+  "bytes": 24969
+ },
+ "soumu/51/smd_石川県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062221.xlsx",
+  "sha256": "e6f39878f93f21f5506991b11624cd0ea3f1757a311485279212c5ec4f105c05",
+  "bytes": 20472
+ },
+ "soumu/51/smd_神奈川県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062216.xlsx",
+  "sha256": "48dc3f8e12004da6faec13f2a0b92166c8acd44a7c9783d145a08eee3d27458e",
+  "bytes": 46324
+ },
+ "soumu/51/smd_福井県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062222.xlsx",
+  "sha256": "d221c36c9c8b3b48c881a63d6b50443583c0628f4ee5e917a38090db8bd5abb1",
+  "bytes": 18773
+ },
+ "soumu/51/smd_福岡県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062247.xlsx",
+  "sha256": "a70c674f0bdf8a9c39956a6acbfe58ec7fd285ddbe6df12a0cff8a54c3837ca1",
+  "bytes": 38530
+ },
+ "soumu/51/smd_福島県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062210.xlsx",
+  "sha256": "7d607f01afa0193e005ba8e6b1316a7be07329110a5afaace9488f02610f4d3a",
+  "bytes": 25716
+ },
+ "soumu/51/smd_秋田県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062208.xlsx",
+  "sha256": "039821e7627c022b71eeb395ae2a395e9305f8abe2e96e044c1d3fc8987f454a",
+  "bytes": 21345
+ },
+ "soumu/51/smd_群馬県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062213.xlsx",
+  "sha256": "896012d12886088b4f6fcfc1489fd1ef6a173328366d6126417cd5ca5070d518",
+  "bytes": 25698
+ },
+ "soumu/51/smd_茨城県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062211.xlsx",
+  "sha256": "7d8a2185936b767215b9c9ef3a9e37e05091c8b9b485157bea6411d985e0b0d4",
+  "bytes": 29268
+ },
+ "soumu/51/smd_長崎県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062249.xlsx",
+  "sha256": "c827e2a71c15909a0b7f75ef9e77ec8e5e7e6ffc9a40965845b1b1c402968121",
+  "bytes": 20505
+ },
+ "soumu/51/smd_長野県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062223.xlsx",
+  "sha256": "90ba0d14af1dec0a23c704a6a0fd2c2ffed5a2a2e0ee68ac8fe36e1031e52f17",
+  "bytes": 28757
+ },
+ "soumu/51/smd_青森県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062205.xlsx",
+  "sha256": "2a920a1db9323bf5ef4e8057e44fa231b50ca6f5c5bc6f809a6fcd694ad99bdd",
+  "bytes": 22360
+ },
+ "soumu/51/smd_静岡県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062225.xlsx",
+  "sha256": "6db5c57e2827a05b3290f4c4769717729b6806a45a609869a020ffea29c65c06",
+  "bytes": 30517
+ },
+ "soumu/51/smd_香川県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062244.xlsx",
+  "sha256": "b3b9f5db3d5889bb965e116993b700c7b547da1464264455a208e600e2ac7363",
+  "bytes": 20499
+ },
+ "soumu/51/smd_高知県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062246.xlsx",
+  "sha256": "217cd4bb6d9cce3c77f73470750f6c18434230567bfd2e0133a92e1c6c1aedce",
+  "bytes": 20097
+ },
+ "soumu/51/smd_鳥取県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062234.xlsx",
+  "sha256": "f5064b1cfa0a975888e8619c0904754b1af38e1f620af9043744f0ff116d1dee",
+  "bytes": 18791
+ },
+ "soumu/51/smd_鹿児島県.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001062253.xlsx",
+  "sha256": "9e460dab006ae9613a8c2d4198bd78d222d2829f2c62cb2f67ba376638ccdcb8",
+  "bytes": 24291
+ },
+ "soumu/51/valgte.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001061475.xlsx",
+  "sha256": "04066fb2059eb7b47531d7384db57877e20893aada22872275a11a32306defff",
+  "bytes": 16668
+ },
+ "soumu/51/valgte_pref.xlsx": {
+  "url": "https://www.soumu.go.jp/main_content/001061476.xlsx",
+  "sha256": "d2b05e0dabe3ae731b46c09f687231ece302b93e25c1927d09d694ba3decce27",
+  "bytes": 17723
+ }
+}

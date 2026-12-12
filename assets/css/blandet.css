@@ -1,0 +1,10 @@
+/* Felles stil for studiene av blandede valgsystemer (Taiwan, Japan, Sør-Korea). */
+.seg-stack { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.el-table { font-size: .85rem; }
+.el-table td, .el-table th { text-align: left; }
+.el-table td.num, .el-table th.num { text-align: right; }
+.nw { white-space: nowrap; }
+.data tr.sum td { border-top: 1px solid var(--border, rgba(127,127,127,.35)); font-weight: 500; }
+.data td.num, .data th.num { text-align: right; }
+.seg button:disabled { opacity: .4; cursor: not-allowed; }
+.sim-controls select:disabled, .sim-controls input:disabled { opacity: .45; }

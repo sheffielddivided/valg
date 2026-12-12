@@ -1,4 +1,4 @@
-// Forside: klikkbart kart over Europa, Nord-Amerika og Midtøsten, med Oseania i et innfelt, der land med studier er markert.
+// Forside: klikkbart kart over Europa, Nord-Amerika og Midtøsten, med Oseania og Øst-Asia i innfelt, der land med studier er markert.
 import { initTheme, tooltip, escapeHtml } from "./felles.js";
 
 initTheme();
@@ -26,18 +26,21 @@ const REGION = {
   "376": "Israel",
   // Oseania (innfelt)
   "036": "Australia", "554": "New Zealand",
+  // Øst-Asia (innfelt)
+  "392": "Japan", "410": "Sør-Korea", "158": "Taiwan",
 };
 
 const tip = tooltip();
 
 async function main() {
-  const [world, { studier }, oseania] = await Promise.all([
+  const [world, { studier }, oseania, ostasia] = await Promise.all([
     fetch("assets/geo/verden.json").then((r) => r.json()),
     fetch("assets/data/studier.json").then((r) => r.json()),
     fetch("assets/geo/oseania.json").then((r) => r.json()).catch(() => null),
+    fetch("assets/geo/ostasia.json").then((r) => r.json()).catch(() => null),
   ]);
   renderList(studier);
-  renderMap(world, studier, oseania);
+  renderMap(world, studier, oseania, ostasia);
 }
 
 function renderList(studier) {
@@ -51,7 +54,7 @@ function renderList(studier) {
     </a>`).join("");
 }
 
-function renderMap(world, studier, oseania) {
+function renderMap(world, studier, oseania, ostasia) {
   const host = document.getElementById("kart");
   host.querySelector(".map-loading")?.remove();
   const byId = new Map(studier.map((s) => [s.id, s]));
@@ -83,9 +86,24 @@ function renderMap(world, studier, oseania) {
     gi.append("text").attr("class", "inset-label").attr("x", box[0][0] + 8).attr("y", box[0][1] + 14).text("Oseania");
     drawCountries(gi, feats, pO, byId);
   }
+  // Øst-Asia i et innfelt ved siden av Oseania. Nabolandene er klippet til utsnittet.
+  if (ostasia) {
+    const feats = topojson.feature(ostasia, ostasia.objects.land).features;
+    const box = [[645, 330], [825, 468]];
+    const focus = { type: "FeatureCollection", features: feats.filter((f) => ["392", "410", "158"].includes(String(f.id))) };
+    const pA = d3.geoMercator().fitExtent([[box[0][0] + 8, box[0][1] + 20], [box[1][0] - 8, box[1][1] - 8]], focus);
+    const ga = svg.append("g").attr("class", "inset");
+    const clip = "ostasia-clip";
+    ga.append("clipPath").attr("id", clip).append("rect").attr("x", box[0][0]).attr("y", box[0][1]).attr("width", box[1][0] - box[0][0]).attr("height", box[1][1] - box[0][1]).attr("rx", 6);
+    ga.append("rect").attr("x", box[0][0]).attr("y", box[0][1]).attr("width", box[1][0] - box[0][0]).attr("height", box[1][1] - box[0][1]).attr("rx", 6).attr("class", "inset-frame");
+    // Korea og Japan ligger tett: Sør-Korea merkes til venstre, Japan og Taiwan til høyre.
+    const place = { 410: [-8, 0, "end"], 392: [10, 14, "start"], 158: [8, 0, "start"] };
+    drawCountries(ga.append("g").attr("clip-path", `url(#${clip})`), feats, pA, byId, place);
+    ga.append("text").attr("class", "inset-label").attr("x", box[0][0] + 8).attr("y", box[0][1] + 14).text("Øst-Asia");
+  }
 }
 
-function drawCountries(g, countries, projection, byId) {
+function drawCountries(g, countries, projection, byId, place = {}) {
   const path = d3.geoPath(projection);
   g.selectAll("path.country")
     .data(countries)
@@ -123,9 +141,9 @@ function drawCountries(g, countries, projection, byId) {
     .data(countries.filter((d) => byId.has(String(d.id)) && !countries.some((o) => o !== d && String(o.id) === String(d.id) && d3.geoArea(o) > d3.geoArea(d))))
     .join("text")
     .attr("class", "study-label")
-    .attr("x", (d) => labelPoint(d, projection)[0])
-    .attr("y", (d) => labelPoint(d, projection)[1])
-    .attr("text-anchor", "middle")
+    .attr("x", (d) => (place[d.id] ? projection(d3.geoCentroid(d))[0] + place[d.id][0] : labelPoint(d, projection)[0]))
+    .attr("y", (d) => (place[d.id] ? projection(d3.geoCentroid(d))[1] + place[d.id][1] : labelPoint(d, projection)[1]))
+    .attr("text-anchor", (d) => place[d.id]?.[2] ?? "middle")
     .text((d) => byId.get(String(d.id)).navn);
 }
 

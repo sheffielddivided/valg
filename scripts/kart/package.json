@@ -23,7 +23,11 @@
     "portugal": "node bygg_portugal_kart.mjs",
     "irland": "node bygg_irland_kart.mjs",
     "new-zealand": "node bygg_new-zealand_kart.mjs",
-    "australia": "node bygg_australia_kart.mjs"
+    "australia": "node bygg_australia_kart.mjs",
+    "taiwan": "node bygg_asia_kart.mjs taiwan",
+    "japan": "node bygg_asia_kart.mjs japan",
+    "sor-korea": "node bygg_asia_kart.mjs sor-korea",
+    "ostasia": "node bygg_ostasia_kart.mjs"
   },
   "dependencies": {
     "d3-geo": "3.1.1",
