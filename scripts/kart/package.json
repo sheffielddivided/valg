@@ -27,7 +27,9 @@
     "taiwan": "node bygg_asia_kart.mjs taiwan",
     "japan": "node bygg_asia_kart.mjs japan",
     "sor-korea": "node bygg_asia_kart.mjs sor-korea",
-    "ostasia": "node bygg_ostasia_kart.mjs"
+    "ostasia": "node bygg_ostasia_kart.mjs",
+    "polen": "node bygg_lau_omrader_kart.mjs polen",
+    "tsjekkia": "node bygg_lau_omrader_kart.mjs tsjekkia"
   },
   "dependencies": {
     "d3-geo": "3.1.1",

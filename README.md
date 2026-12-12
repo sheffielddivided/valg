@@ -16,6 +16,8 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/sveits/` | Nationalrat 1902–2023: stemmer og seter i 34 valg, overgangen fra flertallsvalg til forholdsvalg i 1919, de 26 kantonene som separate valgkretser 1971–2023 (stemmer uten sete, stemmeberettigede per sete), listeforbindelsenes effekt, språkregioner, kommunekart 1971–2023 og simulator. |
 | `land/israel/` | Knessetvalg 1949–2026: stemmer og seter for alle lister i 26 valg, én landsdekkende krets med sperregrense fra 1 til 3,25 %, lister som falt utenfor, partifamilier over tid, stemmer i over 1 100 tettsteder 2009–2026 (jødiske, arabiske, blandede og bosetninger på Vestbredden) og simulator. |
 | `land/portugal/` | Parlamentsvalg 1976–2025: stemmer og seter for alle lister i 22 valgkretser (24 i 1976), d'Hondt uten utjevning, rene flertall med under halvparten av stemmene, utenlandskretsene, kommunekart 2009–2025 og simulator. |
+| `land/polen/` | Sejm-valg 1991–2023: stemmer og seter for alle lister i 10 valg, d'Hondt i 41 valgkretser med sperregrense på 5 og 8 %, flertallet til PiS i 2015 og de tapte stemmene i 1993, landslistene 1991–1997, powiatkart 2001–2023 og simulator (reglene gjenskapt for 1993–2023). |
+| `land/tsjekkia/` | Parlamentsvalg 1990–2025: stemmer og seter for alle lister i 11 valg, tre valgordninger (to skrutinier 1990–1998, d'Hondt i 14 regioner 2002–2017, Imperiali og restmandater fra 2021), sperregrenser for koalisjoner, distriktskart 2002–2025 og simulator (alle valg gjenskapt). |
 | `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
 | `land/australia/` | Valg til Representantenes hus 1949–2025: preferansevalg i enmannskretser, førstepreferanser og seter for alle 30 valg, topartipreferert stemme og de fem valgene der taperen dannet regjering, stemmeplikt og valgdeltakelse, kretser avgjort på preferanser og vunnet bakfra, preferanseflyt og hele opptellingen per krets 2004–2025, kretskart 2004–2025, Senatet (STV) mot huset og simulator (flertallsvalg, forholdstall per delstat og i hele landet). |
 | `land/new-zealand/` | Valg til Representantenes hus 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og MMP fra 1996, stemmer og seter for alle 30 valg, hver valgkrets med vinner og flertall, sperregrensen og hale-regelen (ett kretssete), overheng, splittede stemmer, Māori-kretsene, kretskart 2008–2023 og simulator (MMP på FPP-valgene og omvendt). |
@@ -247,6 +249,34 @@ node tests/portugal.test.mjs
 ```
 
 Testen sjekker antall seter og kretser i hvert valg, at d'Hondt i hver valgkrets gjenskaper setene i alle 18 valg, kjente tall for 1987–2025, utenlandskretsene, og at kommunene omtrent summerer seg til kretsene.
+
+## Data for Polen
+
+Resultatene 1991–2023 er fra Państwowa Komisja Wyborcza (PKW), filene på danewyborcze.kbw.gov.pl: stemmer per liste i hver valgkrets (for 2007 og 2011 summert fra gminaene), registrerte velgere og utleverte stemmesedler per krets, de valgte kandidatene (setene per liste og krets, og landslistene 1991–1997) og resultatene per powiat 2001–2023. Kolonnene kobles til komiteene via listenummeret eller navnet. Listene samles i partifamilier med regulære uttrykk i `bygg_data.py`, og koalisjonene (8 % sperregrense) gjenkjennes på navnet. Kartet er GISCO LAU 2024 (© EuroGeographics), der gminaene slås sammen til powiater etter TERYT-koden.
+
+```bash
+python3 scripts/polen/hent_data.py
+python3 scripts/kart/hent_lau.py polen=PL
+python3 scripts/polen/bygg_data.py
+cd scripts/kart && npm run polen && cd ../..
+node tests/polen.test.mjs
+```
+
+Testen sjekker antall seter, kretser og landslisteseter i hvert valg, at listene og kretsene summerer likt, at reglene i `valgsystem.js` gjenskaper setene for alle lister 1993–2023, de offisielle setetallene 2015–2023 og at powiatene ligger i kartet.
+
+## Data for Tsjekkia
+
+Resultatene er fra Český statistický úřad (volby.cz). For 2002–2025 brukes XML-resultatene per region og de åpne dataene (resultater per valglokale, kodelister og partiregisteret, som gir antall partier i hver koalisjon). For 1990–1998 leses resultattabellene i HTML: stemmer per region og mandatene fra første og andre skrutinium. Distriktene (okresy) er summert fra valglokalene. Kartet er GISCO LAU 2024 (© EuroGeographics), der kommunene slås sammen til distrikter etter ČSÚs kodeliste.
+
+```bash
+python3 scripts/tsjekkia/hent_data.py
+python3 scripts/kart/hent_lau.py tsjekkia=CZ
+python3 scripts/tsjekkia/bygg_data.py
+cd scripts/kart && npm run tsjekkia && cd ../..
+node tests/tsjekkia.test.mjs
+```
+
+Testen sjekker antall seter og kretser i hvert valg, at reglene i `valgsystem.js` (begge skrutinier, d'Hondt og Imperiali med sperregrensene for koalisjoner) gjenskaper setene for alle lister i alle 11 valg, de offisielle setetallene 2017–2025 og at distriktene ligger i kartet.
 
 ## Data for Irland
 

@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tsjekkia · Parlamentsvalg</title>
+  <meta name="description" content="Valg til Poslanecká sněmovna 1990–2025: 200 seter i 14 regioner, sperregrenser for partier og koalisjoner, valgreformen i 2021, kart over distriktene og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Tsjekkia · Det tsjekkiske nasjonalrådet og Poslanecká sněmovna 1990–2025 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Tre valgordninger på 35 år</h1>
+        <p class="lead muted">De 200 setene i underhuset fordeles på 14 regioner (kraje) etter antall gyldige stemmer. Partier må ha 5 prosent av stemmene i hele landet. Koalisjoner av to partier må ha 8 prosent og koalisjoner av tre eller flere 11 prosent. Siden 2021 fordeles setene med Imperiali-kvoten i regionene og restene samlet på landsbasis. Fra 2002 til 2017 ble d'Hondt brukt i hver region. Velgerne kan gi personstemmer til opptil fire kandidater. Studien dekker alle elleve valg fra 1990 til 2025 med resultater per region, og distriktene (okresy) 2002–2025.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>2021: hver femte stemme uten sete</h3>
+            <p>Bare fire lister kom over sperregrensen. Přísaha fikk 4,68 prosent og sosialdemokratene 4,66; kommunistpartiet fikk 3,6. For første gang siden 1990 var verken ČSSD eller KSČM representert. 19,9 prosent av stemmene ga ingen seter. SPOLU fikk flest stemmer, 27,8 mot 27,1 prosent for ANO, men ANO fikk ett sete mer, 72 mot 71.</p>
+          </div>
+          <div>
+            <h3>Domstolen stoppet d'Hondt</h3>
+            <p>I februar 2021, åtte måneder før valget, opphevet forfatningsdomstolen d'Hondt i de 14 regionene og sperregrensene for koalisjoner, som var 10 til 20 prosent. Med kretser fra 5 til 26 seter ga ordningen de store partiene bonus. I 2017 fikk ANO 78 seter med 29,6 prosent av stemmene; ren forholdsmessig fordeling ville gitt 60. Den nye ordningen er nærmere proporsjonal.</p>
+          </div>
+          <div>
+            <h3>1990: Borgerforumet og 4-prosentpartiene</h3>
+            <p>I det første frie valget stemte 96,8 prosent. Borgerforumet fikk 49,5 prosent og 127 av 200 seter. Sosialdemokratene, De grønne og bondepartiet fikk 4,1 prosent hver og havnet like under sperregrensen. Fram til 1998 ble setene fordelt i åtte store kretser med Hagenbach-Bischoff-kvote, og restene ble samlet i et andre skrutinium på landsbasis.</p>
+          </div>
+          <div>
+            <h3>ANO og fragmenteringen</h3>
+            <p>ČSSD og ODS vekslet om makten fram til 2010. Siden har nye partier tatt over: Věci veřejné og TOP 09 i 2010, ANO i 2013, Piratene og SPD i 2017. I 2017 kom ni partier inn, flere enn noen gang. I 2025 fikk ANO 34,5 prosent og 80 seter, og dannet regjering med SPD og Motoristene, som fikk 108 seter til sammen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2025</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Underhuset</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: alle 200 setene fordelt med Sainte-Laguë på landsbasis, uten regioner og uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til ren forholdsmessig fordeling.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1990–2025</div>
+        <h2 id="tid-tittel">Skjevheten følger sperregrensen</h2>
+        <p class="narrow muted">1990 og 1992 var valg til Det tsjekkiske nasjonalrådet, som ble underhuset i Tsjekkia da Tsjekkoslovakia ble delt i 1993. Gallagher-indeksen har vært høyest i år med mange stemmer under sperregrensen: 1990, 1992, 2010 og 2021. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene, med listene samlet i partier. Koalisjonene SPOLU (ODS, KDU-ČSL og TOP 09) og PirSTAN er vist med egen farge. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1990–2025</div>
+        <h2 id="krets-tittel">Fra åtte store til fjorten mindre kretser</h2>
+        <p class="narrow muted">Fram til 1998 var de åtte gamle regionene valgkretser, med 14 til 41 seter. I diagrammene for disse årene vises bare setene fra første skrutinium. Fra 2002 er de 14 nye regionene valgkretser, med 4 til 26 seter. Karlovarský kraj er minst. Den omtrentlige terskelen er 75 % / (seter + 1), et vanlig mål på hvor mye et parti trenger for å være sikker på et sete med d'Hondt. Fra 2021 blir restene samlet på landsbasis, så en stemme uten sete i regionen kan likevel telle i andre skrutinium, og regionene får ikke alltid like mange seter som de ble tildelt.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="dist"></div>
+        <p class="small muted" id="dist-tier-note"></p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Stemmer uten uttelling, <span class="dist-year">2025</span></h3><p class="small muted">Hvert punkt er en valgkrets: antall seter (vannrett) og andelen av stemmene som gikk til lister uten sete i kretsen (loddrett). Den grå kurven er den omtrentlige terskelen.</p></figcaption>
+            <div id="dist-scatter"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Registrerte velgere per sete, <span class="dist-year">2025</span></h3><p class="small muted">Den stiplede linjen er snittet for hele landet. Setene følger antall gyldige stemmer, så regioner med lav valgdeltakelse får færre seter per velger.</p></figcaption>
+            <div id="dist-perseat"></div>
+          </figure>
+        </div>
+        <div class="region-grid" id="dist-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Distriktene 2002–2025</div>
+        <h2 id="kart-tittel">Byene mot resten</h2>
+        <p class="narrow muted">Kartet viser de 77 distriktene (okresy), med Praha som ett. I 2002 var ČSSD størst i 66 av dem. I 2017 var ANO størst i alle 77. I 2021 vant SPOLU 32 distrikter, blant dem Praha, Brno og Plzeň, og en rekke landlige distrikter i Böhmen og Mähren. I 2025 var ANO størst i 73, og SPOLU bare i Praha, Brno og de to distriktene rundt Praha. Velg år og mål, eller vis valgkretsene med andelen stemmer uten uttelling.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            <button type="button" data-v="lost" aria-pressed="false">Tapte stemmer (kretser)</button>
+          </div>
+          <label class="kom-search">Finn distrikt
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="lv-map" style="aspect-ratio: 16 / 10"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg et distrikt</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Gamle og nye regler</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på nytt fra stemmene i hver valgkrets. «Reglene det året» gjenskaper setene for alle lister i alle elleve valg eksakt, med begge skrutinier før 2002 og etter 2021. I de to andre ordningene gjelder samme sperregrense for alle lister, også koalisjoner, og alle setene fordeles i kretsene eller på landsbasis med valgt metode.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Reglene det året</option>
+                <option value="district">Valgkretsene det året</option>
+                <option value="national">Hele landet som én krets</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="hare">Hare (største brøk)</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">5 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="5">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til reglene det året</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1990–2025</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og de faktiske reglene (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>2002–2025:</strong> Český statistický úřad (ČSÚ), volby.cz: resultatene per region i XML-format (stemmer og mandater per liste, registrerte velgere og avgitte stemmesedler) og de åpne dataene med resultater per valglokale, kodelister og partiregisteret. Antall partier i hver koalisjon er hentet fra registeret.</li>
+          <li><strong>1990–1998:</strong> ČSÚ, resultattabellene på volby.cz: stemmer per liste i de åtte regionene, mandatene fra første skrutinium per region og fra andre skrutinium på landsbasis.</li>
+          <li><strong>Distrikter 2002–2025:</strong> summert fra valglokalene. Rettede resultater erstatter de opprinnelige. Stemmer fra utlandet er ikke med i kartet. Praha er ett distrikt.</li>
+          <li><strong>Kart:</strong> © EuroGeographics for de administrative grensene (GISCO, LAU 2024). Kommunene er slått sammen til distrikter etter ČSÚs kodeliste.</li>
+        </ul>
+        <h3>Lister og partier</h3>
+        <ul>
+          <li>Setene er fordelt på listene. For å følge partiene over tid er listene samlet: KSČ, Levý blok (1992) og Stačilo! (2025) til kommunistpartiet, Koalice (KDU-ČSL og US-DEU, 2002) til KDU-ČSL og SPOLU (2021–2025) til ODS. PirSTAN (2021) er egen gruppe.</li>
+          <li>Andelene er regnet av de gyldige stemmene. Gallagher-indeksen er regnet mellom listenes andel av stemmene og setene.</li>
+          <li>Valgdeltakelsen er avgitte stemmesedler delt på registrerte velgere.</li>
+        </ul>
+        <h3>Valgordningene</h3>
+        <ul>
+          <li><strong>1990–1998:</strong> 8 kretser. Hagenbach-Bischoff-kvote i kretsene; restene samles på landsbasis og fordeles med ny Hagenbach-Bischoff-kvote og største brøk. Sperregrense 5 prosent (1990), og fra 1992 høyere for koalisjoner: 7 og 10 prosent i 1992, 7, 9 og 11 prosent i 1996 og 1998.</li>
+          <li><strong>2002–2017:</strong> 14 kretser med d'Hondt. Sperregrense 5 prosent for partier og 10, 15 og 20 prosent for koalisjoner av to, tre og fire eller flere partier.</li>
+          <li><strong>2021–2025:</strong> 14 kretser med Imperiali-kvote (gyldige stemmer delt på seter + 2); restene samles på landsbasis og fordeles med Hagenbach-Bischoff-kvote og største brøk. Sperregrense 5, 8 og 11 prosent.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/tsjekkia.test.mjs</code> kontrollerer antall seter i hvert valg, setene per parti i 2017, 2021 og 2025, at reglene i <code>valgsystem.js</code> gjenskaper setene for alle lister i alle elleve valg, og at kartet dekker alle distriktene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Český statistický úřad (volby.cz), © EuroGeographics (GISCO).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="tsjekkia.js"></script>
+</body>
+</html>

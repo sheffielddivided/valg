@@ -75,7 +75,8 @@ function renderMap(world, studier, oseania, ostasia) {
 
   svg.append("path").attr("class", "graticule").attr("d", path(d3.geoGraticule10()));
 
-  drawCountries(svg.append("g"), countries, projection, byId);
+  // Tett i Sentral-Europa: Tsjekkia merkes mot øst, Sveits litt lenger ned enn Frankrike.
+  drawCountries(svg.append("g"), countries, projection, byId, { 203: [2, 8, "start"], 756: [-4, 12, "start"] });
   // Oseania i et innfelt i Atlanterhavet mellom Karibia og Afrika.
   if (oseania) {
     const feats = topojson.feature(oseania, oseania.objects.land).features;

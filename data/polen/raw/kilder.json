@@ -1,0 +1,197 @@
+{
+ "1991/okreg.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1991/sejm/sejm1991-lis-okr.xls",
+  "sha256": "f6ace6331fc59db09be22aa43d8c3a3133d2e310786c9f2470241cf2491add83",
+  "bytes": 53760
+ },
+ "1991/kand.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1991/sejm/kandsejm1991kom.xls",
+  "sha256": "66076ecc9e6637d2d4cb9d83687882992f4a65bb30114eb7fa3c5863d02bf0bf",
+  "bytes": 1708544
+ },
+ "1991/listy.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1991/sejm/listyokr1991.xls",
+  "sha256": "ffc084c06f3f8458a0ae611b9b12b2f0b0a6a8ebe1ef650619671a4642b93b32",
+  "bytes": 161280
+ },
+ "1991/okregi.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1991/sejm/okreg1991sejm.xls",
+  "sha256": "73a3fa42136bee508046b200ae5add9d599542df43036101bf99c619ecdebe69",
+  "bytes": 49152
+ },
+ "1993/okreg.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1993/sejm/sejm1993lis-okr.xls",
+  "sha256": "879abbe4b7a0f3b85b9149ac93048b648c5fb58472f1fbfe9965b56f02368c57",
+  "bytes": 55808
+ },
+ "1993/kand.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1993/sejm/kandsejm1993kom.xls",
+  "sha256": "c54cc2de6876a311e1a2149eb2b9a8eaa08d395a13e0eb94dcca41c280ee38c3",
+  "bytes": 2162176
+ },
+ "1993/kraj.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1993/sejm/kom-glosy-1993.xls",
+  "sha256": "9dbe65d2f8439cb48aafe44f6b503b02ab78c9384e6509662054caf43e8614fb",
+  "bytes": 31232
+ },
+ "1993/okregi.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1993/sejm/okregi1993.xls",
+  "sha256": "a040c3d86576380e3330924f4596edf7a1176345be296f2e21e6703efe7699ba",
+  "bytes": 50176
+ },
+ "1997/okreg.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1997/sejm/sejm1997lisokr.zip",
+  "sha256": "df4fab5960729e09300b71c827c1605ff7368e351e31df7faec8aa14a59c6b7d",
+  "bytes": 30813
+ },
+ "1997/kand.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1997/sejm/kandsejm1997kom.xls",
+  "sha256": "343c385437312656addea06ef068c04173b22bb864db2329a00b753282682c8c",
+  "bytes": 1517056
+ },
+ "1997/okregi.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1997/sejm/sejm1997okregi.xls",
+  "sha256": "412e5b58454ecdf70b974a0464e4164b29147430fe7e4ab8ba5b79bc5c0da491",
+  "bytes": 85504
+ },
+ "1997/listy.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/1997/sejm/listy-kandydaci.zip",
+  "sha256": "6928beef8ce59f50c46aad27ff4c2c6b55801287cb9db57e664aff6e1f38143e",
+  "bytes": 104009
+ },
+ "2001/okreg.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2001/sejm/okr-lis-2001.xls",
+  "sha256": "e83c94581cd94b99485ec0e5eb3f8861574d0d0ac1e99abd9ad90a1fabd26413",
+  "bytes": 48640
+ },
+ "2001/kand.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2001/sejm/kandsejm2001kom.xls",
+  "sha256": "adcb3e63bcf202ef0d924339d708ce185687ccbb67242aee580cc6cbbb28d5a4",
+  "bytes": 2070528
+ },
+ "2001/pow.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2001/sejm/sejm2001-lis-pow.xls",
+  "sha256": "bb74feec40544bb870a90b62d95c350d392c85ef002eb236a7bec585913ea81e",
+  "bytes": 98304
+ },
+ "2001/okregi.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2001/sejm/okr%c4%99gi2001sejm.xls",
+  "sha256": "9f351821dbcc9caded5140780501da58dd339dc60f8c2a8134c5122a62a1aa82",
+  "bytes": 34304
+ },
+ "2005/okreg.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2005/sejm/sejm2005-lis-okr.xls",
+  "sha256": "9c0fdca222d69ccf01a7872374c6fb415011d473b902d92d71c283a82ba45fad",
+  "bytes": 39936
+ },
+ "2005/kand.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2005/sejm/kandsejm2005kom.xls",
+  "sha256": "3152474881e9c5e699c7027ce615ae313ae626cc1e410ee728e88d9152102c7f",
+  "bytes": 2236416
+ },
+ "2005/pow.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2005/sejm/1456225675_36797.xls",
+  "sha256": "84f4a51bb264be17ad695026e316659848a252be430653c891fe75096bdca7d9",
+  "bytes": 122368
+ },
+ "2005/okregi.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2005/sejm/okregi2005sejm.xls",
+  "sha256": "28be7bb5988b86c1719ac20d2ed23dd8c5e107f132d6ac0a202ee92c690718d2",
+  "bytes": 41472
+ },
+ "2007/gm.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2007/sejm/sejm2007-gm-listy.xls",
+  "sha256": "19c97cb34633af94a6b32796cccbe5ca5f353805cbc095a076afffd9c5c47a71",
+  "bytes": 613888
+ },
+ "2007/kand.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2007/sejm/kandsejm2007.xls",
+  "sha256": "ebed931f731cfad80f2bfe8d905b081da33a7a96afc12f6ac29931a10fb2954d",
+  "bytes": 1776128
+ },
+ "2007/pow.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2007/sejm/sejm2007-pow-listy.xls",
+  "sha256": "20efd66a2e689542d48a99124c248d9aaa867b8854c2f43629f8eed5fef76642",
+  "bytes": 103936
+ },
+ "2007/okregi.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2007/sejm/okr%c4%99gi2007sejm.xls",
+  "sha256": "f53e10f0561f7b6039d7791577eadd4778b6ae2741be2f246dccbd868a71003c",
+  "bytes": 33280
+ },
+ "2011/gm.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2011/sejmsenat/2011-gl-lis-gm.xls",
+  "sha256": "71cccf392f13b1592d8938b2c8b3232f97ef78f1706d43fe9f3880c037dc012a",
+  "bytes": 746496
+ },
+ "2011/kand.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2011/sejmsenat/2011-kand-sejm.xls",
+  "sha256": "a6ee343a9b2e3d34ac00dbab162886bc835a02f2f20d427da8dc1203ff0bdddf",
+  "bytes": 1646592
+ },
+ "2011/pow.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2011/sejmsenat/2011-sejm-pow-listy.xls",
+  "sha256": "8b4acfa176597e08d27dc44e28daf0f0c0c5c899f9991549733731ca08598328",
+  "bytes": 143360
+ },
+ "2011/okregi.xlsx": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2011/sejmsenat/parl2011okr%c4%99gi.xlsx",
+  "sha256": "367695db58aa9d12401504b494ee8e98aeb068bd085999511b92daa2e9196ca9",
+  "bytes": 19968
+ },
+ "2015/okreg.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2015/sejm/2015-gl-lis-okr.zip",
+  "sha256": "68c2f8dee52825519a827721557b66eed321fda3a58aaae4ad388613116c1198",
+  "bytes": 12541
+ },
+ "2015/kand.xls": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2015/sejm/2015-kand-sejm.xls",
+  "sha256": "3aa16b29182778f2365233a66453fd280ab37da2ea316ebb35b4bab181578b9d",
+  "bytes": 2207232
+ },
+ "2015/pow.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2015/sejm/2015-gl-lis-pow.zip",
+  "sha256": "1a616501abffcdd7a8d3aee00372790fd0331ad4f954f1afea0c537c8befdc73",
+  "bytes": 54966
+ },
+ "2019/okreg.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2019/sejmsenat/wyniki_gl_na_listy_po_okregach_sejm_csv.zip",
+  "sha256": "f39c4550be83bcfe6def6ce0d08e64fb67834202d7bacd00b0c8704537520d98",
+  "bytes": 4447
+ },
+ "2019/kand.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2019/sejmsenat/kandydaci_sejm_csv.zip",
+  "sha256": "b2aa164f57d52345fa248e1526c5b9a9f09dab89c7fd63d7b6ff03d3c91f6e30",
+  "bytes": 309572
+ },
+ "2019/pow.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2019/sejmsenat/wyniki_gl_na_listy_po_powiatach_sejm_csv.zip",
+  "sha256": "0b5191699c7eb15316605cfadacbd2cfb289f06b3c45e445891fff79a6afe983",
+  "bytes": 27151
+ },
+ "2019/okregi.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2019/sejmsenat/okregi_sejm_csv.zip",
+  "sha256": "c62bc23a323b029af06019c01a9bf9cf5306bc0953a010ef1396ca9cd0c9802a",
+  "bytes": 3128
+ },
+ "2023/okreg.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2023/sejmsenat/wyniki_gl_na_listy_po_okregach_sejm_csv.zip",
+  "sha256": "7565b8fa5102f64c0435e994ad11369672a1948987ed639b12ad82da72005b03",
+  "bytes": 4729
+ },
+ "2023/kand.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2023/sejmsenat/kandydaci_sejm_csv.zip",
+  "sha256": "e2f4da68eb059cac0a826fa38582a1bbdc8cd131d1460b6b665c8a98bf090a40",
+  "bytes": 251223
+ },
+ "2023/pow.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2023/sejmsenat/wyniki_gl_na_listy_po_powiatach_sejm_csv.zip",
+  "sha256": "3d0c7e96b2e49cb5ae93ff17aeaf5be04c73ffa740451052d4101ca144ed92ca",
+  "bytes": 30313
+ },
+ "2023/okregi.zip": {
+  "url": "https://danewyborcze.kbw.gov.pl/dane/2023/sejmsenat/okregi_sejm_csv.zip",
+  "sha256": "275b0617e81bf1643f0139d279873cbec8d8fb6c14b6fd3657345dd3d26e5a1c",
+  "bytes": 3115
+ }
+}

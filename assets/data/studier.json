@@ -205,6 +205,30 @@
       ]
     },
     {
+      "id": "616",
+      "navn": "Polen",
+      "url": "land/polen/",
+      "periode": "1991–2023",
+      "ingress": "460 seter fordeles med d'Hondt i 41 valgkretser, med 5 prosent sperregrense for partier og 8 for koalisjoner. Hvordan fikk PiS flertall med 37,6 prosent i 2015, og hvorfor gikk en tredel av stemmene tapt i 1993?",
+      "tags": [
+        "Listevalg",
+        "d'Hondt",
+        "Sperregrense"
+      ]
+    },
+    {
+      "id": "203",
+      "navn": "Tsjekkia",
+      "url": "land/tsjekkia/",
+      "periode": "1990–2025",
+      "ingress": "200 seter i 14 regioner, med egne sperregrenser for koalisjoner. Hvordan endret forfatningsdomstolen valgordningen i 2021, og hvorfor ga hver femte stemme ingen seter det året?",
+      "tags": [
+        "Listevalg",
+        "Sperregrense",
+        "Valgreform"
+      ]
+    },
+    {
       "id": "372",
       "navn": "Irland",
       "url": "land/irland/",

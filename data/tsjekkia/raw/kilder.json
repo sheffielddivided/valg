@@ -1,0 +1,252 @@
+{
+ "opendata/2002/data.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2002/PS2002_data_20230224_csv.zip",
+  "sha256": "5234c082b4fc33c8020cb0ca66ceb59ba63a842a9b4b8729e94534333eb2995d",
+  "bytes": 3820236
+ },
+ "opendata/2002/ciselniky.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2002/PS2002_cisel_20230224_csv.zip",
+  "sha256": "abe6ecc70294798145dbd6920be397f44fc81648eec5686618bce9fcbc907773",
+  "bytes": 222034
+ },
+ "opendata/2002/reg.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2002/PS2002_reg_20230428_csv.zip",
+  "sha256": "fb034bfec3d8f2f9983c8dfb581e65a3a54b8fe12f5ab8f5b2b0f145e01bdb94",
+  "bytes": 339180
+ },
+ "opendata/2006/data.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2006/PS2006_data_20230224_csv.zip",
+  "sha256": "d3de6ba3d67a18c9dd79b295932ce250135590a73ceaf7378278b362a2391371",
+  "bytes": 3513490
+ },
+ "opendata/2006/ciselniky.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2006/PS2006_cisel_20230224_csv.zip",
+  "sha256": "f61e380b892af883be0e55c3357b821bd111bfa1182fb6fb2c4169d4cec1df4a",
+  "bytes": 233315
+ },
+ "opendata/2006/reg.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2006/PS2006_reg_20230428_csv.zip",
+  "sha256": "4aa34b0261f49bbf0074bb09a02b86de9f6b28e1710c27b414a795011358a648",
+  "bytes": 291348
+ },
+ "opendata/2010/data.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2010/PS2010_data_20230224_csv.zip",
+  "sha256": "03dab0c4df2f23db53415b7158cf13cbe4df47c4583a215229d997e8804ba62b",
+  "bytes": 4919263
+ },
+ "opendata/2010/ciselniky.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2010/PS2010_cisel_20230224_csv.zip",
+  "sha256": "70a68577b17b629d437e6ac5282e2b661b17ebf935819abc05fadb6dab0002ec",
+  "bytes": 243570
+ },
+ "opendata/2010/reg.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2010/PS2010_reg_20230428_csv.zip",
+  "sha256": "7902c8e69e3bcaa02ac2b6928120fc6a2c4e29042ecc74b7c6246db6eb626905",
+  "bytes": 312847
+ },
+ "opendata/2013/data.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2013/PS2013_data_20230224_csv.zip",
+  "sha256": "525d1c39f5b89f9f965f3b2780f8e1768482c73cfd5c2c1575f1ca82015af5d5",
+  "bytes": 4834495
+ },
+ "opendata/2013/ciselniky.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2013/PS2013_cisel_20230224_csv.zip",
+  "sha256": "ed70457adf57af348bd071823316cbeacd9485f9f3e62774f7f0e078dd1cc585",
+  "bytes": 257139
+ },
+ "opendata/2013/reg.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2013/PS2013_reg_20230428_csv.zip",
+  "sha256": "ecd55369380856d587a8d49aa87c034357fd4b8115132ae06e81ad95998b1b78",
+  "bytes": 374123
+ },
+ "opendata/2017/data.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2017/PS2017data20171021_csv.zip",
+  "sha256": "019eaedd0b5b492dc8059ac344b1365670a0117c2522e19959bae7605e908071",
+  "bytes": 4271944
+ },
+ "opendata/2017/ciselniky.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2017/PS2017ciselniky20170905_csv.zip",
+  "sha256": "0d71ec48c56a7ba465177a5394dd6849ec0da166efa35bbfe58231f7ef7a3d0c",
+  "bytes": 181121
+ },
+ "opendata/2017/reg.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2017/PS2017reg20171021_csv.zip",
+  "sha256": "2145e31687874214ca7ee8cf012169b131a44e64a168170a8638e1280bee6f9f",
+  "bytes": 243737
+ },
+ "opendata/2021/data.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2021/PS2021_data_20211010_csv.zip",
+  "sha256": "e575910a854dea4de3c91446152bd89c9f6fd4c6a1cb37762dd23edb70709881",
+  "bytes": 7420673
+ },
+ "opendata/2021/ciselniky.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2021/PS2021ciselniky20211006_csv.zip",
+  "sha256": "07c9039d757fdb4b39ba272c4ec60c9c39f1e8cf9702c42d27359220744ab082",
+  "bytes": 386365
+ },
+ "opendata/2021/reg.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2021/PS2021reg20211111_csv.zip",
+  "sha256": "e544fd22b5dc01f14644d294022c76ccb983618bc4c5b3711165a7bf58f7ee32",
+  "bytes": 377976
+ },
+ "opendata/2025/data.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2025/PS2025data20251005_csv.zip",
+  "sha256": "f4273e70d57ecc5a9c6daa4d1564ec61daaf1d1d8ed62058822aa72322737aba",
+  "bytes": 7401103
+ },
+ "opendata/2025/ciselniky.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2025/PS2025ciselniky20251005_csv.zip",
+  "sha256": "44127fd95228cfba3638fec5cd6e048236d99da76ea59b7f4d95eadf74efee9a",
+  "bytes": 414865
+ },
+ "opendata/2025/reg.zip": {
+  "url": "https://volby.gov.cz/opendata/ps2025/PS2025reg20251005_csv.zip",
+  "sha256": "86495a1b9677dd1e10638efad8086c190faf725a6c5a86e5f1702a01f7cd6c5d",
+  "bytes": 330759
+ },
+ "html/1990/u4.html": {
+  "url": "https://volby.gov.cz/pls/cnr1990/u4",
+  "sha256": "a9175ddd0066cb488d0e27b5bd5cee4770d3a6a21d02ad2b12dd1aca1a60972d",
+  "bytes": 6207
+ },
+ "html/1990/u5.html": {
+  "url": "https://volby.gov.cz/pls/cnr1990/u5",
+  "sha256": "2524ddccf52b3c1e16fc5cd26b54a56dd027969c568c81a484b3f7bd4dcb57c3",
+  "bytes": 18173
+ },
+ "html/1990/u68.html": {
+  "url": "https://volby.gov.cz/pls/cnr1990/u68",
+  "sha256": "5cb995b670098c4ab7c77da14313580ff04fa5ce39fc15db2bbb4d29a3171d49",
+  "bytes": 5108
+ },
+ "html/1990/u610.html": {
+  "url": "https://volby.gov.cz/pls/cnr1990/u610",
+  "sha256": "269481cdb524302cba68736f33ff2907c79dcb0e62974263f2f15c9a761f21cd",
+  "bytes": 5316
+ },
+ "html/1992/u4.html": {
+  "url": "https://volby.gov.cz/pls/cnr1992/u4",
+  "sha256": "503437ef3a6bc35cace675e67328f723246c403af10d6217021821465599916e",
+  "bytes": 7524
+ },
+ "html/1992/u5.html": {
+  "url": "https://volby.gov.cz/pls/cnr1992/u5",
+  "sha256": "9a87693ae374329a9c87df490f008a392d3dd3e1cfd8c83dfcb4bfa11ec6a9ca",
+  "bytes": 24680
+ },
+ "html/1992/u68.html": {
+  "url": "https://volby.gov.cz/pls/cnr1992/u68",
+  "sha256": "673650e1a3dff382e429b9cd57bdbe56315586598b30883a8338e8ecce15ab34",
+  "bytes": 7277
+ },
+ "html/1992/u610.html": {
+  "url": "https://volby.gov.cz/pls/cnr1992/u610",
+  "sha256": "2c248229bb8315e77f4b80b312b263504c10557d459cc8f020d53da858175c09",
+  "bytes": 7069
+ },
+ "html/1996/u4.html": {
+  "url": "https://volby.gov.cz/pls/ps1996/u4",
+  "sha256": "dd53c7a093dd0c459679905292462f6b49bf760cbc4dc464d2b9cc6713cb9d6b",
+  "bytes": 6690
+ },
+ "html/1996/u5.html": {
+  "url": "https://volby.gov.cz/pls/ps1996/u5",
+  "sha256": "19d0f3f9308c992ed49570db2d011a2e679c49d72008651ed0af2fd341374a94",
+  "bytes": 21078
+ },
+ "html/1996/u67.html": {
+  "url": "https://volby.gov.cz/pls/ps1996/u67",
+  "sha256": "566ada6138c13b9f7ddf100a18ed2849092639d2b467adf2e8267326b74d290a",
+  "bytes": 6223
+ },
+ "html/1996/u68.html": {
+  "url": "https://volby.gov.cz/pls/ps1996/u68",
+  "sha256": "1805917b49643d201dfd5da2dac5a0c2f40e25867beea2d6f8e18f602c9f4c8d",
+  "bytes": 6060
+ },
+ "html/1996/u610.html": {
+  "url": "https://volby.gov.cz/pls/ps1996/u610",
+  "sha256": "5227fff070263dc9044908f1a68842b6939bd4513f38d02a53825eabbf89e360",
+  "bytes": 5829
+ },
+ "html/1998/u4.html": {
+  "url": "https://volby.gov.cz/pls/ps1998/u4",
+  "sha256": "f6da52a33ba92365cdc387385719743404b9ad1275a3a9c8d67964ba9b00a6ee",
+  "bytes": 6256
+ },
+ "html/1998/u5.html": {
+  "url": "https://volby.gov.cz/pls/ps1998/u5",
+  "sha256": "7961ba83b881163093e503fa7730294e92866c6ad8f2bc06a3c394f50128323a",
+  "bytes": 18194
+ },
+ "html/1998/u67.html": {
+  "url": "https://volby.gov.cz/pls/ps1998/u67",
+  "sha256": "177949701aaf249d15360d52c3a255608fee2a48eda2a958059e1849e88656fc",
+  "bytes": 6222
+ },
+ "html/1998/u68.html": {
+  "url": "https://volby.gov.cz/pls/ps1998/u68",
+  "sha256": "b25b60ed8dc863c193bd93600ab1ea8bd1642374c8df9a4a59eafa3857df5e85",
+  "bytes": 5555
+ },
+ "html/1998/u610.html": {
+  "url": "https://volby.gov.cz/pls/ps1998/u610",
+  "sha256": "710f5143ee10999a059089e2de8291dd051c20e58db3d766ce1a8407fd3f416a",
+  "bytes": 5371
+ },
+ "html/1990/u52.html": {
+  "url": "https://volby.gov.cz/pls/cnr1990/u52",
+  "sha256": "33bec2204bdc1734b6a30ebea1bbe43d15b57f3033c411be233cf61056a6d6b8",
+  "bytes": 7602
+ },
+ "html/1992/u52.html": {
+  "url": "https://volby.gov.cz/pls/cnr1992/u52",
+  "sha256": "8434a2a2286890bdb196a5b9ffc3b7747ee712512bdf6ceb63f122328ea980f7",
+  "bytes": 7602
+ },
+ "html/1996/u52.html": {
+  "url": "https://volby.gov.cz/pls/ps1996/u52",
+  "sha256": "54169a81eac32535827233c4a79c31da0e16d9bede715abf6a63cd1a0106b375",
+  "bytes": 7638
+ },
+ "html/1998/u52.html": {
+  "url": "https://volby.gov.cz/pls/ps1998/u52",
+  "sha256": "1819b8a84f2f486a9cdc45cf04043d0d549fbe6013fae6b8e05c11b6c23054cd",
+  "bytes": 7637
+ },
+ "xml/2002/vysledky.xml": {
+  "url": "https://volby.gov.cz/pls/ps2002/vysledky",
+  "sha256": "922f6f9a7e2a810c4f6e62309f17e7e7be03757aba686fa0306fd0303023fabc",
+  "bytes": 74115
+ },
+ "xml/2006/vysledky.xml": {
+  "url": "https://volby.gov.cz/pls/ps2006/vysledky",
+  "sha256": "9d1868852b46267556447e90f9da9b5287589f116b475c713f130bc6c99afb49",
+  "bytes": 105567
+ },
+ "xml/2010/vysledky.xml": {
+  "url": "https://volby.gov.cz/pls/ps2010/vysledky",
+  "sha256": "724f7a745ebab819ac8f7b4ae2351f465c200bb411b1079edb537f8e772be227",
+  "bytes": 103027
+ },
+ "xml/2013/vysledky.xml": {
+  "url": "https://volby.gov.cz/pls/ps2013/vysledky",
+  "sha256": "2edc82efe519cee998b53727c5e6ca5796e97c9d18bbd36ddbd053013a031847",
+  "bytes": 105941
+ },
+ "xml/2017/vysledky.xml": {
+  "url": "https://volby.gov.cz/pls/ps2017/vysledky",
+  "sha256": "7fce106343c2a6d181c686da8ef57bdf8f3d06eba10321f18122c89c4d910585",
+  "bytes": 117100
+ },
+ "xml/2021/vysledky.xml": {
+  "url": "https://volby.gov.cz/pls/ps2021/vysledky",
+  "sha256": "d49fcdf4372d53605e54dfd8d01b5eecef820416562a3946aca7ccb62916aac6",
+  "bytes": 109378
+ },
+ "xml/2025/vysledky.xml": {
+  "url": "https://volby.gov.cz/appdata/ps2025/odata/vysledky.xml",
+  "sha256": "3c0c04d5480dc105effcc0e8dada381a880f5df5a3ba54f942b9ec7c7037802d",
+  "bytes": 114196
+ }
+}

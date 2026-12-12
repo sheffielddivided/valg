@@ -97,6 +97,34 @@ export const ADAPTERE = {
       valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnoutHome })),
     };
   },
+  // ---------------- Sentral-Europa ----------------
+  616: () => {
+    const D = load("land/polen/data/polen.json");
+    return {
+      system: { type: "PRD", seter: 460, kretser: 41, metode: "d'Hondt", sperregrense: 5, utjevning: "ingen", effektivTerskel: taagepera(460, 41), tekst: "41 valgkretser med 7–20 seter og d'Hondt. Sperregrense 5 % i hele landet for partier og 8 % for koalisjoner; lister for nasjonale minoriteter er unntatt." },
+      perioder: [
+        { fra: 1991, til: 1991, type: "PRD", tekst: "37 kretser med Hare-Niemeyer og 69 seter fra landslister, ingen sperregrense" },
+        { fra: 1993, til: 1997, type: "PRD", tekst: "52 kretser med d'Hondt og 69 seter fra landslister, sperregrense 5 og 8 %" },
+        { fra: 2001, til: 2001, type: "PRD", tekst: "41 kretser med modifisert Sainte-Laguë (1,4), sperregrense 5 og 8 %" },
+        { fra: 2005, til: null, type: "PRD", tekst: "41 kretser med d'Hondt, sperregrense 5 og 8 %" },
+      ],
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
+  203: () => {
+    const D = load("land/tsjekkia/data/tsjekkia.json");
+    return {
+      system: { type: "PRC", seter: 200, kretser: 14, metode: "Imperiali-kvote i regionene, restene på landsbasis", sperregrense: 5, utjevning: "restmandater på landsbasis", effektivTerskel: 5, tekst: "14 regioner med Imperiali-kvote; restene samles på landsbasis og fordeles med Hagenbach-Bischoff-kvote. Sperregrense 5 % for partier, 8 % for koalisjoner av to og 11 % for koalisjoner av tre eller flere." },
+      perioder: [
+        { fra: 1990, til: 1998, type: "PRC", tekst: "8 kretser med Hagenbach-Bischoff-kvote og restmandater på landsbasis" },
+        { fra: 2002, til: 2017, type: "PRD", tekst: "14 regioner med d'Hondt, sperregrense 5 % og 10–20 % for koalisjoner" },
+        { fra: 2021, til: null, type: "PRC", tekst: "14 regioner med Imperiali-kvote og restmandater på landsbasis, sperregrense 5, 8 og 11 %" },
+      ],
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
   372: () => {
     const D = load("land/irland/data/irland.json");
     return {

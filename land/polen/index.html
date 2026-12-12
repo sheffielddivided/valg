@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polen · Sejm-valg</title>
+  <meta name="description" content="Valg til Sejmen 1991–2023: d'Hondt i 41 valgkretser, sperregrense på 5 og 8 prosent, flertall for PiS med 37,6 prosent i 2015, kart over powiatene og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Polen · Sejmen 1991–2023 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Sperregrensen som ga flertall</h1>
+        <p class="lead muted">De 460 setene i Sejmen fordeles med d'Hondt i 41 valgkretser med 7 til 20 seter. Bare lister med minst 5 prosent av stemmene i hele landet er med, og koalisjoner må ha 8 prosent. Lister for nasjonale minoriteter er unntatt. Velgerne stemmer på én kandidat, og stemmene telles både for kandidaten og listen. Studien dekker alle ti frie valg fra 1991 til 2023 med resultater per valgkrets, og powiatene (fylkene) 2001–2023.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>2015: flertall med 37,6 prosent</h3>
+            <p>PiS fikk 235 av 460 seter, det første rene flertallet siden 1989. Venstrekoalisjonen ZL fikk 7,55 prosent og havnet under grensen på 8 prosent for koalisjoner. Med KORWiN (4,8) og Razem (3,6) ga 16,6 prosent av stemmene ingen seter. Med Sainte-Laguë på landsbasis og 5 prosent sperregrense ville PiS fått rundt 190 seter.</p>
+          </div>
+          <div>
+            <h3>1993: en tredel av stemmene tapt</h3>
+            <p>Etter 1991-valget, der 29 lister kom inn, ble sperregrensen innført. Høyresiden stilte splittet, og 34,5 prosent av stemmene gikk til lister uten sete. SLD og PSL fikk 38 prosent av stemmene og 303 av 460 seter. Gallagher-indeksen var 17,8, en av de høyeste som er målt i et forholdstallsvalg i Europa.</p>
+          </div>
+          <div>
+            <h3>d'Hondt gir de store bonus</h3>
+            <p>Også uten tapte stemmer er systemet skjevt. Kretsene har i snitt 11 seter, og d'Hondt runder ned for de små. I 2019 ga bare 0,9 prosent av stemmene ingen uttelling, men PiS fikk likevel 235 seter med 43,6 prosent av stemmene. Fordelt med Sainte-Laguë på landsbasis ville partiet fått 202 og manglet 29 til flertall.</p>
+          </div>
+          <div>
+            <h3>Fra 40 til 74 prosent</h3>
+            <p>Valgdeltakelsen var lav i flere tiår og nådde bunnen med 40,6 prosent i 2005. I 2023 stemte 74,4 prosent, den høyeste deltakelsen siden kommunismen falt. PiS ble største parti for tredje gang på rad, men tapte flertallet. KO, Tredje vei og Lewica fikk 248 seter sammen og dannet regjering.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2023</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Sejmen</h3><p class="small muted">Til venstre: den faktiske Sejmen. Til høyre: alle 460 setene fordelt med Sainte-Laguë på landsbasis, uten valgkretser og uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til ren forholdsmessig fordeling.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1991–2023</div>
+        <h2 id="tid-tittel">Fra 29 partier til to blokker</h2>
+        <p class="narrow muted">Valgloven er endret før nesten hvert valg. I 1991 var det ingen sperregrense. I 1993 kom grensen på 5 og 8 prosent, mindre kretser og en landsliste på 69 seter for lister over 7 prosent. Landslisten ble avskaffet i 2001, da kretsene ble større og metoden modifisert Sainte-Laguë. Fra 2005 har d'Hondt vært brukt i de samme 41 kretsene. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene, med listene samlet i partifamilier. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1991–2023</div>
+        <h2 id="krets-tittel">Små kretser, høy terskel</h2>
+        <p class="narrow muted">Setene fordeles på kretsene etter folketall. Fra 2001 er det 41 kretser med 7 til 20 seter; i 1993 og 1997 var det 52 kretser, de minste med 3 seter. Den omtrentlige terskelen er 75 % / (seter + 1), et vanlig mål på hvor mye et parti trenger for å være sikker på et sete. I de minste kretsene ligger den over 9 prosent, altså høyere enn sperregrensen. Kretsnavnene er byen der valgkommisjonen sitter.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="dist"></div>
+        <p class="small muted" id="dist-tier-note"></p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Stemmer uten uttelling, <span class="dist-year">2023</span></h3><p class="small muted">Hvert punkt er en valgkrets: antall seter (vannrett) og andelen av stemmene som gikk til lister uten sete i kretsen (loddrett). Den grå kurven er den omtrentlige terskelen.</p></figcaption>
+            <div id="dist-scatter"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Registrerte velgere per sete, <span class="dist-year">2023</span></h3><p class="small muted">Den stiplede linjen er snittet for hele landet. Stemmer fra utlandet og fra skip telles i Warszawa I.</p></figcaption>
+            <div id="dist-perseat"></div>
+          </figure>
+        </div>
+        <div class="region-grid" id="dist-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Powiatene 2001–2023</div>
+        <h2 id="kart-tittel">Øst mot vest</h2>
+        <p class="narrow muted">Kartet viser de rundt 380 powiatene (fylker og byer med fylkesstatus). Siden 2005 har PiS vært størst i øst og sør, i grove trekk det gamle russiske og østerrikske Polen, mens PO og KO har vært størst i vest og nord og i de store byene. I 2019 var PiS størst i 342 av 380 powiater. I 2023 var tallet 266, mens KO var størst i 114, blant dem alle de store byene. Velg år og mål, eller vis valgkretsene med andelen stemmer uten uttelling.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valgår" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            <button type="button" data-v="lost" aria-pressed="false">Tapte stemmer (kretser)</button>
+          </div>
+          <label class="kom-search">Finn powiat
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="lv-map" style="aspect-ratio: 20 / 19"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en powiat</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Annen metode, annen sperregrense</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på nytt fra stemmene i hver valgkrets. «Reglene det året» gjenskaper setene i alle valg fra 1993 til 2023 eksakt; for 1991 vises de faktiske setene, fordi listene som gikk sammen om restmandatene ikke kan gjenskapes. I de to andre ordningene gjelder samme sperregrense for partier og koalisjoner, minoritetslistene er fortsatt unntatt, og landslistens 69 seter (1991–1997) fordeles på kretsene.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valgår <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Reglene det året</option>
+                <option value="district">Valgkretsene det året</option>
+                <option value="national">Hele landet som én krets</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="sl14">Modifisert Sainte-Laguë (1,4)</option>
+                <option value="hare">Hare (største brøk)</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">5 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="5">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til reglene det året</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1991–2023</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og de faktiske reglene (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Valgkretser 1991–2023:</strong> Państwowa Komisja Wyborcza (PKW), de offisielle resultatfilene på danewyborcze.kbw.gov.pl: stemmer per liste og registrerte velgere og utleverte stemmesedler per valgkrets, og mandatene per kandidat. Setene per liste og krets er talt opp fra kandidatene som ble valgt; landslistens mandater (1991–1997) er regnet for seg.</li>
+          <li><strong>Powiater 2001–2023:</strong> PKW, resultatene per powiat (for 2007 og 2011 summert fra gminaene). Stemmer fra utlandet og fra skip er ikke med i kartet. Powiat warszawski i 2001 er regnet som Warszawa, og Wałbrzych er vist med koden byen fikk da den ble egen powiat igjen i 2013.</li>
+          <li><strong>Kart:</strong> © EuroGeographics for de administrative grensene (GISCO, LAU 2024). Gminaene er slått sammen til powiater etter TERYT-koden. Powiater som er opprettet etter 2001 mangler data for de første årene.</li>
+        </ul>
+        <h3>Lister og partier</h3>
+        <ul>
+          <li>Setene er fordelt på listene (valgkomiteene). For å følge partiene over tid er listene samlet i partifamilier: SLD med LiD (2007), Zjednoczona Lewica (2015) og Lewica (2019–2023), PO med KO fra 2019, Solidaritet med AWS og AWSP og KORWiN og andre forløpere med Konfederacja. Tredje vei (2023) er egen gruppe; PSL stilte på den listen.</li>
+          <li>Koalisjoner har 8 prosent sperregrense, partier og velgerkomiteer 5 prosent. Hvilke lister som er koalisjoner, er tatt fra navnet på komiteen (koalicyjny komitet wyborczy). Ojczyzna i 1993 regnes som koalisjon, og det samme gjør AWS og SLD i 1997.</li>
+          <li>Andelene er regnet av de gyldige stemmene. Gallagher-indeksen er regnet mellom listenes andel av stemmene og setene.</li>
+          <li>Valgdeltakelsen er utleverte stemmesedler delt på registrerte velgere, som i de offisielle tallene.</li>
+        </ul>
+        <h3>Valgordningene</h3>
+        <ul>
+          <li><strong>1991:</strong> 391 seter i 37 kretser med Hare-Niemeyer og 69 fra landslister med modifisert Sainte-Laguë. Ingen sperregrense i kretsene.</li>
+          <li><strong>1993 og 1997:</strong> 391 seter i 52 kretser med d'Hondt, 69 fra landslister (d'Hondt, lister over 7 prosent). Sperregrense 5 og 8 prosent.</li>
+          <li><strong>2001:</strong> 460 seter i 41 kretser med modifisert Sainte-Laguë (første divisor 1,4).</li>
+          <li><strong>2005–2023:</strong> 460 seter i 41 kretser med d'Hondt.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/polen.test.mjs</code> kontrollerer antall seter i hvert valg, setene per parti i 2015, 2019 og 2023, at reglene i <code>valgsystem.js</code> gjenskaper setene for alle lister i alle valg fra 1993 til 2023, og at kartet dekker powiatene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Państwowa Komisja Wyborcza, © EuroGeographics (GISCO).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="polen.js"></script>
+</body>
+</html>
