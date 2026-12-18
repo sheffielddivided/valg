@@ -1,0 +1,545 @@
+{{Short description|none}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 1996 Greek parliamentary election
+| previous_year = 1996
+| next_election = 2004 Greek parliamentary election
+| next_year = 2004
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 9 April 2000
+| image1 = Konstantinos Simitis 2012-01-23.jpg
+| leader1 = [[Costas Simitis]]
+| party1 = PASOK
+| last_election1 = 162 seats, 41.49%
+| seats1 = '''158'''
+| seat_change1 = {{decrease}} 4
+| popular_vote1 = '''3,008,081'''
+| percentage1 = '''43.80%'''
+| swing1 = {{increase}}2.31 [[Percentage point|pp]]
+| image2 = Kostas Karamanlis Apr 29 08 cropped.jpg
+| leader2 = [[Kostas Karamanlis]]
+| party2 = New Democracy (Greece)
+| last_election2 = 38.12%, 108 seats
+| seats2 = 125
+| seat_change2 = {{increase}} 17
+| popular_vote2 = 2,934,948
+| percentage2 = 42.73%
+| swing2 = {{increase}}4.61 [[Percentage point|pp]]
+| image4 = Aleka Papariga 2009 (cropped).jpg
+| leader4 = [[Aleka Papariga]]
+| party4 = Communist Party of Greece
+| last_election4 = 5.61%, 11 seats
+| seats4 = 11
+| seat_change4 = {{nochange}}
+| popular_vote4 = 379,280
+| percentage4 = 5.52%
+| swing4 = {{decrease}}0.09 [[Percentage point|pp]]
+| image5 = Nikos Konstantopoulos 2013 cropped.jpg
+| leader5 = [[Nikos Konstantopoulos]]
+| party5 = Synaspismos
+| last_election5 = 5.12%, 10 seats
+| seats5 = 6
+| seat_change5 = {{decrease}} 4
+| popular_vote5 = 219,988
+| percentage5 = 3.20%
+| swing5 = {{decrease}} 1.92 [[Percentage point|pp]]
+| map_image = 2000 Greek legislative election - Vote Strength.svg
+| map_caption = Results by constituency
+| map_size = 350px
+| title = Prime Minister
+| posttitle = Prime Minister after election
+| before_election = [[Costas Simitis]]
+| before_party = PASOK
+| after_election = [[Costas Simitis]]
+| after_party = PASOK
+}}
+
+Parliamentary elections were held in [[Greece]] on 9 April 2000.<ref name=NS>[[Dieter Nohlen]] & Philip Stöver (2010) ''Elections in Europe: A data handbook'', p830 {{ISBN|978-3-8329-5609-7}}</ref> The ruling [[PASOK]] of Prime Minister [[Costas Simitis]] was narrowly re-elected, defeating the conservative [[New Democracy (Greece)|New Democracy]] party. Simitis formed [[Third Cabinet of Costas Simitis|his third cabinet]].
+
+The election was characterized by the large electoral increase in support for both PASOK, and New Democracy.<ref>{{cite web |title=ΒΟΥΛΕΥΤΙΚΕΣ ΕΚΛΟΓΕΣ 2000 Οι σκληροί παίζουν με τη νοθεία |url=https://www.tanea.gr/2000/04/13/greece/boyleytikes-ekloges-2000-oi-skliroi-paizoyn-me-ti-notheia/ |accessdate=6 July 2023}}</ref>
+
+==Opinion polls==
+{| class="wikitable" style="text-align:center; font-size:95%; line-height:16px;"
+|- style="height:42px;"
+! style="width:250px;" rowspan="2"| Polling firm/commissioner
+! style="width:125px;" rowspan="2"| Fieldwork date
+! style="width:55px;"| [[PASOK]]
+! style="width:55px;"| [[New Democracy (Greece)|ND]]
+! style="width:55px;"| [[Communist Party of Greece|KKE]]
+! style="width:55px;"| [[Synaspismos|Syn]]
+! style="width:55px; font-size:90%;"| [[Democratic Social Movement|DIKKI]]
+! style="width:55px; font-size:90%;"| [[Political Spring|POLAN]]
+! style="width:55px; font-size:90%;"| [[The Liberals (Greece)|Fil]]
+! style="width:30px;" rowspan="2"| Lead
+|-
+! style="color:inherit;background:{{party color|Panhellenic Socialist Movement}};"|
+! style="color:inherit;background:{{party color|New Democracy (Greece)}};"|
+! style="color:inherit;background:{{party color|Communist Party of Greece}};"|
+! style="color:inherit;background:{{party color|Synaspismos}};"|
+! style="color:inherit;background:{{party color|Democratic Social Movement}};"|
+! style="color:inherit;background:{{party color|Political Spring}};"|
+! style="color:inherit;background:{{party color|The Liberals (Greece)}};"|
+|-
+| colspan="10" style="background:#A0A0A0"|
+|- style="background:#EFEFEF;"
+| '''[[2000 Greek parliamentary election|2000 parliamentary election]]'''
+| 9 Apr 2000
+| {{Party shading/PASOK}}| '''43.8'''<br/>{{font|size=75%|font=Verdana|text=158}}
+| 42.7<br/>{{font|size=75%|font=Verdana|text=125}}
+| 5.5<br/>{{font|size=75%|font=Verdana|text=11}}
+| 3.2<br/>{{font|size=75%|font=Verdana|text=6}}
+| 2.7<br/>{{font|size=75%|font=Verdana|text=0}}
+| –
+| –
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 1.1
+|-
+| colspan="10" style="background:#A0A0A0"|
+|-style="background:#EAFFEA;"
+| Opinion/Mega exit poll
+| 9 Apr 2000 {{small|(19:00)}}
+| 41.5–44.0
+| {{Party shading/ND}}| '''42.5–44.5'''
+| 5.5–6.0
+| 3.0–4.0
+| 2.0–3.0
+| –
+| –
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.8
+|-style="background:#EAFFEA;"
+| Metron Analysis/ANT1 exit poll
+| 9 Apr 2000 {{small|(19:00)}}
+| {{Party shading/PASOK}}| '''41.7–44.1'''
+| 41.6–44.0
+| 4.4–5.6
+| 3.3–4.5
+| 2.1–3.1
+| –
+| –
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.1
+|-style="background:#EAFFEA;"
+| Kappa Research/Star exit poll
+| 9 Apr 2000 {{small|(19:00)}}
+| 42.4
+| {{Party shading/ND}}| '''43.2'''
+| 5.3
+| 3.7
+| 2.8
+| –
+| –
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.8
+|-style="background:#EAFFEA;"
+| Alco/Alpha exit poll
+| 9 Apr 2000 {{small|(19:00)}}
+| 41.4–42.4
+| {{Party shading/ND}}| '''42.2–43.2'''
+| 5.5–6.1
+| 3.8–4.4
+| 2.6–3.1
+| –
+| –
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.8
+|-style="background:#EAFFEA;"
+| Sofres/ERT exit poll
+| 9 Apr 2000 {{small|(19:00)}}
+| {{Party shading/PASOK}}| '''43.2'''
+| 42.9
+| 5.3
+| 3.7
+| 2.8
+| –
+| –
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.3
+|-
+| colspan="10" style="background:#A0A0A0"|
+|-
+| Alco/Alpha
+| 16-22 Mar 2000
+| {{Party shading/PASOK}}| '''41.5'''
+| 41.3
+| 6.0
+| 4.5
+| 4.8
+| –
+| –
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.2
+|-
+| Opinion/Mega
+| 14-20 Mar 2000
+| {{Party shading/PASOK}}| '''40.6'''
+| 40.1
+| 5.7
+| 4.5
+| 4.7
+| –
+| –
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.5
+|-
+| Alco/Alpha
+| 6-15 Mar 2000
+| {{Party shading/PASOK}}| '''40.8'''
+| 40.1
+| 5.7
+| 4.5
+| 5.7
+| –
+| –
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.7
+|-
+| MRB
+| 7-13 Mar 2000
+| {{Party shading/PASOK}}| '''40.4'''
+| 40.1
+| 5.7
+| 4.7
+| 4.2
+| –
+| –
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.3
+|-
+| Kappa Research/Star
+| 9-11 Mar 2000
+| {{Party shading/PASOK}}| '''42.1'''
+| 41.7
+| 5.5
+| 4.7
+| 4.3
+| –
+| –
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.4
+|-
+| Metron Analysis/ANT1
+| 1-11 Mar 2000
+| {{Party shading/PASOK}}| '''41.9'''
+| 40.8
+| 4.9
+| 4.4
+| 4.6
+| –
+| –
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 1.1
+|-
+| Metron Analysis/ANT1
+| 22 Feb-6 Mar 2000
+| {{Party shading/PASOK}}| '''41.4'''
+| 40.4
+| 5.6
+| 4.8
+| 5.1
+| –
+| 0.5
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 1.0
+|-
+| VPRC
+| 14 Feb-5 Mar 2000
+| {{Party shading/PASOK}}| '''41.3'''
+| 39.0
+| 5.7
+| 4.9
+| 5.0
+| 0.7
+| 0.3
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 2.3
+|-
+| Data Research
+| 7 Feb-3 Mar 2000
+| 40.6
+| {{Party shading/ND}}| '''41.8'''
+| 5.7
+| 3.5
+| 5.6
+| –
+| –
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 1.2
+|-
+| MRB
+| 15 Feb-1 Mar 2000
+| {{Party shading/PASOK}}| '''43.1'''
+| 40.6
+| 5.8
+| 4.6
+| 4.3
+| 0.5
+| 1.1
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 2.5
+|-
+| Alco/Alpha
+| 15-25 Feb 2000
+| {{Party shading/PASOK}}| '''40.8'''
+| 39.9
+| 6.0
+| 4.0
+| 4.3
+| –
+| 0.6
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.9
+|-
+| Opinion/Mega
+| 8-16 Feb 2000
+| {{Party shading/PASOK}}| '''42.6'''
+| 39.5
+| 6.2
+| 3.8
+| 4.0
+| 0.6
+| 0.7
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 3.1
+|-
+| Alco/Alpha
+| 25 Jan-3 Feb 2000
+| 39.4
+| {{Party shading/ND}}| '''40.8'''
+| 6.2
+| 4.3
+| 5.3
+| 0.5
+| 1.0
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 1.4
+|-
+| Kappa Research/Star
+| 20 Jan-3 Feb 2000
+| {{Party shading/PASOK}}| '''41.2'''
+| 40.3
+| 5.5
+| 4.0
+| 3.8
+| 1.4
+| 0.8
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.9
+|-
+| Data Research
+| 7-23 Jan 2000
+| 38.9
+| {{Party shading/ND}}| '''40.6'''
+| 6.6
+| 4.8
+| 7.2
+| 0.2
+| 0.5
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 1.7
+|-
+| VPRC
+| 2-22 Dec 1999
+| 38.4
+| {{Party shading/ND}}| '''40.6'''
+| 6.4
+| 4.4
+| 5.3
+| 0.6
+| 0.6
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 2.2
+|-
+| MRB
+| 24 Nov-9 Dec 1999
+| {{Party shading/PASOK}}| '''39.0'''
+| 37.7
+| 6.9
+| 4.9
+| 5.9
+| 1.7
+| 0.6
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 1.3
+|-
+| Metron Analysis/ANT1
+| 2-16 Nov 1999
+| {{Party shading/PASOK}}| '''39.3'''
+| 37.8
+| 6.3
+| 5.8
+| 6.8
+| 1.3
+| 0.6
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 1.5
+|-
+| Alco/Alpha
+| 29 Sep-12 Oct 1999
+| 36.5
+| {{Party shading/ND}}| '''39.9'''
+| 7.4
+| 4.7
+| 6.4
+| 1.5
+| 0.8
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 3.4
+|-
+| Opinion/Mega
+| 16-30 Sep 1999
+| 36.6
+| {{Party shading/ND}}| '''37.3'''
+| 6.6
+| 3.4
+| 6.9
+| 1.1
+| 0.7
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.7
+|-
+| VPRC
+| 17-29 Sep 1999
+| 36.0
+| {{Party shading/ND}}| '''39.2'''
+| 6.4
+| 5.4
+| 6.6
+| 1.3
+| 0.9
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 3.2
+|-
+| Metron Analysis/ANT1
+| 14-24 Sep 1999
+| {{Party shading/PASOK}}| '''39.1'''
+| 38.2
+| 6.5
+| 5.1
+| 6.0
+| 1.3
+| 1.3
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 0.9
+|-
+| Metron Analysis
+| 10-18 Jul 1999
+| 37.3
+| {{Party shading/ND}}| '''38.2'''
+| 7.3
+| 5.4
+| 6.1
+| 1.2
+| 1.2
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.9
+|- style="background:#EFEFEF;"
+| '''[[1999 European Parliament election in Greece|1999 European election]]'''
+| 13 Jun 1999
+| 32.9
+| {{Party shading/ND}}| '''36.0'''
+| 8.7
+| 5.2
+| 6.9
+| 2.3
+| 1.6
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 3.1
+|-
+| Metron Analysis
+| 19 May-11 Jun 1999
+| 35.1
+| {{Party shading/ND}}| '''37.2'''
+| 7.6
+| 6.4
+| 7.2
+| 2.4
+| 1.6
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 2.1
+|-
+| Metron Analysis
+| 29 May-8 Jun 1999
+| 35.0
+| {{Party shading/ND}}| '''38.1'''
+| 7.4
+| 6.0
+| 7.5
+| 1.4
+| 1.5
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 3.1
+|-
+| Metron Analysis
+| 12-23 May 1999
+| 36.3
+| {{Party shading/ND}}| '''38.8'''
+| 6.8
+| 6.2
+| 5.8
+| 2.7
+| 1.2
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 2.5
+|-
+| Metron Analysis
+| 22 Apr-3 May 1999
+| 36.3
+| {{Party shading/ND}}| '''40.5'''
+| 6.3
+| 7.3
+| 5.7
+| 2.1
+| –
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 4.2
+|-
+| Metron Analysis
+| 24 Mar-1 Apr 1999
+| 36.9
+| {{Party shading/ND}}| '''38.8'''
+| 6.8
+| 7.4
+| 6.2
+| 2.5
+| –
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 1.9
+|-
+| Metron Analysis
+| 25 Jan-3 Feb 1999
+| 35.9
+| {{Party shading/ND}}| '''41.4'''
+| 5.6
+| 6.0
+| 6.5
+| 2.3
+| –
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 5.5
+|-
+| colspan="10" style="background:#A0A0A0"|
+|- style="background:#EFEFEF;"
+| '''[[1996 Greek parliamentary election|1996 parliamentary election]]'''
+| 22 Sep 1996
+| {{Party shading/PASOK}}| '''41.5'''<br/>{{font|size=75%|font=Verdana|text=162}}
+| 38.1<br/>{{font|size=75%|font=Verdana|text=108}}
+| 5.6<br/>{{font|size=75%|font=Verdana|text=11}}
+| 5.1<br/>{{font|size=75%|font=Verdana|text=10}}
+| 4.4<br/>{{font|size=75%|font=Verdana|text=9}}
+| 2.9<br/>{{font|size=75%|font=Verdana|text=0}}
+|–
+| style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| 3.4
+|-
+| colspan="10" style="background:#A0A0A0"|
+|}
+
+==Results==
+[[File:2000 Greek legislative election - Municipal Units Results.png|thumb|Results, showing the winning party in each municipal unit.]]
+{{Election results
+|image=[[File:Greek legislative election 2000.svg]]
+|party1=[[PASOK]]|votes1=3008081|seats1=158|sc1=–4
+|party2=[[New Democracy (Greece)|New Democracy]]|votes2=2934948|seats2=125|sc2=+17
+|party3=[[Communist Party of Greece]]|votes3=379280|seats3=11|sc3=0
+|party4=[[Synaspismos]]|votes4=219988|seats4=6|sc4=–4
+|party5=[[Democratic Social Movement]]|votes5=184648|seats5=0|sc5=–9
+|party6=[[Democratic Regional Union]]|votes6=32149|seats6=0|sc6=New
+|party7=[[Union of Centrists]]|votes7=23218|seats7=0|sc7=0
+|party8=[[Greek Ecologists|Union of Ecologists]]|votes8=20523|seats8=0|sc8=0
+|party9=National Coalition|votes9=14688|seats9=0|sc9=New
+|party10=[[Front Line (political party)|Front Line]] – [[Hellenic Front]]|votes10=12192|seats10=0|sc10=New
+|party11=[[Radical Left Front]]|votes11=8183|seats11=0|sc11=New
+|party12=[[Communist Party of Greece (Marxist–Leninist)]]|votes12=7325|seats12=0|sc12=New
+|party13=[[Party of Hellenism]]|votes13=6241|seats13=0|sc13=0
+|party14=Left! – [[Marxist–Leninist Communist Party of Greece|M-L KKE]]|votes14=5879|seats14=0|sc14=0
+|party15=[[Alternative Ecologists]]|votes15=3291|seats15=0|sc15=0
+|party16=[[Liberal Party (Greece, modern)|Liberal Party]]|votes16=2123|seats16=0|sc16=New
+|party17=[[Fighting Socialist Party of Greece]]|votes17=2044|seats17=0|sc17=0
+|party18={{ill|Autonomous Revolutionary Political Movement|el|Αυτοδύναμο Κίνημα Επαναστατικής Πολιτικής}}|votes18=1153|seats18=0|sc18=0
+|party19=[[Organization for the Reconstruction of the Communist Party of Greece|Organization for the Reconstruction of the KKE]]|votes19=1139|seats19=0|sc19=0
+|party20={{ill|Christopistía|el|Χριστοπιστία}}|votes20=260|seats20=0|sc20=0
+|party21=Party of Greek Workers|votes21=153|seats21=0|sc21=0
+|party22=National Patriotic Party|votes22=23|seats22=0|sc22=New
+|party23=Olympic Party|votes23=4|seats23=0|sc23=0
+|party24=Panhellenic Democratic Party of Peace|votes24=4|seats24=0|sc24=New
+|party25=Independents|votes25=592|seats25=0|sc25=0
+|invalid=158501
+|total_sc=0
+|electorate=9277277
+|source=Nohlen & Stöver
+}}
+
+==References==
+{{reflist}}
+
+{{Greek elections}}
+
+[[Category:April 2000 elections in Europe|Greece]]
+[[Category:Parliamentary elections in Greece]]
+[[Category:2000 elections in Greece|Parliamentary]]

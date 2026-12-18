@@ -1,0 +1,929 @@
+{{Πλαίσιο πληροφοριών
+|bodyclass = vevent
+|bodystyle = border-spacing: 3px
+|above        = Δυτικής Αττικής
+|subheader    = '''Εκλογική περιφέρεια <br />για τη [[Βουλή των Ελλήνων]]'''
+|headerstyle  = background-color: #efefef
+|image        = [[File:Locator map of West Attica (constituency).svg|300px]]
+|label1       = Μείζων περιφέρεια
+|data1        = [[Περιφέρεια Αττικής|Αττικής]]
+|label2       = Πληθυσμός
+|data2        = 165.540 ([[Ελληνική απογραφή 2021|2021]])<ref>[http://www.statistics.gr/documents/20181/1210503/FEK_monimos_rev.pdf/125204a0-726f-46fe-a141-302d9e7a38dc ΦΕΚ 698/Β'/20.03.2014]</ref>
+|label3       = Εγγεγραμμένοι
+|data3        = 133.158 (2024)
+|header4      = Σημερινή εκλογική περιφέρεια
+|label5       = Δημιουργήθηκε
+|data5        = 2018
+|label6       = Έδρες
+|data6        = 4
+|label7       = Μέλη
+|data7        = {{colorbox|{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}}} [[Νέα Δημοκρατία|Ν.Δ.]] (3)<br />{{colorbox|{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}}} [[Κομμουνιστικό Κόμμα Ελλάδας|Κ.Κ.Ε.]] (1)
+|header8      = Πηγή
+|label9       = 
+|data9        = [https://ekloges.ypes.gr/current/v/home/districts/64/ Υπουργείο Εσωτερικών]
+}}
+
+Η '''εκλογική περιφέρεια Δυτικής Αττικής''' είναι μία από τις οκτώ εκλογικές περιφέρειες του νομού Αττικής.
+
+Στις 12 Ιουλίου 2018 υπερψηφίστηκε από τη Βουλή το [[Πρόγραμμα Κλεισθένης Ι]], το οποίο προβλέπει την κατάτμηση της [[Εκλογική περιφέρεια Αττικής|εκλογικής περιφέρειας Αττικής]] σε δύο περιφέρειες.<ref>[http://www.avgi.gr/article/10842/8879054/spaei-se-treis-eklogikes-periphereies-e-b-athenas Σπάει σε τρεις εκλογικές περιφέρειες η Β' Αθήνας]</ref><ref>[http://www.documentonews.gr/article/yperpshfisthke-to-nomosxedio-gia-ton-kleisthenh «Πέρασε» η κατάτμηση της Β’ Αθήνας Υπερψηφίστηκε το νομοσχέδιο για τον «Κλεισθένη»]</ref> Η περιφέρεια εκπροσωπείται με 4 βουλευτές στη [[Βουλή των Ελλήνων]].
+
+Η εκλογική περιφέρεια Β' Δυτικής Αττικής αποτελείται από τους εξής δήμους: [[Δήμος Ασπροπύργου|Ασπροπύργου]], [[Δήμος Ελευσίνας|Ελευσίνας]], [[Δήμος Μάνδρας - Ειδυλλίας|Μάνδρας-Ειδυλλίας]], [[Δήμος Μεγαρέων|Μεγαρέων]] και [[Δήμος Φυλής|Φυλής]].
+
+==Κατανομή εδρών==
+{| class="wikitable" style="font-size:97%;"
+|- bgcolor="#CCCCCC"
+! colspan="3"| [[Βουλευτής|Βουλευτές]] για τη Δυτική Αττική
+|-
+| colspan="3"|
+{| class="navbox collapsible collapsed" style="text-align:left; font-size:100%; width:100%; float:left; border:0; margin-top:-1px;"
+|-
+! colspan="2" style="background:#FDFDFD;"| ''Επεξήγηση χρωμάτων''
+|-
+| style="font-size:95%; border:solid 1px silver; padding:8px; background:white;"|
+{{div col|colwidth=7.5em}}
+{{legend|{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}|[[Νέα Δημοκρατία|Ν.Δ.]]|border=1px solid #AAAAAA}}
+{{legend|{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}}|[[ΣΥ.ΡΙΖ.Α.]]|border=1px solid #AAAAAA}}
+{{legend|{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}|[[Κομμουνιστικό Κόμμα Ελλάδας|Κ.Κ.Ε.]]|border=1px solid #AAAAAA}}
+{{colend}}
+|}
+|- bgcolor="#CCCCCC"
+! Εκλογές
+! Περίοδος
+! Κατανομή
+|-
+| {{center|'''[[Ελληνικές βουλευτικές εκλογές 2019|2019]]'''}}
+| {{center|[[Κατάλογος Ελλήνων βουλευτών (2019)|ΙΗ΄]]}}
+|
+{| style="width:12.5em; font-size:85%; text-align:center; font-family:Courier New;"
+|- style="font-weight:bold"
+| style="background:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}}; width:25.00%; color:white;"| 1
+| style="background:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}; width:75.00%; color:white;"| 3
+|}
+|-
+|{{center|'''[[Ελληνικές βουλευτικές εκλογές Μαΐου 2023|2023 I]]'''}}
+|{{center|[[Κατάλογος Ελλήνων βουλευτών (Μάιος 2023)|ΙΘ΄]]}}
+|
+{| style="width:12.5em; font-size:85%; text-align:center; font-family:Courier New;"
+|- style="font-weight:bold"
+| style="background:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}; width:25.00%; color:white;" | 1
+| style="background:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}}; width:25.00%; color:white;" | 1
+| style="background:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}; width:50.00%; color:white;" | 2
+|}
+|-
+|{{center|'''[[Ελληνικές βουλευτικές εκλογές Ιουνίου 2023|2023 II]]'''}}
+|{{center|[[Κατάλογος Ελλήνων βουλευτών (Ιούνιος 2023)|Κ΄]]}}
+|
+{| style="width:12.5em; font-size:85%; text-align:center; font-family:Courier New;"
+|- style="font-weight:bold"
+| style="background:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}; width:25.00%; color:white;" | 1
+| style="background:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}; width:75.00%; color:white;" | 3
+|}
+|}
+
+==Αποτελέσματα εκλογών==
+===2019===
+{| class="wikitable" style="text-align:right; font-size:97%"
+|+Σύνοψη αποτελεσμάτων των [[Ελληνικές βουλευτικές εκλογές 2019|βουλευτικών εκλογών 7ης Ιουλίου 2019]] για την εκλογική περιφέρεια Δυτικής Αττικής
+|- bgcolor="#E9E9E9" align:"center"
+|-
+! style="text-align:center;" rowspan="2" colspan="2" width="400"|Κόμμα
+! colspan="3"|Ψήφοι
+! colspan="2"|Έδρες
+|- bgcolor="#E9E9E9"
+! width="40"|Αριθμός
+! width="40"|%
+! width="40"|± %
+! width="40"|Αριθμός
+! width="40"|±
+|-
+| style="background-color:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}}" | 
+| align="left"  |[[Συνασπισμός Ριζοσπαστικής Αριστεράς]]
+| align="right" |27.627
+| align="center"|'''36,24
+| align="center"|{{κόκκινο|−4,56%}}
+| align="center"|'''1
+| align="center"|{{κόκκινο|−2}}
+|-
+| style="background-color:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}" | 
+| align="left"  |[[Νέα Δημοκρατία]]
+| align="right" |26.131
+| align="center"|'''34,28
+| align="center"|{{πράσινο|+12,88%}}
+| align="center"|'''3
+| align="center"|{{πράσινο|+3}}
+|-
+|colspan="8" style="background:silver;"| 
+|-
+| style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}" | 
+| align="left"  |[[Κομμουνιστικό Κόμμα Ελλάδας]]
+| align="right" |4.518
+| align="center"|'''5,93
+| align="center"|{{κόκκινο|−0,17%}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Κίνημα Αλλαγής/meta/color}}" | 
+| align="left"  |[[Κίνημα Αλλαγής]]
+| align="right" |3.996
+| align="center"|'''5,24
+| align="center"|{{πράσινο|+1,01%}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Ελληνική Λύση/meta/color}}" | 
+| align="left"  |[[Ελληνική Λύση]]
+| align="right" |3.995
+| align="center"|'''5,24
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Χρυσή Αυγή/meta/color}}" | 
+| align="left"  |[[Χρυσή Αυγή]]
+| align="right" |3.525
+| align="center"|'''4,62
+| align="center"|{{κόκκινο|−6,7%}}
+| align="center"|'''–
+| align="center"|{{κόκκινο|−1}}
+|-
+| style="background-color:{{Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής/meta/color}}" | 
+| align="left"  |[[Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής]]
+| align="right" |2.441
+| align="center"|'''3,20
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Πλεύση Ελευθερίας/meta/color}}" | 
+| align="left"  |[[Πλεύση Ελευθερίας]]
+| align="right" |1.201
+| align="center"|'''1,58
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Ένωση Κεντρώων/meta/color}}" | 
+| align="left"  |[[Ένωση Κεντρώων]]
+| align="right" |925
+| align="center"|'''1,21
+| align="center"|{{Κόκκινο|−1,69%}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{ΕΠΑΜ/meta/color}}" | 
+| align="left"  |[[Ενιαίο Παλλαϊκό Μέτωπο]]<br />[[Αγροτικό Κτηνοτροφικό Κόμμα Ελλάδας]]
+| align="right" |484
+| align="center"|'''0,63
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Δημιουργία, ξανά!/meta/color}}" | 
+| align="left"  |[[δημιουργία, ξανά!]]
+| align="right" |406
+| align="center"|'''0,53
+| align="center"|{{πράσινο|+0,11%}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Ελλήνων Συνέλευσις/meta/color}}" | 
+| align="left"  |[[Ελλήνων Συνέλευσις]]
+| align="right" |267
+| align="center"|'''0,35
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή/meta/color}}" | 
+| align="left"  |[[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή]]
+| align="right" |248
+| align="center"|'''0,33
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Λαϊκή Ενότητα/meta/color}}" | 
+| align="left"  |[[Λαϊκή Ενότητα (Ελλάδα)|Λαϊκή Ενότητα]]
+| align="right" |238
+| align="center"|'''0,31
+| align="center"|{{κόκκινο|−2,68%}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)/meta/color}}" | 
+| align="left"  |[[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)|Κομμουνιστικό Κόμμα Ελλάδας (μ-λ)]]
+| align="right" |131
+| align="center"|'''0,17
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Μ-Λ ΚΚΕ/meta/color}}" | 
+| align="left"  |[[Μαρξιστικό-Λενινιστικό Κομμουνιστικό Κόμμα Ελλάδας|Μ-Λ Κομμουνιστικό Κόμμα Ελλάδας]]
+| align="right" |40
+| align="center"|'''0,05
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{ΕΕΚ/meta/color}}" | 
+| align="left"  |[[Εργατικό Επαναστατικό Κόμμα|Εργατικό Επαναστατικό Κόμμα-Τροτσκιστές]]
+| align="right" |34
+| align="center"|'''0,04
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας/meta/color}}" | 
+| align="left"  |[[Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας]]
+| align="right" |19
+| align="center"|'''0,02
+| align="center"|{{κόκκινο|−0,01%}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Έλληνες Οικολόγοι/meta/color}}" | 
+| align="left"  |[[Έλληνες Οικολόγοι]]
+| align="right" |0
+| align="center"|'''0,00'''
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Συν...Φωνία/meta/color}}" | 
+| align="left"  |Συν...φωνία Πολιτικών Κομμάτων
+| align="right" |0
+| align="center"|'''0,00
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+! colspan="7"|
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="2"| Σύνολο
+| 76.225 || style="text-align:center;" | 100
+!
+| style="text-align:center;"| 4
+!
+|-
+! colspan="7"|
+|-
+| style="text-align:left;" colspan="2"| Έγκυρα
+| 76.225 || 97,35 ||
+! colspan="6" rowspan="6"|
+|-
+| style="text-align:left;" colspan="2"| Άκυρα
+| 1.472 || 1,88 ||
+|-
+| style="text-align:left;" colspan="2"| Λευκά
+| 605 || 0,77 ||
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="2"| Ψήφισαν
+| 78.302 || 59,22 ||
+|-
+| style="text-align:left;" colspan="2"| Αποχή
+| 53.916 || 40,78 ||
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="2"| Εγγεγραμμένοι
+| 132.218
+!
+|-
+! colspan="7"| 
+|-
+| style="text-align:left;" colspan="7"| Πηγή: [https://ekloges-prev.singularlogic.eu/2019/v/home/districts/64/ Υπουργείο Εσωτερικών]
+|}
+
+===2023 I===
+
+{| class="wikitable" style="text-align:right; font-size:97%"
+|+Σύνοψη αποτελεσμάτων των [[Ελληνικές βουλευτικές εκλογές Μαΐου 2023|βουλευτικών εκλογών 25ης Μαΐου 2023]] για την εκλογική περιφέρεια Δυτικής Αττικής
+|- bgcolor="#E9E9E9" align:"center"
+|-
+! style="text-align:center;" rowspan="2" colspan="2" width="400"|Κόμμα
+! colspan="3"|Ψήφοι
+! colspan="2"|Έδρες
+|- bgcolor="#E9E9E9"
+! width="40"|Αριθμός
+! width="40"|%
+! width="40"|± %
+! width="40"|Αριθμός
+! width="40"|±
+|-
+| style="background-color:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}" | 
+| align="left"  |[[Νέα Δημοκρατία]]
+| align="right" |35.270
+| align="center"|'''41,90
+| align="center"|{{πράσινο|+7,62}}
+| align="center"|'''2
+| align="center"|{{κόκκινο|−1}}
+|-
+| style="background-color:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}}" | 
+| align="left"  |[[Συνασπισμός Ριζοσπαστικής Αριστεράς]]
+| align="right" |15.323
+| align="center"|'''18,20
+| align="center"|{{κόκκινο|−18,04}}
+| align="center"|'''1
+| align="center"|{{steady}}
+|-
+| style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}" | 
+| align="left"  |[[Κομμουνιστικό Κόμμα Ελλάδας]]
+| align="right" |7,686
+| align="center"|'''9,13
+| align="center"|{{πράσινο|+3,2}}
+| align="center"|'''1
+| align="center"|{{πράσινο|+1}}
+|-
+|colspan="8" style="background:silver;"| 
+|-
+| style="background-color:{{Κίνημα Αλλαγής/meta/color}}" | 
+| align="left"  |[[ΠΑΣΟΚ – Κίνημα Αλλαγής]]
+| align="right" |6.258
+| align="center"|'''7,43
+| align="center"|{{πράσινο|+2,19}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Ελληνική Λύση/meta/color}}" | 
+| align="left"  |[[Ελληνική Λύση]]
+| align="right" |5.631
+| align="center"|'''6.69
+| align="center"|{{πράσινο|+1,45}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Πλεύση Ελευθερίας/meta/color}}" | 
+| align="left"  |[[Πλεύση Ελευθερίας]]
+| align="right" |2.598
+| align="center"|'''3.09
+| align="center"|{{πράσινο|+1,51}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Νίκη (πολιτικό κόμμα)/old/meta/color}}"| 
+| style="text-align:left" |[[Νίκη (πολιτικό κόμμα)|Νίκη]]
+| align="right" |2.156
+| align="center"|'''2.56
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής/meta/color}}" | 
+| align="left"  |[[Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής]]
+| align="right" |1.846
+| align="center"|'''2,19
+| align="center"|{{κόκκινο|−1,01}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#58AAFE" |
+| style="text-align:left" |[[Ενιαίο Παλλαϊκό Μέτωπο|Συμμαχία Ανατροπής]]
+| align="right" |889
+| align="center"|'''1,06
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#FF6600" |
+| style="text-align:left" |[[Κίνημα Φτωχών Ελλάδος]]
+| align="right" |783
+| align="center"|'''0,93
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#551225"|
+| style="text-align:left" |[[Κίνημα 21]]
+| align="right" |761
+| align="center"|'''0,90
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Οικολόγοι Πράσινοι/meta/color}}" |
+| style="text-align:left" |[[Οικολόγοι Πράσινοι]]
+| align="right"|621
+| align="center"|'''0,74
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#FF5F00"|
+| style="text-align:left" |Ενώνω - Συμμαχία Ελευθερίας
+| align="right"|572
+| align="center"|'''0,68
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#EE8C19" |
+| style="text-align:left" |[[Εθνική Δημιουργία]]
+| align="right"|524
+| align="center"|'''0,62
+| align="center"|{{πράσινο|+0,09}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#1F2F5B" |
+| style="text-align:left" |Ελεύθεροι Ξανά
+| align="right"|397
+| align="center"|'''0,47
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή/meta/color}}" | 
+| align="left"  |[[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή]]
+| align="right" |372
+| align="center"|'''0,44
+| align="center"|{{πράσινο|+0,11}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#10934C" |
+| style="text-align:left" |[[Πράσινο Κίνημα (Ελλάδα)|Πράσινο Κίνημα]]
+| align="right"|321
+| align="center"|'''0,38
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#375B7A"|
+| style="text-align:left" |Πνοή Δημοκρατίας
+| align="right"|318
+| align="center"|'''0,38
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Ελλήνων Συνέλευσις/meta/color}}" | 
+| align="left"  |[[Ελλήνων Συνέλευσις]]
+| align="right" |297
+| align="center"|'''0,35
+| align="center"|{{πράσινο|+0,00}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Ένωση Κεντρώων/meta/color}}" |
+| style="text-align:left" |[[Ένωση Κεντρώων]]
+| align="right"|271
+| align="center"|'''0,32
+| align="center"|{{κόκκινο|−0,89}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)/meta/color}}" |
+| style="text-align:left" |[[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)]]
+| align="right"|268
+| align="center"|'''0,32
+| align="center"|{{πράσινο|+0,15}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#023F7E" |
+| style="text-align:left" |Τώρα Όλοι Μαζί
+| align="right"|260
+| align="center"|'''0,31
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#FFA600" |
+| style="text-align:left" |ΕΑΝ
+| align="right"|204
+| align="center"|'''0,24
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#0077BE"|
+| style="text-align:left" |Ενότητα - Αλήθεια
+| align="right"|195
+| align="center"|'''0,23
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#DD9933"|
+| style="text-align:left" |Πολιτική Πρωτοβουλία
+| align="right"|116
+| align="center"|'''0,14
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Μ-Λ ΚΚΕ/meta/color}}" | 
+| align="left"  |[[Μαρξιστικό-Λενινιστικό Κομμουνιστικό Κόμμα Ελλάδας]]
+| align="right" |86
+| align="center"|'''0,10
+| align="center"|{{πράσινο|+0,05}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#907C6B"|
+| style="text-align:left" |Βόρεια Λέγκα - Κράμα
+| align="right"|56
+| align="center"|'''0,07
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#E6BE1E"|
+| style="text-align:left" |[[Κοινωνία Αξιών]] - [[Φιλελεύθερη Συμμαχία (Ελλάδα)|Φιλελεύθερη Συμμαχία]]
+| align="right"|53
+| align="center"|'''0,06
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας/meta/color}}" |
+| style="text-align:left" |[[Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας]]
+| align="right"|35
+| align="center"|'''0,04
+| align="center"|{{πράσινο|+0,02}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#ca0904"| 
+| style="text-align:left" |[[Οργάνωση για την Ανασυγκρότηση του Κομμουνιστικού Κόμματος Ελλάδας|Οργάνωση για την Ανασυγκρότηση του Κ.Κ.Ε.]]
+| align="right"|16
+| align="center"|'''0,02
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#FFD249"|
+| style="text-align:left" |Ελληνικό Όραμα
+| align="right"|0
+| align="center"|'''0,00
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#0E697F"|
+| style="text-align:left" |Νέα Δομή
+| align="right"|0
+| align="center"|'''0,00
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:lightgreen| 
+| style="text-align:left" |[[Καπνιστικές Ομάδες για την Τέχνη και την Εικαστική Συγκρότηση]]
+| align="right"|0
+| align="center"|'''0,00
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Έλληνες Οικολόγοι/meta/color}}" | 
+| align="left"  |[[Έλληνες Οικολόγοι]]
+| align="right" |0
+| align="center"|'''0,00
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#95FF76"|
+| style="text-align:left" |Social Σύγχρονο Δημοκρατικό Κόμμα
+| align="right"|0
+| align="center"|'''0,00
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+! colspan="7"| 
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="2"| Σύνολο
+| 84.182 ||style="text-align:center;"| 100
+!
+| style="text-align:center;"| 4
+!
+|-
+! colspan="7" | 
+|-
+| style="text-align:left;" colspan="2"| Έγκυρα
+| 84.182 || 96,32 || {{κόκκινο|−1,03}}
+! colspan="6" rowspan="6"|
+|-
+| style="text-align:left;" colspan="2"| Άκυρα
+| 2.652 || 3,03 || {{πράσινο|+1,15}}
+|-
+| style="text-align:left;" colspan="2"| Λευκά
+| 560 || 0,64 || {{κόκκινο|−0,13}}
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="2"| Ψήφισαν
+| 87.394 || 65,65 || {{πράσινο|+6,43}}
+|-
+| style="text-align:left;" colspan="2"| Αποχή
+| 45.718 || 34,35 || {{κόκκινο|−6,43}}
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="2"| Εγγεγραμμένοι
+| 133.112
+!
+|-
+! colspan="7"| 
+|-
+| style="text-align:left;" colspan="7"|Πηγή: [https://ekloges-prev.singularlogic.eu/2023/may/v/home/districts/64/ Υπουργείο Εσωτερικών]
+|}
+
+===2023 II===
+
+{| class="wikitable" style="text-align:right; font-size:97%"
+|+Σύνοψη αποτελεσμάτων των [[Ελληνικές βουλευτικές εκλογές Ιουνίου 2023|βουλευτικών εκλογών 25ης Ιουνίου 2023]] για την εκλογική περιφέρεια Δυτικής Αττικής
+|- bgcolor="#E9E9E9" align:"center"
+|-
+! style="text-align:center;" rowspan="2" colspan="2" width="400"|Κόμμα
+! colspan="3"|Ψήφοι
+! colspan="2"|Έδρες
+|- bgcolor="#E9E9E9"
+! width="40"|Αριθμός
+! width="40"|%
+! width="40"|± %
+! width="40"|Αριθμός
+! width="40"|±
+|-
+| style="background-color:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}" | 
+| align="left"  |[[Νέα Δημοκρατία]]
+| align="right" |28.254
+| align="center"|'''39,74
+| align="center"|{{κόκκινο|−2,16}}
+| align="center"|'''3
+| align="center"|{{πράσινο|+1}}
+|-
+| style="background-color:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}}" | 
+| align="left"  |[[Συνασπισμός Ριζοσπαστικής Αριστεράς]]
+| align="right" |11.256
+| align="center"|'''15,83
+| align="center"|{{κόκκινο|−2,37}}
+| align="center"|'''–
+| align="center"|{{κόκκινο|−1}}
+|-
+| style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}" | 
+| align="left"  |[[Κομμουνιστικό Κόμμα Ελλάδας]]
+| align="right" |7,160
+| align="center"|'''10,11
+| align="center"|{{πράσινο|+0,98}}
+| align="center"|'''1
+| align="center"|{{πράσινο|+1}}
+|-
+|colspan="8" style="background:silver;"| 
+|-
+| style="background-color:{{Κίνημα Αλλαγής/meta/color}}" | 
+| align="left"  |[[ΠΑΣΟΚ – Κίνημα Αλλαγής]]
+| align="right" |5.717
+| align="center"|'''8,04
+| align="center"|{{πράσινο|+0,61}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Σπαρτιάτες (πολιτικό κόμμα)/meta/color}}" |
+| align="left" |[[Σπαρτιάτες (πολιτικό κόμμα)|Σπαρτιάτες]]
+| align="right" |5.410
+| align="center"|'''7,61
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Ελληνική Λύση/meta/color}}" | 
+| align="left"  |[[Ελληνική Λύση]]
+| align="right" |4.231
+| align="center"|'''5,95
+| align="center"|{{κόκκινο|−0,74}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Νίκη (πολιτικό κόμμα)/old/meta/color}}"| 
+| style="text-align:left" |[[Νίκη (πολιτικό κόμμα)|Νίκη]]
+| align="right" |2.445
+| align="center"|'''3,44
+| align="center"|{{πράσινο|+0,88}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Πλεύση Ελευθερίας/meta/color}}" | 
+| align="left"  |[[Πλεύση Ελευθερίας]]
+| align="right" |2.242
+| align="center"|'''3,15
+| align="center"|{{πράσινο|+0,06}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής/meta/color}}" | 
+| align="left"  |[[Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής]]
+| align="right" |1.328
+| align="center"|'''1,87
+| align="center"|{{κόκκινο|−0,32}}
+| align="center"|'''–
+| align="center"|–
+|-
+|-
+| style="background-color:#FF6600" |
+| style="text-align:left" |[[Κίνημα Φτωχών Ελλάδος]]
+| align="right" |447
+| align="center"|'''0,63
+| align="center"|{{κόκκινο|−0,30}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Πατριωτικός Συνασπισμός/meta/color}}"|
+| style="text-align:left" |[[Πατριωτικός Συνασπισμός (Ελλάδα)|Πατριωτικός Συνασπισμός]]
+| align="right" |405
+| align="center"|'''0,57
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Φωνή Λογικής/meta/color}}" |
+| style="text-align:left" |[[Φωνή Λογικής]]
+| align="right"|373
+| align="center"|'''0,52
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Οικολόγοι Πράσινοι/meta/color}}" |
+| style="text-align:left" |[[Οικολόγοι Πράσινοι]]
+| align="right"|309
+| align="center"|'''0,43
+| align="center"|{{κόκκινο|−0,31}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#72C9BA" |
+| style="text-align:left" |Ευ-Κίνηση
+| align="right"|295
+| align="center"|'''0,41
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)/meta/color}}" |
+| style="text-align:left" |[[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)]]
+| align="right"|220
+| align="center"|'''0,31
+| align="center"|{{κόκκινο|−0,01}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Ένωση Κεντρώων/meta/color}}" |
+| style="text-align:left" |[[Ένωση Κεντρώων]]
+| align="right"|194
+| align="center"|'''0,27
+| align="center"|{{κόκκινο|−0,05}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#800080" |
+| style="text-align:left" |[[Πράσινο + Μωβ|Πράσινο και Μωβ]]
+| align="right"|177
+| align="center"|'''0,25
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή/meta/color}}" | 
+| align="left"  |[[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή]]
+| align="right" |166
+| align="center"|'''0,23
+| align="center"|{{κόκκινο|−0,21}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#375B7A"|
+| style="text-align:left" |Πνοή Δημοκρατίας
+| align="right"|154
+| align="center"|'''0,22
+| align="center"|{{κόκκινο|−0,16}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Μ-Λ ΚΚΕ/meta/color}}" | 
+| align="left"  |[[Μαρξιστικό-Λενινιστικό Κομμουνιστικό Κόμμα Ελλάδας]]
+| align="right" |113
+| align="center"|'''0,16
+| align="center"|{{πράσινο|+0,06}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Ελλήνων Συνέλευσις/meta/color}}" | 
+| align="left"  |[[Ελλήνων Συνέλευσις]]
+| align="right" |90
+| align="center"|'''0,13
+| align="center"|{{κόκκινο|−0,22}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Εθνικό Μέτωπο (Ελλάδα)/meta/color}}"|
+| style="text-align:left" |[[Εθνικό Μέτωπο (Ελλάδα)|Εθνικό Μέτωπο]]
+| align="right"|32
+| align="center"|'''0,05
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας/meta/color}}" |
+| style="text-align:left" |[[Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας]]
+| align="right"|28
+| align="center"|'''0,04
+| align="center"|{{κόκκινο|−0,00}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#ca0904"| 
+| style="text-align:left" |[[Οργάνωση για την Ανασυγκρότηση του Κομμουνιστικού Κόμματος Ελλάδας|Οργάνωση για την Ανασυγκρότηση του Κ.Κ.Ε.]]
+| align="right"|22
+| align="center"|'''0,03
+| align="center"|{{πράσινο|+0,01}}
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Παναθηναϊκό Κίνημα/meta/color}}" |
+| style="text-align:left" |[[Παναθηναϊκό Κίνημα]]
+| align="right"|0
+| align="center"|'''0,00
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#1B2E47" |
+| style="text-align:left" |Ρεπουμπλικανικό Κόμμα Ελλάδας - ΤΡΑΜΠ
+| align="right"|0
+| align="center"|'''0,00
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:{{Έλληνες Οικολόγοι/meta/color}}" | 
+| align="left"  |[[Έλληνες Οικολόγοι]]
+| align="right" |0
+| align="center"|'''0,00
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#3CC2D2" |
+| style="text-align:left" |Λαϊκό Ευρωπαϊκό Κόμμα
+| align="right"|0
+| align="center"|'''0,00
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#0364C5" |
+| style="text-align:left" |Όραμα Αναγέννησης Ελλάδος
+| align="right"|0
+| align="center"|'''0,00
+| align="center"|–
+| align="center"|'''–
+| align="center"|–
+|-
+| style="background-color:#FFED00" |
+| style="text-align:left" |Ψηφιακός Ελληνισμός εν το Όλον
+| align="right"|0
+| align="center"|'''0,00
+| align="center"|Νέο
+| align="center"|'''–
+| align="center"|–
+|-
+! colspan="7"| 
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="2"| Σύνολο
+| 71.098 || style="text-align:center;" | 100
+!
+| style="text-align:center;"| 4
+!
+|-
+! colspan="7"| 
+|-
+| style="text-align:left;" colspan="2"| Έγκυρα
+| 71.098 || 98,84 || {{πράσινο|+2,52}}
+! colspan="6" rowspan="6"|
+|-
+| style="text-align:left;" colspan="2"| Άκυρα
+| 446 || 0,62 || {{κόκκινο|−2,41}}
+|-
+| style="text-align:left;" colspan="2"| Λευκά
+| 386 || 0,54 || {{κόκκινο|−0,10}}
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="2"| Ψήφισαν
+| 71.930 || 53,32 || {{κόκκινο|−12,33}}
+|-
+| style="text-align:left;" colspan="2"| Αποχή
+| 62.962 || 46,68 || {{πράσινο|+12,33}}
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="2"| Εγγεγραμμένοι
+| 134.892
+!
+|-
+! colspan="7" |
+|-
+| style="text-align:left;" colspan="7"|Πηγή: [https://ekloges-prev.singularlogic.eu/2023/june/v/home/districts/64/ Υπουργείο Εσωτερικών]
+|}
+
+==Παραπομπές==
+<references />
+
+{{Εκλογικές περιφέρειες της Ελλάδας}}
+
+[[Κατηγορία:Εκλογική περιφέρεια Δυτικής Αττικής| ]]
+[[Κατηγορία:Εκλογικές περιφέρειες της Ελλάδας|Αττικης Β]]

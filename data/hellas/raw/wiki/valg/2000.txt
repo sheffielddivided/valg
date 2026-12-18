@@ -1,0 +1,367 @@
+{{Κουτί πληροφοριών εκλογών
+| εκλογή_όνομα = Ελληνικές βουλευτικές εκλογές 2000
+| χώρα      = Ελλάδα
+| είδος     = κοινοβουλευτική
+| ενεξελίξει = no
+| προηγούμενη_εκλογή = Ελληνικές βουλευτικές εκλογές 1996
+| προηγούμενη_έτος = 1996
+| προηγούμενη_μέλη =
+| επόμενη_εκλογή = Ελληνικές βουλευτικές εκλογές 2004
+| επόμενη_έτος = 2004
+| επόμενη_μέλη =
+| συμμετοχή = 7.026.527 (74,97%) ({{decrease}}1,38%)
+| έδρες_προς_εκλογή = Οι 300 έδρες της [[Βουλή των Ελλήνων|Βουλής των Ελλήνων]]
+| πλειοψηφία_έδρες = 151
+| εκλογή_ημερομηνία = 9 Απριλίου 2000
+| εικόνα1   = [[File:Visit of Constantin Simitis, Greek Prime Minister, to the EC (P-009889 00-1).jpg|150x150px]]
+| ηγέτης1   = [[Κώστας Σημίτης]]
+| κόμμα1    = Πανελλήνιο Σοσιαλιστικό Κίνημα
+| τελευταία_εκλογή1 = 41,49%, 162 έδρες
+| έδρες1    = 158
+| έδρες_αλλαγή1 = {{decrease}}4
+| αριθμός_ψήφων1 = 3.007.596
+| ποσοστό1  = 43,79%
+| μεταβολή1 = {{increase}}2,30%
+| εικόνα2   = [[Αρχείο:Kostas Karamanlis 2009 (cropped).jpg|150x150px]]
+| ηγέτης2   = [[Κώστας Καραμανλής]]
+| κόμμα2    = Νέα Δημοκρατία (Ελλάδα)
+| τελευταία_εκλογή2 = 38,12%, 108 έδρες
+| έδρες2    = 125
+| έδρες_αλλαγή2 = {{increase}}17
+| αριθμός_ψήφων2 = 2.935.196
+| ποσοστό2  = 42,74%
+| μεταβολή2 = {{increase}}4,62%
+| εικόνα4   = [[Αρχείο:Aleka Papariga 2009 (cropped).jpg|150x150px]]
+| ηγέτης4   = [[Αλέκα Παπαρήγα]]
+| κόμμα4    = Κομμουνιστικό Κόμμα Ελλάδας
+| τελευταία_εκλογή4 = 5,61%, 11 έδρες
+| έδρες4    = 11
+| έδρες_αλλαγή4 = {{steady}}
+| αριθμός_ψήφων4 = 379.454
+| ποσοστό4  = 5,52%
+| μεταβολή4 = {{decrease}}0,09%
+| εικόνα5   = [[Αρχείο:Nikos Konstantopoulos 2013 cropped.jpg|150x150px]]
+| ηγέτης5   = [[Νίκος Κωνσταντόπουλος]]
+| κόμμα5    = Συνασπισμός της Αριστεράς και της Προόδου
+| τελευταία_εκλογή5 = 5,12%, 10 έδρες
+| έδρες5    = 6
+| έδρες_αλλαγή5 = {{decrease}}4
+| αριθμός_ψήφων5 = 219.880
+| ποσοστό5  = 3,20%
+| μεταβολή5 = {{decrease}}1,92%
+| χάρτης_εικόνα =
+| χάρτης_μέγεθος =
+| χάρτης_λεζάντα =
+| τίτλος    = [[Πρωθυπουργός της Ελλάδας|Πρωθυπουργός]]
+| μετάτίτλος = Επόμενος Πρωθυπουργός
+| πριν_εκλογή = [[Κώστας Σημίτης]]
+| πριν_κόμμα = Πανελλήνιο Σοσιαλιστικό Κίνημα
+| μετά_εκλογή = [[Κώστας Σημίτης]]
+| μετά_κόμμα = Πανελλήνιο Σοσιαλιστικό Κίνημα
+}}
+Οι '''[[Βουλή των Ελλήνων|Βουλευτικές]] [[εκλογές]] του [[2000]]''' έγιναν στις [[9 Απριλίου]]. Ήταν [[Πρόωρες εκλογές#Ελλάδα|πρόωρες εκλογές]] που διεξήγαγε η [[Κυβέρνηση Κώστα Σημίτη Σεπτεμβρίου 1996|Κυβέρνηση Σημίτη]] μετά από αίτημα της, ώστε να αποφασιστεί ή όχι η ένταξη της [[Ελλάδα]]ς στην [[Οικονομική και Νομισματική Ένωση]].
+
+Πρώτο κόμμα ήλθε το [[Πανελλήνιο Σοσιαλιστικό Κίνημα]] με 43,79% και 158 έδρες, δεύτερο κόμμα η [[Νέα Δημοκρατία]] με 42,74% και 125 έδρες, τρίτο κόμμα το [[Κομμουνιστικό Κόμμα Ελλάδας]] με 5,52% και 11 έδρες, τέταρτο και τελευταίο κόμμα ο [[Συνασπισμός της Αριστεράς και της Προόδου|Συνασπισμός]] με 3,20% και 6 έδρες. Η κατανομή των εδρών έγινε με το σύστημα της [[Εκλογικός νόμος 1907/1990|ενισχυμένης αναλογικής]] που είχε ψηφίσει η [[Κυβέρνηση Κωνσταντίνου Μητσοτάκη 1990|Κυβέρνηση Μητσοτάκη]] το 1990.
+
+Μετά το αποτέλεσμα των εκλογών σχηματίστηκε η [[Κυβέρνηση Κώστα Σημίτη 2000]].
+
+Οι συγκεκριμένες εκλογές αποτελούν ορόσημο, καθώς είναι η τελευταία εκλογική αναμέτρηση που ήταν απαραίτητη η επίδειξη του [[Εκλογικό βιβλιάριο|εκλογικού βιβλιαρίου]]. Από τις  [[Ελληνικές αυτοδιοικητικές εκλογές 2002|αυτοδιοικητικές εκλογές του 2002]] καθιερώθηκε ο Ειδικός Εκλογικός Αριθμός και η συμμετοχή του εκλογέα γίνεται με την επίδειξη οποιουδήποτε εγγράφου ταυτοπροσωπίας (αστυνομική ταυτότητα, δίπλωμα οδήγησης κλπ).<ref>{{cite web |title=Εκλογικό βιβλιάριο τέλος! |url=https://www.tanea.gr/2001/08/31/greece/eklogiko-bibliario-telos/ |accessdate=6 Ιουλίου 2023}}</ref>
+
+Επίσης, χαρακτηρίστηκαν από τη μεγάλη εκλογική ανατροπή υπέρ του [[Πανελλήνιο Σοσιαλιστικό Κίνημα|ΠΑΣΟΚ]], 43,8% έναντι 42,7% της [[Νέα Δημοκρατία|Νέας Δημοκρατίας]], 73.133 ψήφοι διαφορά. Συγκεκριμένα, η Νέα Δημοκρατία προηγείτο για πάνω από τρεις ώρες και με την ενσωμάτωση της [[Εκλογική περιφέρεια Β΄ Αθηνών|Β' Αθηνών]] στο αποτέλεσμα της επικρατείας, το ΠΑΣΟΚ προηγήθηκε της ΝΔ. Από αυτήν την ανατροπή, έμεινε η έκφραση "Κοιμηθήκαμε με κυβέρνηση ΝΔ και ξυπνήσαμε με κυβέρνηση ΠΑΣΟΚ",<ref>{{cite web |title=Οι εκλογές θρίλερ του 2000. Η χώρα "κοιμήθηκε με κυβέρνηση ΝΔ και ξύπνησε με κυβέρνηση ΠΑΣΟΚ"... |url=https://www.mixanitouxronou.gr/oi-ekloges-thriler-toy-2000-i-chora-quot-koimithike-me-kyvernisi-nd-kai-xypnise-me-pasok-quot/ |accessdate=6 Ιουλίου 2023}}</ref> ενώ δεν ήταν λίγες οι φωνές που μιλούσαν για νοθεία.<ref>{{cite web |title=ΒΟΥΛΕΥΤΙΚΕΣ ΕΚΛΟΓΕΣ 2000 Οι σκληροί παίζουν με τη νοθεία |url=https://www.tanea.gr/2000/04/13/greece/boyleytikes-ekloges-2000-oi-skliroi-paizoyn-me-ti-notheia/ |accessdate=6 Ιουλίου 2023}}</ref>
+
+[[Αρχείο:2000 Greek legislative election - Vote Strength.svg|μικρογραφία|300x300εσ]]
+
+== Αποτελέσματα ==
+{| class="wikitable" style="text-align:right; font-size:95%"
+|+ Σύνοψη αποτελεσμάτων βουλευτικών εκλογών 9ης Απριλίου 2000
+|-
+| colspan="8"| [[Εικόνα:Greek legislative election 2000.svg|center|300px]]
+|-  style="background:#e9e9e9; text-align:center;"
+|-
+!style="background-color:#E9E9E9" align=left valign=top rowspan=2 colspan=2|Κόμμα
+!style="background-color:#E9E9E9" align=left valign=top rowspan=2|Επικεφαλής
+!colspan="3" cellpadding="10" style="background-color:#E9E9E9"|Ψήφοι
+!colspan="2" style="background-color:#E9E9E9"|Έδρες
+|- style="background-color:#E9E9E9"
+!Αριθμός
+!%&nbsp;
+!align="center"|± %
+!align="center"|Αριθμός
+!align="center"|±
+|-
+|style="background-color:{{Πανελλήνιο Σοσιαλιστικό Κίνημα/meta/color}}"|
+|align=left|[[Πανελλήνιο Σοσιαλιστικό Κίνημα]]
+|align=left|[[Κώστας Σημίτης]]
+|align="right"|3.007.596
+|align="center"|'''43,79
+|align="center"|{{πράσινο|+2,30}}
+|align="center"|'''158
+|align="center"|{{κόκκινο|-4}}
+|-
+|style="background-color:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}"|
+|align=left|[[Νέα Δημοκρατία]]
+|align=left|[[Κώστας Καραμανλής]]
+|align="right"|2.935.196
+|align="center"|'''42,74
+|align="center"|{{πράσινο|+4,62}}
+|align="center"|'''125
+|align="center"|{{πράσινο|+17}}
+|-
+|style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}"|
+|align=left|[[Κομμουνιστικό Κόμμα Ελλάδας]]
+|align=left|[[Αλέκα Παπαρήγα]]
+|align="right"|379.454
+|align="center"|'''5,52
+|align="center"|{{κόκκινο|-0,09}}
+|align="center"|'''11
+|align="center"|0
+|-
+|style="background-color:{{Συνασπισμός της Αριστεράς και της Προόδου/meta/color}}"|
+|align=left|[[Συνασπισμός της Αριστεράς και της Προόδου]]
+|align=left|[[Νίκος Κωνσταντόπουλος]]
+|align="right"|219.880
+|align="center"|'''3,20
+|align="center"|{{κόκκινο|-1,92}}
+|align="center"|'''6
+|align="center"|{{κόκκινο|-4}}
+|-
+| colspan="8" style="background:silver;"|
+|-
+|style="background-color:{{Δημοκρατικό Κοινωνικό Κίνημα/meta/color}}"|
+|align=left|[[Δημοκρατικό Κοινωνικό Κίνημα]]
+|align=left|[[Δημήτρης Τσοβόλας]]
+|align="right"|184.598
+|align="center"|'''2,69
+|align="center"|{{κόκκινο|-1,74}}
+|align="center"|'''-
+|align="center"|{{κόκκινο|-9}}
+|-
+|style="background-color:#FF7538"|
+|align=left|[[Δημοκρατική Περιφερειακή Ένωση]]
+|align=left|[[Μιχάλης Χαραλαμπίδης]]
+|align="right"|32.068
+|align="center"|'''0,47
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:{{Ένωση Κεντρώων/meta/color}}"|
+|align=left|[[Ένωση Κεντρώων]]
+|align=left|[[Βασίλης Λεβέντης]]
+|align="right"|23.228
+|align="center"|'''0,34
+|align="center"|{{κόκκινο|-0,38}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:aquamarine"|
+|align=left|[[Έλληνες Οικολόγοι|Ένωση Οικολόγων]]
+|align=left|[[Δημοσθένης Βεργής]]
+|align="right"|20.446
+|align="center"|'''0,30
+|align="center"|{{πράσινο|+0,01}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:navy"|
+|align=left|Εθνική Συμμαχία
+|align=left|[[Γρηγόρης Μιχαλόπουλος]]
+|align="right"|14.703
+|align="center"|'''0,21
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:#4682b4"|
+|align=left|[[Πρώτη Γραμμή]]<br />[[Ελληνικό Μέτωπο]]
+|align=left|[[Κωνσταντίνος Πλεύρης]]<br />[[Μάκης Βορίδης]]
+|align="right"|12.125
+|align="center"|'''0,18
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:#FF0000"|
+|align=left|[[Μέτωπο Ριζοσπαστικής Αριστεράς]] <sup>1</sup>
+|align=left|διοικούσα επιτροπή
+|align="right"|8.132
+|align="center"|'''0,12
+|align="center"|{{κόκκινο|-0,03}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#CF1020"|
+|align=left|[[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)|Κομμουνιστικό Κόμμα Ελλάδας (μ-λ)]] <sup>2</sup>
+|align=left|διοικούσα επιτροπή
+|align="right"|7.301
+|align="center"|'''0,11
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#3457D5"|
+|align=left|[[Κόμμα Ελληνισμού]]
+|align=left|[[Σωτήρης Σοφιανόπουλος]]
+|align="right"|6.272
+|align="center"|'''0,09
+|align="center"|{{κόκκινο|-0,09}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#E60026"|
+|align=left|[[Αριστερά!]] / [[Μ-Λ ΚΚΕ]]
+|align=left|διοικούσα επιτροπή
+|align="right"|5.866
+|align="center"|'''0,09
+|align="center"|{{πράσινο|+0,03}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:{{Οικολόγοι Εναλλακτικοί/meta/color}}"|
+|align=left|[[Οικολόγοι Εναλλακτικοί]]
+|align=left|διοικούσα επιτροπή
+|align="right"|3.321
+|align="center"|'''0,05
+|align="center"|{{κόκκινο|-0,03}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:{{Κόμμα Φιλελευθέρων (Ελλάδα, 1980)/meta/color}}"|
+|align=left|[[Κόμμα Φιλελευθέρων (Ελλάδα, 1980)|Κόμμα Φιλελευθέρων]] <sup>3</sup>
+|align=left|Μανώλης Καλλιγιάννης
+|align="right"|2.091
+|align="center"|'''0,03
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#048000"|
+|align=left|[[Αγωνιστικό Σοσιαλιστικό Κόμμα Ελλάδας]]
+|align=left|Νίκος Καργόπουλος
+|align="right"|2.026
+|align="center"|'''0,03
+|align="center"|{{πράσινο|+0,00}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:red"|
+|align=left|[[Αυτοδύναμο Κίνημα Επαναστατικής Πολιτικής]] <sup>3</sup>
+|align=left|Αντώνης Χάλαρης
+|align="right"|1.145
+|align="center"|'''0,02
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#ca0904"|
+|align=left|[[Οργάνωση για την Ανασυγκρότηση του Κομμουνιστικού Κόμματος Ελλάδας|Οργάνωση για την Ανασυγκρότηση του Κ.Κ.Ε.]]
+|align=left|[[Ηλίας Ζαφειρόπουλος]]
+|align="right"|1.126
+|align="center"|'''0,02
+|align="center"|{{κόκκινο|-0,03}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:cornflowerblue"|
+|align=left|[[Χριστοπιστία]]
+|align=left|Ευστάθιος Πατσαντζής
+|align="right"|305
+|align="center"|'''<0,01
+|align="center"|
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:"|
+|align=left|Ανεξάρτητοι υποψήφιοι
+|align=left|
+|align="right"|1.110
+|align="center"|'''0,01
+|align="center"|{{κόκκινο|-0,05}}
+|align="center"|'''-
+|align="center"|-
+|-
+| colspan="8" style="background:#e9e9e9;"|
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Σύνολο
+| 6.868.011 || style="text-align:center;"| 100 || style="background:#e9e9e9;"|
+| style="text-align:center;"| 300 || style="background:#e9e9e9;"|
+|-
+| colspan="8" style="background:#e9e9e9;"|
+|-
+| style="text-align:left;" colspan="3"| Έγκυρα
+| 6.868.011 || 97,75 ||
+| style="background:#e9e9e9;" colspan="6" rowspan="6"|
+|-
+| style="text-align:left;" colspan="3"| Άκυρα/Λευκά
+| 158.516 || 2,25 ||
+|-
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Ψήφισαν
+| 7.026.527 || 74,97 ||
+|-
+| style="text-align:left;" colspan="3"| Αποχή
+| 2.346.014 || 25,03 ||
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Εγγεγραμμένοι
+| 9.372.541 || style="background:#e9e9e9;" colspan="7"|
+|-
+| colspan="8" style="background:#e9e9e9;"|
+|-
+| style="text-align:left;" colspan="8"| Πηγή: [http://eklogesapps.ypes.gr/ekloges/content/gr/elec_data/2000NE_epi_res.asp Υπουργείο Εσωτερικών] {{Webarchive|url=https://web.archive.org/web/20200731045208/http://eklogesapps.ypes.gr/ekloges/content/gr/elec_data/2000NE_epi_res.asp |date=2020-07-31 }}
+|-
+! colspan="8" style="background:#FDFDFD;"| Σημειώσεις:
+|-
+| colspan="8" style="background:#FDFDFD;"| {{collapsible list|
+<sup>1</sup>Τα αποτελέσματα του [[Μέτωπο Ριζοσπαστικής Αριστεράς|Μετώπου Ριζοσπαστικής Αριστεράς]] συγκρίνονται με τα αποτελέσματα της [[Μαχόμενη Αριστερά|Μαχόμενης Αριστεράς]] των [[Ελληνικές βουλευτικές εκλογές 1996|εκλογών του 1996]].<br /><sup>2</sup>Το [[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)|Κομμουνιστικό Κόμμα Ελλάδας (μ-λ)]] συμμετείχε ως συνιστώσα της [[Μαχόμενη Αριστερά|Μαχόμενης Αριστεράς]] των [[Ελληνικές βουλευτικές εκλογές 1996|εκλογών του 1996]].<br /><sup>3</sup>Το [[Κόμμα Φιλελευθέρων (Ελλάδα, 1980)|Κόμμα Φιλελευθέρων]] και το [[Αυτοδύναμο Κίνημα Επαναστατικής Πολιτικής]] δε συμμετείχαν στις [[Ελληνικές βουλευτικές εκλογές 1996|εκλογες του 1996]].
+}}
+|}
+{| class="wikitable"
+|+Τα μεγαλύτερα και μικρότερα ποσοστά ανά κόμμα
+!Κόμμα
+!Μεγ. ποσοστό
+!%
+!Μικ. ποσοστό
+!%
+|-
+|{{colorbox|{{Πανελλήνιο Σοσιαλιστικό Κίνημα/meta/color}}}} [[ΠΑΣΟΚ]]
+|[[Εκλογική περιφέρεια Λασιθίου|Λασίθι]]
+| style="text-align: center;" |'''59,64'''
+|[[Εκλογική περιφέρεια Λακωνίας|Λακωνία]]
+| style="text-align: center;" |'''35,32'''
+|-
+|{{Colorbox|{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}}} [[Νέα Δημοκρατία]]
+|[[Εκλογική περιφέρεια Λακωνίας|Λακωνία]]
+| style="text-align: center;" |'''56,61'''
+|[[Εκλογική περιφέρεια Ηρακλείου|Ηράκλειο]]
+| style="text-align: center;" |'''30,61'''
+|-
+|{{colorbox|{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}}} [[ΚΚΕ]]
+|[[Εκλογική περιφέρεια Σάμου|Σάμος]]
+| style="text-align: center;" |'''14,06'''
+|[[Εκλογική περιφέρεια Ξάνθης|Ξάνθη]]
+| style="text-align: center;" |'''1,79'''
+|-
+|{{colorbox|{{Συνασπισμός της Αριστεράς των Κινημάτων και της Οικολογίας/meta/color}}}} [[Συνασπισμός της Αριστεράς και της Προόδου|Συνασπισμός]]
+|[[Εκλογική περιφέρεια Ροδόπης|Ροδόπη]]
+| style="text-align: center;" |'''6,98'''
+|[[Εκλογική περιφέρεια Έβρου|Έβρος]]
+| style="text-align: center;" |'''1,09'''
+|-
+|{{colorbox|{{Δημοκρατικό Κοινωνικό Κίνημα/meta/color}}}} [[ΔΗΚΚΙ]]
+|[[Εκλογική περιφέρεια Πέλλας|Πέλλα]]
+| style="text-align: center;" |'''3,39'''
+|[[Εκλογική περιφέρεια Ευρυτανίας|Ευρυτανία]]
+| style="text-align: center;" |'''1,23'''
+|}
+<ref>{{Cite web |url=http://eklogesapps.ypes.gr/ekloges/content/gr/elec_data/2000NE_epi_res.asp |title=Αρχειοθετημένο αντίγραφο |accessdate=2020-10-13 |archive-date=2020-07-31 |archive-url=https://web.archive.org/web/20200731045208/http://eklogesapps.ypes.gr/ekloges/content/gr/elec_data/2000NE_epi_res.asp |url-status= }}</ref>
+<ref>https://www.kathimerini.gr/politics/169338/giati-to-pasok-kerdise-tis-ekloges-toy-2000/</ref>
+
+== Παραπομπές ==
+<references />
+
+== Εξωτερικές συνδέσεις ==
+* [http://eklogesapps.ypes.gr/ekloges/content/gr/elec_data/2000NE_epi_res.asp Υπουργείο Εσωτερικών - Αποτελέσματα εκλογών 2000] {{Webarchive|url=https://web.archive.org/web/20200731045208/http://eklogesapps.ypes.gr/ekloges/content/gr/elec_data/2000NE_epi_res.asp |date=2020-07-31 }}
+
+{{Ελληνικές εκλογές}}
+[[Κατηγορία:Ελληνικές βουλευτικές εκλογές]]
+[[Κατηγορία:Εκλογές του 2000]]

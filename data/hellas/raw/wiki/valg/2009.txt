@@ -1,0 +1,847 @@
+{{Κουτί πληροφοριών εκλογών
+|εκλογή_όνομα       = Ελληνικές βουλευτικές εκλογές 2009
+|χώρα               = Ελλάδα
+|είδος              = κοινοβουλευτική
+|ενεξελίξει         = όχι
+|προηγούμενη_εκλογή = Ελληνικές βουλευτικές εκλογές 2007
+|προηγούμενη_έτος   = 2007
+|επόμενη_εκλογή     = Ελληνικές βουλευτικές εκλογές Μαΐου 2012
+|επόμενη_έτος       = 2012 Ι
+|επόμενη_μέλη       =
+|συμμετοχή          = 7.044.606 (70,95%)({{decrease}}3,20%)
+|έδρες_προς_εκλογή  = Οι 300 έδρες της [[Βουλή των Ελλήνων|Βουλής των Ελλήνων]]
+|πλειοψηφία_έδρες   = 151
+|εκλογή_ημερομηνία  = 4 Οκτωβρίου 2009
+
+|εικόνα1            = [[File:George Papandreou (junior).jpg|150x150px]]
+|ηγέτης1            = [[Γιώργος Α. Παπανδρέου|Γιώργος Παπανδρέου]]
+|κόμμα1             = Πανελλήνιο Σοσιαλιστικό Κίνημα
+|τελευταία_εκλογή1  = 102 έδρες, 38,1%
+|έδρες1             = 160
+|έδρες_αλλαγή1      = {{increase}}58
+|αριθμός_ψήφων1     = 3.012.542
+|ποσοστό1           = 43,92%
+|μεταβολή1          = {{increase}}5,82%
+
+|εικόνα2            = [[File:Kostas Karamanlis 2009 (cropped).jpg|150x150px]]
+|ηγέτης2            = [[Κώστας Καραμανλής]]
+|κόμμα2             = Νέα Δημοκρατία (Ελλάδα)
+|τελευταία_εκλογή2  = 152 έδρες, 41.83%
+|έδρες2             = 91
+|έδρες_αλλαγή2      = {{decrease}}61
+|αριθμός_ψήφων2     = 2.295.719
+|ποσοστό2           = 33,47%
+|μεταβολή2          = {{decrease}}8,38%
+
+|εικόνα3            = [[File:Aleka Papariga 2009 (cropped).jpg|150x150px]]
+|ηγέτης3            = [[Αλέκα Παπαρήγα]]
+|κόμμα3             = Κομμουνιστικό Κόμμα Ελλάδας
+|τελευταία_εκλογή3  = 22 έδρες, 8,15%
+|έδρες3             = 21
+|έδρες_αλλαγή3      = {{decrease}}1
+|αριθμός_ψήφων3     = 517.249
+|ποσοστό3           = 7,54%
+|μεταβολή3          = {{decrease}}0,61%
+
+|εικόνα4            = [[File:Georgios Karatzaferis 2011 (cropped).jpg|150x150px]]
+|ηγέτης4            = [[Γιώργος Καρατζαφέρης]]
+|κόμμα4             = Λαϊκός Ορθόδοξος Συναγερμός
+|τελευταία_εκλογή4  = 10 έδρες, 3,80%
+|έδρες4             = 15
+|έδρες_αλλαγή4      = {{increase}}5
+|αριθμός_ψήφων4     = 386.205
+|ποσοστό4           = 5,63%
+|μεταβολή4          = {{increase}}1,61
+
+|εικόνα5            = [[Αρχείο:Alexis Tsipras die 16 Ianuarii 2012.jpg|150x150px]]
+|ηγέτης5            = [[Αλέξης Τσίπρας]]
+|κόμμα5             = Συνασπισμός Ριζοσπαστικής Αριστεράς
+|τελευταία_εκλογή5  = 14 έδρες, 5,04%
+|έδρες5             = 13
+|έδρες_αλλαγή5      = {{decrease}}1
+|αριθμός_ψήφων5     = 315.665
+|ποσοστό5           = 4,60%
+|μεταβολή5          = {{decrease}}0,44%
+
+|χάρτης_εικόνα  = 2009 Greek legislative election - Vote Strength.svg
+|χάρτης_μέγεθος =
+|χάρτης_λεζάντα = Οι [[Εκλογική περιφέρεια|εκλογικές περιφέρειες της Ελλάδας]] με το χρώμα του πλειοψηφούντος κόμματος.<br>
+<span style="color:{{Πανελλήνιο Σοσιαλιστικό Κίνημα/meta/color}};">■</span> ΠΑ.ΣΟ.Κ.
+<span style="color:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}};">■</span> Ν.Δ.
+
+|τίτλος      = [[Πρωθυπουργός της Ελλάδας|Πρωθυπουργός]]
+|μετάτίτλος  = Επόμενος Πρωθυπουργός
+|πριν_εκλογή = [[Κώστας Καραμανλής]]
+|πριν_κόμμα  = Νέα Δημοκρατία (Ελλάδα)
+|μετά_εκλογή = [[Γιώργος Παπανδρέου]]
+|μετά_κόμμα  = Πανελλήνιο Σοσιαλιστικό Κίνημα
+}}
+
+Οι '''ελληνικές βουλευτικές εκλογές του 2009''' [[Πρόωρες εκλογές#Ελλάδα|διεξήχθηκαν πρόωρα]] στις 4 Οκτωβρίου, έπειτα από την αιφνίδια διάλυση της [[Βουλή των Ελλήνων|Βουλής]]. Οι εκλογές διεξήχθησαν σύμφωνα με τον τελευταίο [[Εκλογικός νόμος 3231/2004|εκλογικό νόμο 3231/2004]], βάσει του οποίου το πρώτο κόμμα πριμοδοτείται με 40 έδρες.
+
+Πρώτο κόμμα ήλθε το [[Πανελλήνιο Σοσιαλιστικό Κίνημα]] με 43,92% και 160 έδρες, δεύτερο κόμμα η [[Νέα Δημοκρατία]] με 33,47% και 91 έδρες, τρίτο κόμμα το [[Κομμουνιστικό Κόμμα Ελλάδας]] με 7,54% και 21 έδρες, τέταρτο κόμμα ο [[Λαϊκός Ορθόδοξος Συναγερμός]] με 5,63% και 15 έδρες, πέμπτο και τελευταίο κόμμα ο [[Συνασπισμός Ριζοσπαστικής Αριστεράς]] με 4,60% και 13 έδρες.
+
+Μετά το αποτέλεσμα των εκλογών σχηματίστηκε η [[Κυβέρνηση Γεωργίου Α. Παπανδρέου 2009|κυβέρνηση Γιώργου Παπανδρέου]].
+
+== Προκήρυξη εκλογών και προεκλογική περίοδος ==
+[[Αρχείο:Greek parliamentary elections 2009 debate.jpg|thumb|right|280px|Οι έξι πολιτικοί αρχηγοί στην τηλεοπτική συζήτηση της 21ης Σεπτεμβρίου. Από αριστερά: [[Νίκος Χρυσόγελος|Χρυσόγελος]], [[Γεώργιος Καρατζαφέρης|Καρατζαφέρης]], [[Αλέξης Τσίπρας|Τσίπρας]], [[Αλέκα Παπαρήγα|Παπαρήγα]], [[Γιώργος Α. Παπανδρέου|Παπανδρέου]], [[Κώστας Καραμανλής|Καραμανλής]].]]
+Η προκήρυξη [[Πρόωρες εκλογές|πρόωρων εκλογών]] ανακοινώθηκε αιφνίδια από τον Πρωθυπουργό [[Κώστας Καραμανλής|Κώστα Καραμανλή]] μέσω τηλεοπτικού διαγγέλματος<ref>[http://www.ethnos.gr/article.asp?catid=11378&subid=2&pubid=5708815 Το διάγγελμα του Καραμανλή] {{Webarchive|url=https://web.archive.org/web/20090906132741/http://www.ethnos.gr/article.asp?catid=11378&subid=2&pubid=5708815 |date=2009-09-06 }}, από την εφημερίδα Έθνος, 2 Σεπτεμβρίου 2009.</ref> στις [[2 Σεπτεμβρίου]] του [[2009]] <ref>[http://www.earthtimes.org/articles/show/283952,greek-prime-minister-calls-snap-elections--update.html Earth Times] {{Webarchive|url=https://web.archive.org/web/20160305081454/http://www.earthtimes.org/articles/show/283952,greek-prime-minister-calls-snap-elections--update.html |date=2016-03-05 }}, Greek prime minister calls snap elections - Update, 2 Σεπτεμβρίου 2009.</ref>. Ο πρωθυπουργός επικαλέστηκε ως λόγους για την απόφασή του:
+
+* Τη δυσχερή κατάσταση της ελληνικής οικονομίας, λόγω της [[Παγκόσμια οικονομική ύφεση 2008|παγκόσμιας οικονομικής κρίσης του 2008]].
+* Ακόμα κυριότερα όμως, την άρνηση του [[ΠΑΣΟΚ]] να συνεργαστεί στο θέμα της εκλογής [[Πρόεδρος της Ελληνικής Δημοκρατίας|Προέδρου της Δημοκρατίας]]. Συγκεκριμένα, ο [[Γιώργος Α. Παπανδρέου|Γιώργος Παπανδρέου]] είχε δηλώσει επίσημα από το καλοκαίρι του [[2009]] ότι τον Φεβρουάριο του [[2010]] δε θα ψήφιζε τον [[Κάρολος Παπούλιας|Κάρολο Παπούλια]], αποκλειστικά και μόνο για να προκαλέσει πτώση της κυβέρνησης, και μετά τις εκλογές θα τον ψήφιζε. Όπως τόνισε ο Καραμανλής, «η χώρα δεν αντέχει, ειδικά στη σημερινή συγκυρία, μία προεκλογική περίοδο μέχρι το Φεβρουάριο, η οποία θα απέβαινε καταστροφική για την οικονομία μας».
+
+Μία μέρα πριν, γύρω στους 40 βουλευτές της [[Νέα Δημοκρατία|Νέας Δημοκρατίας]] του Β΄ Θερινού Τμήματος της Βουλής είχαν επιχειρήσει να συνομιλήσουν με τον πρωθυπουργό και να τον μεταπείσουν να μην προκηρύξει εκλογές. Τελικά έπειτα από παρέμβαση του Γραμματέα της Κοινοβουλευτικής Ομάδας της Ν.Δ. η κίνηση δεν ολοκληρώθηκε.<ref name="in.gr">[http://www.in.gr/news/article.asp?lngEntityID=1048326&lngDtrID=244 Θέμα ωρών οι πρόωρες εκλογές] {{Webarchive|url=https://web.archive.org/web/20090903111757/http://www.in.gr/news/article.asp?lngEntityID=1048326&lngDtrID=244 |date=2009-09-03 }}, από την ιστοσελίδα in.gr, 2 Σεπτεμβρίου 2009.</ref> Την επόμενη μέρα, ο πρωθυπουργός συναντήθηκε με τον Πρόεδρο της Δημοκρατίας [[Κάρολος Παπούλιας|Κάρολο Παπούλια]], για να του ζητήσει τη διάλυση της Βουλής και τη διεξαγωγή πρόωρων εκλογών. Υπηρεσιακός υπουργός Εσωτερικών ορίστηκε ο [[Σπύρος Φλογαΐτης]].
+
+Λίγες ώρες μετά την προκήρυξη των εκλογών, ο [[Μιχάλης Λιάπης]], πρώην υπουργός της Νέας Δημοκρατίας, ανακοίνωσε την απόφαση του να μη συμμετάσχει στις εκλογές χαρακτηρίζοντάς τες ως "ιστορικό λάθος για τη χώρα και ατόπημα για την παράταξη".<ref name="in.gr1">[http://www.in.gr/news/article.asp?lngEntityID=1048796 Δεν θα είναι υποψήφιος βουλευτής ο Μιχάλης Λιάπης] {{Webarchive|url=https://web.archive.org/web/20090908002233/http://www.in.gr/news/article.asp?lngEntityID=1048796 |date=2009-09-08 }}, από την ιστοσελίδα in.gr, ανακτήθηκε στις 3 Σεπτεμβρίου 2009.</ref> Επίσης από τους εν ενεργεία βουλευτές δεν έλαβαν μέρος στις εκλογές η πρώην Πρόεδρος της Βουλής, [[Άννα Μπενάκη - Ψαρούδα|Άννα Ψαρούδα - Μπενάκη]]<ref name="in.gr3">[http://www.in.gr/news/article.asp?lngEntityID=1050008&lngDtrID=244 Δεν θα είναι υποψήφια στις εκλογές η Άννα Ψαρούδα - Μπενάκη] {{Webarchive|url=https://web.archive.org/web/20090910031844/http://www.in.gr/news/article.asp?lngEntityID=1050008&lngDtrID=244 |date=2009-09-10 }}, από την ιστοσελίδα in.gr, ανακτήθηκε στις 7 Σεπτεμβρίου 2009.</ref>, οι [[Αλέκος Παπαδόπουλος (πολιτικός)|Αλέκος Παπαδόπουλος]] και [[Άκης Τσοχατζόπουλος]], πρώην υπουργοί του [[ΠΑΣΟΚ]]<ref name="in.gr4">[http://www.in.gr/news/article.asp?lngEntityID=1049995&lngDtrID=244 Δεν θα είναι υποψήφιος στις εκλογές ο Αλέκος Παπαδόπουλος] {{Webarchive|url=https://web.archive.org/web/20090910031839/http://www.in.gr/news/article.asp?lngEntityID=1049995&lngDtrID=244 |date=2009-09-10 }}, από την ιστοσελίδα in.gr, ανακτήθηκε στις 7 Σεπτεμβρίου 2009.</ref><ref>{{cite web|url=http://www.in.gr/news/article.asp?lngEntityID=1050395&rss=yes|title=Δεν θα είναι υποψήφιος βουλευτής ο Ακης Τσοχατζόπουλος|date=2009-09-08|publisher=in.gr|accessdate=2009-09-08|archiveurl=https://web.archive.org/web/20090912123611/http://www.in.gr/news/article.asp?lngEntityID=1050395&rss=yes|archivedate=2009-09-12|url-status=dead}}</ref>, ο [[Χρίστος Βερελής]], ο οποίος είχε παραιτηθεί λίγους μήνες πριν και δεν συμπεριελήφθη στα ψηφοδέλτια του ΠΑΣΟΚ, ο [[Θεόδωρος Ρουσόπουλος]], ο οποίος είχε ανακοινώσει την αποχώρησή του από την πολιτική μήνες πριν, και ο [[Γιώργος Βουλγαράκης]], απόφαση που ανακοίνωσε με επιστολή του προς τον πρωθυπουργό. Οι δύο τελευταίοι είχαν εμπλακεί στην υπόθεση του [[Μονή Βατοπεδίου#Σκάνδαλο Βιστωνίδας|Βατοπεδίου]].<ref name="in.gr2">[http://www.in.gr/news/article.asp?lngEntityID=1049327&lngDtrID=244 Δεν θα είναι υποψήφιος στις εκλογές ο Γιώργος Βουλγαράκης] {{Webarchive|url=https://web.archive.org/web/20090908003058/http://www.in.gr/news/article.asp?lngEntityID=1049327&lngDtrID=244 |date=2009-09-08 }}, από την ιστοσελίδα in.gr, ανακτήθηκε στις 4 Σεπτεμβρίου 2009.</ref> Στις [[6 Σεπτεμβρίου]] ο [[Αλέκος Αλαβάνος]] ανακοίνωσε επίσης την αποχή του από τα ψηφοδέλτια του [[ΣΥΡΙΖΑ]].<ref name="in.gr6">[http://www.in.gr/news/article.asp?lngEntityID=1049957 Δεν θα είναι υποψήφιος στις εκλογές ο Αλέκος Αλαβάνος] {{Webarchive|url=https://web.archive.org/web/20090910032519/http://www.in.gr/news/article.asp?lngEntityID=1049957 |date=2009-09-10 }}, από την ιστοσελίδα in.gr, ανακτήθηκε στις 7 Σεπτεμβρίου 2009.</ref>
+
+Σε προεκλογική του ομιλία στην [[Κοζάνη]] στις 10 Σεπτεμβρίου ο Παπανδρέου αναφέρθηκε σε ερωτήσεις για τη χρηματοδότηση του προγράμματος απαντώντας ότι «λεφτά υπάρχουν» με την προϋπόθεση ύπαρξης κοινωφελούς σχεδίου για την ορθή οργάνωση της δημόσιας διοίκησης και την αξιοποίηση των παραγωγικών δυνατοτήτων, ισχυρισμός τον οποίο επανέλαβε τρεις ημέρες αργότερα σε συνέντευξη τύπου στη [[ΔΕΘ]]. Απομονωμένη από το πλαίσιο στο οποίο ειπώθηκε, η φράση «λεφτά υπάρχουν» μετατράπηκε σε κατηγορία των κομμάτων της αντιπολίτευσης εις βάρος του Παπανδρέου, όταν έγινε πρωθυπουργός και υπήγαγε την Ελλάδα στο [[Δανειακή σύμβαση της Ελλάδας τον Μάιο του 2010|μηχανισμό στήριξης]] από το [[ΔΝΤ]] και την [[Ευρωζώνη]], με αποτέλεσμα τη μείωση της αξιοπιστίας του.<ref>{{cite news|url=https://www.tanea.gr/2020/09/10/politics/lefta-yparxoun-otan-o-gap-ekstomise-tin-pleon-emvlimatiki-ataka-tis-dekaetous-krisis/|title=«Λεφτά υπάρχουν»: Όταν ο ΓΑΠ εκστόμισε την πλέον εμβληματική ατάκα της δεκαετούς κρίσης|author=Βασίλης Βρυώνης|newspaper=[[Τα Νέα]]|date=10-09-2020|accessdate=28-09-2024}}</ref> 
+
+Στις [[11 Σεπτεμβρίου]], ανακοινώθηκε από το [[ΠΑΣΟΚ]] ότι δε θα συμπεριληφθεί στα ψηφοδέλτια ο πρώην Πρωθυπουργός [[Κώστας Σημίτης]].<ref name="in.gr10">[http://www.in.gr/news/article.asp?lngEntityID=1051744 Εκτός ψηφοδελτίων του ΠΑΣΟΚ ο πρώην πρωθυπουργός Κώστας Σημίτης] {{Webarchive|url=https://web.archive.org/web/20090915180214/http://www.in.gr/news/article.asp?lngEntityID=1051744 |date=2009-09-15 }}, από την ιστοσελίδα in.gr, ανακτήθηκε στις 11 Σεπτεμβρίου 2009.</ref> Λίγες ώρες μετά την ανακοίνωση αυτή, ο στενός συνεργάτης του Κώστα Σημίτη και πρώην υπουργός του ΠΑΣΟΚ και πολιτευτής στο νομό Πέλλας, [[Γιώργος Πασχαλίδης]] απέσυρε την υποψηφιότητα του από τα ψηφοδέλτια του ΠΑΣΟΚ.<ref name="in.gr11">[http://www.in.gr/news/article.asp?lngEntityID=1051815&lngDtrID=244 Αποσύρει την υποψηφιότητά του από την Πέλλα ο Γιώργος Πασχαλίδης] {{Webarchive|url=https://web.archive.org/web/20090914043101/http://www.in.gr/news/article.asp?lngEntityID=1051815&lngDtrID=244 |date=2009-09-14 }}, από την ιστοσελίδα in.gr, ανακτήθηκε στις 11 Σεπτεμβρίου 2009.</ref>
+
+Στις [[14 Σεπτεμβρίου]], λίγες ώρες πριν την τελική συνεδρίαση της Κεντρικής Επιτροπής Εκλογικού Αγώνα της [[Νέα Δημοκρατία|Νέας Δημοκρατίας]] για το καθορισμό των ψηφοδελτίων, ο πρώην υπουργός [[Βασίλης Μαγγίνας]] ανακοίνωσε ότι δε θα είναι υποψήφιος βουλευτής.<ref name="in.gr15">[http://www.in.gr/news/article.asp?lngEntityID=1052704&lngDtrID=244 Δεν θα είναι υποψήφιος βουλευτής της ΝΔ ο Βασίλης Μαγγίνας] {{Webarchive|url=https://web.archive.org/web/20090922172119/http://www.in.gr/news/article.asp?lngEntityID=1052704&lngDtrID=244 |date=2009-09-22 }}, από την ιστοσελίδα in.gr, ανακτήθηκε στις 14 Σεπτεμβρίου 2009.</ref> Το βράδυ της ίδιας μέρας ανακοινώθηκαν τα ψηφοδέλτια της Νέας Δημοκρατίας από τα οποία τέθηκαν εκτός ο πρώην Υφυπουργός [[Πέτρος Δούκας]] και οι πρώην Υπουργοί [[Αριστοτέλης Παυλίδης]] και [[Σάββας Τσιτουρίδης]], τα ονόματα των οποίων εμπλέχθηκαν σε πολιτικά σκάνδαλα.<ref name="in.gr16">[http://www.in.gr/news/article.asp?lngEntityID=1053056&lngDtrID=244 Εκτός ψηφοδελτίων της ΝΔ οι Π.Δούκας, Αρ.Παυλίδης και Σ.Τσιτουρίδης] {{Webarchive|url=https://web.archive.org/web/20090922172334/http://www.in.gr/news/article.asp?lngEntityID=1053056&lngDtrID=244 |date=2009-09-22 }}, από την ιστοσελίδα in.gr, ανακτήθηκε στις 14 Σεπτεμβρίου 2009.</ref>
+
+Όσον αφορά τους επικεφαλής των ψηφοδελτίων Επικρατείας, η [[Νέα Δημοκρατία]] επέλεξε τον [[Δημήτρης Σιούφας|Δημήτρη Σιούφα]]<ref>{{Cite web|url=https://www.hellenicparliament.gr/Organosi-kai-Leitourgia/Olomeleia/SInthesi-Proigoumenon-Periodon-New/?slctdPeriod=8c9ccdf5-e978-4905-a12f-088bffc7d7ae|website=www.hellenicparliament.gr|accessdate=2020-04-05}}</ref>, το [[ΠΑ.ΣΟ.Κ.]] τον [[Γιάννης Ραγκούσης|Γιάννη Ραγκούση]], το [[Κ.Κ.Ε.]] τον [[Κώστας Καζάκος|Κώστα Καζάκο]], ο [[Συνασπισμός Ριζοσπαστικής Αριστεράς|ΣΥ.ΡΙΖ.Α.]] τον [[Βασίλης Μουλόπουλος|Βασίλη Μουλόπουλο]], ο [[ΛΑ.Ο.Σ.]] τον πρώην διοικητή της [[Εθνική Υπηρεσία Πληροφοριών|ΕΥΠ]], [[Ιωάννης Κοραντής|Ιωάννη Κοραντή]] και οι [[Οικολόγοι Πράσινοι]] την Μαρία Καλλή-Πίνιου.
+
+== Κόμματα ==
+Τα κόμματα που είχαν υποβάλει αίτηση προς τον [[Άρειος Πάγος|Άρειο Πάγο]], ώστε να συμμετάσχουν στις εκλογές, ήταν με αλφαβητική σειρά τα εξής 23:<ref name="www2.rizospastis.gr">[http://www2.rizospastis.gr/story.do?id=5270064&publDate=22/9/2009 Ριζοσπάστης, 22 Σεπτεμβρίου 2009: Είκοσι τρία κόμματα συμμετέχουν στις εκλογές]</ref>
+# [[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή]] (ΑΝΤ.ΑΡ.ΣΥ.Α.)
+# [[Δημοκρατική Αναγέννηση]]
+# Δημοκρατικοί
+# [[Έλληνες Οικολόγοι]]
+# [[Ένωση Κεντρώων]]
+# [[Εργατικό Επαναστατικό Κόμμα|Εργατικό Επαναστατικό Κόμμα - Τροτσκιστές]] (Ε.Ε.Κ. - Τροτσκιστές)
+# [[Καπνιστικές Ομάδες για την Τέχνη και την Εικαστική Συγκρότηση]] (Κ.Ο.Τ.Ε.Σ.) (μόνο στην Α' Αθήνας)
+# [[Κοινωνία - Πολιτική παράταξη συνεχιστών του Καποδίστρια]]
+# [[Κομμουνιστικό Κόμμα Ελλάδας]] (Κ.Κ.Ε.)
+# [[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)]] (Κ.Κ.Ε. μ-λ)
+# [[Λαϊκός Ορθόδοξος Συναγερμός]] (ΛΑ.Ο.Σ.)
+# [[Χρυσή Αυγή|Λαϊκός Σύνδεσμος - Χρυσή Αυγή]]
+# [[Μαρξιστικό-Λενινιστικό Κομμουνιστικό Κόμμα Ελλάδας]] (Μ-Λ Κ.Κ.Ε.)
+# [[Νέα Δημοκρατία]] (Ν.Δ.)
+# [[Οικολόγοι Πράσινοι]]
+# [[Οργάνωση για την Ανασυγκρότηση του Κομμουνιστικού Κόμματος Ελλάδας]] (Ο.Α.Κ.Κ.Ε.)
+# [[Παλαιά Δημοκρατία]] (μόνο στη Β' Αθήνας)
+# [[Παναγροτικό Εργατικό Κίνημα Ελλάδος, Χαρίζω Οικόπεδα, Χαρίζω Χρέη]] (ΠΑ.Ε.Κ.Ε.) (μόνο στη Β' Αθήνας)
+# [[Πανελλήνιο Σοσιαλιστικό Κίνημα]] (ΠΑ.ΣΟ.Κ.)
+# [[Περιφερειακή Αστική Ανάπτυξη]] (Π.Α.Α.) ''(μόνο στη Β' Αθήνας)
+# [[Συνασπισμός Ριζοσπαστικής Αριστεράς]] (ΣΥ.ΡΙΖ.Α.)
+# [[Φίλοι του Ανθρώπου]] (μόνο στη Β' Αθήνας)
+# [[Φως - Αλήθεια - Δικαιοσύνη]] (μόνο στην Α' και Β' Αθήνας)
+
+Το Α' Τμήμα του [[Άρειος Πάγος|Αρείου Πάγου]], που είναι αρμόδιο για την ανακήρυξη των κομμάτων, απέρριψε πέντε κομματικούς σχηματισμούς που είχαν υποβάλει αίτηση: Άμεση Δημοκρατία, Μέλλον των Ελλήνων - Υπηρέτες του Ελληνικού Λαού, Νέα Ελληνική Δημοκρατία, Οικολόγοι Ελλάδας, Πού είσαι Παπαδόπουλε - Κόμμα Ελλήνων Αλλοδαπών - Τρομοκρατείστε τους Τρομοκράτες.<ref name="www2.rizospastis.gr"/>
+
+===Τηλεμαχίες (Debates)===
+{| class="wikitable" style="text-align:center;"
+|+ Debate των Ελληνικών βουλευτικών εκλογών 2009
+|-
+! rowspan="3"| Ημερομηνία
+! rowspan="3"| Διοργανωτές
+! rowspan="3"| Συντελεστής   
+! colspan="19"| {{Colors|black|#D0FFD0|&nbsp;Π&nbsp;}} {{small|Παρών &nbsp;}} {{Colors|black|#ffffdd|&nbsp;Α&nbsp;}} {{small|Απών}} {{Colors|black|#FFD0D0|&nbsp;Μ&nbsp;}} {{small|Μη-Προσκεκλημένο&nbsp;}}
+|-
+! scope="col" style="width:7em;"| [[File:New Democracy old emblem.png|35px|ΝΔ]]<br/>{{small|[[Κώστας Καραμανλής|Κ. Καραμανλής]]}}
+! scope="col" style="width:7em;"| [[File:Panellinio Sosialistiko Kinima Logo.svg|35px|ΠΑΣΟΚ]]<br/>{{small|[[Γιώργος Α. Παπανδρέου|Γ. Παπανδρέου]]}}
+! scope="col" style="width:7em;"| [[File:Logo of the Communist Party of Greece.svg|35px|Κομμουνιστικό Κόμμα Ελλάδας]]<br/>{{small|[[Αλέκα Παπαρήγα|Α. Παπαρήγα]]}}
+! scope="col" style="width:7em;"| [[File:SYRIZA flags.svg|35px|Συνασπισμός Ριζοσπαστικής Αριστεράς]]<br/>{{small|[[Αλέξης Τσίπρας|Α. Τσίπρας]]}}
+! scope="col" style="width:7em;"| [[File:LAOS logo.png|25px|Λαϊκός Ορθόδοξος Συναγερμός]]<br/>{{small|[[Γιώργος Καρατζαφέρης|Γ. Καρατζαφέρης]]}}
+! scope="col" style="width:7em;"| [[File:Ecologist Greens logo.svg|55px|Οικολόγοι Πράσινοι]]<br/>{{small|[[Νίκος Χρυσόγελος|Ν. Χρυσόγελος]]}}
+! rowspan="2"|  Παραπομπές
+|-
+! style="background:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}};"|
+! style="background:{{Πανελλήνιο Σοσιαλιστικό Κίνημα/meta/color}};"|
+! style="background:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}};"|
+! style="background:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}};"|
+! style="background:{{Λαϊκός Ορθόδοξος Συναγερμός/meta/color}};"|
+! style="background:yellowgreen;"|
+|-
+| style="white-space:nowrap; text-align:left;"| 21 Σεπ
+| style="white-space:nowrap; text-align:left;"| [[ΕΡΤ|ΝΕΤ]]
+| style="white-space:nowrap; text-align:left;"| [[Μαρία Χούκλη]]
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| <ref>{{cite news |date=21 Σεπτεμβρίου 2009 |url=https://www.tovima.gr/2009/09/21/culture/to-ntimpeit-twn-eksi-politikwn-arxigwn-kai-oi-allages-sto-tileoptiko-programma/|title=Το ντιμπέιτ των έξι πολιτικών αρχηγών και οι αλλαγές στο τηλεοπτικό πρόγραμμα |work=Το Βήμα}}</ref><ref>{{cite news |date=22 Σεπτεμβρίου 2009 |url=https://m.naftemporiki.gr/story/232867/oloklirothike-to-debate-ton-politikon-arxigon |title=Oλοκληρώθηκε το debate των πολιτικών αρχηγών |work=Ναυτεμπορική}}</ref>
+|-
+| style="white-space:nowrap; text-align:left;"| 22 Σεπ
+| style="white-space:nowrap; text-align:left;"| [[ΕΡΤ|ΝΕΤ]]
+| style="white-space:nowrap; text-align:left;"| [[Μαρία Χούκλη]]
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#FFD0D0;"|'''Μ'''
+| style="background:#FFD0D0;"|'''Μ'''
+| style="background:#FFD0D0;"|'''Μ'''
+| style="background:#FFD0D0;"|'''Μ'''
+| <ref>{{cite news |date=22 September 2015 |url=https://www.tovima.gr/2009/09/22/archive/b-to-ntimpeit-karamanli-papandreoy-b/ |title=Το ντιμπέιτ Καραμανλή-Παπανδρέου  |work=Το Βήμα}}</ref>
+|}
+
+==Αποτελέσματα== 
+{| class="wikitable" style="text-align:right; font-size:95%"
+|+ Σύνοψη αποτελεσμάτων βουλευτικών εκλογών 4ης Οκτωβρίου 2009
+|-
+| colspan="8"| [[Αρχείο:Greek legislative election 2009.svg|center|300px]]
+|-  style="background:#e9e9e9; text-align:center;"
+|-
+!style="background-color:#E9E9E9" align=left valign=top rowspan=2 colspan=2|Κόμμα
+!style="background-color:#E9E9E9" align=left valign=top rowspan=2|Επικεφαλής
+!colspan="3" cellpadding="10" style="background-color:#E9E9E9"|Ψήφοι
+!colspan="2" style="background-color:#E9E9E9"|Έδρες
+|- style="background-color:#E9E9E9"
+!Αριθμός
+!%&nbsp;
+!align="center"|±&nbsp;%
+!align="center"|Αριθμός
+!align="center"|±
+|-
+|style="background-color:{{Πανελλήνιο Σοσιαλιστικό Κίνημα/meta/color}}"|
+|align=left|[[Πανελλήνιο Σοσιαλιστικό Κίνημα]]
+|align=left|[[Γιώργος Α. Παπανδρέου|Γιώργος Παπανδρέου]]
+|align="right"|3.012.542
+|align="center"|'''43,92
+|align="center"|{{πράσινο|+5,82}}
+|align="center"|'''160
+|align="center"|{{πράσινο|+58}}
+|-
+|style="background-color:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}"|
+|align=left|[[Νέα Δημοκρατία]]
+|align=left|[[Κώστας Καραμανλής]]
+|align="right"|2.295.719
+|align="right"|'''33,47
+|align="center"|{{κόκκινο|-8,40}}
+|align="center"|'''91
+|align="center"|{{κόκκινο|-61}}
+|-
+|style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}"|
+|align=left|[[Κομμουνιστικό Κόμμα Ελλάδας]]
+|align=left|[[Αλέκα Παπαρήγα]]
+|align="right"|517.249
+|align="center"|'''7,54
+|align="center"|{{κόκκινο|-0,61}}
+|align="center"|'''21
+|align="center"|{{κόκκινο|-1}}
+|-
+|style="background-color:{{Λαϊκός Ορθόδοξος Συναγερμός/meta/color}}"|
+|align=left|[[Λαϊκός Ορθόδοξος Συναγερμός]]
+|align=left|[[Γιώργος Καρατζαφέρης]]
+|align="right"|386.205
+|align="center"|'''5,63
+|align="center"|{{πράσινο|+1,83}}
+|align="center"|'''15
+|align="center"|{{πράσινο|+5}}
+|-
+|style="background-color:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}}"|
+|align=left|[[Συνασπισμός Ριζοσπαστικής Αριστεράς]]
+|align=left|[[Αλέξης Τσίπρας]]
+|align="right"|315.665
+|align="center"|'''4,60
+|align="center"|{{κόκκινο|-0,44}}
+|align="center"|'''13
+|align="center"|{{κόκκινο|-1}}
+|-
+| colspan="8" style="background:silver;"|
+|-
+|style="background-color:{{Οικολόγοι Πράσινοι/meta/color}}"|
+|align=left|[[Οικολόγοι Πράσινοι]]
+|align=left|διοικούσα επιτροπή
+|align="right"|173.589
+|align="center"|'''2,53
+|align="center"|{{πράσινο|+1,48}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#1D2951"|
+|align=left|[[Δημοκρατική Αναγέννηση]]
+|align=left|[[Στέλιος Παπαθεμελής]]
+|align="right"|30.784
+|align="center"|'''0,45
+|align="center"|{{κόκκινο|-0,35}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#800000"|
+|align=left|[[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή]] <sup>1</sup>
+|align=left|διοικούσα επιτροπή
+|align="right"|24.687
+|align="center"|'''0,36
+|align="center"|{{πράσινο|+0,04}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:aquamarine"|
+|align=left|[[Έλληνες Οικολόγοι]]
+|align=left|[[Δημοσθένης Βεργής]]
+|align="right"|19.993
+|align="center"|'''0,29
+|align="center"|{{πράσινο|+0,27}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:{{Χρυσή Αυγή/meta/color}}"|
+|align=left|[[Λαϊκός Σύνδεσμος - Χρυσή Αυγή|Χρυσή Αυγή]] <sup>2</sup>
+|align=left|[[Νίκος Μιχαλολιάκος]]
+|align="right"|19.624
+|align="center"|'''0,29
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:{{Ένωση Κεντρώων/meta/color}}"|
+|align=left|[[Ένωση Κεντρώων]]
+|align=left|[[Βασίλης Λεβέντης]]
+|align="right"|18.296
+|align="center"|'''0,27
+|align="center"|{{κόκκινο|-0,02}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#8E3A59"|
+|align=left|[[Κοινωνία - Πολιτική παράταξη συνεχιστών του Καποδίστρια|Κοινωνία]]
+|align=left|Εμμανουήλ Βολουδάκης
+|align="right"|10.690
+|align="center"|'''0,16
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:#CF1020"|
+|align=left|[[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)|Κομμουνιστικό Κόμμα Ελλάδας (μ-λ)]]
+|align=left|διοικούσα επιτροπή
+|align="right"|10.480
+|align="center"|'''0,15
+|align="center"|{{κόκκινο|-0,10}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#120A8F"|
+|align=left|[[Δημοκρατικοί (Ελλάδα)|Δημοκρατικοί]]
+|align=left|Μελέτης Μελετόπουλος
+|align="right"|7.600
+|align="center"|'''0,11
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:#E60026"| 
+|align=left|[[Μαρξιστικό - Λενινιστικό Κομμουνιστικό Κόμμα Ελλάδας|Μ-Λ Κομμουνιστικό Κόμμα Ελλάδας]]
+|align=left|διοικούσα επιτροπή
+|align="right"|5.219
+|align="center"|'''0,08
+|align="center"|{{κόκκινο|-0,03}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:red"| 
+|align=left|[[Εργατικό Επαναστατικό Κόμμα]] <sup>3</sup>
+|align=left|[[Σάββας Μιχαήλ]]
+|align="right"|4.537
+|align="center"|'''0,07
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#ca0904"| 
+|align=left|[[Οργάνωση για την Ανασυγκρότηση του Κομμουνιστικού Κόμματος Ελλάδας|Οργάνωση για την Ανασυγκρότηση του Κ.Κ.Ε.]]
+|align=left|Ηλίας Ζαφειρόπουλος
+|align="right"|1.665
+|align="center"|'''0,02
+|align="center"|{{κόκκινο|-0,01}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:cadetblue"| 
+|align=left|[[ΠΑΕΚΕ]]
+|align=left|Μιλτιάδης Τζαλαζίδης
+|align="right"|1.375
+|align="center"|'''0,02
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:lightgreen"| 
+|align=left|[[Καπνιστικές Ομάδες για την Τέχνη και την Εικαστική Συγκρότηση]]
+|align=left|Νίκος Λούβρος
+|align="right"|1.355
+|align="center"|'''0,02
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:| 
+|align=left|Φως - Αλήθεια - Δικαιοσύνη
+|align=left|Κωνσταντίνος Μελισσουργός
+|align="right"|871
+|align="center"|'''0,01
+|align="center"|±0,00
+|align="center"|'''-
+|align="center"|±0,00
+|-
+|style="background-color:| 
+|align=left|Φίλοι του Ανθρώπου
+|align=left|Κώστας Σταμούλης
+|align="right"|4
+|align="center"|'''<0,01
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:| 
+|align=left|Περιφερειακή Αστική Ανάπτυξη
+|align=left|Νίκος Κολίτσης
+|align="right"|4
+|align="center"|'''<0,01
+|align="center"|±0,00
+|align="center"|'''-
+|align="center"|±0,00
+|-
+|style="background-color:| 
+|align=left|Παλαιά Δημοκρατία
+|align=left|Αθανάσιος Δασκαλόπουλος
+|align="right"|3
+|align="center"|'''<0,01
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|
+|align=left|Ανεξάρτητοι υποψήφιοι
+|align=left|
+|align="right"|2.522
+|align="center"|'''0,03
+|align="center"|{{πράσινο|+0,02}}
+|align="center"|'''-
+|align="center"|-
+|-
+| colspan="8" style="background:#e9e9e9;"| 
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Σύνολο
+| 6.858.421 || style="text-align:center;"| 100 || style="background:#e9e9e9;"|
+| style="text-align:center;"| 300 || style="background:#e9e9e9;"|
+|-
+| colspan="8" style="background:#e9e9e9;"| 
+|-
+| style="text-align:left;" colspan="3"| Έγκυρα
+| 6.858.421 || 97,36 || 
+| style="background:#e9e9e9;" colspan="6" rowspan="6"|
+|-
+| style="text-align:left;" colspan="3"| Άκυρα/Λευκά
+| 186.185 || 2,64 || 
+|-
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Ψήφισαν
+| 7.044.606 || 70,95 || 
+|-
+| style="text-align:left;" colspan="3"| Αποχή
+| 2.884.459 || 29,05 || 
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Εγγεγραμμένοι
+| 9.929.065 || style="background:#e9e9e9;" colspan="7"|
+|-
+| colspan="8" style="background:#e9e9e9;"| 
+|-
+| style="text-align:left;" colspan="8"| Πηγή: [https://web.archive.org/web/20090609065440/http://ekloges.ypes.gr/pages/index.html Υπουργείο Εσωτερικών]
+|-
+! colspan="8" style="background:#FDFDFD;"| Σημειώσεις:
+|-
+| colspan="8" style="background:#FDFDFD;"| {{collapsible list|
+
+<sup>1</sup>Τα αποτελέσματα της [[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή|ΑΝΤ.ΑΡ.ΣΥ.Α.]] συγκρίνονται με τα αποτελέσματα του [[Μέτωπο Ριζοσπαστικής Αριστεράς|ΜΕ.Ρ.Α.]] και της [[Ενωτική Αντικαπιταλιστική Αριστερά|ΕΝ.ΑΝΤΙ.Α.]] των [[Ελληνικές βουλευτικές εκλογές 2007|εκλογών του 2007]].<br /><sup>2</sup>Η [[Χρυσή Αυγή]] δε συμμετείχε στις [[Ελληνικές βουλευτικές εκλογές 2007|εκλογές του 2007]].<br /><sup>3</sup>Το [[Εργατικό Επαναστατικό Κόμμα]] συμμετείχε στο [[Μέτωπο Ριζοσπαστικής Αριστεράς|ΜΕ.Ρ.Α.]] στις [[Ελληνικές βουλευτικές εκλογές 2007|εκλογές του 2007]].
+}}
+|}
+
+=== Τα μεγαλύτερα και μικρότερα ποσοστά ανά κόμμα ===
+{| class="wikitable" style="text-align:left;"
+! align=center|Κόμμα
+! align=center|Μεγ. ποσοστό
+! align=center|%
+! align=center|Μικ. ποσοστό
+! align=center|%
+|-
+|[[Αρχείο:Flag green HEX-00CC00.svg|23px]] [[Πανελλήνιο Σοσιαλιστικό Κίνημα|ΠΑΣΟΚ]]
+|[[Εκλογική περιφέρεια Ηρακλείου|Ηράκλειο]]
+|style="text-align: center;"|'''62,73
+|[[Εκλογική περιφέρεια Καστοριάς|Καστοριά]]
+|style="text-align: center;"|'''34,59
+|-
+|[[Αρχείο:Flag blue HEX-619EFB.svg|23px]] [[Νέα Δημοκρατία]]
+|[[Εκλογική περιφέρεια Καστοριάς|Καστοριά]]
+|style="text-align: center;"|'''50,03
+|[[Εκλογική περιφέρεια Β΄ Πειραιώς|Β' Πειραιά]]
+|style="text-align: center;"|'''23,07
+|-
+|[[Αρχείο:600px solid HEX-FF0000.svg|23px]] [[ΚΚΕ]]
+|[[Εκλογική περιφέρεια Σάμου|Σάμος]]
+|style="text-align: center;"|'''17,86
+|[[Εκλογική περιφέρεια Ροδόπης|Ροδόπη]]
+|style="text-align: center;"|'''2,51
+|-
+|[[Αρχείο:Flag blue HEX-0434B1.svg|23px]] [[Λαϊκός Ορθόδοξος Συναγερμός|ΛΑΟΣ]]
+|[[Εκλογική περιφέρεια Α΄ Θεσσαλονίκης|Α' Θεσσαλονίκης]]
+|style="text-align: center;"|'''8,26
+|[[Εκλογική περιφέρεια Ηρακλείου|Ηράκλειο]]
+|style="text-align: center;"|'''2,10
+|-
+|[[Αρχείο:Flag red HEX-DC143C.svg|23px]] [[ΣΥΡΙΖΑ]]
+|[[Εκλογική περιφέρεια Α΄ Αθηνών|Α' Αθήνας]]
+|style="text-align: center;"|'''7,98
+|[[Εκλογική περιφέρεια Έβρου|Έβρος]]
+|style="text-align: center;"|'''2,09
+|-
+|[[Αρχείο:Flag green HEX-007500.svg|23px]] [[Οικολόγοι Πράσινοι]]
+|[[Εκλογική περιφέρεια Β΄ Αθηνών|Β' Αθήνας]]
+|style="text-align: center;"|'''4,32
+|[[Εκλογική περιφέρεια Ροδόπης|Ροδόπη]]
+|style="text-align: center;"|'''0,79
+|}
+
+== Δημοσκοπήσεις ==
+[[Αρχείο:Bus stop near Ethniki Amina.jpg|thumb|right|280px|Φωτογραφία από τη περίοδο των εκλογών ([[Πεντάγωνο (Αθήνα)|Πεντάγωνο]])]]
+Παρακάτω παρουσιάζονται [[δημοσκόπηση|δημοσκοπήσεις]] που έγιναν και δημοσιεύτηκαν πριν από τις εκλογές. Σύμφωνα με το νόμο, επιτρέπεται η δημοσίευση δημοσκοπήσεων μέχρι 15 ημέρες πριν τις εκλογές, συνεπώς η τελευταία ημέρα δημοσίευσης ήταν η 18η Σεπτεμβρίου. Στις 21 Σεπτεμβρίου ανακοινώθηκε ότι θα παρουσιαστεί μία μόνο κοινή δημοσκόπηση κάλπης (exit poll) από πέντε μεγάλα τηλεοπτικά κανάλια, την οποία θα διεξάγουν από κοινού έξι εταιρείες δημοσκοπήσεων. Η πρακτική αυτή επελέγη αφενός λόγω του μεγάλου, για εποχές [[Παγκόσμια οικονομική ύφεση 2008|οικονομικής κρίσης]], κόστους των ξεχωριστών δημοσκοπήσεων και αφετέρου σε μια προσπάθεια βελτίωσης της αξιοπιστίας του αποτελέσματος, λόγω μεγαλύτερου δείγματος (12.000 άτομα) σε σχέση με παλαιότερες δημοσκοπήσεις κάλπης.<ref>{{cite web|url=http://www.in.gr/news/article.asp?lngEntityID=1055503|title=Ένα και μοναδικό exit poll το βράδυ της 4ης Οκτωβρίου|date=2009-09-21|publisher=in.gr|accessdate=2009-09-21|archiveurl=https://web.archive.org/web/20090927075438/http://www.in.gr/news/article.asp?lngEntityID=1055503|archivedate=2009-09-27|url-status=dead}}</ref>
+ 
+{| class="wikitable sortable" border="1"
+|- 
+! style="width:150px" | Πηγή<br />([[Δημοσκόπηση|Εταιρεία Δημοσκόπησης]]/[[Μέσα μαζικής επικοινωνίας|ΜΜΕ]])
+! style="width:80px" | Ημερομηνία
+! style="width:100px" | [[Νέα Δημοκρατία|ΝΔ]]
+! style="width:100px" | [[ΠΑΣΟΚ]]
+! style="width:100px" | [[ΚΚΕ]]
+! style="width:100px" | [[ΣΥΡΙΖΑ]]
+! style="width:100px" | [[ΛΑΟΣ]]
+! style="width:100px" | [[Οικολόγοι Πράσινοι]]
+! style="width:100px" | Άλλο ή αναποφάσιστοι
+|-
+|- 
+| style="width:150px" | Kappa Research<br />''[[Το Βήμα]]''
+| style="width:80px" | 06-09-09
+| style="width:100px" | 24.1
+| style="width:100px" | 30.8
+| style="width:100px" | 7.1
+| style="width:100px" | 3.0
+| style="width:100px" | 4.3
+| style="width:100px" | 2.4
+| style="width:100px" | 28.3
+|-
+|- 
+| style="width:150px" | MRB <br />[[Real News]]
+| style="width:80px" | 06-09-09
+| style="width:100px" | 27.3
+| style="width:100px" | 33.3
+| style="width:100px" | 6.9
+| style="width:100px" | 3.0
+| style="width:100px" | 6.2
+| style="width:100px" | 2.1
+| style="width:100px" |
+|-
+|- 
+| style="width:150px" | RASS <br />[[Το Παρόν]]
+| style="width:80px" | 06-09-09
+| style="width:100px" | 29.5
+| style="width:100px" | 35.2
+| style="width:100px" | 7.1
+| style="width:100px" | 3.3
+| style="width:100px" | 6.1
+| style="width:100px" | 3.9
+| style="width:100px" |
+|-
+|- 
+| style="width:150px" | Alco <br />''[[Πρώτο Θέμα]]''
+| style="width:80px" | 06-09-09
+| style="width:100px" | 27.9
+| style="width:100px" | 34.2
+| style="width:100px" | 7.1
+| style="width:100px" | 3.2
+| style="width:100px" | 5.0
+| style="width:100px" | 2.0
+| style="width:100px" |
+|-
+|- 
+| style="width:150px" | MARC <br />''[[Έθνος (εφημερίδα)|Έθνος]]'' 
+| style="width:80px" | 06-09-09
+| style="width:100px" | 27.9
+| style="width:100px" | 34.4
+| style="width:100px" | 7.5
+| style="width:100px" | 3.1
+| style="width:100px" | 5.5
+| style="width:100px" | 2.5
+| style="width:100px" | 19.1
+|-
+|- 
+| style="width:150px" | GPO <br /> [[Mega Channel]] TV
+| style="width:80px" | 07-09-09
+| style="width:100px" | 26.5
+| style="width:100px" | 32.0
+| style="width:100px" | 6.8
+| style="width:100px" | 3.6
+| style="width:100px" | 6.2
+| style="width:100px" | 2.3
+| style="width:100px" | 22.6
+|-
+|- 
+| style="width:150px" | MRB <br />[[Real FM]]
+| style="width:80px" | 08-09-09
+| style="width:100px" | 27.7
+| style="width:100px" | 33.1
+| style="width:100px" | 7.1
+| style="width:100px" | 3.4
+| style="width:100px" | 5.5
+| style="width:100px" | 1.4
+| style="width:100px" | 21.8
+|-
+|- 
+| style="width:150px" | Metron Analysis<br />''[[ANT1]]'' TV<br /><small>(''εκτίμηση τελικού αποτελέσματος'')</small>
+| style="width:80px" | 08-09-09
+| style="width:100px" | 29.6
+| style="width:100px" | 35.7
+| style="width:100px" | 6.3
+| style="width:100px" | 4.0
+| style="width:100px" | 4.6
+| style="width:100px" | 1.6
+| style="width:100px" | n/a
+|-
+|- 
+| style="width:150px" | Public Issue <br />[[ΣΚΑΪ]] TV και ''[[Καθημερινή]]''<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'') <ref>[http://news.kathimerini.gr/4dcgi/_w_articles_politics_1_11/09/2009_328930 Υπεροχή ΠΑΣΟΚ στην τελική ευθεία] {{Webarchive|url=https://web.archive.org/web/20110916175055/http://news.kathimerini.gr/4dcgi/_w_articles_politics_1_11/09/2009_328930 |date=2011-09-16 }} kathimerini.gr</ref></small>
+| style="width:80px" | 10-09-09
+| style="width:100px" | 35.5
+| style="width:100px" | 41.0
+| style="width:100px" | 8.5
+| style="width:100px" | 4.0
+| style="width:100px" | 7.0
+| style="width:100px" | 2.0
+| style="width:100px" | n/a
+|-
+|- 
+| style="width:150px" | VPRC <br />''www.tvxs.gr''<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'') <ref>[http://www.tvxs.gr/v20483 VPRC: Θρίλερ η αυτοδυναμία] {{Webarchive|url=https://web.archive.org/web/20090914105014/http://www.tvxs.gr/v20483 |date=2009-09-14 }} tvxs.gr</ref></small>
+| style="width:80px" | 11-09-09
+| style="width:100px" | 35.5
+| style="width:100px" | 41.0
+| style="width:100px" | 8.0
+| style="width:100px" | 4.0
+| style="width:100px" | 6.0
+| style="width:100px" | 2.5
+| style="width:100px" | n/a
+|- 
+|-
+| style="width:150px" | Metron Analysis<br />''[[ANT1]]'' TV και ''[[Ημερησία]]''<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'')<ref>[http://www.imerisia.gr/article.asp?catid=15459&subid=2&pubid=16059141 Κλειδώνει το ΠΑΣΟΚ την αυτοδυναμία] Ημερησία on-line</ref></small>
+| style="width:80px" | 12-09-09
+| style="width:100px" | 30.1 / 35.2
+| style="width:100px" | 36.6 / 42.7
+| style="width:100px" | 6.9 / 8.1
+| style="width:100px" | 3.0 / 3.5
+| style="width:100px" | 4.9 / 5.7
+| style="width:100px" | 2.6 / 3.0
+| style="width:100px" | 15.9 / n/a
+|-
+|- 
+| style="width:150px" | MARC for<br />''[[Έθνος (εφημερίδα)]]'' 
+| style="width:80px" | 13-09-09
+| style="width:100px" | 28.9
+| style="width:100px" | 35.0
+| style="width:100px" | 7.6
+| style="width:100px" | 3.2
+| style="width:100px" | 5.9
+| style="width:100px" | 1.7
+| style="width:100px" | 17.7
+|-
+|- 
+| style="width:150px" | RASS <br />[[Το Παρόν]]
+| style="width:80px" | 13-09-09
+| style="width:100px" | 30.3
+| style="width:100px" | 35.1
+| style="width:100px" | 7.2
+| style="width:100px" | 3.5
+| style="width:100px" | 5.7
+| style="width:100px" | 3.1
+| style="width:100px" | 15.1
+|-
+|- 
+| style="width:150px" | MRB <br />[[Real News]]
+| style="width:80px" | 13-09-09
+| style="width:100px" | 30.1
+| style="width:100px" | 35.2
+| style="width:100px" | 7.2
+| style="width:100px" | 3.2
+| style="width:100px" | 5.7
+| style="width:100px" | 2.1
+| style="width:100px" | 16.5
+|-
+|- 
+| style="width:150px" | Alco <br />''[[Πρώτο Θέμα]]''
+| style="width:80px" | 13-09-09
+| style="width:100px" | 29.7
+| style="width:100px" | 35.9
+| style="width:100px" |
+| style="width:100px" |
+| style="width:100px" |
+| style="width:100px" |
+| style="width:100px" |
+|-
+|- 
+| style="width:150px" | Pulse <br />''[[Απογευματινή]]'' 
+| style="width:80px" | 13-09-09
+| style="width:100px" | 31.2
+| style="width:100px" | 35.9
+| style="width:100px" |
+| style="width:100px" |
+| style="width:100px" |
+| style="width:100px" |
+| style="width:100px" |
+|-
+|- 
+| style="width:150px" | GPO <br /> [[Mega Channel|''Mega'']] TV
+| style="width:80px" | 09-09-14
+| style="width:100px" | 29
+| style="width:100px" | 34.9
+| style="width:100px" | 6.5
+| style="width:100px" | 3.0
+| style="width:100px" | 5.9
+| style="width:100px" | 2.0
+| style="width:100px" | 18.7
+|-
+|- 
+| style="width:150px" | Metron Analysis<br />''[[ANT1]]'' TV
+| style="width:80px" | 09-09-14
+| style="width:100px" | 29.7
+| style="width:100px" | 37.6
+| style="width:100px" | 7.5
+| style="width:100px" | 3.4
+| style="width:100px" | 5.5
+| style="width:100px" | 2.0
+| style="width:100px" | 14.3
+|-
+|- 
+| style="width:150px" | MRB <br />''[[Real FM]]''
+| style="width:80px" | 09-09-14
+| style="width:100px" | 29.6
+| style="width:100px" | 35.3
+| style="width:100px" | 6.5
+| style="width:100px" | 3.9
+| style="width:100px" | 5.0
+| style="width:100px" | 2.1
+| style="width:100px" | 17.6
+|-
+|- 
+| style="width:150px" | MARC<br />[[Alpha TV]]<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'')</small>
+| style="width:80px" | 09-09-15
+| style="width:100px" | 29.4 / ''34.9''
+| style="width:100px" | 36.6 / ''41.2''
+| style="width:100px" | 7.3 / ''8.3''
+| style="width:100px" | 3.2 / ''4.4''
+| style="width:100px" | 5.4 / ''6.1''
+| style="width:100px" | 2.0 / ''2.5''
+| style="width:100px" | 16.1 / n/a
+|-
+|- 
+| style="width:150px" | VPRC<br />''www.tvxs.gr''<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'')</small>
+| style="width:80px" | 09-09-15
+| style="width:100px" | ''34.5''
+| style="width:100px" | ''42.5''
+| style="width:100px" | ''8.5''
+| style="width:100px" | ''4.0''
+| style="width:100px" | ''5.5''
+| style="width:100px" | ''2.5''
+| style="width:100px" | n/a
+|-
+|- 
+| style="width:150px" | MRB<br />''www.newstime.gr''<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'')</small>
+| style="width:80px" | 09-09-16
+| style="width:100px" | 29.7 / ''35.0''
+| style="width:100px" | 35.9 / ''42.0''
+| style="width:100px" | 7.4 / ''8.0''
+| style="width:100px" | 3.5 / ''4.0''
+| style="width:100px" | 5.5 / ''6.0''
+| style="width:100px" | 2.5 / ''2.5''
+| style="width:100px" | 15.3 / n/a
+|-
+|- 
+| style="width:150px" | Public Issue<br />[[ΣΚΑΪ]] TV και ''[[Καθημερινή]]''<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'')</small>
+| style="width:80px" | 09-09-17
+| style="width:100px" | ''35.5''
+| style="width:100px" | ''41.5''
+| style="width:100px" | ''8.5''
+| style="width:100px" | ''4.0''
+| style="width:100px" | ''6.0''
+| style="width:100px" | ''2.0''
+| style="width:100px" | n/a
+|-
+|- 
+| style="width:150px" | Kappa Research<br />''[[Το Βήμα]]''
+| style="width:80px" | 09-09-18
+| style="width:100px" | 27.6
+| style="width:100px" | 34.4
+| style="width:100px" | 7.3
+| style="width:100px" | 3.5
+| style="width:100px" | 5.1
+| style="width:100px" | 2.5
+| style="width:100px" | 19.6
+|-
+|- 
+| style="width:150px" | MARC <br />''[[Έθνος (εφημερίδα)|Έθνος]]''<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'')</small>
+| style="width:80px" | 09-09-18
+| style="width:100px" | 29.2 / ''34.9''
+| style="width:100px" | 36.7 / ''41.6''
+| style="width:100px" | 7.4 / ''8.4''
+| style="width:100px" | 3.4 / ''4.2''
+| style="width:100px" | 5.7 / ''6.3''
+| style="width:100px" | 1.6 / ''2.2''
+| style="width:100px" | 16.0 / n/a
+|-
+|- 
+| style="width:150px" | Alco <br />''[[Alter Channel]]''<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'')</small>
+| style="width:80px" | 09-09-18
+| style="width:100px" | 31 / ''35.0''
+| style="width:100px" | 38.5 / ''43.0''
+| style="width:100px" | 6.7 / ''8.4''
+| style="width:100px" | 3.3 / ''3.8''
+| style="width:100px" | 5.5 / ''6.3''
+| style="width:100px" | 1.5 / ''2.0''
+| style="width:100px" | 13.5 / n/a
+|-
+|- 
+| style="width:150px" | GPO<br /> ''[[Mega Channel]]''
+| style="width:80px" | 09-09-18
+| style="width:100px" | 30.2
+| style="width:100px" | 36.2
+| style="width:100px" | 7.2
+| style="width:100px" | 3.0
+| style="width:100px" | 6.4
+| style="width:100px" | 1.9
+| style="width:100px" | 15.1
+|-
+|- 
+| style="width:150px" | Metron Analysis<br />''[[ANT1]]'' TV<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'')</small>
+| style="width:80px" | 09-09-18
+| style="width:100px" | 30.8 / ''35.6''
+| style="width:100px" | 37.7 / ''43.5''
+| style="width:100px" | 6.6 / ''7.6''
+| style="width:100px" | 3.3 / ''3.8''
+| style="width:100px" | 4.9 / ''5.6''
+| style="width:100px" | 2.2 / ''2.5''
+| style="width:100px" | 14.5 / n/a
+|-
+|- 
+| style="width:150px" | MARC <br />''[[Alpha TV]]''<br /><small>(''πρόθεση ψήφου / εκτίμηση τελικού αποτελέσματος'')</small>
+| style="width:80px" | 09-09-18
+| style="width:100px" | 29.5 / ''34.8''
+| style="width:100px" | 37.2 / ''42.3''
+| style="width:100px" | 7.2 / ''8.2''
+| style="width:100px" | 3.2 / ''4.1''
+| style="width:100px" | 5.3 / ''6.2''
+| style="width:100px" | 1.7 / ''2.3''
+| style="width:100px" | 15.9 / n/a
+|-
+|- 
+|-
+|}
+
+== Σημειώσεις και πηγές ==
+<references />
+
+== Εξωτερικοί σύνδεσμοι ==
+* [http://ekloges-prev.singularlogic.eu/v2009/pages/index.html Υπουργείο Εσωτερικών - Αποτελέσματα εκλογών 2009]
+* {{cite web|url=http://www.in.gr/news/article.asp?lngEntityID=1060696|title=Ποιους δεν θα «ξαναδεί» ο πολίτης, με ποιους θα συστηθεί και ποιους θα ξαναθυμηθεί|date=2009-10-05|publisher=in.gr|accessdate=2009-10-06|archiveurl=https://web.archive.org/web/20091010143846/http://www.in.gr/news/article.asp?lngEntityID=1060696|archivedate=2009-10-10|url-status=dead}}
+
+{{Ελληνικές εκλογές}}
+
+[[Κατηγορία:Ελληνικές βουλευτικές εκλογές]]
+[[Κατηγορία:Εκλογές του 2009]]

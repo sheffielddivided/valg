@@ -29,7 +29,8 @@
     "sor-korea": "node bygg_asia_kart.mjs sor-korea",
     "ostasia": "node bygg_ostasia_kart.mjs",
     "polen": "node bygg_lau_omrader_kart.mjs polen",
-    "tsjekkia": "node bygg_lau_omrader_kart.mjs tsjekkia"
+    "tsjekkia": "node bygg_lau_omrader_kart.mjs tsjekkia",
+    "hellas": "node bygg_lau_omrader_kart.mjs hellas"
   },
   "dependencies": {
     "d3-geo": "3.1.1",

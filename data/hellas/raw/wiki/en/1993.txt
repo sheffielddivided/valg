@@ -1,0 +1,120 @@
+{{Short description|none}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 1990 Greek parliamentary election
+| previous_year = 1990
+| next_election = 1996 Greek parliamentary election
+| next_year = 1996
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 10 October 1993
+
+| image1 = Andreas Papandreou.jpg
+| leader1 = {{nowrap|[[Andreas Papandreou]]}}
+| party1 = PASOK
+| last_election1 = 38.61%, 123 seats
+| seats1 = '''170'''
+| seat_change1 = {{increase}} 47
+| popular_vote1 = '''3,235,017'''
+| percentage1 = '''46.88%'''
+| swing1 = {{increase}}8.27 [[Percentage point|pp]]
+
+| image2 = Mitsotakis 1992.jpg
+| leader2 = {{nowrap|[[Konstantinos Mitsotakis]]}}
+| party2 = New Democracy (Greece)
+| last_election2 = 46.89%, 150 seats
+| seats2 = 111
+| seat_change2 = {{decrease}} 39
+| popular_vote2 = 2,711,739
+| percentage2 = 39.30%
+| swing2 = {{decrease}}7.59 [[Percentage point|pp]]
+
+| image4 = Antonis Samaras October 2014.jpg
+| leader4 = [[Antonis Samaras]]
+| party4 = Political Spring
+| last_election4 = –
+| seats4 = 10
+| seat_change4 = ''New''
+| popular_vote4 = 336,460
+| percentage4 = 4.88%
+| swing4 = ''New''
+
+| image5 = Aleka Papariga 2009 (cropped).jpg
+| leader5 = [[Aleka Papariga]]
+| party5 = Communist Party of Greece
+| last_election5 = {{efn|Part of [[Synaspismos]] alliance}}
+| seats5 = 9
+| seat_change5 = –
+| popular_vote5 = 313,001
+| percentage5 = 4.54%
+| swing5 = –
+
+| map_image = 1993 Greek Legislative Election Map.svg
+| map_caption = Results by constituency
+| map_size = 350px
+
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Konstantinos Mitsotakis]]
+| before_party = New Democracy (Greece)
+| after_election = [[Andreas Papandreou]]
+| after_party = PASOK
+}}{{Politics of Greece}}
+
+Parliamentary elections were held in [[Greece]] on 10 October 1993.<ref name=NS>[[Dieter Nohlen]] & Philip Stöver (2010) ''Elections in Europe: A data handbook'', p830 {{ISBN|978-3-8329-5609-7}}</ref> [[PASOK]] of [[Andreas Papandreou]], was elected with 170 of the 300 seats, defeating the liberal-conservative [[New Democracy (Greece)|New Democracy]] party of [[Konstantinos Mitsotakis]].<ref>Nohlen & Stöver, p862</ref>
+
+==Results==
+{{Election results
+|image=[[File:Greek legislative election 1993.svg]]
+|party1=[[PASOK|Panhellenic Socialist Movement]]|votes1=3235017|seats1=170|sc1=+47
+|party2=[[New Democracy (Greece)|New Democracy]]|votes2=2711737|seats2=111|sc2=–39
+|party3=[[Political Spring]]|votes3=336460|seats3=10|sc3=New
+|party4=[[Communist Party of Greece]]|votes4=313001|seats4=9|sc4=–
+|party5=[[Synaspismos|Coalition of the Left and Progress]]|votes5=202887|seats5=0|sc5=–
+|party6=[[Trust (Greek political party)|Trust]]|votes6=26228|seats6=0|sc6=–1
+|party7=[[Union of Centrists]]|votes7=15926|seats7=0|sc7=New
+|party8=[[Fate (political party)|Fate]]|votes8=12458|seats8=0|sc8=–1
+|party9=[[National Political Union (1984)|National Party – National Political Union]]|votes9=9469|seats9=0|sc9=0
+|party10=[[Left Struggle]]|votes10=8160|seats10=0|sc10=0
+|party11=[[Popular Unions of Bipartisan Social Groups]]|votes11=7237|seats11=0|sc11=0
+|party12=[[Ecologists of Greece]]|votes12=5723|seats12=0|sc12=0
+|party13=[[Greek Ecologists|Union of Ecologists]]|votes13=5378|seats13=0|sc13=0
+|party14=[[Party of Greek Hunters]]|votes14=3614|seats14=0|sc14=0
+|party15=[[Marxist–Leninist Communist Party of Greece]]|votes15=1817|seats15=0|sc15=0
+|party16=[[Fighting Socialist Party of Greece]]|votes16=1578|seats16=0|sc16=New
+|party17=Olympic Party|votes17=753|seats17=0|sc17=0
+|party18=[[Organization for the Reconstruction of the Communist Party of Greece|Organization for the Reconstruction of the KKE]]|votes18=703|seats18=0|sc18=New
+|party19=Consistent Left Move of Greece|votes19=484|seats19=0|sc19=New
+|party20=Self-Respect and Truth|votes20=334|seats20=0|sc20=New
+|party21=Human Rights Party|votes21=255|seats21=0|sc21=0
+|party22={{ill|Christopistía|el|Χριστοπιστία}}|votes22=66|seats22=0|sc22=New
+|party23=Hellenic Orthodox Democratic Movement|votes23=41|seats23=0|sc23=New
+|party24=Political Independent Party "Vergina 1990"|votes24=33|seats24=0|sc24=New
+|party25=Hellenic White Movement of Contemporary Ideology|votes25=30|seats25=0|sc25=New
+|party26=Party of Responsible Citizens|votes26=19|seats26=0|sc26=New
+|party27=Humanism and Peace Party|votes27=18|seats27=0|sc27=0
+|party28=Free Democrats Party of Greece|votes28=16|seats28=0|sc28=New
+|party29=Greens|votes29=6|seats29=0|sc29=New
+|party30=Independents|votes30=863|seats30=0|sc30=–4
+|invalid=119614
+|total_sc=0
+|electorate=8861833
+|source=Nohlen & Stöver
+}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Greek elections}}
+
+[[Category:Parliamentary elections in Greece]]
+[[Category:1990s in Greek politics]]
+[[Category:1993 elections in Europe|Greece]]
+[[Category:1993 elections in Greece|Parliamentary]]
+[[Category:October 1993 in Europe|Greece]]
+[[Category:Andreas Papandreou]]
+[[Category:Konstantinos Mitsotakis]]

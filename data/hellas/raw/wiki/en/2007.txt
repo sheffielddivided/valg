@@ -1,0 +1,771 @@
+{{Short description|none}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 2004 Greek parliamentary election
+| previous_year = 2004
+| next_election = 2009 Greek parliamentary election
+| next_year = 2009
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 16 September 2007
+| image_size = 130x130px
+| image1 = Kostas Karamanlis 2007-10-18.jpg
+| leader1 = {{nowrap|[[Kostas Karamanlis]]}}
+| party1 = New Democracy (Greece)
+| last_election1 = 45.36%, 165 seats
+| seats1 = '''152'''
+| seat_change1 = {{decrease}} 13
+| popular_vote1 = '''2,994,979'''
+| percentage1 = '''41.84%'''
+| swing1 = {{decrease}} 3.52[[Percentage point|pp]]
+| image2 = George Papandreou (junior).jpg
+| leader2 = [[George Papandreou]]
+| party2 = PASOK
+| last_election2 = 40.55%, 117 seats
+| seats2 = 102
+| seat_change2 = {{decrease}} 15
+| popular_vote2 = 2,727,279
+| percentage2 = 38.10%
+| swing2 = {{decrease}} 2.45[[Percentage point|pp]]
+| image3 = Aleka Papariga 2009 (cropped).jpg
+| leader3 = [[Aleka Papariga]]
+| party3 = Communist Party of Greece
+| last_election3 = 5.90%, 12 seats
+| seats3 = 22
+| seat_change3 = {{increase}} 10
+| popular_vote3 = 583,815
+| percentage3 = 8.15%
+| swing3 = {{increase}} 2.25[[Percentage point|pp]]
+| image4 = Alekos Alavanos cropped.jpg
+| leader4 = [[Alekos Alavanos]]
+| party4 = Syriza
+| last_election4 = 3.26%, 6 seats
+| seats4 = 14
+| seat_change4 = {{increase}} 8
+| popular_vote4 = 361,211
+| percentage4 = 5.04%
+| swing4 = {{increase}} 1.77[[Percentage point|pp]]
+| image5 = GeorgiosKaratzaferis.jpg
+| leader5 = {{nowrap|[[Georgios Karatzaferis]]}}
+| party5 = Popular Orthodox Rally
+| last_election5 = 2.19%, 0 seats
+| seats5 = 10
+| seat_change5 = {{increase}} 10
+| popular_vote5 = 271,764
+| percentage5 = 3.80%
+| swing5 = {{increase}} 1.61[[Percentage point|pp]]
+| map_image = 2007 Greek legislative election - Vote Strength.svg
+| map_caption = Results by constituency
+| map_size = 350px
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Kostas Karamanlis]]
+| before_party = New Democracy (Greece)
+| after_election = [[Kostas Karamanlis]]
+| after_party = New Democracy (Greece)
+}}{{Politics of Greece}}
+
+Parliamentary elections were held in [[Greece]] on Sunday, 16 September 2007 to elect the [[Members of the Greek Parliament, 2007-|300 members]] of the [[Hellenic Parliament]]. The leading party for a second term was [[New Democracy (Greece)|New Democracy]] under the leadership of [[Kostas Karamanlis]] with 42%, followed by [[George Papandreou]] and [[PASOK]] with 38%. [[New Democracy (Greece)|New Democracy]] managed to secure an absolute but narrow majority of 152 out of 300 seats in parliament. The [[populism|populist]] [[Popular Orthodox Rally]] entered the parliament for the first time with 10 seats, while the parties of the left, the [[Communist Party of Greece]] (KKE) and [[Syriza]], enjoyed a significant increase in their vote share. [[KKE]] received 8% of the votes (up from 6%) and won 22 seats (from 12), while [[Syriza]] received 5% of the votes (up 2 [[Percentage point|pp]]) and 14 seats.
+
+The difference of nearly four percentage points between the first two parties resulted in [[George Papandreou]] announcing that he would seek [[2007 PASOK leadership election|reaffirmation of his party leadership]], with [[Evangelos Venizelos]] and [[Kostas Skandalidis]] also declaring candidacy for the post.<ref>{{Cite web |date=2007-11-11 |title=Καθαρή νίκη Παπανδρέου στις εκλογές για την προεδρία του ΠΑΣΟΚ |url=https://www.in.gr/2007/11/11/greece/kathari-niki-g-papandreoy-stis-ekloges-gia-tin-proedria-toy-pasok/ |access-date=2022-10-13 |website=in.gr |language=el}}</ref>
+
+==Background==
+*August 22, 2007: The [[Democratic Social Movement]] (DIKKI) (6th largest party in the previous elections) announced its [[electoral alliance]] with the [[Coalition of the Radical Left]] (SYRIZA).<ref>{{Cite web |url=http://www.dikki.org/Article.asp?W=1&ID=201 |title=22/8/2007 DIKKI press release |access-date=2007-09-11 |archive-date=2008-01-22 |archive-url=https://web.archive.org/web/20080122023805/http://www.dikki.org/Article.asp?W=1&ID=201 |url-status=dead }}</ref>
+*August 29, 2007: Opinion pollers MRB came under criticism from [[PASOK]]. Mathematical inconsistencies were alleged, such as response tallies summing up to more than 100%. MRB denied the allegations. MRB's parent company, Spot-Thompson Greece, are [[New Democracy (Greece)|New Democracy]]'s advertisers.{{Citation needed|date=September 2007}}
+*August 30, 2007: MRB came under more fire as it cancelled publication of its regular biannual "Trends" survey, citing extreme difficulty in obtaining accurate information in the [[2007 Greek forest fires|fire-stricken areas]].  Critics said that this admission automatically rendered previous voting behavior MRB estimates from these areas unreliable;{{Citation needed|date=September 2007}} yet, the election results in the prefectures which were devastated by the fires ([[Ilia Prefecture|Ilia]], [[Euboea]] and [[Arcadia (regional unit)|Arcadia]]), were marked by a loss in votes for both the main opposition party and the ruling party.
+*September 1, 2007: The [[Court of Cassation (Greece)|Areios Pagos]] refused to certify [[Fofi Gennimata]] as a candidate for the PASOK nationwide list, citing non-eligibility because Mrs. Gennimata is elected the [[Super-prefectures of Greece|superprefect of Athens and Piraeus]].  This was criticised angrily by PASOK as an attempt to politicise the courts.<ref>[http://www.phileleftheros.com.cy/main/main.asp?gid=335&id=505915 3/9/2007 article] by [[Phileleftheros]]</ref>
+*September 2, 2007: The [[Court of Cassation (Greece)|Areios Pagos]]:
+**refused to include the title of DIKKI in the [[electoral alliance]] of SYRIZA claiming that the internal procedures followed by DIKKI were flawed.  This was criticised furiously by SYRIZA and DIKKI as inappropriate interference in party political activity on behalf of the courts.<ref>{{Cite web |url=http://www.dikki.org/Article.asp?W=1&ID=207 |title=2/9/2007 DIKKI press release |access-date=2007-09-11 |archive-date=2007-09-20 |archive-url=https://web.archive.org/web/20070920131710/http://www.dikki.org/Article.asp?W=1&ID=207 |url-status=dead }}</ref>
+**refused to allow the ''New Fascism'' ({{Langx|el|Νέος Φασισμός}}) party contest the election because of its provocative name.<ref name="ap">"[http://www.e-tipos.com/newsitem?id=8577 Σε ποιους «έδειξε πόρτα» ο Αρειος Πάγος"] {{Webarchive|url=https://web.archive.org/web/20070927230108/http://www.e-tipos.com/newsitem?id=8577 |date=2007-09-27 }}, in ''Eleftheros Typos'', 3 September 2007</ref>
+**refused to allow the ''New Salvation Party – Christian Democracy'' to use the [[Cross]] as its logo on the grounds that it is a religious symbol.<ref name=ap />
+**excluded seven other parties from the elections for failure to pay the required electoral deposit.<ref name=ap />
+*September 6, 2007: [[New Hellenic Television|NET]] state television, in [[simulcast]] with the major private TV stations, broadcast the debate among the leaders of ND, PASOK, [[Communist Party of Greece]] (KKE), SYRIZA, [[Popular Orthodox Rally]] (LAOS), and [[Democratic Revival]], who were questioned by six reporters in six rounds of questions and follow-ups. Questions and responses were rotated and timed. The debate lasted approximately 2.5 hours and concluded with a two-minute speech by each leader. The debate format, agreed beforehand by the participating parties, met with criticism for being too rigid and formal, too protective of the politicians and not conducive to exhaustive scrutiny of their policies.{{Citation needed|date=September 2007}}
+
+==Electoral system==
+There were concerns that the election could return a [[hung parliament]], mainly due to the recently revised Greek electoral law. Although it preserved the 3% threshold necessary for a party to enter parliament, it decreased the number of seats automatically awarded to the leading party. Parliamentary majority was considered more difficult, especially after the early projection that five parties would cross this threshold for the first time after the ''[[metapolitefsi]]''.
+
+According to the electoral law, the first-past-the post party was automatically awarded a bonus of 40 parliamentary seats. The remaining 260 seats were divided among all parties that achieved a minimum 3% nationwide vote tally, strictly in proportion to their polling returns. Since a majority of 151 seats was required, the leading party should secure at least 111 seats (42.7% of 260) in order to be able to form a government. Karamanlis had stated that in the event that no party should manage to achieve a majority, he would seek a new election.<ref>[http://english.people.com.cn/90001/90777/6258666.html New general elections to be called if ruling party fails to secure majority in parliament: Greek PM]</ref>  [[George Papandreou (junior)|Papandreou]] had vaguely indicated that he may have pursued an alliance with the left, however the SYRIZA and KKE parties had categorically dismissed any possibility of participating in a coalition with any of the major parties.
+
+No opinion polls were allowed to be published after September 1. The polls publicized prior to the election had concluded that:
+*The next Parliament would be a five-party Parliament.
+*[[New Democracy (Greece)|New Democracy]] would hold a smaller lead over PASOK at around 2%.
+*The goal of a workable parliamentary majority hung in the brink, with some pollsters projecting 147–149 and some 151–153 seats for the leading party.
+
+The law traditionally requires that voting begins at "sunrise" and ends at "sunset". In practice this is rounded up to the nearest top of the hour. Voting began at 7 am and concluded at 7 pm. 7 pm was also the time when media outlets publicized their exit polls and issued their predictions. According to SingularLogic, the information technology contractor of the Ministry of the Interior, initial returns would not reach statistical significance before 11 pm and firm estimates might not emerge until after midnight. Voting took place in 20,623 polling stations – mostly schools – throughout the country, each of which catered to 400–500 voters on average.
+
+==Opinion polls==
+{{main|Opinion polling for the 2007 Greek parliamentary election}}
+A collection of opinion polls taken before the elections is listed below. According to a law, which was voted by the Greek parliament, publication of opinion polls is forbidden in the fortnight prior to the election date. Therefore, the last day when opinion polls were published was September 1, 2007, and practically all opinion polling firms published their final public reports on August 31, 2007, in time for the evening news.
+
+{|class=wikitable style=text-align:center
+!Pollster
+!Date published
+!width=50px|[[New Democracy (Greece)|ND]]
+!width=50px|[[PASOK]]
+!width=50px|[[Communist Party of Greece|KKE]]
+!width=50px|[[Syriza]]{{efn|Most of the earlier polls refer to [[Synaspismos]], part of the Syriza coalition.}}
+!width=50px|[[Popular Orthodox Rally|LAOS]]
+!width=50px|Other 
+!width=50px|None
+!width=50px|Unsure
+|-
+|Public Issue/VPRC
+|14 January 2007
+|43.0
+|39.0
+|7.5
+|4.0
+|3.5
+|3.0
+|
+|
+|-
+|GPO
+|15 January 2007
+|35.9
+|33.7
+|7.3
+|4.1
+|4.4
+|0.7
+|4.4
+|9.3
+|-
+|Kapa Research
+|10 February 2007
+|37.5
+|35.9
+|7.4
+|3.6
+|3.2
+|
+|
+|12.4
+|-
+|Public Issue/VPRC
+|11 February 2007
+|43.0
+|39.5
+|7.5
+|4.0
+|3.5
+|2.5
+|
+|
+|-
+|RASS
+|25 February 2007
+|36.7
+|33.9
+|5.8
+|2.8
+|2.7
+|
+|
+|18.1
+|-
+|Public Issue/VPRC
+|11 March 2007
+|43.0
+|39.5
+|7.0
+|4.5
+|3.5
+|2.5
+|
+|
+|-
+|Metron Analysis
+|22 March 2007
+|37.1
+|35.9
+|7.0
+|3.1
+|3.6
+|
+|
+|13.3
+|-
+|ALCO
+|30 March 2007
+|33.9
+|33.4
+|5.5
+|2.8
+|2.2
+|
+|
+|22.2
+|-
+|Kapa Research
+|30 March 2007
+|36.9
+|35.9
+|7.0
+|3.4
+|3.9
+|
+|
+|12.9
+|-
+|GPO
+|2 April 2007
+|36.0
+|34.2
+|7.0
+|4.0
+|4.5
+|0.9
+|3.9
+|9.5
+|-
+|Public Issue/VPRC
+|13 April 2007
+|42.5
+|39.0
+|7.0
+|4.5
+|4.0
+|3.0
+|
+|
+|-
+|MRB
+|27 April 2007
+|35.9
+|33.5
+|6.7
+|4.1
+|3.7
+|
+|
+|16.1
+|-
+|Public Issue/VPRC
+|13 May 2007
+|42.5
+|39.5
+|6.5
+|5.0
+|3.5
+|3.0
+|
+|
+|-
+|MRB
+|24 May 2007
+|35.7
+|33.7
+|6.3
+|4.4
+|4.7
+|
+|
+|15.2
+|-
+|Metron Analysis
+|2 June 2007
+|33.4
+|32.0
+|6.8
+|3.6
+|4.4
+|
+|
+|19.8
+|-
+|Public Issue/VPRC
+|8 June 2007
+|43.0
+|39.0
+|7.0
+|4.5
+|4.0
+|2.5
+|
+|
+|-
+|GPO
+|4 June 2007
+|35.5
+|34.5
+|7.1
+|4.4
+|4.9
+|2.3
+|3.3
+|8.0
+|-
+|ALCO
+|15 June 2007
+|34.2
+|34.0
+|6.3
+|2.9
+|3.5
+|1.6
+|2.5
+|14.7
+|-
+|MRB
+|15 June 2007
+|36.3
+|34.0
+|7.0
+|4.4
+|3.7
+|
+|
+|14.6
+|-
+|Metron Analysis
+|21 June 2007
+|36.8
+|35.8
+|6.4
+|3.8
+|3.8
+|
+|
+|13.4
+|-
+|Kapa Research
+|30 June 2007
+|36.1
+|35.1
+|7.6
+|4.3
+|4.2
+|0.6
+|
+|12.1
+|-
+|Public Issue/VPRC
+|16 July 2007
+|42.5
+|38.5
+|7.5
+|4.5
+|3.5
+|3.5
+|
+|
+|-
+|GPO
+|22 August 2007
+|36.2
+|34.6
+|7.1
+|4.2
+|4.6
+|
+|5.8
+|7.5
+|-
+|Metron Analysis
+|22 August 2007
+|31.0
+|29.5
+|7.0
+|4.3
+|3.5
+|2.5
+|6.8
+|15.4
+|-
+|MRB
+|23 August 2007
+|36.8
+|34.8
+|6.8
+|4.5
+|4.0
+|1.3
+|2.8
+|9.0
+|-
+|Kapa Research
+|26 August 2007
+|34.9
+|33.6
+|7.2
+|4.9
+|4.1
+|1,6
+|
+|13.7
+|-
+|ALCO
+|27 August 2007
+|35.0
+|34.2
+|6.5
+|3.4
+|3.6
+|0.8
+|4.1
+|11.8
+|-
+|MRB
+|28 August 2007
+|35.2
+|33.2
+|7.3
+|4.4
+|3.9
+|2.2
+|4.3
+|6.7
+|-
+|Metron Analysis
+|29 August 2007
+|29.7
+|28.1
+|8.1
+|4.7
+|3.6
+|2.6
+|10.5
+|17.4
+|-
+|GPO
+|29 August 2007
+|36.0
+|34.8
+|7.0
+|4.5
+|4.9
+|2.1
+|
+|10.7
+|-
+|ALCO
+|29 August 2007
+|31.6
+|30.9
+|6.2
+|3.4
+|3.3
+|1.8
+|8.7
+|15.9
+|-
+|Public Issue/VPRC (''vote projection''){{efn|Public Issue/VPRC noted that their report was a prediction based on the time-series of opinion polls they had conducted.}}
+|31 August 2007
+|42.0
+|38.0
+|8.5
+|5.0
+|4.0
+|2.5
+|
+|
+|-
+|MRB
+|31 August 2007
+|35.4
+|33.3
+|7.5
+|4.7
+|3.7
+|
+|
+|
+|-
+|GPO
+|31 August 2007
+|37.4
+|36.0
+|7.6
+|4.2
+|4.7
+|
+|
+|
+|-
+|ALCO
+|31 August 2007
+|31.5
+|30.8
+|6.5
+|3.7
+|3.6
+|
+|
+|
+|}
+
+===Exit polls===
+The Greek media outlets issued their [[exit polls]] at 19:00 local time.<ref>[http://www.in.gr/news/article.asp?lngEntityID=832179 Exit poll results] from [http://www.in.gr in.gr]</ref><ref>[http://www.ethnos.gr/article.asp?catid=5347&subid=2&pubid=132809 Exit poll results] {{Webarchive|url=https://web.archive.org/web/20070929105117/http://www.ethnos.gr/article.asp?catid=5347&subid=2&pubid=132809 |date=2007-09-29 }} from the [http://www.ethnos.gr Ethnos] daily newspaper</ref>
+
+{|class=wikitable style=text-align:center
+|-
+!Media outlet
+!Polling Firm
+!ND
+!PASOK
+!KKE
+!SYRIZA
+!LAOS
+!Others/<br />blank/<br />invalid
+|-
+|[[Ellinikí Radiofonía Tileórasi|ERT]]
+|Rass
+|42.2%
+|38.5%
+|7.5%
+|5.0%
+|3.5%
+|3.3%
+|-
+|[[ANT1]]{{efn|Revised exit poll presented at 20:30}}
+|Metron Analysis
+|40.4–42.8%
+|36.8–39.2%
+|7.4–8.8%
+|4.8–6.0%
+|3.2–4.2%
+|2.8–3.6%
+|-
+|[[Alpha TV|Alpha]]
+|MRB
+|40.8–42.8%
+|37.5–39.5%
+|7.5–8.5%
+|4.5–6.0%
+|3.5–4.5%
+|2.0–3.5%
+|-
+|[[Alter Channel|Alter]]
+|ALCO
+|40.6–42.6%
+|37.8–39.8%
+|6.4- 8%
+|4.6–5.8%
+|3.5–4.5%
+|2–3.5%
+|-
+|[[Mega Channel|Mega]]
+|GPO
+|41–43%
+|37.5–39.5%
+|7.5–9%
+|4.5–6%
+|3.5-4%
+|2.5-3%
+|-
+|[[Skai TV|Skai]]
+|V-PRC
+|41–43%
+|36–38%
+|7.5–9.5%
+|5–6%
+|3.5–4.5%
+|2.5–3.5%
+|-
+|[[Star Channel (Greece)|Star]]
+|Kapa Research
+|41.9%
+|38.4%
+|7.7%
+|5.3%
+|4.0%
+|2.7%
+|-
+|colspan=2 align=left|Average:
+|41.9%
+|38.2%
+|7.9%
+|5.3%
+|3.8%
+|3.0%
+|-
+|[[Mega Channel|Mega]]{{efn|Statistical projection based on official returns, presented at 21:30 local time – claimed margin of error: 0.2%}}
+|GPO
+|42.0%<br />153 seats
+|37.8%<br />101 seats
+|8.2%<br />22 seats
+|5.0%<br />13 seats
+|4.0%<br />11 seats
+|3.0%<br />-
+|}
+
+==Results==
+{{Election results
+|image=[[File:Greek legislative election 2007.svg]]
+|party1=[[New Democracy (Greece)|New Democracy]]|votes1=2994979|seats1=152|sc1=–13
+|party2=[[PASOK]]|votes2=2727279|seats2=102|sc2=–15
+|party3=[[Communist Party of Greece]]|votes3=583750|seats3=22|sc3=+10
+|party4=[[Syriza]]|votes4=361101|seats4=14|sc4=+8
+|party5=[[Popular Orthodox Rally]]|votes5=271809|seats5=10|sc5=+10
+|party6=[[Ecologist Greens]]|votes6=75502|seats6=0|sc6=New
+|party7=[[Democratic Revival]]|votes7=57167|seats7=0|sc7=New
+|party8=[[Union of Centrists]]|votes8=20840|seats8=0|sc8=0
+|party9=[[Communist Party of Greece (Marxist–Leninist)]]|votes9=17555|seats9=0|sc9=0
+|party10=[[Radical Left Front]]|votes10=11843|seats10=0|sc10=0
+|party11=[[United Anti-Capitalist Left]]|votes11=10604|seats11=0|sc11=0
+|party12=[[Marxist–Leninist Communist Party of Greece]]|votes12=8137|seats12=0|sc12=0
+|party13=[[Liberal Alliance (Greece)|Liberal Alliance]]|votes13=7498|seats13=0|sc13=New
+|party14=[[Liberal Party (Greece, modern)|Liberal Party]]|votes14=3099|seats14=0|sc14=0
+|party15=[[Organization for the Reconstruction of the Communist Party of Greece|Organization for the Reconstruction of the KKE]]|votes15=2473|seats15=0|sc15=0
+|party16=[[Fighting Socialist Party of Greece]]|votes16=2109|seats16=0|sc16=0
+|party17=[[Greek Ecologists]]|votes17=1740|seats17=0|sc17=New
+|party18=Light – Truth – Justice|votes18=970|seats18=0|sc18=New
+|party19=Democratic Universal Hellas|votes19=10|seats19=0|sc19=New
+|party20=Regional Urban Development|votes20=5|seats20=0|sc20=New
+|party21=Independents|votes21=536|seats21=0|sc21=0
+|total_sc=0
+|invalid=196020
+|electorate=9918917
+|source=[http://ekloges-prev.singularlogic.eu/v2007/pages_en/index.html Ministry of the Interior]
+}}
+
+===By region===
+{|class= wikitable style=text-align:right
+!Region!!ND<br />(%)!!PASOK<br />(%)!!KKE<br />(%)!!SYRIZA<br />(%)!!LAOS<br />(%)
+|- 
+|align=left|Achaea||36.86||'''45.97'''||7.16||4.91||2.47  
+|-
+|align=left|Aetolia-Akarnania||43.56||'''43.70'''||6.25||2.86||1.99 
+|-
+|align=left|Argolida||'''48.90'''||37.44||4.83||3.53||3.14 
+|-
+|align=left|Arkadia||'''46.65'''||38.67||5.36||4.03||3.15 
+|-
+|align=left|Arta||'''47.34'''||38.71||6.69||3.94||1.60 
+|-
+|align=left|Athens A||'''40.16'''||29.96||10.52||9.27||5.39 
+|-
+|align=left|Athens B||'''35.27'''||34.05||12.11||8.94||5.04
+|-
+|align=left|Attica||'''39.25'''||36.27||9.24||5.80||5.82 
+|-
+|align=left|Boeotia||'''40.98'''||40.45||7.92||4.40||3.54
+|-
+|align=left|Cephalonia||'''39.29'''||37.15||13.15||3.89||3.12 
+|-
+|align=left|Chalkidiki||'''46.37'''||38.11||5.43||3.81||3.42 
+|-
+|align=left|Chania||38.47||'''44.71'''||6.25||4.97||2.56
+|-
+|align=left|Chios||'''43.82'''||41.72||5.90||4.49||1.70
+|-
+|align=left|Corfu||'''40.06'''||36.44||14.89||4.04||2.08
+|-
+|align=left|Corinthia||'''43.55'''||41.51||4.37||4.18||3.58      
+|- 
+|align=left|Dodecanese||41.68||'''46.73'''||4.20||3.04||2.84
+|-
+|align=left|Drama||'''48.74'''||37.26||4.41||3.18||4.03
+|-
+|align=left|Elis||42.05||'''46.54'''||4.70||3.02||1.99 
+|-
+|align=left|Euboea||40.61||'''42.02'''||7.22||4.28||3.35
+|-
+|align=left|Evros||'''48.05'''||39.76||4.33||2.27||3.39  
+|-
+|align=left|Evrytania||44.61||'''45.64'''||3.35||2.40||2.22
+|-
+|align=left|Florina||'''48.17'''||39.26||5.28||2.89||2.55
+|-
+|align=left|Grevena||'''45.48'''||39.72||7.55||2.48||2.63
+|-
+|align=left|Imathia||'''42.83'''||39.04||7.58||3.15||4.64 
+|-
+|align=left|Ioannina||'''43.38'''||38.78||7.99||4.69||2.42
+|-
+|align=left|Heraklion||33.54||'''54.63'''||4.40||4.35||1.33
+|-
+|align=left|Karditsa||'''48.02'''||37.81||7.41||2.86||2.14
+|-
+|align=left|Kastoria||'''54.32'''||32.44||4.09||3.75||3.32
+|-
+|align=left|Kavala||'''45.26'''||39.43||6.26||3.47||3.27        
+|-
+|align=left|Kilkis||'''46.87'''||36.99||7.27||2.37||4.33
+|-
+|align=left|Kozani||'''46.66'''||39.78||5.64||3.00||2.12
+|-
+|align=left|Laconia||'''55.51'''||31.63||4.85||3.05||3.17
+|-
+|align=left|Larissa||'''43.46'''||36.82||10.06||3.85||3.53
+|-
+|align=left|Lasithi||36.70||'''52.71'''||3.49||4.19||1.09
+|-
+|align=left|Lefkada||'''42.52'''||37.59||10.74||5.17||1.64
+|-
+|align=left|Lemnos||'''39.42'''||37.68||13.99||3.97||2.48
+|-
+|align=left|Magnesia||'''43.32'''||36.39||9.36||4.31||3.63
+|-
+|align=left|Messenia||'''52.29'''||32.16||6.18||4.63||2.82
+|-
+|align=left|Naxos||'''45.50'''||37.87||5.58||5.31||2.77
+|-
+|align=left|Pella||'''47.35'''||39.31||4.59||2.32||4.26                                                                                                                                                                                               
+|-
+|align=left|Phocis||'''47.99'''||34.68||7.03||3.77||3.70
+|-
+|align=left|Phthiotis||'''49.58'''||36.67||5.22||3.22||3.40
+|-
+|align=left|Pieria||'''48.59'''||37.66||5.35||2.76||3.63
+|-
+|align=left|Piraeus A||'''42.34'''||32.57||8.95||6.76||5.24 
+|-
+|align=left|Piraeus B||31.40||'''37.93'''||14.55||6.41||5.52  
+|-
+|align=left|Preveza||'''45.98'''||38.88||7.66||3.83||1.78
+|-
+|align=left|Rethymno||'''46.50'''||43.84||3.39||3.59||1.12
+|-
+|align=left|Rhodope||45.75||'''45.90'''||2.86||1.94||1.57
+|-
+|align=left|Samos||'''37.99'''||32.54||18.13||5.21||2.62
+|-
+|align=left|Serres||'''52.82'''||33.10||5.01||2.93||3.96
+|-
+|align=left|Thesprotia||'''45.86'''||42.49||4.39||3.11||2.12                                            
+|-
+|align=left|Thessaloniki A||'''37.38'''||34.63||10.31||6.12||6.22
+|-
+|align=left|Thessaloniki B||'''44.82'''||33.77||8.14||4.14||5.35
+|-
+|align=left|Trikala||'''45.68'''||39.27||8.49||2.75||2.03 
+|-
+|align=left|Xanthi||39.97||'''48.90'''||3.53||2.51||2.76
+|-
+|align=left|Zakynthos||38.10||'''42.34'''||10.51||4.39||2.18 
+|}
+
+==Aftermath==
+At 01:00 on 17 September 2007 PASOK leader [[George Papandreou (junior)|George Papandreou]] conceded defeat and Prime Minister [[Kostas Karamanlis]] thanked the electorate for granting him and [[New Democracy (Greece)|his party]] a renewed term in office. Papandreou also stated that he will seek his party's [[2007 PASOK leadership election|direct reaffirmation in his leadership]], and [[Evangelos Venizelos]], PASOK's informal #2, declared himself "present" in this process. Papandreou went on and retained his leadership.<ref>[http://news.antenna.gr/articleDetail/0,3091,165675,00.html Antenna news] {{Webarchive|url=https://web.archive.org/web/20080226071525/http://news.antenna.gr/articleDetail/0,3091,165675,00.html |date=2008-02-26 }}, Θέμα ηγεσίας στο ΠΑΣΟΚ (leadership issue in PASOK), Retrieved 2007-09-17.</ref>
+
+==See also==
+*[[List of members of the Hellenic Parliament, 2007–2009]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==Further reading==
+*Dinas, Elias (2008) 'Greek general election of 2007: you cannot lose if your opponent cannot win,' ''West European Politics'' 31: 600–607.
+*Gemenis, Kostas (2008) 'The 2007 Parliamentary Election in Greece,' ''Mediterranean Politics'' 13: 95–101.
+*Gemenis, Kostas (2009) '[http://www.keele.ac.uk/research/lpj/kgemenis/download/Gemenis-EP.pdf A Green comeback in Greece? The Ecologist Greens in the 2007 parliamentary election]{{Dead link|date=April 2019 |bot=InternetArchiveBot |fix-attempted=yes }},' ''Environmental Politics'' 18: 128–134.
+*Karamichas, John (2007) 'The impact of the summer 2007 forest fires in Greece: recent environmental mobilizations, cyber-activism and electoral performance,' ''South European Society and Politics'' 12: 521–33.
+*{{citation|doi=10.1016/j.electstud.2007.12.004|title=The Greek parliamentary election of 2007|journal=Electoral Studies|volume=27|issue=2|pages=356–359|year=2008|last1=Patrikios|first1=Stratos|last2=Karyotis|first2=Georgios}}
+
+==External links==
+{{commons category}}
+*[http://national07.ekloges.dolnet.gr/index.php?lang=en ''Ta Nea''/''Athens News'' election website] {{Webarchive|url=https://web.archive.org/web/20090423134325/http://national07.ekloges.dolnet.gr/index.php?lang=en |date=2009-04-23 }} {{in lang|en}}
+
+{{Greek elections}}
+
+[[Category:Parliamentary elections in Greece]]
+[[Category:2007 in Greek politics]]
+[[Category:2007 elections in Greece|Parliamentary]]
+[[Category:2007 elections in Europe|Greece]]
+[[Category:September 2007 in Europe|Greece]]
+[[Category:September 2007 elections]]

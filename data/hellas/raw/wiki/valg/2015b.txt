@@ -1,0 +1,501 @@
+{{επιμέλεια|Απουσία ανεξάρτητων πηγών από το εξωτερικό, για το πώς είδαν τις εκλογές}}
+{{Κουτί πληροφοριών εκλογών
+|εκλογή_όνομα       = Ελληνικές βουλευτικές εκλογές Σεπτεμβρίου 2015
+|χώρα               = Ελλάδα
+|είδος              = κοινοβουλευτική
+|ενεξελίξει         = όχι
+|προηγούμενη_εκλογή = Ελληνικές βουλευτικές εκλογές Ιανουαρίου 2015
+|προηγούμενη_έτος   = 2015 Ι
+|προηγούμενη_μέλη   = Κατάλογος Ελλήνων βουλευτών (Ιανουάριος 2015)
+|επόμενη_εκλογή     = Ελληνικές βουλευτικές εκλογές 2019
+|επόμενη_έτος       = 2019
+|επόμενη_μέλη       = Κατάλογος των μελών της Βουλής των Ελλήνων, 2015 (Σεπτέμβριος)-σήμερα
+|συμμετοχή          = 5.566.295 (56,57%)({{decrease}}7,30%)
+|έδρες_προς_εκλογή  = Οι 300 έδρες της [[Βουλή των Ελλήνων|Βουλής των Ελλήνων]]
+|πλειοψηφία_έδρες   = 151
+|εκλογή_ημερομηνία  = {{Start date|2015|09|20}}
+
+|εικόνα1            = [[Αρχείο:Alexis Tsipras, prime minister of Greece (cropped).jpg|160x160px]]
+|ηγέτης1            = [[Αλέξης Τσίπρας]]
+|κόμμα1             = Συνασπισμός Ριζοσπαστικής Αριστεράς
+|τελευταία_εκλογή1  = 149 έδρες, 36,34%
+|έδρες1             = 145
+|έδρες_αλλαγή1      = {{decrease}}4
+|αριθμός_ψήφων1     = 1.926.526
+|ποσοστό1           = 35,46%
+|μεταβολή1          = {{decrease}}0,88%
+
+|εικόνα2            = [[File:Evangelos Meimarakis 2015-07-12.jpg|160x160px]]
+|ηγέτης2            = [[Βαγγέλης Μεϊμαράκης]]
+|κόμμα2             = Νέα Δημοκρατία (Ελλάδα)
+|τελευταία_εκλογή2  = 76 έδρες, 27,81%
+|έδρες2             = 75
+|έδρες_αλλαγή2      = {{decrease}}1
+|αριθμός_ψήφων2     = 1.526.400
+|ποσοστό2           = 28,09%
+|μεταβολή2          = {{increase}}0,28%
+
+|εικόνα3            = [[File:Νικόλαος Μιχαλολιάκος 2020.jpg|160x160px|]]
+|ηγέτης3            = [[Νίκος Μιχαλολιάκος]]
+|κόμμα3             = Χρυσή Αυγή
+|τελευταία_εκλογή3  = 17 έδρες, 6,28%
+|έδρες3             = 18
+|έδρες_αλλαγή3      = {{increase}}1
+|αριθμός_ψήφων3     = 379.722
+|ποσοστό3           = 6,99%
+|μεταβολή3          = {{increase}}0,71%
+
+|εικόνα4            = [[File:Fofi Gennimata 2015-09-09 (cropped).jpg|150x150px]]
+|ηγέτης4            = [[Φώφη Γεννηματά]]
+|κόμμα4             = Δημοκρατική Συμπαράταξη
+|τελευταία_εκλογή4  = ''Νέο''
+|έδρες4             = 17
+|έδρες_αλλαγή4      =
+{{increase}}4
+|αριθμός_ψήφων4     = 341.732
+|ποσοστό4           = 6,29%
+|μεταβολή4          = ''Νέο''
+
+|εικόνα5            = [[Αρχείο:Dimitris Koutsoumpas May 2016.jpg|155x155px]]
+|ηγέτης5            = [[Δημήτρης Κουτσούμπας]]
+|κόμμα5             = Κομμουνιστικό Κόμμα Ελλάδας
+|τελευταία_εκλογή5  = 15 έδρες, 5,47%
+|έδρες5             = 15
+|έδρες_αλλαγή5      = {{steady}}
+|αριθμός_ψήφων5     = 301.684
+|ποσοστό5           = 5,55%
+|μεταβολή5          = {{increase}}0,08%
+
+|εικόνα6            = [[Αρχείο:Stavros Theodorakis 2014a cropped.jpg|150x150px]]
+|ηγέτης6            = [[Σταύρος Θεοδωράκης]]
+|κόμμα6             = Το Ποτάμι
+|τελευταία_εκλογή6  = 17 έδρες, 6,05%
+|έδρες6             = 11
+|έδρες_αλλαγή6      = {{decrease}}6
+|αριθμός_ψήφων6     = 222.349
+|ποσοστό6           = 4,09%
+|μεταβολή6          = {{decrease}}1,96%
+
+|εικόνα7            = [[File:Panos Kammenos 2015 (cropped).jpg|150x150px]]
+|ηγέτης7            = [[Πάνος Καμμένος]]
+|κόμμα7             = Ανεξάρτητοι Έλληνες
+|τελευταία_εκλογή7  = 13 έδρες, 4,75%
+|έδρες7             = 10
+|έδρες_αλλαγή7      = {{decrease}}3
+|αριθμός_ψήφων7     = 200.532
+|ποσοστό7           = 3,69%
+|μεταβολή7          = {{decrease}}1,06%
+
+|εικόνα8            = [[File:Vassilis Leventis 2015 (cropped).jpg|150x150px]]
+|ηγέτης8            = [[Βασίλης Λεβέντης]]
+|κόμμα8             = Ένωση Κεντρώων
+|τελευταία_εκλογή8  = 0 έδρες, 1,79%
+|έδρες8             = 9
+|έδρες_αλλαγή8      = {{increase}}9
+|αριθμός_ψήφων8     = 186.644
+|ποσοστό8           = 3,44%
+|μεταβολή8          = {{increase}}1,65%
+
+|χάρτης_εικόνα  = Greek legislative elections Sept 2015 map.svg
+|χάρτης_μέγεθος = 
+|χάρτης_λεζάντα = Οι [[Εκλογική περιφέρεια|εκλογικές περιφέρειες της Ελλάδας]] με το χρώμα του πλειοψηφούντος κόμματος.<br />
+<span style="color:#FA8072;">■</span> [[ΣΥ.ΡΙΖ.Α.]] <span style="color:#1569C7;">■</span> [[Νέα Δημοκρατία|Ν.Δ.]]
+
+|τίτλος      = Πρωθυπουργός
+|μετάτίτλος  = Επόμενος Πρωθυπουργός
+|πριν_εκλογή = [[Βασιλική Θάνου]] ''(υπηρεσιακή)''
+|πριν_κόμμα  = Ανεξάρτητος (πολιτική)
+|μετά_εκλογή = [[Αλέξης Τσίπρας]]
+|μετά_κόμμα  = Συνασπισμός Ριζοσπαστικής Αριστεράς
+}}
+Οι '''[[Βουλή των Ελλήνων|ελληνικές βουλευτικές]] [[εκλογές]] του Σεπτεμβρίου 2015''' διεξήχθησαν στις 20 Σεπτεμβρίου. Ήταν [[Πρόωρες_εκλογές#Ελλάδα|πρόωρες εκλογές]] που διενεργήθηκαν από την [[Υπηρεσιακή κυβέρνηση Βασιλικής Θάνου 2015|υπηρεσιακή κυβέρνηση Θάνου]].<ref>{{cite news|title=Ο κύβος ερρίφθη, στις 20 Σεπτεμβρίου οι κάλπες|url=http://www.ert.gr/o-kivos-errifthi-stis-20-septemvriou-i-kalpes|accessdate=27 Αυγούστου 2015|newspaper=ert.gr|date=26 Αυγούστου 2015|archive-url=https://web.archive.org/web/20150829233150/http://www.ert.gr/o-kivos-errifthi-stis-20-septemvriou-i-kalpes/|archive-date=2015-08-29|url-status=dead}}</ref> 
+
+Οι εκλογές προκλήθηκαν από την παραίτηση της [[Κυβέρνηση Αλέξη Τσίπρα Ιανουαρίου 2015|κυβέρνησης Τσίπρα]] στις [[20 Αυγούστου]], μετά από την αποστασιοποίηση μεγάλου αριθμού βουλευτών του [[ΣΥ.ΡΙΖ.Α.]] κατά την ψήφιση της νέας, τρίτης στη σειρά δανειακής σύμβασης<ref>{{cite news|url=http://www.ert.gr/dromologounte-i-diadikasies-gia-tis-proores-ekloges-pithanotata-stis-20-septemvriou|title=Δρομολογούνται οι διαδικασίες για τις πρόωρες εκλογές πιθανότατα στις 20 Σεπτεμβρίου|newspaper=ert.gr|date=20 Αυγούστου 2015|accessdate=20 Αυγούστου 2015|archive-url=https://web.archive.org/web/20150923142744/http://www.ert.gr/dromologounte-i-diadikasies-gia-tis-proores-ekloges-pithanotata-stis-20-septemvriou/|archive-date=2015-09-23|url-status=dead}}</ref><ref>{{cite news|url=http://gr.euronews.com/2015/08/20/greek-prime-minister-alexis-tsipras-to-hand-in-his-resignation-snap-elections/|title=Παραιτήθηκε η κυβέρνηση – Ο Αλέξης Τσίπρας παρέδωσε την εντολή στον ΠτΔ|newspaper=gr.euronews.com|date=20 Αυγούστου 2015|accessdate=20 Αυγούστου 2015}}</ref>.Τα μέτρα αυτά και η κύρωση του Μνημονίου υπερψηφίστηκαν από τη [[Βουλή των Ελλήνων]] στις 14 Αυγούστου 2015 με 222 «ναι», 64 «όχι» και 11 «παρών». Μεταξύ όσων αρνήθηκαν ή απείχαν από τη θετική ψήφο ήταν και 44 βουλευτές του κυβερνητικού κόμματος [[Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία|ΣΥΡΙΖΑ]], γεγονός που προκάλεσε την παραίτηση της Κυβέρνησης στις [[20 Αυγούστου]] και την προκήρυξη των εκλογών. Στις [[21 Αυγούστου]], η λεγόμενη [[Αριστερή Πλατφόρμα|αριστερή πλατφόρμα]] σύστησε νέα κοινοβουλευτική ομάδα με την ονομασία [[Λαϊκή Ενότητα (Ελλάδα)|Λαϊκή Ενότητα]] που αποτελούνταν από 25 βουλευτές.
+
+Πρώτο κόμμα ήλθε ο [[Συνασπισμός Ριζοσπαστικής Αριστεράς]] με 35,46% και 145 έδρες, με δεύτερο κόμμα η [[Νέα Δημοκρατία]] με 28,10% και 75 έδρες, τρίτο κόμμα η [[Χρυσή Αυγή]] με 6,99% και 18 έδρες, τέταρτο κόμμα η [[Δημοκρατική Συμπαράταξη]] με 6,29% και 17 έδρες, πέμπτο κόμμα το [[Κομμουνιστικό Κόμμα Ελλάδας]] με 5,55% και 15 έδρες, έκτο κόμμα το [[Το Ποτάμι|Ποτάμι]] με 4,09% και 11 έδρες, έβδομο οι [[Ανεξάρτητοι Έλληνες]] με 3,69% και 10 έδρες, όγδοο και τελευταίο κόμμα η [[Ένωση Κεντρώων]] με 3,44% και 9 έδρες. Η κατανομή των εδρών έγινε με το σύστημα της [[Ενισχυμένη αναλογική|ενισχυμένης αναλογικής]]. 
+
+Η [[αποχή]] άγγιξε το 43,43% των εγγεγραμμένων ψηφοφόρων.
+
+Μετά από το αποτέλεσμα των εκλογών σχηματίστηκε η [[Κυβέρνηση Αλέξη Τσίπρα Σεπτεμβρίου 2015]].
+
+== Προκήρυξη εκλογών και σχηματισμός υπηρεσιακής Κυβέρνησης ==
+Σε μήνυμά του προς τον ελληνικό λαό, ο Αλέξης Τσίπρας, στις 20 Αυγούστου, δήλωσε ότι «η λαϊκή εντολή των [[Ελληνικές βουλευτικές εκλογές Ιανουαρίου 2015|εκλογών της 25ης Ιανουαρίου]] εξάντλησε τα όριά της» δρομολογώντας έτσι βουλευτικές εκλογές και αποκλείοντας το ενδεχόμενο σχηματισμού οικουμενικής κυβέρνησης.<ref>{{Cite web|url = http://www.naftemporiki.gr/story/992152/paraitisi-al-tsipra-kai-kalpes-ton-septembrio|title = Παραίτηση Αλ. Τσίπρα και κάλπες τον Σεπτέμβριο|date = 2015-08-21|accessdate = 2015-08-28|website = naftemporiki.gr|publisher = |last = |first = |archive-date = 2015-10-31|archive-url = https://web.archive.org/web/20151031071308/http://www.naftemporiki.gr/story/992152/paraitisi-al-tsipra-kai-kalpes-ton-septembrio|url-status = }}</ref>
+
+Ύστερα από την υποβολή της παραίτησης της κυβέρνησης στον [[Πρόεδρος της Ελληνικής Δημοκρατίας|Πρόεδρο της Δημοκρατίας]] και σύμφωνα με το [[Σύνταγμα της Ελλάδας|Σύνταγμα]] δόθηκαν διερευνητικές εντολές για το σχηματισμό νέας κυβέρνησης, αρχικά στην [[Νέα Δημοκρατία]] και στη συνέχεια, στη [[Λαϊκή Ενότητα (Ελλάδα)|Λαϊκή Ενότητα]], οι βουλευτές της οποίας είχαν μόλις αποχωρήσει από το ΣΥΡΙΖΑ και είχαν συγκροτήσει την τρίτη σε δύναμη κοινοβουλευτική ομάδα. Οι διερευνητικές εντολές δεν οδήγησαν σε σχηματισμό κυβέρνησης από τη Βουλή, με αποτέλεσμα το σχηματισμό υπηρεσιακής κυβέρνησης που οδήγησε τη χώρα σε εκλογές. Στις [[27 Αυγούστου]] ορκίστηκε υπηρεσιακή πρωθυπουργός η πρόεδρος του [[Άρειος Πάγος|Αρείου Πάγου]] [[Βασιλική Θάνου]].<ref name="naftemporiki:20150821">{{cite web|url = http://www.ert.gr/stis-2000-i-orkomosia-tis-v-thanou-anigi-o-dromos-gia-kalpes-stis-20-9-2015/|title = Στις 20:00 η ορκωμοσία της Β. Θάνου – Ανοίγει ο δρόμος για κάλπες στις 20 – 9 – 2015|publisher = ert.gr|date = 2015-08-27|accessdate = 2015-08-28|archiveurl = https://web.archive.org/web/20170526215425/http://www.ert.gr/stis-2000-i-orkomosia-tis-v-thanou-anigi-o-dromos-gia-kalpes-stis-20-9-2015/|archivedate = 2017-05-26|url-status = dead}}</ref>
+
+==Διεξαγωγή εκλογών==
+Οι βουλευτικές εκλογές Σεπτεμβρίου 2015 διεξήχθησαν<ref>σύμφωνα με τις διατάξεις του Π.Δ. 66 (ΦΕΚ Α΄107/29-8-2015) "''Περί διάλυσης της Βουλής και προκήρυξης βουλευτικών εκλογών και σύγκληση νέας βουλής''"</ref> την Κυριακή 20 Σεπτεμβρίου σε 19.513 [[Εκλογικό τμήμα|εκλογικά τμήματα]] κατανεμημένα σε 56 [[Εκλογική περιφέρεια|εκλογικές περιφέρειες]]. Επειδή προκηρύχθηκαν πριν τη συμπλήρωση 18 μηνών από τις προηγούμενες, δεν έγιναν με σταυρό προτίμησης<ref>του ΠΔ 26/2012</ref> αλλά με δεσμευμένους συνδυασμούς (λίστα).
+
+===Κόμματα που μετείχαν===
+Για τις εκλογές κατέθεσαν δηλώσεις συμμετοχής στις εκλογές με αίτημά τους στον Άρειο Πάγο 19 κόμματα και 5 συνασπισμοί κομμάτων<ref>{{cite news|title=Δεκαεννέα κόμματα και πέντε συνασπισμοί διεκδικούν την ψήφο του λαού|url=http://www.ert.gr/dekaennea-kommata-ke-pente-sinaspismi-diekdikoun-tin-psifo-tou-laou/|accessdate=8 Σεπτεμβρίου 2015|newspaper=ert.gr|date=7 Σεπτεμβρίου 2015|archive-url=https://web.archive.org/web/20160305025000/http://www.ert.gr/dekaennea-kommata-ke-pente-sinaspismi-diekdikoun-tin-psifo-tou-laou/|archive-date=2016-03-05|url-status=dead}}</ref>. Ωστόσο, ο Άρειος Πάγος ενέκρινε τη συμμετοχή 14 κομμάτων και πέντε συνασπισμών κομμάτων.<ref>{{cite news|last=Βαλαούρα|first=Κωνσταντίνα|title=Δεκατέσσερα κόμματα και πέντε συνασπισμοί κατέρχονται στις εκλογές της 20/9|url=http://www.ert.gr/dekatessera-kommata-ke-pente-sinaspismi-katerchonte-stis-ekloges-tis-209/|accessdate=11 Σεπτεμβρίου 2015|newspaper=ert.gr|date=11 Σεπτεμβρίου 2015|archive-url=https://web.archive.org/web/20160304195736/http://www.ert.gr/dekatessera-kommata-ke-pente-sinaspismi-katerchonte-stis-ekloges-tis-209/|archive-date=2016-03-04|url-status=dead}}</ref>
+
+===Τηλεμαχίες===
+{| class="wikitable" style="text-align:center;"
+|-
+! colspan="23"| Debate των Ελληνικών βουλευτικών εκλογών Σεπτεμβρίου 2015
+|-
+! rowspan="3"| Ημερομηνία
+! rowspan="3"| Διοργανωτές
+! rowspan="3"| Συντoνιστής  
+! colspan="19"| {{Colors|black|#D0FFD0|&nbsp;Π&nbsp;}} Παρών {{Colors|black|#ffffdd|&nbsp;Α&nbsp;}} Απών {{Colors|black|#FFD0D0|&nbsp;Μ&nbsp;}} Μη προσκεκλημένο
+|-
+! scope="col" style="width:5em;"| [[Συνασπισμός Ριζοσπαστικής Αριστεράς|ΣΥΡΙΖΑ]]<br/>Τσίπρας
+! scope="col" style="width:5em;"| [[Νέα Δημοκρατία|ΝΔ]]<br/>Μεϊμαράκης
+! scope="col" style="width:5em;"| [[Λαϊκή Ενότητα (Ελλάδα)|ΛΑΕ]]<br/>Λαφαζάνης
+! scope="col" style="width:5em;"| [[Χρυσή Αυγή|ΧΑ]]<br/>Μιχαλολιάκος
+! scope="col" style="width:5em;"| [[Το Ποτάμι|Ποτάμι]]<br/>Θεοδωράκης
+! scope="col" style="width:5em;"| [[Κομμουνιστικό Κόμμα Ελλάδας|ΚΚΕ]]<br/>Κουτσούμπας
+! scope="col" style="width:5em;"| [[Ανεξάρτητοι Έλληνες|ΑΝΕΛ]]<br/>Καμμένος
+! scope="col" style="width:5em;"| [[Δημοκρατική Συμπαράταξη|ΔΗΣΥ]]<br/>Γεννηματά
+! rowspan="2"|  Παραπομπές
+|-
+! style="background:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}};"|
+! style="background:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}};"|
+! style="background:{{Λαϊκή Ενότητα/meta/color}};"|
+! style="background:{{Χρυσή Αυγή/meta/color}};"|
+! style="background:{{Το Ποτάμι/meta/color}};"|
+! style="background:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}};"|
+! style="background:{{Ανεξάρτητοι Έλληνες/meta/color}};"|
+! style="background:{{Δημοκρατική Συμπαράταξη/meta/color}};"|
+|-
+| style="white-space:nowrap; text-align:left;"| 9 Σεπ
+| style="white-space:nowrap; text-align:left;"| [[ΕΡΤ|ΕΡΤ1]]
+| style="white-space:nowrap; text-align:left;"| [[Πάνος Χαρίτος]]
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#FFD0D0;"|'''Μ'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| <ref>{{cite news |date=9 Σεπτεμβρίου 2015 |url=https://www.newsbomb.gr/politikh/story/622743/ekloges-2015-deite-live-to-debate-ton-politikon-arxigon|title=Εκλογές 2015: To debate των πολιτικών αρχηγών |work=Newsbomb}}</ref>
+|-
+| style="white-space:nowrap; text-align:left;"| 14 Σεπ
+| style="white-space:nowrap; text-align:left;"| [[ΕΡΤ|ΕΡΤ1]]
+| style="white-space:nowrap; text-align:left;"| [[Πάνος Χαρίτος]]
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#D0FFD0;"|'''Π'''
+| style="background:#FFD0D0;"|'''Μ'''
+| style="background:#FFD0D0;"|'''Μ'''
+| style="background:#FFD0D0;"|'''Μ'''
+| style="background:#FFD0D0;"|'''Μ'''
+| style="background:#FFD0D0;"|'''Μ'''
+| style="background:#FFD0D0;"|'''Μ'''
+| <ref>{{cite news |date=14 Σεπτεμβρίου 2015 |url=https://www.newsbomb.gr/politikh/story/624340/ntimpeit-sfodri-sygkroysi-tsipra-meimaraki-gia-diaploki-kai-anergia |title=Ντιμπέιτ: Σφοδρή σύγκρουση Τσίπρα - Μεϊμαράκη για διαπλοκή και ανεργία  |work=Newsbomb}}</ref>
+|}
+
+==Αποτελέσματα==
+{| class="wikitable" style="text-align:right; font-size:95%"
+|+ Σύνοψη αποτελεσμάτων βουλευτικών εκλογών 20ης Σεπτεμβρίου 2015
+|-
+| colspan="8"| [[Αρχείο:Parliament of Greece September 2015.svg|300px|center]]
+|-  style="background:#e9e9e9; text-align:center;"
+|-
+!style="background-color:#E9E9E9" align=left valign=top rowspan=2 colspan=2|Κόμμα
+!style="background-color:#E9E9E9" align=left valign=top rowspan=2|Επικεφαλής
+!colspan="3" cellpadding="10" style="background-color:#E9E9E9"|Ψήφοι
+!colspan="2" style="background-color:#E9E9E9"|Έδρες
+|- style="background-color:#E9E9E9"
+!Αριθμός
+!%&nbsp;
+!align="center"|±&nbsp;%
+!align="center"|Αριθμός
+!align="center"|±
+|-
+|style="background-color:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}}"| 
+|align=left|[[Συνασπισμός Ριζοσπαστικής Αριστεράς]]
+|align=left|[[Αλέξης Τσίπρας]]
+|align="right"|1.926.526
+|align="center"|'''35,46
+|align="center"|{{κόκκινο|-0,88}}
+|align="center"|'''145
+|align="center"|{{κόκκινο|-4}}
+|-
+|style="background-color:{{Νέα Δημοκρατία/meta/color}}"| 
+|align=left|[[Νέα Δημοκρατία]]
+|align=left|[[Βαγγέλης Μεϊμαράκης]]
+|align="right"|1.526.400
+|align="center"|'''28,09'''
+|align="center"|{{πράσινο|+0,29}}
+|align="center"|'''75
+|align="center"|{{κόκκινο|-1}}
+|-
+|style="background-color:{{Χρυσή Αυγή/meta/color}}"| 
+|align=left|[[Λαϊκός Σύνδεσμος - Χρυσή Αυγή|Χρυσή Αυγή]]
+|align=left|[[Νίκος Μιχαλολιάκος]]
+|align="right"|379.722
+|align="center"|'''6,99
+|align="center"|{{πράσινο|+0,71}}
+|align="center"|'''18
+|align="center"|{{πράσινο|+1}}
+|-
+|style="background-color:{{Δημοκρατική Συμπαράταξη/meta/color}}"| 
+|align=left|[[Δημοκρατική Συμπαράταξη]] <sup>1</sup>
+|align=left|[[Φώφη Γεννηματά]]
+|align="right"|341.732
+|align="center"|'''6,29'''
+|align="center"|{{πράσινο|+1,12}}
+|align="center"|'''17
+|align="center"|{{πράσινο|+4}}
+|-
+|style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}"| 
+|align=left|[[Κομμουνιστικό Κόμμα Ελλάδας]]
+|align=left|[[Δημήτρης Κουτσούμπας]]
+|align="right"|301.684
+|align="center"|'''5,55
+|align="center"|{{πράσινο|+0,08}}
+|align="center"|'''15
+|align="center"|-
+|-
+|style="background-color:{{Το Ποτάμι/meta/color}}"| 
+|align=left|[[Το Ποτάμι]]
+|align=left|[[Σταύρος Θεοδωράκης]]
+|align="right"|222.349
+|align="center"|'''4,09
+|align="center"|{{κόκκινο|-1,96}}
+|align="center"|'''11
+|align="center"|{{κόκκινο|-6}}
+|-
+|style="background-color:{{Ανεξάρτητοι Έλληνες/meta/color}}"| 
+|align=left|[[Ανεξάρτητοι Έλληνες]]  
+|align=left|[[Πάνος Καμμένος]]
+|align="right"|200.532
+|align="center"|'''3,69
+|align="center"|{{κόκκινο|-1,06}}
+|align="center"|'''10
+|align="center"|{{κόκκινο|-3}}
+|-
+|style="background-color:{{Ένωση Κεντρώων/meta/color}}"| 
+|align=left|[[Ένωση Κεντρώων]]
+|align=left|[[Βασίλης Λεβέντης]]
+|align="right"|186.644
+|align="center"|'''3,43'''
+|align="center"|{{πράσινο|+1,64}}
+|align="center"|'''9
+|align="center"|{{πράσινο|+9}}
+|-
+| colspan="8" style="background:silver;"| 
+|-
+|style="background-color:#B51442"| 
+|align=left|[[Λαϊκή Ενότητα (Ελλάδα)|Λαϊκή Ενότητα]]
+|align=left|[[Παναγιώτης Λαφαζάνης]]
+|align="right"|155.320
+|align="center"|'''2,87'''
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:{{Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή/meta/color}}"| 
+|align=left|[[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή]]<br />[[Εργατικό Επαναστατικό Κόμμα]] <sup>2</sup>
+|align=left|διοικούσα επιτροπή
+|align="right"|46.183
+|align="center"|'''0,85
+|align="center"|{{πράσινο|+0,17}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:{{ΕΠΑΜ/meta/color}}"| 
+|align=left|[[Ενιαίο Παλλαϊκό Μέτωπο]] <sup>3</sup>
+|align=left|[[Δημήτρης Καζάκης]]
+|align="right"|41.626
+|align="center"|'''0,77
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#8E3A59"| 
+|align=left|[[Κοινωνία - Πολιτική παράταξη συνεχιστών του Καποδίστρια|Κοινωνία]] <sup>3</sup>
+|align=left|Μιχάλης Ηλιάδης
+|align="right"|35.594
+|align="center"|'''0,66
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#FF6347"| 
+|align=left|[[δημιουργία, ξανά!]] <sup>3</sup>
+|align=left|[[Θάνος Τζήμερος]]
+|align="right"|28.909
+|align="center"|'''0,53
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#120A8F"| 
+|align=left|Δημοκρατικοί–[[Κοινωνία Αξιών]]–[[Κόμμα Πειρατών Ελλάδας|Κόμμα Πειρατών]] <sup>3</sup>
+|align=left|''διοικούσα επιτροπή''
+|align="right"|15.282
+|align="center"|'''0,28
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#CF1020"| 
+|align=left|[[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)|Κομμουνιστικό Κόμμα Ελλάδας (μ-λ)]]<br />[[Μαρξιστικό-Λενινιστικό Κομμουνιστικό Κόμμα Ελλάδας|Μ-Λ Κομμουνιστικό Κόμμα Ελλάδας]]
+|align=left|''διοικούσα επιτροπή''
+|align="right"|8.873
+|align="center"|'''0,16
+|align="center"|{{πράσινο|+0,03}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#FFD700"| 
+|align=left|Πατριωτική Ένωση–Ελληνική Λαϊκή Συσπείρωση
+|align=left|
+|align="right"|6.070
+|align="center"|'''0,11'''
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:#008000"| 
+|align=left|[[Οικολόγοι Ελλάδας|Ελληνική Λαϊκή Δημοκρατική Απελευθέρωση]]
+|align=left|Κωνσταντίνος Παπανικόλας
+|align="right"|4.421
+|align="center"|'''0,08
+|align="center"|{{κόκκινο|-0,00}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:{{Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας/meta/color}}"| 
+|align=left|[[Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας]]
+|align=left|''διοικούσα επιτροπή''
+|align="right"|2.433
+|align="center"|'''0,04
+|align="center"|{{πράσινο|+0,01}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#CA0904"| 
+|align=left|[[Οργάνωση για την Ανασυγκρότηση του Κομμουνιστικού Κόμματος Ελλάδας|Οργάνωση για την Ανασυγκρότηση του Κ.Κ.Ε.]] <sup>3</sup>
+|align=left|[[Ηλίας Ζαφειρόπουλος]]
+|align="right"|2.230
+|align="center"|'''0,04
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#DDDDDD"| 
+|align=left|Ανεξάρτητοι υποψήφιοι
+|align=left|
+|align="right"|846
+|align="center"|'''0,02
+|align="center"|0,00
+|align="center"|'''-
+|align="center"|-
+|-
+| colspan="8" style="background:#e9e9e9;"| 
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Σύνολο
+| 5.433.376 || style="text-align:center;" | 100 || style="background:#e9e9e9;"|
+| style="text-align:center;"| 300 || style="background:#e9e9e9;"|
+|-
+| colspan="8" style="background:#e9e9e9;"| 
+|-
+| style="text-align:left;" colspan="3"| Έγκυρα
+| 5.433.376 || 97,58 || –0,06
+| colspan="5" rowspan="6" style="background:#e9e9e9;" |
+|-
+| style="text-align:left;" colspan="3"| Άκυρα
+| 69.884 || 1,26 || –0,55
+|-
+| style="text-align:left;" colspan="3"| Λευκά
+| 64.670 || 1,16 || +0,61
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Ψήφισαν
+| 5.567.930 || 56,16 || –7.78
+|-
+| style="text-align:left;" colspan="3"| [[Αποχή]]
+| 4.345.679 || 43,84 || +7.78
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Εγγεγραμμένοι
+| 9.913.609 || colspan="2" style="background:#e9e9e9;" |
+|-
+| colspan="8" style="background:#e9e9e9;"| 
+|-
+| style="text-align:left;" colspan="8"| Πηγή: [http://ekloges.ypes.gr/current/v/public/index.html#{%22cls%22:%22level%22,%22params%22:{%22level%22:%22epik%22,%22id%22:1%7D%7D Υπουργείο Εσωτερικών]
+|-
+! colspan="8" style="background:#FDFDFD;"| Σημειώσεις:
+|-
+| colspan="8" style="background:#FDFDFD;"| {{collapsible list|
+<sup>1</sup>Τα αποτελέσματα της [[Δημοκρατική Συμπαράταξη|Δημοκρατικής Συμπαράταξης]] συγκρίνονται με τα αποτελέσματα του [[ΠΑ.ΣΟ.Κ.]] και της [[Δημοκρατική Αριστερά|ΔΗΜ.ΑΡ.]] των [[Ελληνικές βουλευτικές εκλογές Ιανουαρίου 2015|εκλογών του Ιανουαρίου 2015]].<br /><sup>2</sup>Τα αποτελέσματα του συνδυασμού [[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή|ΑΝΤ.ΑΡ.ΣΥ.Α.]]-[[Εργατικό Επαναστατικό Κόμμα|Ε.Ε.Κ.]] συγκρίνονται με τα αποτελέσματα των κομμάτων στις [[Ελληνικές βουλευτικές εκλογές Ιανουαρίου 2015|εκλογές του Ιανουαρίου 2015]].<br /><sup>3</sup>Τα κόμματα δε συμμετείχαν στις [[Ελληνικές βουλευτικές εκλογές Ιανουαρίου 2015|εκλογές του Ιανουαρίου 2015]].
+}}
+|}
+
+{| class="wikitable"
+|+Τα μεγαλύτερα και μικρότερα ποσοστά ανά κόμμα
+!Κόμμα
+!Μεγ. ποσοστό
+!%
+!Μικ. ποσοστό
+!%
+|-
+|[[Αρχείο:Flag red HEX-DC143C.svg|23px]] [[ΣΥΡΙΖΑ]]
+|[[Εκλογική περιφέρεια Ξάνθης|Ξάνθη]]
+|style="text-align: center;"|'''49,61
+|[[Εκλογική περιφέρεια Λακωνίας|Λακωνία]]
+|style="text-align: center;"|'''23,07
+|-
+|[[Αρχείο:Flag blue HEX-619EFB.svg|23px]] [[Νέα Δημοκρατία]]
+|[[Εκλογική περιφέρεια Λακωνίας|Λακωνία]]
+|style="text-align: center;"|'''37,54
+|[[Εκλογική περιφέρεια Β΄ Πειραιώς|Β' Πειραιά]]
+|style="text-align: center;"|'''18,31
+|-
+|[[File:600px Nero.svg|23px]] [[Λαϊκός Σύνδεσμος - Χρυσή Αυγή|Χρυσή Αυγή]]
+|[[Εκλογική περιφέρεια Λακωνίας|Λακωνία]]
+|style="text-align: center;"|'''11,44
+|[[Εκλογική περιφέρεια Ηρακλείου|Ηράκλειο]]
+|style="text-align: center;"|'''3,94
+|-
+|[[File:Verde e Viola.svg|23px]] [[Δημοκρατική Συμπαράταξη]]
+|[[Εκλογική περιφέρεια Χίου|Χίος]]
+|style="text-align: center;"|'''13,11'''
+|[[Εκλογική περιφέρεια Β΄ Πειραιώς|Β' Πειραιά]]
+|style="text-align: center;"|'''4,02
+|-
+|[[Αρχείο:Flag red HEX-FF0000.svg|23px]] [[Κομμουνιστικό Κόμμα Ελλάδας|ΚΚΕ]]
+|[[Εκλογική περιφέρεια Σάμου|Σάμος]]
+|style="text-align: center;"|'''17,08'''
+|[[Εκλογική περιφέρεια Ροδόπης|Ροδόπη]]
+|style="text-align: center;"|'''2,08'''
+|-
+|[[File:Flag blue HEX-99CBFF.svg|23px]] [[Το Ποτάμι|Ποτάμι]]
+|[[Εκλογική περιφέρεια Ροδόπης|Ροδόπη]]
+|style="text-align: center;"|'''16,91
+|[[Εκλογική περιφέρεια Ηλείας|Ηλεία]]
+|style="text-align: center;"|'''2,18'''
+|-
+|[[File:600px Blu e Azzurro.svg|23px]] [[Ανεξάρτητοι Έλληνες|ΑΝΕΛ]]
+|[[Εκλογική περιφέρεια Σάμου|Σάμος]]
+|style="text-align: center;"|'''5,45
+|[[Εκλογική περιφέρεια Ζακύνθου|Ζάκυνθος]]
+|style="text-align: center;"|'''1,86'''
+|-
+|[[File:600px solid HEX-FFA500.svg|23px]] [[Ένωση Κεντρώων]]
+|[[Εκλογική περιφέρεια Α΄ Θεσσαλονίκης|Α' Θεσσαλονίκης]]
+|style="text-align: center;"|'''6,78
+|[[Εκλογική περιφέρεια Πρέβεζας|Πρέβεζα]]
+|style="text-align: center;"|'''1,73'''
+|}
+
+==Μετέπειτα εξελίξεις==
+Μετά τις εκλογές δρομολογήθηκαν οι διαδικασίες εκλογής νέου προέδρου στη Νέα Δημοκρατία,<ref>{{Cite news|url = http://www.protothema.gr/politics/article/511338/xekinoun-oi-diadikasies-eklogis-proedrou-sti-nd/|title = Νέο αρχηγό αναζητούν από σήμερα στη Νέα Δημοκρατία|last = Τζιοβάρας|first = Γρηγόρης|date = 2015-09-22|work = protothema.gr|accessdate = 2015-09-22|via = }}</ref> ενώ το Ποτάμι ανακοίνωσε ότι θα οργανώσει συνέδριο.<ref>{{Cite news|url = http://news247.gr/eidiseis/politiki/ekloges-gr/ekloges2015/apotelesmata-eklogwn-to-potami-paei-se-synedrio-me-anoixth-atzenta-thema-hgesias.3676183.html|title = Αποτελέσματα εκλογών: Το Ποτάμι πάει σε συνέδριο με ανοιχτή ατζέντα. Στο τραπέζι και θέμα ηγεσίας|last = |first = |date = 2015-09-21|work = news247.gr|accessdate = 2015-09-23|via = |archive-date = 2015-09-23|archive-url = https://web.archive.org/web/20150923223809/http://news247.gr/eidiseis/politiki/ekloges-gr/ekloges2015/apotelesmata-eklogwn-to-potami-paei-se-synedrio-me-anoixth-atzenta-thema-hgesias.3676183.html|dead-url = }}</ref> Η Λαϊκή Ενότητα ζήτησε επανακαταμέτρηση ψήφων σε 4 δήμους της Αττικής, ώστε να διαπιστωθεί αν μετρήθηκαν σωστά οι ψήφοι της και να καταθέσει αίτημα στον [[Άρειος Πάγος|Άρειο Πάγο]] για πανελλαδική επανακαταμέτρηση<ref>{{cite news|title=Επανακαταμέτρηση ψήφων σε 4 δήμους ζήτησε χτες η Λαϊκή Ενότητα|url=http://pelladothe.blogspot.gr/2015/09/4_25.html|accessdate=25 Σεπτεμβρίου 2015|newspaper=pelladothe.blogspot.gr|date=25 Σεπτεμβρίου 2015}}</ref>.
+
+== Δείτε επίσης ==
+* [[Κατάλογος Ελλήνων βουλευτών (Σεπτέμβριος 2015)]]
+* [[Κυβέρνηση Αλέξη Τσίπρα Σεπτεμβρίου 2015]]
+
+
+==Παραπομπές==
+<references />
+
+== Εξωτερικοί σύνδεσμοι ==
+* [http://ekloges-prev.singularlogic.eu/v2015b/v/public/index.html#{%22cls%22:%22main%22,%22params%22:{%7D%7D Υπουργείο Εσωτερικών - Αποτελέσματα εκλογών Σεπτεμβρίου 2015]
+
+{{Ελληνικές εκλογές}}
+
+
+[[Κατηγορία:Ελληνικές βουλευτικές εκλογές|Ελληνικές βουλευτικές εκλογές 2015 ΙΙ]]
+[[Κατηγορία:Εκλογές του 2015]]

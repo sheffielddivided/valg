@@ -1,0 +1,438 @@
+{{Short description|none}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 2007 Greek parliamentary election
+| previous_year = 2007
+| next_election = May 2012 Greek parliamentary election
+| next_year = {{nowrap|May 2012}}
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| opinion_polls = Opinion polling for the 2009 Greek parliamentary election
+| registered = 9,929,065
+| turnout = 70.95% ({{decrease}} 3.20[[Percentage point|pp]])
+| election_date = 4 October 2009
+| image_size = 130x130px
+| image1 = {{CSS image crop|Image = Μήνυμα του Πρωθυπουργού Γιώργου Α. Παπανδρέου προς την Ελληνικό λαό.jpg|bSize = 320|cWidth = 100|cHeight = 130|oTop = 0|oLeft = 90|Location=center}}
+| leader1 = [[George Papandreou]]
+| party1 = PASOK
+| last_election1 = 38.10%, 102 seats
+| seats1 = '''160'''
+| seat_change1 = {{increase}} 58
+| popular_vote1 = '''3,012,542'''
+| percentage1 = '''43.92%'''
+| swing1 = {{increase}} 5.82[[Percentage point|pp]]
+| image2 = {{CSS image crop|Image = Flickr - europeanpeoplesparty - EPP Congress Warsaw (308).jpg|bSize = 350|cWidth = 100|cHeight = 130|oTop =30|oLeft=102|Location=center}}
+| leader2 = {{nowrap|[[Kostas Karamanlis]]}}
+| party2 = New Democracy (Greece)
+| last_election2 = 41.87%, 152 seats
+| seats2 = 91
+| seat_change2 = {{decrease}} 61
+| popular_vote2 = 2,295,719
+| percentage2 = 33.47%
+| swing2 = {{decrease}} 8.40[[Percentage point|pp]]
+| image3 = {{CSS image crop|Image = PaparigaA.jpg |bSize = 178|cWidth = 100|cHeight = 130|oTop = 5|oLeft = 45|Location=center}}
+| leader3 = [[Aleka Papariga]]
+| party3 = Communist Party of Greece
+| last_election3 = 8.15%, 22 seats
+| seats3 = 21
+| seat_change3 = {{decrease}} 1
+| popular_vote3 = 517,249
+| percentage3 = 7.54%
+| swing3 = {{decrease}} 0.71[[Percentage point|pp]]
+| image4 = {{CSS image crop|Image =Georgios Karatzaferis 2011 (cropped).jpg|bSize = 97|cWidth = 100|cHeight = 130|oTop = 0|oLeft = 0|Location=center}}
+| leader4 = {{nowrap|[[Georgios Karatzaferis]]}}
+| party4 = Popular Orthodox Rally
+| last_election4 = 3.80%, 10 seats
+| seats4 = 15
+| seat_change4 = {{increase}} 5
+| popular_vote4 = 386,205
+| percentage4 = 5.63%
+| swing4 = {{increase}} 1.83[[Percentage point|pp]]
+| image5 = {{CSS image crop|Image =Alexis Tsipras die 16 Ianuarii 2012.jpg|bSize = 97|cWidth = 100|cHeight = 130|oTop = 0|oLeft = 0|Location=center}}
+| leader5 = [[Alexis Tsipras]]
+| party5 = Syriza
+| last_election5 = 5.04%, 14 seats
+| seats5 = 13
+| seat_change5 = {{decrease}} 1
+| popular_vote5 = 315,665
+| percentage5 = 4.60%
+| swing5 = {{decrease}} 0.44[[Percentage point|pp]]
+| map_image = 2009 Greek legislative election - Vote Strength.svg
+| map_caption = Results by constituency
+| map_size = 400px
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Kostas Karamanlis]]
+| before_party = New Democracy (Greece)
+| after_election = [[George Papandreou]]
+| after_party = PASOK
+}}{{Politics of Greece}}
+
+Early parliamentary elections were held in [[Greece]] on 4 October 2009.<ref>{{cite news|url=http://www.rfi.fr/actuen/articles/117/article_5008.asp|title=Greeks to vote on 4 October|publisher=RFI|date= 2009-09-03|access-date= 2009-09-05}}</ref> Elections were not required until September 2011, but on 2 September 2009 Prime Minister [[Kostas Karamanlis]] of [[New Democracy (Greece)|New Democracy]] announced that he would request President [[Karolos Papoulias]] dissolve Parliament and call elections.<ref>{{cite news|url=https://news.bbc.co.uk/2/hi/europe/8234843.stm|title=Greece's PM calls snap election|publisher=BBC.com|date=2009-09-02|access-date=2009-09-05}}</ref> Parliament was dissolved on 9 September.
+
+The result was a victory for the opposition [[PASOK]] party led by [[George Papandreou]], who became the new prime minister. New Democracy lost 61 of its 152 seats, with its vote share dropping by over 8 percentage points.
+
+Voting was mandatory; however there are no sanctions or penalties for not voting.
+
+==Participating parties==
+A total of 23 parties participated in the elections. Six of them participated in only one or two parliamentary constituencies.
+
+*[[New Democracy (Greece)|New Democracy]]
+*[[PASOK]]
+*[[Communist Party of Greece]]
+*[[Popular Orthodox Rally]]
+*[[Coalition of the Radical Left]]
+*[[Ecologists Greens]]
+*[[Marxist–Leninist Communist Party of Greece]]
+*[[Communist Party of Greece (Marxist–Leninist)]]
+*[[Workers Revolutionary Party (Greece)|Workers Revolutionary Party]]
+*[[Democratic Revival]] (Stelios Papathemelis)
+*[[Union of Centrists]] (Vassilis Leventis)
+*[[Golden Dawn (Greece)|Popular Union – Chrysi Avyi]]
+*[[Dimosthenis Vergis – Greek Ecologists]]
+*[[Organization for the Reconstruction of the Communist Party of Greece]]
+*[[Koinonia (Greece)|Koinonia]] (Emmanouil Voloudakis)
+*[[Democrats (Greece, 2009)|Democrats]] (''Δημοκρατικοί'') (M. Meletopoulos)
+*[[Anticapitalist Left Cooperation for the Overthrow]] (ANTARSYA)
+*Light – Truth – Justice (''Φως – Αλήθεια – Δικαιοσύνη'') (Konstantinos Melissourgos)<sup>2</sup>
+*Friends of Man (''Φίλοι του Ανθρώπου'') (K. Stamoulis)<sup>1</sup>
+*[[Regional Urban Development]] (''Περιφερειακή Αστική Ανάπτυξη'') (South Kolitsi)<sup>1</sup>
+*Old Republic (''Παλαιά Δημοκρατία'') (A. Daskalopoulos)<sup>1</sup>
+*Smoking Groups for Art and Artistic Creation (''Καπνιστικές Ομάδες για την Τέχνη και την Εικαστική Συγκρότηση'', ΚΟΤΕΣ), (Nikos Louvros)<sup>1</sup>
+*I Give Away Land, I Give Away Debts - Panagrarian Labour Movement of Greece (''Χαρίζω Οικόπεδα, Χαρίζω Χρέη' - Παναγροτικό Εργατικό Κίνημα Ελλάδος''), (M. Tzalazidis)<sup>2</sup>
+*<sup>1</sup> The party ran in one parliamentary constituency.
+*<sup>2</sup> The party ran in two parliamentary constituencies.
+
+==Opinion polls==
+{{main|Opinion polling for the 2009 Greek parliamentary election}}
+[[File:OpinionPollingGreeceLegislativeElection2009.svg|thumb|center|800px|[[Local regression]] trend line of poll results from 16 September 2007 to 4 October 2009, with each line corresponding to a political party.]]
+
+==Events before the election==
+[[File:Greek parliamentary elections 2009 debate.jpg|thumb|250px|Leaders of the (''L to R'') [[Ecologist Greens]], [[Popular Orthodox Rally]], [[Coalition of the Radical Left]], [[Communist Party of Greece|Communist Party]], [[PASOK]], and [[New Democracy (Greece)|New Democracy]] parties before a televised debate]]
+*September 11, 2009: "Ecologists Greece" announced their electoral alliance with the Popular Orthodox Rally (LAOS)<ref>{{cite news|url=http://news.ert.gr/el/26644-systrateysi-oikologon-prasinon-laos.htm |script-title=el:Συστράτευση Οικολόγων Ελλάδος- ΛΑΟΣ |publisher=ert.gr |date=2009-09-11 |access-date=2009-09-17 |language=el |url-status=dead |archive-url=https://web.archive.org/web/20090914142008/http://news.ert.gr/el/26644-systrateysi-oikologon-prasinon-laos.htm |archive-date=September 14, 2009 }}</ref>
+*September 16, 2009: A total of 28 parties submitted candidate lists to the [[Court of Cassation (Greece)|Areios Pagos]].  The court will vet the candidacies' legal standing and officially declare lawful candidates within about a week.  In past elections, some candidacies were rejected because the candidates had held certain public offices which they had not resigned in a timely fashion.
+*September 21, 2009: [[New Hellenic Television|NET]] state television, in [[simulcast]] with major commercial TV stations, broadcast the debate among the leaders of [[New Democracy (Greece)|ND]], [[PASOK]], [[Communist Party of Greece|KKE]], [[Coalition of the Radical Left|SYRIZA]], [[Popular Orthodox Rally|LAOS]], and the [[Ecologist Greens]]. The party leaders questioned by a team of journalists from the TV stations participating in the simulcast. Questions and responses were rotated and timed. Each party leader was allowed to place one question to one other party leader of their choice directly.
+*September 21, 2009: The [[Court of Cassation (Greece)|Areios Pagos]] announced the parties participating in the elections. 5 of the 28 applications were rejected; namely: "[[Ecologists Greece – Konstantinos Papanikolas – Political Catharsis]]", "Hellenic Direct Democracy Movement" (''Ελληνικό Κίνημα Άμεσης Δημοκρατίας'' - Giorgos Kokkas), "New Greek Republic" (''Νέα Ελληνική Δημοκρατία'' - N. Laskos), "Where are you, Papadopoulos? – Party of Greek Aliens – Terrorise the Terrorists" (''Πού είσαι Παπαδόπουλε – Κόμμα Ελλήνων Αλλοδαπών – Τρομοκρατήστε τους Τρομοκράτες''), "Future of the Greeks - Servants of the Greek People" (''Μέλλον των Ελλήνων – Υπηρέτες του Ελληνικού Λαού'' - N. Skopelitis).
+*September 22, 2009:  The two likely prime ministers, [[Kostas Karamanlis]] and [[George Papandreou (junior)|George Papandreou]], debated for 75 minutes.  The debate was divided in 5 sections (the economy, education, administration, the environment, and foreign policy). Both leaders had 2 sessions of 3 minutes and 1 session of 1 minute. The moderator had 1 minute to introduce the subject.  The debate was moderated by journalist Maria Houkli, and was simulcast as per the multi-party debate above.
+*October 3, 2009: It was announced that seven pollsters pooled their resources to conduct a joint [[exit poll]], which was broadcast by all TV and news stations at 7 PM, the time when voting officially ended.  The pollsters procured approximately 14,000 randomised responses and were aiming for a ±1.5% margin of error in their earliest predictions.  ''Singular Logic'', the IT contractor for the Ministry of Interior, implemented a secure system to obtain initial tallies from approximately 4,000 voting stations by [[SMS]].  They were thus able to project final results within ±0.2% by 9 PM and within ±0.1% by midnight.
+*October 3, 2009: Publicised [[odds]] by international [[bookmaker]]s were roughly in agreement with the latest predictions as outlined in the tables above.  Sports [[Gambling|betting]] is the only form of betting allowed in Greece.
+*October 4, 2009: Voting commenced at 7 AM and was completed at 7 PM, in 20,937 stations throughout the country.  Turnout was estimated at slightly more than 7 million.
+
+==Exit polls and projections==
+The initial results of the exit poll conducted jointly by pollsters Alco, GPO, MARC, Metron Analysis, MRB, Opinion, and RASS were made public at 7 PM Eastern European DST:
+{| class="wikitable"
+|-
+! style="width:150px" | Joint exit poll
+! style="width:80px" | October 4, 2009
+! style="width:100px" | [[New Democracy (Greece)|ND]]
+! style="width:100px" | [[PASOK]]
+! style="width:100px" | [[Communist Party of Greece|KKE]]
+! style="width:100px" | [[Syriza]]
+! style="width:100px" | [[Popular Orthodox Rally|LAOS]]
+! style="width:100px" | [[Ecologist Greens|EcoGreens]]
+! style="width:100px" | Others
+|-
+! style="width:150px" | Vote percentage
+! style="width:80px" | 7 PM
+! style="width:100px" | 34.3-37.3
+! style="width:100px" | 41.0-44.0
+! style="width:100px" | 7.3-8.3
+! style="width:100px" | 3.9-4.9
+! style="width:100px" | 5.0-6.0
+! style="width:100px" | 2.0-3.0
+! style="width:100px" | -
+|-
+! style="width:150px" | Seats in Parliament
+! style="width:80px" | 7 PM
+! style="width:100px" | 94-100
+! style="width:100px" | 151-159
+! style="width:100px" | 20-22
+! style="width:100px" | 11-13
+! style="width:100px" | 14-16
+! style="width:100px" | 0
+! style="width:100px" | -
+|}
+The revised results of the exit poll conducted jointly by pollsters Alco, GPO, MARC, Metron Analysis, MRB, Opinion, and RASS were made public at 8:50 PM Eastern European DST.  The margin of error claimed is less than 0.5%:
+{| class="wikitable"
+|-
+! style="width:150px" | Joint exit poll
+! style="width:80px" | October 4, 2009
+! style="width:100px" | [[New Democracy (Greece)|ND]]
+! style="width:100px" | [[PASOK]]
+! style="width:100px" | [[Communist Party of Greece|KKE]]
+! style="width:100px" | [[Syriza]]
+! style="width:100px" | [[Popular Orthodox Rally|LAOS]]
+! style="width:100px" | [[Ecologist Greens|EcoGreens]]
+! style="width:100px" | Others
+|-
+! style="width:150px" | Vote percentage
+! style="width:80px" | 8:50 PM
+! style="width:100px" | 33.9
+! style="width:100px" | 43.8
+! style="width:100px" | 7.6
+! style="width:100px" | 4.5
+! style="width:100px" | 5.6
+! style="width:100px" | 2.5
+! style="width:100px" | -
+|-
+! style="width:150px" | Seats in Parliament
+! style="width:80px" | 8:50 PM
+! style="width:100px" | 92
+! style="width:100px" | 160
+! style="width:100px" | 21
+! style="width:100px" | 12
+! style="width:100px" | 15
+! style="width:100px" | 0
+! style="width:100px" | -
+|}
+The statistical projections by ''Singular Logic'' and the Ministry of Interior, based on actual returns, were made public at 9 PM Eastern European DST.  The margin of error claimed is 0.3%:
+{| class="wikitable"
+|-
+! style="width:150px" | Statistical projection
+! style="width:80px" | October 4, 2009
+! style="width:100px" | [[New Democracy (Greece)|ND]]
+! style="width:100px" | [[PASOK]]
+! style="width:100px" | [[Communist Party of Greece|KKE]]
+! style="width:100px" | [[Syriza]]
+! style="width:100px" | [[Popular Orthodox Rally|LAOS]]
+! style="width:100px" | [[Ecologist Greens|EcoGreens]]
+! style="width:100px" | Others
+|-
+! style="width:150px" | Vote percentage
+! style="width:80px" | 9 PM
+! style="width:100px" | 33.8
+! style="width:100px" | 43.8
+! style="width:100px" | 7.6
+! style="width:100px" | 4.5
+! style="width:100px" | 5.6
+! style="width:100px" | 2.5
+! style="width:100px" | 2.2
+|-
+! style="width:150px" | Seats in Parliament
+! style="width:80px" | 9 PM
+! style="width:100px" | 92
+! style="width:100px" | 160
+! style="width:100px" | 21
+! style="width:100px" | 12
+! style="width:100px" | 15
+! style="width:100px" | 0
+! style="width:100px" | -
+|}
+
+==Results==
+[[File:2009 Greek legislative election - Municipal Units.png|thumb|Results, showing the winning party in each municipal unit.]]
+{{Election results
+|image=[[File:Greek legislative election 2009.svg]]
+|party1=[[PASOK]]|votes1=3012542|sw1=+5.82|seats1=160|sc1=+58
+|party2=[[New Democracy (Greece)|New Democracy]]|votes2=2295719|sw2=–8.37|seats2=91|sc2=–61
+|party3=[[Communist Party of Greece]]|votes3=517249|sw3=–0.61|seats3=21|sc3=–1
+|party4=[[Popular Orthodox Rally]]|votes4=386205|sw4=+1.83|seats4=15|sc4=+5
+|party5=[[Syriza]]|votes5=315665|sw5=–0.44|seats5=13|sc5=–1
+|party6=[[Ecologist Greens]]|votes6=173589|sw6=+1.48|seats6=0|sc6=0
+|party7=[[Democratic Revival]]|votes7=30784|sw7=–0.35|seats7=0|sc7=0
+|party8=[[Antarsya]]|votes8=24687|sw8=New|seats8=0|sc8=New
+|party9=[[Greek Ecologists]]|votes9=19993|sw9=+0.27|seats9=0|sc9=0
+|party10=[[Golden Dawn (Greece)|Golden Dawn]]|votes10=19624|sw10=New|seats10=0|sc10=New
+|party11=[[Union of Centrists]]|votes11=18296|sw11=–0.02|seats11=0|sc11=0
+|party12=[[Society – Political Party of the Successors of Kapodistrias|Society]]|votes12=10690|sw12=New|seats12=0|sc12=New
+|party13=[[Communist Party of Greece (Marxist–Leninist)]]|votes13=10480|sw13=–0.10|seats13=0|sc13=0
+|party14=[[Democrats (Greece, 2009)|Democrats]]|votes14=7600|sw14=New|seats14=0|sc14=New
+|party15=[[Marxist–Leninist Communist Party of Greece]]|votes15=5219|sw15=–0.03|seats15=0|sc15=0
+|party16=[[Workers Revolutionary Party (Greece)|Workers' Revolutionary Party]]|votes16=4537|sw16=+0.03|seats16=0|sc16=0
+|party17=[[Organization for the Reconstruction of the Communist Party of Greece|Organization for the Reconstruction of the KKE]]|votes17=1665|sw17=–0.01|seats17=0|sc17=0
+|party18=Pan-Agrarian Labour Movement of Greece|votes18=1375|sw18=New|seats18=0|sc18=New
+|party19={{ill|Smoking Groups for Art and Visual Composition|el|Καπνιστικές Ομάδες για την Τέχνη και την Εικαστική Συγκρότηση}}|votes19=1355|sw19=New|seats19=0|sc19=New
+|party20=Light – Truth – Justice|votes20=871|sw20=±0.00|seats20=0|sc20=0
+|party21=Friends of Man|votes21=4|sw21=New|seats21=0|sc21=New
+|party22=Regional Urban Development|votes22=4|sw22=±0.00|seats22=0|sc22=0
+|party23=Old Republic|votes23=3|sw23=New|seats23=0|sc23=New
+|party24=Independents|votes24=265|sw24=±0.00|seats24=0|sc24=0
+|total_sc=0
+|invalid=142916
+|blank=43269
+|electorate=9929065
+|source=[http://ekloges-prev.singularlogic.eu/v2009/pages/index.html?lang=en Ministry of Interior]
+}}
+
+===By region===
+{| class="wikitable sortable" style=text-align:center
+!rowspan="2"|Region!!colspan="2"|PASOK!! colspan="2"|ND!! colspan="2"|KKE!! colspan="2"|LAOS!! colspan="2"|SYRIZA!! colspan="2"|OP
+|-
+!%!!S!!%!!S!!%!!S!!%!!S!!%!!S!!%!!S
+|-
+|align=left|[[Attica (region)|Attica]]|| style="background:{{party color|PASOK}}; color:white;" |'''40.27'''||style="background:{{party color|PASOK}}; color:white;" |'''39'''||27.97||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''22'''||10.22||style="background:{{party color|Communist Party of Greece}}; color:white;" |'''10'''||7.53||style="background:{{party color|Popular Orthodox Rally}}; color:white;" |'''7'''||6.82||style="background:{{party color|Syriza}}; color:white;" |'''7'''||3.99||–
+|-
+|align=left|[[Central Greece (administrative region)|Central Greece]]|| style="background:{{party color|PASOK}}; color:white;" |'''46.27'''||style="background:{{party color|PASOK}}; color:white;" |'''10'''||34.81||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''5'''||6.15||style="background:{{party color|Communist Party of Greece}}; color:white;" |'''1'''||5.43||style="background:{{party color|Popular Orthodox Rally}}; color:white;" |'''1'''||3.47||–||1.94||–
+|-
+|align=left|[[Central Macedonia]]|| style="background:{{party color|PASOK}}; color:white;" |'''39.83'''||style="background:{{party color|PASOK}}; color:white;" |'''25'''||37.60||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''15'''||7.11||style="background:{{party color|Communist Party of Greece}}; color:white;" |'''3'''||6.77||style="background:{{party color|Popular Orthodox Rally}}; color:white;" |'''3'''||3.96||style="background:{{party color|Syriza}}; color:white;" |'''2'''||2.19||–
+|-
+|align=left|[[Crete]]|| style="background:{{party color|PASOK}}; color:white;" |'''58.78'''||style="background:{{party color|PASOK}}; color:white;" |'''10'''||26.18||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''5'''||4.60||–||2.63||–||3.91||style="background:{{party color|Syriza}}; color:white;" |'''1'''||2.50||–
+|-
+|align=left|[[Eastern Macedonia and Thrace]]|| style="background:{{party color|PASOK}}; color:white;" |'''47.56'''||style="background:{{party color|PASOK}}; color:white;" |'''12'''||36.38||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''5'''||3.87||–||5.34||–||3.55||–||1.53||–
+|-
+|align=left|[[Epirus (region)|Epirus]]|| style="background:{{party color|PASOK}}; color:white;" |'''44.73'''||style="background:{{party color|PASOK}}; color:white;" |'''7'''||37.35||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''4'''||6.85||–||3.15||–||4.46||–||1.56||–
+|-
+|align=left|[[Ionian Islands (region)|Ionian Islands]]|| style="background:{{party color|PASOK}}; color:white;" |'''43.61'''||style="background:{{party color|PASOK}}; color:white;" |'''4'''||32.84||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''1'''||11.68||style="background:{{party color|Communist Party of Greece}}; color:white;" |'''1'''||3.63||–||4.28||–||2.03||–
+|-
+|align=left|[[North Aegean]]|| style="background:{{party color|PASOK}}; color:white;" |'''43.40'''||style="background:{{party color|PASOK}}; color:white;" |'''3'''||31.54||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''2'''||12.62||style="background:{{party color|Communist Party of Greece}}; color:white;" |'''1'''||3.89||–||4.29||–||2.20||–
+|-
+|align=left|[[Peloponnese (region)|Peloponnese]]|| style="background:{{party color|PASOK}}; color:white;" |'''42.26'''||style="background:{{party color|PASOK}}; color:white;" |'''10'''||40.91||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''8'''||4.89||–||5.00||–||3.49||–||1.75||–
+|-
+|align=left|[[South Aegean]]|| style="background:{{party color|PASOK}}; color:white;" |'''50.87'''||style="background:{{party color|PASOK}}; color:white;" |'''6'''||32.88||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''2'''||4.42||–||4.15||–||3.49||–||2.35||–
+|-
+|align=left|[[Thessaly]]|| style="background:{{party color|PASOK}}; color:white;" |'''42.10'''||style="background:{{party color|PASOK}}; color:white;" |'''11'''||37.04||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''7'''||8.66||style="background:{{party color|Communist Party of Greece}}; color:white;" |'''2'''||5.00||style="background:{{party color|Popular Orthodox Rally}}; color:white;" |'''2'''||3.63||style="background:{{party color|Syriza}}; color:white;" |'''1'''||1.85||–
+|-
+|align=left|[[Western Greece]]|| style="background:{{party color|PASOK}}; color:white;" |'''52.03'''||style="background:{{party color|PASOK}}; color:white;" |'''12'''||32.25||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''7'''||5.91||style="background:{{party color|Communist Party of Greece}}; color:white;" |'''2'''||3.29||style="background:{{party color|Popular Orthodox Rally}}; color:white;" |'''1'''||3.20||style="background:{{party color|Syriza}}; color:white;" |'''1'''||1.74||–
+|-
+|align=left|[[Western Macedonia]]|| style="background:{{party color|PASOK}}; color:white;" |'''42.88'''||style="background:{{party color|PASOK}}; color:white;" |'''6'''||41.35||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''4'''||5.47||–||3.76||–||3.21||–||1.47||–
+|-
+|align=left|Greece|| style="background:{{party color|PASOK}}; color:white;" |'''43.92'''||style="background:{{party color|PASOK}}; color:white;" |'''5'''||33.47||style="background:{{party color|New Democracy (Greece)}}; color:white;" |'''4'''||7.54||style="background:{{party color|Communist Party of Greece}}; color:white;" |'''1'''||5.63||style="background:{{party color|Popular Orthodox Rally}}; color:white;" |'''1'''||4.60||style="background:{{party color|Syriza}}; color:white;" |'''1'''||2.53||–
+|}
+
+===By constituency===
+{|class=wikitable style=text-align:right
+! Constituency !! PASOK<br/>(%) !! ND<br/>(%)||KKE<br/>(%)||LAOS<br/>(%)||SYRIZA<br/>(%)
+|- 
+|align=left|Achaea||'''52.65'''||28.99||6.60||3.64||3.89  
+|-
+|align=left|Aetolia-Akarnania||'''49.45'''||35.73||6.23||3.03||2.82 
+|-
+|align=left|Argolida||42.27||'''42.55'''||4.48||4.16||3.15 
+|-
+|align=left|Arkadia||'''46.46'''||36.54||5.13||4.79||3.76 
+|-
+|align=left|Arta||'''45.14'''||38.99||6.04||2.58||4.67 
+|-
+|align=left|Athens A||'''35.52'''||31.75||9.55||7.59||7.98 
+|-
+|align=left|Athens B||'''40.23'''||26.62||10.84||7.28||7.40
+|-
+|align=left|Attica||'''43.12'''||29.46||8.23||8.23||4.94 
+|-
+|align=left|Boeotia||'''47.35'''||31.08||7.30||6.17||3.90
+|-
+|align=left|Cephalonia||'''41.83'''||33.04||12.25||4.67||3.73 
+|-
+|align=left|Chalkidiki||'''41.02'''||40.47||5.00||5.47||4.05 
+|-
+|align=left|Chania||'''51.11'''||29.73||5.98||3.64||4.37
+|-
+|align=left|Chios||'''49.81'''||33.94||5.38||3.55||3.37
+|-
+|align=left|Corfu||'''43.36'''||32.83||11.96||3.54||4.29
+|-
+|align=left|Corinthia||'''46.80'''||36.03||4.00||5.28||3.77
+|- 
+|align=left|Dodecanese||'''54.93'''||30.74||3.96||4.12||2.71
+|-
+|align=left|Drama||'''41.63'''||41.26||3.82||6.33||3.26
+|-
+|align=left|Elis||'''54.64'''||32.75||4.32||3.08||2.57 
+|-
+|align=left|Euboea||'''48.19'''||31.08||6.72||6.01||3.90
+|-
+|align=left|Evros||'''44.74'''||40.33||3.76||5.92||2.09  
+|-
+|align=left|Evrytania||'''51.20'''||37.56||3.24||2.97||2.27
+|-
+|align=left|Florina||'''44.02'''||41.63||4.62||3.54||2.95
+|-
+|align=left|Grevena||'''46.91'''||36.64||7.31||3.56||2.60
+|-
+|align=left|Imathia||'''43.31'''||37.01||6.91||6.16||3.16 
+|-
+|align=left|Ioannina||'''43.94'''||36.12||7.51||3.50||4.90
+|-
+|align=left|Heraklion||'''62.74'''||23.70||4.44||2.10||3.71
+|-
+|align=left|Karditsa||'''43.31'''||39.83||7.50||4.02||2.88
+|-
+|align=left|Kastoria||34.60||'''50.03'''||4.00||4.46||3.76
+|-
+|align=left|Kavala||'''42.41'''||37.38||6.00||6.01||4.06
+|-
+|align=left|Kilkis||'''40.85'''||39.93||7.26||6.39||2.49
+|-
+|align=left|Kozani||'''44.08'''||39.71||5.76||3.66||3.29
+|-
+|align=left|Laconia||36.47||'''47.26'''||4.80||5.59||2.84
+|-
+|align=left|Larissa||'''40.81'''||36.18||9.46||5.69||3.98
+|-
+|align=left|Lasithi||'''59.37'''||27.51||3.47||2.19||3.84
+|-
+|align=left|Lefkada||'''41.66'''||37.01||10.42||2.37||5.16
+|-
+|align=left|Lesvos||'''42.19'''||31.06||14.10||4.03||4.43
+|-
+|align=left|Magnesia||'''40.39'''||35.55||8.79||5.82||4.66
+|-
+|align=left|Messenia||39.06||'''43.26'''||5.74||5.07||3.62
+|-
+|align=left|Kyklades||'''44.89'''||36.03||5.10||4.19||4.64
+|-
+|align=left|Pella||'''43.04'''||41.48||4.36||5.51||2.52
+|-
+|align=left|Phocis||'''40.22'''||39.73||6.92||5.24||3.58
+|-
+|align=left|Phthiotis||'''43.85'''||40.35||4.92||4.66||2.82
+|-
+|align=left|Pieria||41.37||'''42.27'''||5.29||5.34||2.81
+|-
+|align=left|Piraeus A||'''38.88'''||32.97||8.11||7.56||5.83 
+|-
+|align=left|Piraeus B||'''44.34'''||23.06||12.88||7.58||5.69  
+|-
+|align=left|Preveza||'''42.98'''||38.89||8.04||3.09||3.88
+|-
+|align=left|Rethymno||'''57.91'''||27.41||3.75||3.10||3.90
+|-
+|align=left|Rhodope||'''53.08'''||34.52||2.48||3.61||4.27
+|-
+|align=left|Samos||'''38.34'''||29.72||18.05||3.97||5.13
+|-
+|align=left|Serres||37.10||'''46.77'''||5.02||5.36||2.52
+|-
+|align=left|Thesprotia||'''48.75'''||36.61||4.60||3.06||3.47
+|-
+|align=left|Thessaloniki A||'''39.11'''||30.30||9.53||8.26||5.77
+|-
+|align=left|Thessaloniki B||'''38.23'''||37.62||7.57||7.48||4.08
+|-
+|align=left|Trikala||'''45.14'''||37.63||8.22||3.80||2.54 
+|-
+|align=left|Xanthi||'''58.79'''||26.21||2.75||4.41||4.56
+|-
+|align=left|Zakynthos||'''47.55'''||29.73||11.18||3.64||4.23 
+|}
+
+==Post-election events==
+[[File:Prime Minister of Greece George Papandreou - ceremony for the official handover 2009Oct06.jpg|thumb|right|Former Prime Minister, Kostas Karamanlis and George Papandreou in the ceremony for the official handover at the Maximos Mansion.]]
+*October 4, 2009:  Incumbent Prime Minister and [[New Democracy (Greece)|New Democracy]] party leader [[Kostas Karamanlis]] conceded defeat and stated that he is resigning his offices, and will not stand as candidate at the party convention summoned to elect his successor next month.<ref>{{cite news|author=Paul Anast|publisher=telegraph.co.uk|at=paragraph 2|title=Greece's opposition Socialists resoundingly win snap election |url=https://www.telegraph.co.uk/news/worldnews/europe/greece/6260195/Greeces-opposition-Socialists-resoundingly-win-snap-election.html|access-date=5 October 2009|quote="I am beginning the procedures for an extraordinary congress to elect a new leader..." | location=London | date=2009-10-05}}</ref><ref>{{cite web|author=ELENA BECATOROS |publisher=Yahoo! News |at=paragraph 2 |title=Socialists trounce conservatives in Greek election |url=https://news.yahoo.com/s/ap/20091004/ap_on_re_eu/eu_greece_election |access-date=5 October 2009 |url-status=dead |archive-url=https://web.archive.org/web/20091006025155/http://news.yahoo.com/s/ap/20091004/ap_on_re_eu/eu_greece_election |archive-date=October 6, 2009 }}</ref>  The 33.5% tally marks a historic low for the party since its founding in 1974.<ref name="first">{{cite web|author=ELENA BECATOROS |publisher=Yahoo! News |at=paragraph 2 |title=Socialists trounce conservatives in Greek election |url=https://news.yahoo.com/s/ap/20091004/ap_on_re_eu/eu_greece_election |access-date=5 October 2009 |quote=Humbled by his New Democracy party's worst electoral performance ever |url-status=dead |archive-url=https://web.archive.org/web/20091006025155/http://news.yahoo.com/s/ap/20091004/ap_on_re_eu/eu_greece_election |archive-date=October 6, 2009 }}</ref><ref name="second" >{{cite news|author=Paul Anast|publisher=telegraph.co.uk|at=paragraph 4|title=Greece's opposition Socialists resoundingly win snap election |url=https://www.telegraph.co.uk/news/worldnews/europe/greece/6260195/Greeces-opposition-Socialists-resoundingly-win-snap-election.html|access-date=5 October 2009|quote=The results were the worst for the governing conservative New Democracy party in 30 years. | location=London | date=2009-10-05}}</ref>
+*October 5, 2009:  The Speaker of the outgoing Parliament notified the President of the Republic about the election returns.  Immediately afterwards incumbent Prime Minister Kostas Karamanlis tended his resignation to the President.<ref name="rfi.fr">{{cite web|url=http://www.rfi.fr/actuen/articles/118/article_5359.asp |title=RFI - Socialists hail perfect storm of support, as Papandreou takes over |publisher=Rfi.fr |access-date=2012-05-13}}</ref> [[PASOK]] leader [[George Papandreou (junior)|George Papandreou]] was then summoned by the President and given a mandate to form a [[Cabinet (government)|Cabinet]] as the Prime Minister-designate.<ref>{{cite news|url=https://news.bbc.co.uk/2/hi/europe/8289674.stm|title=Greece's Socialists win snap poll |date=2009-10-05|work=BBC News|access-date=2009-10-06}}</ref> PASOK [[Member of the European Parliament]] [[Stavros Lambrinidis]] said the result was "remarkable".<ref name="rfi.fr"/>
+*October 6, 2009: [[George Papandreou (junior)|George Papandreou]] was sworn in as prime minister at 11 am, and moved into the ''Máximos'' Mansion, the Prime Ministerial office.  The names of the new ministers were announced at 7 pm.<ref>{{cite web|publisher=in.gr|title=Στον Πρόεδρο για την εντολή σχηματισμού κυβέρνησης ο Γ.Παπανδρέου - George Papandreou visits the President to receive a mandate to form a Cabinet|url=http://www.in.gr/news/article.asp?lngEntityID=1060445|access-date=5 October 2009|language=el}}</ref><ref>{{cite news|url=https://www.theguardian.com/world/2009/oct/06/george-papandreou-sworn-greek-pm|title=Papandreou looks to Greek diaspora as he forms new cabinet|date=2009-10-06|work=Guardian|access-date=2009-10-06 | location=London | first=Helena | last=Smith}}</ref>  It became known that George Papandreou had offered the [[Ecologist Greens|EcoGreens]] one of the two positions of Undersecretary for the Environment, but the offer was turned down.
+*October 7, 2009: The new Cabinet was sworn in at 11 AM.  The [[New Democracy (Greece)|New Democracy]] party congress is to convene and elect its new leader at November 7, 2009.
+
+==See also==
+*[[List of members of the Hellenic Parliament, 2009–2012]]
+
+==References==
+{{Reflist}}
+
+==Further reading==
+*{{cite journal |last=Dinas |first=Elias |title=The Greek general election of 2009: PASOK–the third generation |journal=[[West European Politics]] |volume=33 |issue=2 |pages=389–398 | doi = 10.1080/01402380903539037 | date = March 2010 |s2cid=153451489 }}
+* {{cite journal | last= Gemenis | first= Kostas | title= Winning votes and weathering storms: the 2009 European and parliamentary elections in Greece |journal= Representation |volume=46 |issue=3 |pages=353–362 | doi = 10.1080/00344893.2010.499704 | date = September 2010 | s2cid= 155002060 | url= https://ris.utwente.nl/ws/files/6899278/Gemenis10election.pdf }}
+* {{cite journal |last=Kovras |first=Iosif |title=The parliamentary election in Greece, October 2009 |journal=[[Electoral Studies]] |volume=29 |issue=2 |pages=293–296 | doi = 10.1016/j.electstud.2010.01.001 | date = June 2010 }}
+* {{cite journal |last = Pappas |first = Takis S. | title = Winning by default: the Greek election of 2009 | journal = [[South European Society and Politics]] | volume = 15 | issue = 2 | pages = 273–287 | doi = 10.1080/13608746.2010.491964 | date = June 2010 |s2cid = 154590120 }}
+
+==External links==
+*[http://www.thenation.com/blogs/notion/481124/greece_votes_socialist Greece Votes Socialist] by Maria Margaronis, ''[[The Nation]]'', October 5, 2009
+* [http://www.nsd.uib.no/european_election_database/country/greece/ NSD: European Election Database - Greece] {{Webarchive|url=https://web.archive.org/web/20120516150351/http://www.nsd.uib.no/european_election_database/country/greece |date=2012-05-16 }} publishes regional level election data; allows for comparisons of election results, 1990–2009
+
+{{Greek elections}}
+
+[[Category:2009 elections in Greece|Parliamentary]]
+[[Category:2009 in Greek politics]]
+[[Category:Parliamentary elections in Greece]]
+[[Category:October 2009 elections in Europe|Greece]]

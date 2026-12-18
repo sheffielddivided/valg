@@ -1,0 +1,281 @@
+{{short description|none}}
+{{Infobox election
+| country = Greece
+| flag_year = 1970
+| type = parliamentary
+| previous_election = 1964 Greek parliamentary election
+| previous_year = 1964
+| next_election = 1977 Greek parliamentary election
+| next_year = 1977
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 17 November 1974
+| registered = 6,241,066
+| turnout = 79.53% ({{decrease}} 2.18[[Percentage point|pp]])
+| image1 = Bezoek premier Karamanlis van Griekenland Van Agt in gesprek met Karamanlis, Bestanddeelnr 929-6548 (cropped).jpg
+| leader1 = [[Konstantinos Karamanlis]]
+| party1 = New Democracy (Greece)
+| last_election1 = {{nowrap|35.26%, 107 seats{{efn|[[National Radical Union|ERE]]}}}}
+| seats1 = '''220'''
+| seat_change1 = {{increase}} 113
+| popular_vote1 = '''2,669,133'''
+| percentage1 = '''54.37%'''
+| swing1 = {{increase}}19.11 [[Percentage point|pp]]
+
+| image2 = Georgios Mavros MEP portrait.jpg
+| leader2 = [[Georgios Mavros]]
+| party2 = Centre Union – New Forces
+| last_election2 = {{nowrap|52.72%, 171 seats{{efn|[[Centre Union|EK]]}}}}
+| seats2 = 60
+| seat_change2 = {{decrease}} 111
+| popular_vote2 = 1,002,559
+| percentage2 = 20.42%
+| swing2 = {{decrease}}32.30 [[Percentage point|pp]]
+
+| image4 = Andreas Papandreou.jpg
+| leader4 = [[Andreas Papandreou]]
+| party4 = PASOK
+| last_election4 = {{nowrap|–}}
+| seats4 = 12
+| seat_change4 = ''New''
+| popular_vote4 = 666,413
+| percentage4 = 13.58%
+| swing4 = ''New''
+
+| image5 =
+| leader5 = [[Ilias Iliou]]
+| party5 = United Left (Greece)
+| last_election5 = {{nowrap|11.80%, 22 seats{{efn|[[United Democratic Left|EDA]]}}}}
+| seats5 = 8
+| seat_change5 = {{decrease}} 14
+| popular_vote5 = 464,787
+| percentage5 = 9.47%
+| swing5 = {{decrease}}2.33 [[Percentage point|pp]]
+
+| map_image = 1974 Greek Legislative Election Map.svg
+| map_caption = Results by constituency
+| map_size = 350px
+
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election 
+| before_election = [[Konstantinos Karamanlis]]
+| before_party = New Democracy (Greece)
+| after_election = [[Konstantinos Karamanlis]]
+| after_party = New Democracy (Greece)
+}}
+
+Parliamentary elections were held in [[Greece]] on 17 November 1974.<ref name=NS>[[Dieter Nohlen]] & Philip Stöver (2010) ''Elections in Europe: A data handbook'', p830 {{ISBN|978-3-8329-5609-7}}</ref> They were the first after the end of the [[Greek junta|military junta]] of 1967–1974, and took place during the [[metapolitefsi]] era. The winner was [[Konstantinos Karamanlis]] and his newly formed conservative party, [[New Democracy (Greece)|New Democracy]]. Karamanlis had already formed a government of national unity just after the fall of the dictatorship. The second-largest party was the centrist [[Centre Union – New Forces]]. The third party in the Parliament became the newly formed [[PASOK]], a radical socialist party led by [[Andreas Papandreou]], son of the former Prime Minister [[Georgios Papandreou]].
+
+== Electoral system ==
+The members of the [[Hellenic Parliament]] were elected via [[open list]] [[proportional representation]] in 56 multi-member constituencies<!-- based on the prefectures, in addition to 4 constituencies in Athens and 2 in Thessaloniki --> using the [[Hagenbach-Bischoff system]]. <!-- Per Investing in long-run partisan loyalty: Empirical evidence from post-dictatorial Greece (https://www2.aueb.gr/conferences/Crete2019/Papers/Poulima.pdf) : "The allocation of deputies to each electoral district is determined by dividing the number of the eligible voters countrywide by the number of seats in the parliament. This gives a quota of electors per seat (i.e. the number of votes that are required in order to gain a seat in the parliament). In turn, the number of 
+eligible voters in each electoral district is divided by this quota of electors per seat in order to give the number of seats in each electoral district. Then, in order to allocate the seats between the parties, the electoral law LD 65/1974 was establishing a system of three sequent distributions. In the first distribution the number of seats allocated to each party in that district was given by dividing the number of votes of each party -in the different electoral districts- with the electoral quota (i.e. electors per seat) of the relevant district. Then, the seats that were not allocated in the first distribution were held over to the second distribution in which they had right to participate only the parties that received a least 17% of the vote countrywide. Finally, the seats that had still not been allocated –during the second 
+distribution- were distributed in the third distribution".
+See Clogg, R. (1987). Parties and elections in Greece: The search for legitimacy, Duke University Press, 
+Durham, NC -->
+
+Additionally, 5% of seats (in this case, 12) were reserved for "state deputies" nominated by the parties, who neither belonged to a particular constituency nor competed for election. These seats were allocated proportionally between the parties.
+
+==Results==
+{{Election results
+|image=[[File:Hellenic Parliament 1974.svg]]
+|party1=[[New Democracy (Greece)|New Democracy]]|votes1=2669133|seats1=220
+|party2=[[Centre Union – New Forces]]|votes2=1002559|seats2=60
+|party3=[[PASOK|Panhellenic Socialist Movement]]|votes3=666413|seats3=12
+|party4=[[United Left (Greece)|United Left]]|votes4=464787|seats4=8
+|party5=[[National Democratic Union (Greece)|National Democratic Union]]|votes5=52768|seats5=0
+|party6=[[Democratic Centre Union (Greece)|Democratic Centre Union]]|votes6=8509|seats6=0
+|party7=[[Revolutionary Communist Movement of Greece|Revolutionary Communist Movement]]|votes7=1539|seats7=0
+|party8=Liberal Democratic Union–[[Socialist Party of Greece|Socialist Party]]|votes8=975|seats8=0
+|party9=Independents|votes9=42291|seats9=0
+|invalid=54584
+|total_sc=0
+|electorate=6241066
+|source=Nohlen & Stöver
+}}
+
+===By constituency===
+{| class="wikitable sortable"  style="text-align:center"
+!! rowspan="2" style="width:120px"|Constituency!! colspan="2"|ND{{efn|Compared to ERE}}!! colspan="2"|EK-ND{{efn|Compared to EK}}!! colspan="2"|PASOK!! colspan="2"|EA{{efn|Compared to EDA}}
+|-
+!%!!±!!%!!±!!%!!±!!%!!±
+|-
+| align="left"| Achaea || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''52.01'''||{{increase}} 19.37 || 14.29||{{decrease}} 43.55 || 24.81||''New'' || 8.13||{{decrease}} 1.37
+|-
+| align="left"| Aetolia-Akarnania || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''59.88'''||{{increase}} 22.50 || 15.52||{{decrease}} 37.48 || 15.83||''New'' || 7.02||{{decrease}} 2.59
+|-
+| align="left"| Argolis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''68.03'''||{{increase}} 18.84 || 12.91||{{decrease}} 37.80 || 15.63||''New'' || 1.93||''New''
+|-
+| align="left"| Arkadia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''65.15'''||{{increase}} 17.14 || 21.93||{{decrease}} 30.04 || 9.42||''New'' || 2.69||''New''
+|-
+| align="left"| Arta || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''64.70'''||{{increase}} 9.57 || 11.86||{{decrease}} 38.00 || 15.38||''New'' || 4.85||''New''
+|-
+| align="left"| Athens A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''54.02'''||{{increase}} 17.21 || 20.11||{{decrease}} 25.97 || 11.68||''New'' || 12.73||{{decrease}} 4.25
+|-
+| align="left"| Athens B || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.58'''||{{increase}} 19.67 || 21.27||{{decrease}} 27.08 || 13.17||''New'' || 17.82||{{decrease}} 6.62
+|-
+| align="left"| Attica || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''62.67'''||{{increase}} 26.36 || 17.28||{{decrease}} 37.53 || 11.94||''New'' || 7.08||{{decrease}} 1.78
+|-
+| align="left"| Boeotia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''59.81'''||{{increase}} 30.18 || 15.41||{{decrease}} 54.90 || 15.57||''New'' || 6.20||''New''
+|-
+| align="left"| Cephalonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''57.54'''||{{increase}} 21.37 || 22.18||{{decrease}} 41.40 || 7.75||''New'' || 12.12||''New''
+|-
+| align="left"| Chalkidiki || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''66.49'''||{{increase}} 21.28 || 16.46||{{decrease}} 38.32 || 12.10||''New'' || 4.44||''New''
+|-
+| align="left"| Chania || 15.26||{{increase}} 6.68 || style="background:{{party color|Centre Union}};"| '''37.91'''||{{decrease}} 38.69 || 18.11||''New'' || 9.50||{{decrease}} 5.30
+|-
+| align="left"| Chios || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''53.19'''||{{increase}} 19.06 || 29.28||{{decrease}} 36.57 || 10.89||''New'' || 5.98||''New''
+|-
+| align="left"| Corfu || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''48.27'''||{{increase}} 9.80 || 18.66||{{decrease}} 26.69 || 22.49||''New'' || 10.09||{{decrease}} 6.06
+|-
+| align="left"| Corinthia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''63.78'''||{{increase}} 17.57 || 14.42||{{decrease}} 39.36 || 17.96||''New'' || 2.87||''New''
+|- 
+| align="left"| Cyclades || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''62.91'''||{{increase}} 9.32 || 23.81||{{decrease}} 22.51 || 10.44||''New'' || 2.01||''New''
+|-
+| align="left"| Dodecanese || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.35'''||{{increase}} 13.61 || 16.98||{{decrease}} 51.27 || 21.01||''New'' || 2.39||''New''
+|-
+| align="left"| Drama || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''58.57'''||{{increase}} 18.46 || 15.67||{{decrease}} 36.34 || 17.88||''New'' || 4.51||{{decrease}} 3.35
+|-
+| align="left"| Elis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''53.23'''||{{increase}} 22.41 || 27.81||{{decrease}} 41.36 || 14.78||''New'' || 2.60||''New''
+|-
+| align="left"| Euboea || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''58.62'''||{{increase}} 19.35 || 21.91||{{decrease}} 32.47 || 14.19||''New'' || 4.57||{{decrease}} 1.67
+|-
+| align="left"| Evros || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''63.97'''||{{increase}} 22.05 || 19.06||{{decrease}} 29.26 || 11.51||''New'' || 4.15||{{decrease}} 5.41
+|-
+| align="left"| Evrytania || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''64.28'''||{{increase}} 23.19 || 20.73||{{decrease}} 38.17 || 13.14||''New'' || 1.84||''New''
+|-
+| align="left"| Florina || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''70.63'''||{{increase}} 20.46 || 18.51||{{decrease}} 24.94 || 5.97||''New'' || 4.04||''New''
+|-
+| align="left"| Grevena || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''59.31'''||{{increase}} 18.21 || 21.40||{{decrease}} 26.82 || 13.47||''New'' || 5.39||{{decrease}} 4.94
+|-
+| align="left"| Heraklion || 26.25||{{increase}} 10.54 || style="background:{{party color|Centre Union}};"| '''38.74'''||{{decrease}} 35.35 || 27.80||''New'' || 6.97||{{decrease}} 3.22
+|-
+| align="left"| Imathia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''54.92'''||{{increase}} 24.15 || 20.64||{{decrease}} 33.18 || 15.63||''New'' || 8.35||{{decrease}} 7.04
+|-
+| align="left"| Ioannina || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''62.02'''||{{increase}} 25.33 || 19.94||{{decrease}} 27.31 || 9.63||''New'' || 7.74||{{decrease}} 5.31
+|-
+| align="left"| Karditsa || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''52.55'''||{{increase}} 18.42 || 18.99||{{decrease}} 35.21 || 13.26||''New'' || 8.59||{{decrease}} 3.07
+|-
+| align="left"| Kastoria || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''63.39'''||{{increase}} 9.11 || 22.07||{{decrease}} 23.64 || 4.66||''New'' || 1.64||''New''
+|-
+| align="left"| Kavala || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''56.99'''||{{increase}} 24.72 || 17.97||{{decrease}} 32.01 || 11.54||''New'' || 11.63||{{decrease}} 6.11
+|-
+| align="left"| Kilkis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''57.28'''||{{increase}} 16.24 || 15.62||{{decrease}} 25.20 || 12.09||''New'' || 10.46||{{decrease}} 7.66
+|-
+| align="left"| Kozani || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''62.32'''||{{increase}} 19.13 || 19.00||{{decrease}} 27.00 || 12.15||''New'' || 5.52||{{decrease}} 4.83
+|-
+| align="left"| Laconia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''76.04'''||{{increase}} 12.14 || 12.92||{{decrease}} 23.16 || 7.06||''New'' || 3.04||''New''
+|-
+| align="left"| Larissa || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''53.66'''||{{increase}} 25.78 || 20.35||{{decrease}} 32.40 || 13.37||''New'' || 11.88||{{decrease}} 7.47
+|-
+| align="left"| Lasithi || 30.25||{{increase}} 16.68 || style="background:{{party color|Centre Union}};"| '''45.99'''||{{decrease}} 40.43 || 20.40||''New'' || 2.13||''New''
+|-
+| align="left"| Lefkada || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.96'''||{{increase}} 12.91 || 18.22||{{decrease}} 13.30 || 6.68||''New'' || 27.14||{{decrease}} 7.28
+|-
+| align="left"| Lesbos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.88'''||{{increase}} 26.89 || 16.77||{{decrease}} 32.67 || 15.14||''New'' || 24.54||{{decrease}} 5.03
+|-
+| align="left"| Magnesia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''51.45'''||{{increase}} 23.96 || 25.22||{{decrease}} 28.28 || 8.49||''New'' || 14.82||{{decrease}} 4.17
+|-
+| align="left"| Messenia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''62.56'''||{{increase}} 12.74 || 17.30||{{decrease}} 26.92 || 13.54||''New'' || 4.44||{{decrease}} 1.51
+|-
+| align="left"| Pella || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''60.57'''||{{increase}} 25.56 || 16.26||{{decrease}} 39.81 || 17.00||''New'' || 4.78||{{decrease}} 4.13
+|-
+| align="left"| Phocis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''66.43'''||{{increase}} 22.52 || 18.61||{{decrease}} 37.47 || 8.49||''New'' || 3.79||''New''
+|-
+| align="left"| Phthiotis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''65.54'''||{{increase}} 22.21 || 20.63||{{decrease}} 35.93 || 7.76||''New'' || 4.53||''New''
+|-
+| align="left"| Pieria || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''63.02'''||{{increase}} 23.51 || 17.34||{{decrease}} 33.03 || 11.73||''New'' || 6.98||{{decrease}} 3.13
+|-
+| align="left"| Piraeus A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''54.29'''||{{increase}} 18.99 || 19.52||{{decrease}} 28.52 || 12.90||''New'' || 12.26||{{decrease}} 4.28
+|-
+| align="left"| Piraeus B || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.64'''||{{increase}} 22.45 || 24.10||{{decrease}} 24.54 || 12.38||''New'' || 23.14||{{decrease}} 10.69
+|-
+| align="left"| Preveza || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''58.97'''||{{increase}} 19.24 || 16.38||{{decrease}} 43.88 || 17.12||''New'' || 5.01||''New''
+|-
+| align="left"| Rethymno || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.19'''||{{increase}} 20.98 || 18.64||{{decrease}} 67.14 || 20.52||''New'' || 3.08||''New''
+|-
+| align="left"| Rhodope || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.70'''||{{decrease}} 5.87 || 39.34||{{decrease}} 10.08 || 7.61||''New'' || 1.62||''New''
+|-
+| align="left"| Samos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''51.22'''||{{increase}} 9.14 || 24.51||{{decrease}} 12.05 || 7.21||''New'' || 16.37||{{decrease}} 4.97
+|-
+| align="left"| Serres || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''66.77'''||{{increase}} 24.53 || 13.30||{{decrease}} 31.64 || 12.19||''New'' || 7.37||{{decrease}} 5.43
+|-
+| align="left"| Thesprotia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''61.66'''||{{increase}} 25.13 || 21.67||{{decrease}} 41.79 || 14.20||''New'' || 2.15||{{decrease}} 1.37
+|-
+| align="left"| Thessaloniki A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''54.50'''||{{increase}} 23.14 || 17.32||{{decrease}} 26.52 || 10.92||''New'' || 15.87||{{decrease}} 8.89
+|-
+| align="left"| Thessaloniki B || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''56.94'''||{{increase}} 21.29 || 15.37||{{decrease}} 31.18 || 14.93||''New'' || 11.83||{{decrease}} 5.95
+|-
+| align="left"| Trikala || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''53.82'''||{{increase}} 24.95 || 21.20||{{decrease}} 34.89 || 11.18||''New'' || 9.62||{{decrease}} 5.41
+|-
+| align="left"| Xanthi || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''52.57'''||{{increase}} 17.19 || 23.64||{{decrease}} 37.22 || 8.23||''New'' || 1.95||''New''
+|-
+| align="left"| Zakynthos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''53.14'''||{{increase}} 10.80 || 33.05||{{decrease}} 24.60 || 4.85||''New'' || 7.87||''New''
+|}
+
+===Seat allocation with the current system===
+The seat allocation for the 1974 election was done using the 1974-1985 system, which was notorious for greatly favouring only parties that had received more than 17% of the public vote. As a result, PASOK and EA received only 12 and 8 seats, despite receiving 13.5% and 9.5% of the public vote respectively. The seat allocation by region using the system used from 2007 onwards is presented below.
+
+{| class="wikitable sortable"  style="text-align:center"
+!! rowspan="2" style="width:120px"|Region!! colspan="2"|ND!! colspan="2"|EK-ND !! colspan="2"|PASOK!! colspan="2"|EA
+|-
+!S!!±!!S!!±!!S!!±!!S!!±
+|-
+| align="left"| Attica || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39'''||{{decrease}} 4 || style="background:{{party color|Centre Union}};"| '''14'''||{{decrease}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''8'''||{{increase}} 2 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''11'''||{{increase}} 4
+|-
+| align="left"| Central Greece || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''14'''||{{decrease}} 3 || style="background:{{party color|Centre Union}};"| '''4'''||{{increase}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''2'''||{{increase}} 2 ||–||{{steady}} 0
+|-
+| align="left"| Central Macedonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''29'''||{{decrease}} 7 || style="background:{{party color|Centre Union}};"| '''7'''||{{increase}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{increase}} 3 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''4'''||{{increase}} 3
+|-
+| align="left"| Crete || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''6'''||{{steady}} 0 || style="background:{{party color|Centre Union}};"| '''4'''||{{decrease}} 5 || style="background:{{party color|PASOK}}; color:white;"| '''5'''||{{increase}} 4 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{increase}} 1
+|-
+| align="left"| Eastern Macedonia and Thrace || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''14'''||{{decrease}} 1 || style="background:{{party color|Centre Union}};"| '''3'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{increase}} 1 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{increase}} 1
+|-
+| align="left"| Epirus || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''8'''||{{decrease}} 3 || style="background:{{party color|Centre Union}};"| '''2'''||{{increase}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''2'''||{{increase}} 2 ||–||{{steady}} 0
+|-
+| align="left"| Ionian Islands || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''4'''||{{decrease}} 3 || style="background:{{party color|Centre Union}};"| '''2'''||{{increase}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{increase}} 1 ||–||{{steady}} 0
+|-
+| align="left"| North Aegean || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''5'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''2'''||{{increase}} 1 ||–||{{steady}} 0|| style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{increase}} 1
+|-
+| align="left"| Peloponnese || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''18'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''2'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''3'''||{{increase}} 3 ||–||{{steady}} 0
+|-
+| align="left"| South Aegean || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''6'''||{{steady}} 0 || style="background:{{party color|Centre Union}};"| '''1'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{increase}} 1 ||–||{{steady}} 0
+|-
+| align="left"| Thessaly || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''16'''||{{decrease}} 1 || style="background:{{party color|Centre Union}};"| '''4'''||{{decrease}} 3 || style="background:{{party color|PASOK}}; color:white;"| '''2'''||{{increase}} 1 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''3'''||{{increase}} 3
+|-
+| align="left"| Western Greece || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''15'''||{{decrease}} 1 || style="background:{{party color|Centre Union}};"| '''3'''||{{decrease}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{increase}} 1 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''2'''||{{increase}} 2
+|-
+| align="left"| Western Macedonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''8'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''2'''||{{increase}} 2 ||–||{{steady}} 0 ||–||{{steady}} 0
+|-
+| align="left"| Greece || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''7'''||{{decrease}} 2 ||style="background:{{party color|Centre Union}};"| '''2'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''2'''||{{increase}} 2 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{increase}} 1
+|- 
+! align="left"| Total || style="background:{{party color|New Democracy (Greece)}}; color:white;"| 189||{{decrease}} 31 || style="background:{{party color|Centre Union}};"| 52||{{decrease}} 8 || style="background:{{party color|PASOK}}; color:white;"| 35||{{increase}} 23 || style="background:{{party color|Communist Party of Greece}}; color:white;"| 24||{{increase}} 16
+|}
+
+==Aftermath==
+These were the priorities of the Karamanlis's government:
+*The adoption of a new constitution
+*The abolition of the monarchy after a free referendum
+*The submission of a new application for Greece to join the European Community.
+
+The new government decided on a [[1974 Greek republic referendum|referendum on retaining the republic]], which was held on 8 December 1974.
+
+In 1975 [[Konstantinos Tsatsos]], a close friend of Karamanlis, was elected [[List of Presidents of Greece|President of the Republic]] by parliament.
+
+==Notes==
+{{noteslist}}
+
+==References==
+{{reflist}}
+
+==Further reading==
+*{{cite journal |last=Tridimas |first=George |title=Referendum and the choice between monarchy and republic in Greece |journal=Constitutional Political Economy |volume=21 |issue=2 |year=2010 |pages=119–144 |doi=10.1007/s10602-009-9078-4 |s2cid=154282086 |url=https://pure.ulster.ac.uk/en/publications/25666133-c850-4915-9423-e030c3929746 }}
+
+{{Greek elections}}
+
+[[Category:Parliamentary elections in Greece]]
+[[Category:1970s in Greek politics]]
+[[Category:1974 elections in Europe|Greece]]
+[[Category:1974 elections in Greece|Parliamentary]]
+[[Category:November 1974 in Europe|Greece]]
+[[Category:Konstantinos Karamanlis]]
+[[Category:Andreas Papandreou]]

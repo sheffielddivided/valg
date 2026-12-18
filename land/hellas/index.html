@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hellas · Parlamentsvalg</title>
+  <meta name="description" content="Valgene til det greske parlamentet 1974–2023: forsterket forholdsvalg, bonusseter til det største partiet, de to valgene i 2023, kart over valgkretsene og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#valget" class="hide-sm">Valget</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Hellas · Parlamentet (Vouli ton Ellinon) 1974–2023 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Bonusseter til den største</h1>
+        <p class="lead muted">Det greske parlamentet har 300 seter. Siden demokratiet kom tilbake i 1974, har valgordningen blitt endret mange ganger, som regel for å gi det største partiet flertall alene. Fram til 2004 skjedde det med «forsterket forholdsvalg», der restmandatene i hovedsak gikk til de store partiene. Siden 2007 får det største partiet bonusseter: 40, så 50, og fra juni 2023 mellom 20 og 50 etter oppslutningen. Resten fordeles forholdsmessig mellom partier over 3 prosent. Studien dekker alle 20 valg fra 1974 til 2023, med valgkretsene i 13 av dem.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Flertall med 40 prosent</h3>
+            <p>I 2019 fikk Nea Dimokratia 39,9 prosent av stemmene og 158 av 300 seter, et rent flertall. 50 av setene var bonus. Uten bonus ville partiet fått 130. Det samme mønsteret går igjen fra 2007: PASOK fikk 160 seter med 43,9 prosent i 2009, og SYRIZA 149 med 36,3 prosent i januar 2015, to seter fra flertall. Gallagher-indeksen har derfor ligget mellom 7 og 13 siden 2007, selv med en sperregrense på bare 3 prosent.</p>
+          </div>
+          <div>
+            <h3>To valg på fem uker i 2023</h3>
+            <p>En valglov kan bare gjelde fra valget etter det neste, med mindre to tredeler av parlamentet stemmer for. SYRIZAs lov fra 2016 fjernet bonusen og gjaldt i mai 2023: ND fikk 40,8 prosent og 146 seter, fem for få. Mitsotakis ba om nyvalg, og i juni gjaldt NDs lov fra 2020 med glidende bonus. Med 40,6 prosent fikk ND 158 seter. Det samme skjedde i 2012 og 1989–1990, da det ikke lot seg danne regjering.</p>
+          </div>
+          <div>
+            <h3>PASOK falt, SYRIZA steg</h3>
+            <p>I 2009 fikk ND og PASOK til sammen 77 prosent. I mai 2012, midt i gjeldskrisen, fikk de 32. PASOK falt fra 43,9 til 13,2 prosent og til 4,7 i januar 2015. SYRIZA gikk fra 4,6 prosent i 2009 til 36,3 og regjeringsmakt i 2015. Sju partier kom inn i mai 2012, blant dem Det gylne daggry med 7 prosent. 19 prosent av stemmene gikk til partier som ikke fikk sete, mest i hele perioden.</p>
+          </div>
+          <div>
+            <h3>1974: 54 prosent ga 73 prosent av setene</h3>
+            <p>Valgloven fra 1974 slapp bare partier med minst 17 prosent inn i andre fordeling av restmandatene. ND fikk 220 seter med 54,4 prosent. PASOK fikk 12 seter med 13,6 prosent og Forent venstre 8 med 9,5. Gallagher-indeksen var 15,8, den høyeste i perioden. PASOK innførte nesten rent forholdsvalg i 1989 og tapte makten. Tre valg på ti måneder fulgte før ND fikk flertall med 150 seter og én fra DIANA.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Ett valg i detalj</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2023 jun.</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Parlamentet</h3><p class="small muted">Til venstre: den faktiske forsamlingen. Til høyre: alle 300 setene fordelt forholdsmessig (Hare, største brøk) mellom partier over 3 prosent, uten bonus. Det er ordningen fra mai 2023 brukt på alle valgene.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til fordelingen uten bonus.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1974–2023</div>
+        <h2 id="tid-tittel">Fra to store partier til mange</h2>
+        <p class="narrow muted">Fra 1981 til 2009 vekslet ND og PASOK om makten, og de to fikk mellom 77 og 87 prosent av stemmene. Skjevheten var minst i 1989 og 1990, da ordningen var nesten rent forholdsmessig. Med bonusen fra 2007 har det største partiet fått 9 til 17 prosentpoeng flere seter enn stemmer. Valgdeltakelsen er regnet mot manntallet, som også omfatter mange som bor i utlandet. Den har falt fra over 80 prosent til 54 prosent i juni 2023. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene, med listene samlet i partier. SYRIZA er vist sammen med forløperne KKE-esoterikou og Synaspismos; i 1989 og 1990 var også KKE med i Synaspismos. PASOK omfatter Demokratisk samling (2015) og KINAL. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1996–2019</div>
+        <h2 id="krets-tittel">Fra ett sete til over førti</h2>
+        <p class="narrow muted">De 288 kretssetene fordeles på 56 valgkretser (59 fra 2019) etter folketallet. Opptil ni kretser har bare ett sete, og der vinner det største partiet alt. Athen B hadde over 40 seter før den ble delt i tre i 2019. Siden 2007 avgjøres partienes seter på landsbasis, og kretsene bestemmer bare hvor representantene kommer fra. En stemme uten sete i kretsen kan derfor telle i landsfordelingen. Tallene per krets kommer fra greske Wikipedia, som bare har de fem største partiene i hver krets. Bare kretser der disse fem fikk alle setene, er med.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <p class="small muted" id="dist-tier-note"></p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Stemmer uten uttelling, <span class="dist-year">2019</span></h3><p class="small muted">Hvert punkt er en valgkrets: antall seter (vannrett) og andelen av stemmene som gikk til partier uten sete i kretsen (loddrett). Den grå kurven er den omtrentlige terskelen, 75 % / (seter + 1).</p></figcaption>
+            <div id="dist-scatter"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Gyldige stemmer per sete, <span class="dist-year">2019</span></h3><p class="small muted">Den stiplede linjen er snittet for kretsene med tall. Setene følger folketallet ved siste folketelling, mens valgdeltakelsen varierer mye, så stemmer per sete er ujevnt.</p></figcaption>
+            <div id="dist-perseat"></div>
+          </figure>
+        </div>
+        <div class="region-grid" id="dist-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1974–2023</div>
+        <h2 id="kart-tittel">Lakonia blått, Kreta grønt og rødt</h2>
+        <p class="narrow muted">Kartet viser andelene i hver valgkrets for 13 av valgene. Lakonia på Peloponnes har vært blant NDs beste kretser i nesten alle valg. Kreta var PASOKs sterkeste område og ble SYRIZAs. Samos og Lesvos er kommunistpartiets beste kretser. PASOK vant 47 av 56 kretser i 1981 og 50 i 2009. SYRIZA vant 42 i 2015, ND 58 av 59 i 2023. Grensene er fra 2019; før det var Athen B og resten av Attika én krets hver.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største parti</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+          </div>
+          <label class="kom-search">Finn valgkrets
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="lv-map" style="aspect-ratio: 1 / 1"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en valgkrets</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Hva bonusen betyr</h2>
+        <p class="narrow muted">Simulatoren fordeler setene på nytt fra landsresultatet, slik det er gjort siden 2007. «Reglene det året» gir de faktiske setene i alle 20 valg; for valgene fra 2007 er de regnet ut med bonus, Hare og største brøk, og stemmer helt. Valgene før 2007 hadde fordeling i flere trinn i kretsene og regionene, som ikke kan gjenskapes fra landstallene, så der vises de faktiske setene. De andre ordningene bruker valgt bonus, metode og sperregrense på alle valgene.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Reglene det året</option>
+                <option value="national">Ingen bonus</option>
+                <option value="b40">40 bonusseter (2007–2009)</option>
+                <option value="b50">50 bonusseter (2012–2019)</option>
+                <option value="sliding">20–50 bonusseter (fra juni 2023)</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="hare">Hare (største brøk)</option>
+                <option value="dhondt">d'Hondt</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+              </select>
+            </label>
+            <label>Sperregrense: <output id="sim-thr-out">3 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="3">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til reglene det året</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1974–2023</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og de faktiske reglene (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Kilde:</strong> Det greske innenriksdepartementets resultatsider (ekloges.ypes.gr) avviser automatiske nedlastinger. Tallene er derfor hentet fra Wikipedia (CC BY-SA), som oppgir departementet som kilde.</li>
+          <li><strong>Landsresultater 1974–2023:</strong> engelske Wikipedias artikler om hvert valg (malen med resultatene): stemmer og seter for alle lister, ugyldige og blanke stemmer og antall i manntallet. Setene summerer seg til 300 i alle valg.</li>
+          <li><strong>Kart:</strong> andelene for de største partiene i hver valgkrets fra tabellene i de engelske artiklene, for 1974–1985 og 2007–2023. For 1989–2004 finnes ingen slike tabeller. «Andre» er resten opp til 100 prosent. © EuroGeographics for de administrative grensene (GISCO, LAU 2024); lokalsamfunnene er slått sammen til valgkretsene fra 2019. Athos er regnet til Chalkidiki.</li>
+          <li><strong>Valgkretser 1996–2019:</strong> greske Wikipedias artikler om hver valgkrets: stemmer, andel og seter for de fem største partiene. Kretser der disse ikke fikk alle setene, er utelatt, og det samme er to krets-år der tallene ikke stemmer med de engelske andelene (Ilia 2009 og september 2015). 12 av kretsartiklene har ingen resultattabell.</li>
+        </ul>
+        <h3>Lister og partier</h3>
+        <ul>
+          <li>Listene er samlet i partier for å følge dem over tid: PASOK med Demokratisk samling (2015), KINAL (2019) og PASOK-KINAL (2023); SYRIZA med KKE-esoterikou (1981–1985) og Synaspismos (1989–2000); Forent venstre (1974) med KKE; Sentrumsunionen (1974) og EDIK. Mindre lister er samlet som «andre».</li>
+          <li>Andelene er regnet av de gyldige stemmene. Valgdeltakelsen er gyldige, ugyldige og blanke stemmer delt på manntallet.</li>
+        </ul>
+        <h3>Valgordningene</h3>
+        <ul>
+          <li><strong>1974–1985:</strong> forsterket forholdsvalg. 288 seter i 56 kretser med kvote, restmandatene i større regioner og på landsbasis, og 12 seter på landslisten (Epikrateias). Til 1981 deltok bare partier med minst 17 prosent i andre fordeling.</li>
+          <li><strong>1989–1990:</strong> nesten rent forholdsvalg med kvote (stemmer / (seter + 1)) i kretsene og restmandater i 13 regioner.</li>
+          <li><strong>1993–2004:</strong> forsterket forholdsvalg med sperregrense på 3 prosent.</li>
+          <li><strong>2007–2019:</strong> setene fordeles på landsbasis mellom partier over 3 prosent med Hare og største brøk. Det største partiet får 40 bonusseter (2007–2009) eller 50 (2012–2019). Deretter fordeles partienes seter på kretsene.</li>
+          <li><strong>Mai 2023:</strong> 300 seter forholdsmessig, uten bonus. <strong>Juni 2023:</strong> bonus på 20 seter ved 25 prosent, ett sete til per halve prosentpoeng over det, og høyst 50 ved 40 prosent.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/hellas.test.mjs</code> kontrollerer at hvert valg har 300 seter, at reglene i <code>valgsystem.js</code> gjenskaper setene for alle partier i valgene fra 2007, bonusen fra 2023, at kartet dekker alle 59 kretsene, og at kretstallene er i samsvar med kretsstørrelsene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Wikipedia (CC BY-SA) etter det greske innenriksdepartementet, © EuroGeographics (GISCO).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="hellas.js"></script>
+</body>
+</html>

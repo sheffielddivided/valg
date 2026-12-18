@@ -125,6 +125,21 @@ export const ADAPTERE = {
       valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
     };
   },
+  300: () => {
+    const D = load("land/hellas/data/hellas.json");
+    return {
+      system: { type: "MIX", seter: 300, kretser: 59, metode: "Hare (største brøk) på landsbasis, glidende bonus til største parti", sperregrense: 3, utjevning: "setene fordeles på landsbasis", effektivTerskel: 3, tekst: "Setene fordeles på landsbasis med Hare og største brøk mellom partier over 3 %. Det største partiet får en bonus på 20 seter ved 25 % av stemmene, ett sete til per halve prosentpoeng og høyst 50 ved 40 %. Partienes seter fordeles deretter på 59 valgkretser." },
+      perioder: [
+        { fra: 1974, til: 1985, type: "PRD", tekst: "Forsterket forholdsvalg: kvote i 56 kretser, restmandatene i flere trinn med fordel for de store partiene" },
+        { fra: 1989, til: 1990, type: "PRD", tekst: "Nesten rent forholdsvalg i 56 kretser med restmandater i 13 regioner" },
+        { fra: 1993, til: 2004, type: "PRD", tekst: "Forsterket forholdsvalg med sperregrense 3 %" },
+        { fra: 2007, til: 2019, type: "MIX", tekst: "Forholdsvalg på landsbasis over 3 % og 40 (2007–2009) eller 50 bonusseter til største parti" },
+        { fra: 2023, til: null, type: "MIX", tekst: "Mai 2023 uten bonus; fra juni 2023 glidende bonus på 20–50 seter" },
+      ],
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
   372: () => {
     const D = load("land/irland/data/irland.json");
     return {

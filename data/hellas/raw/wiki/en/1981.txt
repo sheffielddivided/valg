@@ -1,0 +1,222 @@
+{{Short description|none}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 1977 Greek parliamentary election
+| previous_year = 1977
+| next_election = 1985 Greek parliamentary election
+| next_year = 1985
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 18 October 1981
+| registered = 7,059,778
+| turnout = 81.50% ({{decrease}} 0.39[[Percentage point|pp]])
+| image_size = 130x130px
+| image2 = Георгиос Раллис в Люксембурге (29-06-1981).jpg
+| leader2 = [[Georgios Rallis]]
+| party2 = New Democracy (Greece)
+| leaders_seat2 = 
+| last_election2 = {{nowrap|41.84%, 171 seats}}
+| seats2 = 115
+| seat_change2 = {{decrease}} 56
+| popular_vote2 = 2,034,496
+| percentage2 = 35.88%
+| swing2 = {{decrease}}5.96 [[Percentage point|pp]]
+| image1 = Andreas Papandreou.jpg
+| leader1 = [[Andreas Papandreou]]
+| party1 = PASOK
+| last_election1 = {{nowrap|25.34%, 93 seats}}
+| seats1 = '''172'''
+| seat_change1 = {{increase}} 79
+| popular_vote1 = '''2,726,309'''
+| percentage1 = '''48.07%'''
+| swing1 = {{increase}}22.73 [[Percentage point|pp]]
+| image3 = Charilaos Florakis.JPG
+| leader3 = [[Charilaos Florakis]]
+| party3 = Communist Party of Greece
+| last_election3 = 9.36%, 11 seats
+| seats3 = 13
+| seat_change3 = {{increase}} 2
+| popular_vote3 = 620,302
+| percentage3 = 10.94%
+| swing3 = {{increase}}1.58 [[Percentage point|pp]]
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Georgios Rallis]]
+| before_party = New Democracy (Greece)
+| after_election = [[Andreas Papandreou]]
+| after_party = PASOK
+}}
+
+Parliamentary elections were held in [[Greece]] on Sunday, 18 October 1981.<ref name=NS>[[Dieter Nohlen]] & Philip Stöver (2010) ''Elections in Europe: A data handbook'', p830 {{ISBN|978-3-8329-5609-7}}</ref><ref name=":0">{{Cite journal|last=Clogg|first=Richard|date=1982|title=The greek elections of 1981|url=https://dx.doi.org/10.1016/0261-3794%2882%2990132-9|journal=Electoral Studies|language=en|volume=1|issue=1|pages=95–99|doi=10.1016/0261-3794(82)90132-9|issn=0261-3794|url-access=subscription}}</ref> [[PASOK]], led by [[Andreas Papandreou]], faced [[New Democracy (Greece)|New Democracy]], led by [[Georgios Rallis]]. Papandreou achieved a [[landslide victory]] and PASOK formed the first [[socialist]] government in the history of [[Greece]] (in 1963 Centrists had formed a government under the leadership of [[George Papandreou (senior)|George Papandreou]], Andreas' father, but their party, [[Centre Union]], was not a socialist party but a centrist, [[social-liberal]] one).
+
+Observers had expected a PASOK victory but were surprised by the size of the victory.<ref name=":0" />
+
+185 of the 300 seats were won by PASOK or the [[Communist Party of Greece|Communist Party]]: both openly [[euroscepticism|eurosceptic]]. This was the high point of Greek euroscepticism, coming just months after [[1981 enlargement of the European Communities|the country's accession]] to the [[European Communities]].<ref>{{cite journal |last = Verney |first = Susannah | title = An exceptional case? Party and popular Euroscepticism in Greece, 1959–2009 | journal = South European Society and Politics | volume = 16 | issue = 1 | pages = 51–79 | doi = 10.1080/13608746.2010.538960 | date = March 2011 |s2cid = 154573367 }}</ref>
+
+==Results==
+{{Election results
+|image=[[File:Greek legislative election 1981.svg]]
+|party1=[[PASOK]]|votes1=2726309|seats1=172|sc1=+79
+|party2=[[New Democracy (Greece)|New Democracy]]|votes2=2034496|seats2=115|sc2=–56
+|party3=[[Communist Party of Greece]]|votes3=620302|seats3=13|sc3=+2
+|party4=[[Progressive Party (Greece)|Progressive Party]]|votes4=95799|seats4=0|sc4=New
+|party5=[[Communist Party of Greece (Interior)]]|votes5=76404|seats5=0|sc5=New
+|party6=[[Party of Democratic Socialism (Greece)|KODISO]]–[[Peasants and Workers Party|KAE]]|votes6=40126|seats6=0|sc6=New
+|party7=[[Union of the Democratic Centre (Greece)|Union of the Democratic Centre]]|votes7=22763|seats7=0|sc7=–16
+|party8=[[Liberal Party (Greece, modern)|Liberal Party]]|votes8=20645|seats8=0|sc8=New
+|party9=[[Christian Democracy (Greece)|Christian Democracy]]|votes9=8638|seats9=0|sc9=New
+|party10=For a Revolutionary Left|votes10=6595|seats10=0|sc10=New
+|party11=[[Revolutionary Communist Movement of Greece|EKKE]] – [[Marxist–Leninist Communist Party of Greece|M-L KKE]]|votes11=4700|seats11=0|sc11=0
+|party12=[[Workers Revolutionary Party (Greece)|International Workers' Union – Trotskyists]]|votes12=1646|seats12=0|sc12=0
+|party13=Democratic Social Party|votes13=1100|seats13=0|sc13=New
+|party14=Byzantine National Organisation|votes14=407|seats14=0|sc14=New
+|party15=Olympic Democracy|votes15=95|seats15=0|sc15=0
+|party16=Hellenic Universal Olympic Democracy|votes16=5|seats16=0|sc16=New
+|party17=National Refugee Party of Greece "Kimon"|votes17=2|seats17=0|sc17=New
+|party18=Independents|votes18=11025|seats18=0|sc18=0
+|invalid=82421
+|total_sc=0
+|electorate=7059778
+|source=Nohlen & Stöver
+}}
+
+===By constituency===
+{| class="wikitable sortable"  style="text-align:center"
+!! rowspan="2" style="width:120px"|Constituency!! colspan="2"|PASOK!! colspan="2"|ND!! colspan="2"|KKE!! colspan="2"|KP!! colspan="2"|KKE-ES{{efn|Compared to Alliance}}
+|-
+!%!!±!!%!!±!!%!!±!!%!!±!!%!!±
+|-
+| align="left"| Achaea || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''55.92'''||{{increase}} 18.66 || 30.62||{{decrease}} 9.38 || 9.19||{{increase}} 1.05 || 1.81||''New'' || 1.04||{{decrease}} 0.98
+|-
+| align="left"| Aetolia-Akarnania || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.33'''||{{increase}} 22.17 || 39.90||{{decrease}} 9.34 || 9.31||{{increase}} 1.73 || 1.07||''New'' || 0.65||{{decrease}} 0.60
+|-
+| align="left"| Argolis || 44.53||{{increase}} 19.03 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.83'''||{{increase}} 0.82 || 5.29||{{increase}} 1.84 || 1.79||''New'' || 0.69||{{decrease}} 0.30
+|-
+| align="left"| Arkadia || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.91'''||{{increase}} 23.46 || 42.90||{{decrease}} 5.84 || 7.45||{{increase}} 2.42 || 3.32||''New'' || 0.77||{{decrease}} 0.34
+|-
+| align="left"| Arta || 42.41||{{increase}} 14.50 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.52'''||{{increase}} 7.20 || 9.26||{{increase}} 2.40|| 0.72||''New'' || 0.76||{{decrease}} 0.43
+|-
+| align="left"| Athens A || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.44'''||{{increase}} 21.86 || 34.42||{{decrease}} 8.41 || 12.63||{{increase}} 1.12 || 2.12||''New'' || 3.26||{{decrease}} 2.74
+|-
+| align="left"| Athens B || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.73'''||{{increase}} 21.15 || 26.36||{{decrease}} 9.78 || 18.04||{{increase}} 1.95 || 1.51||''New'' || 2.75||{{decrease}} 2.43
+|-
+| align="left"| Attica || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''49.58'''||{{increase}} 21.51 || 34.85||{{decrease}} 10.25 || 10.73||{{increase}} 3.11 || 1.08||''New'' || 0.87||{{decrease}} 0.93
+|-
+| align="left"| Boeotia || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''52.86'''||{{increase}} 21.90 || 35.05||{{decrease}} 4.35 || 9.16||{{increase}} 1.79 || 1.09||''New'' || 1.07||{{decrease}} 0.64
+|-
+| align="left"| Cephalonia || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''42.56'''||{{increase}} 18.51 || 32.96||{{decrease}} 6.71 || 17.32||{{increase}} 4.26 || 0.58||''New'' || 1.21||{{decrease}} 0.91
+|-
+| align="left"| Chalkidiki || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.97'''||{{increase}} 20.66 || 45.85||{{decrease}} 6.97 || 5.50||{{increase}} 1.34 || 0.87||''New'' || 0.81||{{decrease}} 0.86
+|-
+| align="left"| Chania || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''55.26'''||{{increase}} 31.82 || 25.11||{{increase}} 9.10 || 11.96||{{increase}} 1.29 || 0.31||''New'' || 0.80||{{decrease}} 1.18
+|-
+| align="left"| Chios || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.97'''||{{increase}} 33.30 || 42.68||{{decrease}} 5.08 || 6.18||{{increase}} 0.78 || 0.52||''New'' || 1.01||{{decrease}} 1.13
+|-
+| align="left"| Corfu || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''50.78'''||{{increase}} 18.71 || 34.04||{{decrease}} 1.40 || 11.62||{{increase}} 1.59 || 0.30||''New'' || 1.45||{{decrease}} 1.42
+|-
+| align="left"| Corinthia || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''50.91'''||{{increase}} 21.05 || 40.31||{{decrease}} 6.78 || 4.61||{{increase}} 0.73 || 2.38||''New'' || 0.76||{{decrease}} 0.73
+|- 
+| align="left"| Cyclades || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''47.02'''||{{increase}} 24.10 || 45.75||{{decrease}} 9.20 || 4.56||{{increase}} 1.11 || 1.10||''New'' || 0.67||{{decrease}} 1.71
+|-
+| align="left"| Dodecanese || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''58.19'''||{{increase}} 30.48 || 30.29||{{decrease}} 11.03 || 4.89||{{increase}} 2.17 || 0.48||''New'' || 0.80||{{decrease}} 0.35
+|-
+| align="left"| Drama || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.47'''||{{increase}} 21.19 || 43.74||{{increase}} 4.08 || 4.51||{{increase}} 0.91 || 0.88||''New'' || 0.74||{{decrease}} 0.77
+|-
+| align="left"| Elis || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''52.20'''||{{increase}} 21.20 || 40.44||{{increase}} 5.20 || 5.71||{{increase}} 2.01 || 0.43||''New'' || 0.52||{{decrease}} 0.43
+|-
+| align="left"| Euboea || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''55.05'''||{{increase}} 27.37 || 32.07||{{decrease}} 10.65 || 7.50||{{increase}} 2.22 || 1.78||''New'' || 0.63||{{decrease}} 0.32
+|-
+| align="left"| Evros || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.82'''||{{increase}} 24.06 || 40.85||{{decrease}} 13.88 || 5.38||{{increase}} 1.68 || 6.03||''New'' || 0.73||{{decrease}} 0.97
+|-
+| align="left"| Evrytania || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''53.16'''||{{increase}} 24.72 || 41.23||{{decrease}} 5.20 || 4.23||{{increase}} 1.18 || 0.70||''New'' || 0.36||{{decrease}} 0.19
+|-
+| align="left"| Florina || 39.51||{{increase}} 23.89 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''48.69'''||{{increase}} 1.66 || 6.63||{{increase}} 1.83 || 3.81||''New'' || 0.63||{{decrease}} 0.30
+|-
+| align="left"| Grevena || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''47.92'''||{{increase}} 29.83 || 34.17||{{increase}} 1.73 || 12.31||{{increase}} 4.26 || 3.72||''New'' || 0.96||{{decrease}} 0.06
+|-
+| align="left"| Heraklion || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''65.90'''||{{increase}} 30.54 || 19.20||{{decrease}} 5.70 || 8.46||{{increase}} 1.23 || 0.16||''New'' || 0.84||{{decrease}} 1.31
+|-
+| align="left"| Imathia || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''50.23'''||{{increase}} 19.61 || 36.06||{{decrease}} 7.28 || 10.21||{{increase}} 1.76 || 1.63||''New'' || 0.84||{{decrease}} 1.19
+|-
+| align="left"| Ioannina || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.81'''||{{increase}} 21.03 || 39.88||{{decrease}} 6.38 || 11.68||{{increase}} 3.57 || 0.76||''New'' || 1.13||{{decrease}} 1.38
+|-
+| align="left"| Karditsa || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''43.85'''||{{increase}} 17.29 || 40.97||{{increase}} 4.45 || 12.14||{{increase}} 1.18 || 1.45||''New'' || 0.75||{{decrease}} 0.26
+|-
+| align="left"| Kastoria || 39.78||{{increase}} 20.29 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''52.36'''||{{increase}} 8.15 || 4.18||{{increase}} 1.36 || 1.01||''New'' || 0.64||{{decrease}} 0.38
+|-
+| align="left"| Kavala || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.58'''||{{increase}} 25.28 || 38.86||{{decrease}} 11.64 || 8.81||{{increase}} 1.37 || 1.08||''New'' || 1.04||{{decrease}} 2.79
+|-
+| align="left"| Kilkis || 40.66||{{increase}} 17.05 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.85'''||{{decrease}} 1.13 || 11.21||{{increase}} 1.01 || 4.43||''New'' || 0.88||{{decrease}} 0.79
+|-
+| align="left"| Kozani || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.09'''||{{increase}} 21.39 || 44.11||{{decrease}} 5.71 || 7.46||{{increase}} 1.86 || 1.44||''New'' || 0.82||{{decrease}} 0.95
+|-
+| align="left"| Laconia || 34.32||{{increase}} 18.09 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''53.80'''||{{decrease}} 1.20 || 5.50||{{increase}} 1.33 || 4.77||''New'' || 0.58||{{decrease}} 0.30
+|-
+| align="left"| Larissa || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.06'''||{{increase}} 22.75 || 36.20||{{decrease}} 0.70 || 15.30||{{increase}} 0.24 || 1.45||''New'' || 1.02||{{decrease}} 1.29
+|-
+| align="left"| Lasithi || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''63.24'''||{{increase}} 37.06 || 29.25||{{decrease}} 0.36 || 5.74||{{increase}} 1.55 || colspan="2" style="background:#aaaaaa;"| || 0.42||{{decrease}} 0.25
+|-
+| align="left"| Lefkada || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''39.86'''||{{increase}} 23.28 || 37.59||{{increase}} 5.70 || 19.04||{{increase}} 0.99 || 0.42||''New'' || 2.22||{{decrease}} 2.30
+|-
+| align="left"| Lesbos || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''39.90'''||{{increase}} 19.11 || 31.39||{{decrease}} 11.38 || 26.04||{{increase}} 1.67 || 0.57||''New'' || 1.43||{{decrease}} 0.77
+|-
+| align="left"| Magnesia || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''46.39'''||{{increase}} 26.85 || 35.27||{{decrease}} 7.15 || 14.48||{{decrease}} 0.04 || 1.00||''New'' || 1.23||{{decrease}} 2.09
+|-
+| align="left"| Messenia || 42.11||{{increase}} 18.74 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.80'''||{{increase}} 1.37 || 8.20||{{increase}} 2.12 || 2.79||''New'' || 0.61||{{decrease}} 0.25
+|-
+| align="left"| Pella || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''50.69'''||{{increase}} 19.51 || 39.42||{{decrease}} 4.79 || 6.10||{{increase}} 1.54 || 2.18||''New'' || 0.62||{{decrease}} 0.74
+|-
+| align="left"| Phocis || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''46.30'''||{{increase}} 22.34 || 43.23||{{decrease}} 11.65 || 6.54||{{increase}} 1.64 || 2.31||''New'' || 0.64||{{decrease}} 0.38
+|-
+| align="left"| Phthiotis || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.34'''||{{increase}} 25.66 || 39.89||{{decrease}} 4.08 || 7.44||{{increase}} 1.70 || 2.95||''New'' || 0.76||{{decrease}} 0.35
+|-
+| align="left"| Pieria || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.06'''||{{increase}} 24.25 || 40.79||{{decrease}} 3.25 || 7.71||{{increase}} 1.15 || 2.19||''New'' || 0.78||{{decrease}} 1.12
+|-
+| align="left"| Piraeus A || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.17'''||{{increase}} 24.30 || 34.17||{{decrease}} 9.76 || 12.20||{{increase}} 1.16 || 1.15||''New'' || 1.92||{{decrease}} 2.28
+|-
+| align="left"| Piraeus B || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''51.16'''||{{increase}} 24.69 || 23.09||{{decrease}} 9.32 || 21.28||{{increase}} 1.94 || 0.60||''New'' || 2.09||{{decrease}} 3.09
+|-
+| align="left"| Preveza || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''46.18'''||{{increase}} 11.81 || 41.13||{{decrease}} 3.08 || 10.30||{{increase}} 2.85 || 1.15||''New'' || 0.91||{{decrease}} 0.30
+|-
+| align="left"| Rethymno || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''51.15'''||{{increase}} 26.87 || 24.67||{{decrease}} 4.82 || 5.58||{{increase}} 1.01 || colspan="2" style="background:#aaaaaa;"| || 0.59||{{decrease}} 0.27
+|-
+| align="left"| Rhodope || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''50.83'''||{{increase}} 34.15 || 39.86||{{increase}} 4.13 || 4.11||{{increase}} 1.62 || 2.08||''New'' || 0.52||{{decrease}} 0.26
+|-
+| align="left"| Samos || 33.79||{{increase}} 22.91 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.21'''||{{decrease}} 2.18 || 21.12||{{increase}} 3.54 || colspan="2" style="background:#aaaaaa;"| || 2.50||{{decrease}} 0.57
+|-
+| align="left"| Serres || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.30'''||{{increase}} 22.20 || 44.05||{{decrease}} 8.50 || 7.54||{{increase}} 0.64 || 1.29||''New'' || 0.72||{{decrease}} 1.10
+|-
+| align="left"| Thesprotia || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''55.68'''||{{increase}} 25.13 || 34.76||{{increase}} 0.66 || 7.27||{{increase}} 2.72 || 0.92||''New'' || 0.91||{{increase}} 0.16
+|-
+| align="left"| Thessaloniki A || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''47.63'''||{{increase}} 25.51 || 32.82||{{decrease}} 12.98 || 13.10||{{increase}} 1.12 || 2.05||''New'' || 2.08||{{decrease}} 3.43
+|-
+| align="left"| Thessaloniki B || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''46.75'''||{{increase}} 19.20 || 38.56||{{decrease}} 7.63 || 10.53||{{increase}} 0.52 || 2.03||''New'' || 0.83||{{decrease}} 1.20
+|-
+| align="left"| Trikala || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.02'''||{{increase}} 25.68 || 35.04||{{decrease}} 2.14 || 13.73||{{increase}} 1.63 || 1.73||''New'' || 0.85||{{decrease}} 0.28
+|-
+| align="left"| Xanthi || 34.84||{{increase}} 12.39 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.82'''||{{decrease}} 7.04 || 2.78||{{increase}} 0.71 || 8.24||''New'' || 0.73||{{decrease}} 0.30
+|-
+| align="left"| Zakynthos || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''43.12'''||{{increase}} 22.73 || 37.09||{{increase}} 0.76 || 15.83||{{increase}} 0.04 || 1.90||''New'' || 1.40||{{decrease}} 0.60
+|}
+
+==Aftermath==
+Papandreou's new government introduced several reforms in the wake of its victory (legalization of civil wedding, new family law, nationalization of certain private companies, etc.).
+
+The main opposition party, New Democracy, faced serious internal conflicts. [[Georgios Rallis]] was forced to resign after the defeat, and he was succeeded by [[Evangelos Averoff]], former minister under Karamanlis' governments. In 1984, Averof resigned because of health problems, and [[Konstantinos Mitsotakis]] became the new leader of New Democracy. Noteworthy, Mitsotakis and Papandreou were both centrists before 1967 and they belonged to the same party, George Papandreou's [[Center Union]]. Nevertheless, they were strong opponents, and they never liked each other. Papandreou was calling Mitsotakis "a defector, an [[Iouliana|apostate]]", because in 1965 he defected from the ruling Center Union and participated in a new government pleasing to [[Constantine II of Greece|Constantine II]], who had just accepted George Papandreou's resignation after a serious disagreement between the King and the prime minister.
+
+== Notes ==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Greek elections}}
+
+[[Category:1981 elections in Greece|Parliamentary]]
+[[Category:1981 elections in Europe|Greece]]
+[[Category:Parliamentary elections in Greece]]
+[[Category:1980s in Greek politics]]
+[[Category:October 1981 in Europe|Greece]]
+[[Category:Andreas Papandreou]]
+[[Category:Konstantinos Mitsotakis]]

@@ -1,0 +1,428 @@
+{{Short description|none}}
+{{Use dmy dates|date=April 2024}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = May 2012 Greek parliamentary election
+| previous_year = {{nowrap|May 2012}}
+| next_election = January 2015 Greek parliamentary election
+| next_year = {{nowrap|Jan 2015}}
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| opinion_polls = Opinion polling for the June 2012 Greek parliamentary election
+| registered = 9,947,876
+| turnout = 62.49% ({{decrease}} 2.63[[Percentage point|pp]])
+| election_date = 17 June 2012
+| image1 = {{CSS image crop|Image =Antonis Samaras October 2014.jpg|bSize = 103|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader1 = [[Antonis Samaras]]
+| party1 = New Democracy (Greece)
+| last_election1 = 18.85%, 108 seats
+| seats1 = '''129'''
+| seat_change1 = {{increase}} 21
+| popular_vote1 = '''1,825,497'''
+| percentage1 = '''29.66%'''
+| swing1 = {{increase}} 10.81[[Percentage point|pp]]
+| image2 = {{CSS image crop|Image =Alexis Tsipras die 16 Ianuarii 2012.jpg |bSize = 103|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader2 = [[Alexis Tsipras]]
+| party2 = Syriza
+| last_election2 = 16.78%, 52 seats
+| seats2 = 71
+| seat_change2 = {{increase}} 19
+| popular_vote2 = 1,655,022
+| percentage2 = 26.89%
+| swing2 = {{increase}} 10.11[[Percentage point|pp]]
+| image3 = {{CSS image crop|Image =Venizelos in Vienna (2014).jpg |bSize = 103|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader3 = [[Evangelos Venizelos]]
+| party3 = PASOK
+| last_election3 = 13.18%, 41 seats
+| seats3 = 33
+| seat_change3 = {{decrease}} 8
+| popular_vote3 = 756,024
+| percentage3 = 12.28%
+| swing3 = {{decrease}} 0.90[[Percentage point|pp]]
+| image4 = {{CSS image crop|Image =Panos Kammenos 2013 (cropped).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader4 = [[Panos Kammenos]]
+| party4 = Independent Greeks
+| last_election4 = 10.61%, 33 seats
+| seats4 = 20
+| seat_change4 = {{decrease}} 13
+| popular_vote4 = 462,406
+| percentage4 = 7.51%
+| swing4 = {{decrease}} 3.10[[Percentage point|pp]]
+| image5 = {{CSS image crop|Image =Nikolaos Michaloliakos (2012-06-17).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader5 = [[Nikolaos Michaloliakos]]
+| party5 = Golden Dawn (Greece)
+| last_election5 = 6.97%, 21 seats
+| seats5 = 18
+| seat_change5 = {{decrease}} 3
+| popular_vote5 = 426,025
+| percentage5 = 6.92%
+| swing5 = {{decrease}} 0.05[[Percentage point|pp]]
+| image6 = {{CSS image crop|Image =Fotis Kouvelis (cropped-2).jpg |bSize = 103|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader6 = [[Fotis Kouvelis]]
+| party6 = Democratic Left (Greece)
+| last_election6 = 6.11%, 19 seats
+| seats6 = 17
+| seat_change6 = {{decrease}} 2
+| popular_vote6 = 384,986
+| percentage6 = 6.25%
+| swing6 = {{increase}} 0.14[[Percentage point|pp]]
+| image7 = {{CSS image crop|Image =Aleka Papariga 2009 (cropped).jpg |bSize = 103|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader7 = [[Aleka Papariga]]
+| party7 = Communist Party of Greece
+| last_election7 = 8.47%, 26 seats
+| seats7 = 12
+| seat_change7 = {{decrease}} 14
+| popular_vote7 = 277,227
+| percentage7 = 4.50%
+| swing7 = {{decrease}} 3.95[[Percentage point|pp]]
+| map_image = June 2012 Greek Legislative Election Map.svg
+| map_caption = Results by constituency
+| map_size = 350px
+| title = Interim [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Panayiotis Pikrammenos]]
+| before_party = Independent politician
+| after_election = [[Antonis Samaras]]
+| after_party = New Democracy (Greece)
+}}{{Greek economic crisis}}
+
+Parliamentary elections were held in [[Greece]] on Sunday, 17 June 2012,<ref>{{cite news|url=https://www.bbc.co.uk/news/world-europe-18082552|title=Greece to hold new election on 17 June|date=16 May 2012|access-date=16 May 2012|publisher=BBC News}}</ref> to elect all 300 members to the [[Hellenic Parliament]] in accordance with the [[Constitution of Greece|constitution]], after all [[Greek government formation, May 2012|attempts to form a new government]] failed following the [[May 2012 Greek parliamentary election|May elections]]. If all attempts to form a new government fail, the constitution directs the [[President of Greece|president]] to dissolve a newly elected parliament, and then to call for new parliamentary elections within 30 days of the dissolution. The president announced at 16 May the date for the new election, and signed the formal decree to dissolve the parliament and call for the election at 19 May.
+
+Compared to the previous elections a month earlier, the centre-right [[New Democracy (Greece)|New Democracy]] and left-wing [[Syriza]] made significant gains to the detriment of all other parties. ND remained the largest party with 30% of the vote, while Syriza consolidated its gains and took 27%. Centre-left [[PASOK]], which had suffered crushing losses in the previous election in May, failed to make any recovery. The right-wing populist [[Independent Greeks]] (ANEL) and [[Communist Party of Greece]] (KKE) declined, while the far-right [[Golden Dawn (Greece)|Golden Dawn]] (XA) and the [[Democratic Left (Greece)|Democratic Left]] (DIMAR) stayed static in terms of vote share, though both lost seats.
+
+No party achieved the 151 seats needed for an overall majority, though [[New Democracy (Greece)|New Democracy]] held a strong plurality of 43% thanks to Greece's [[majority bonus system]]. As outlined by the constitution, the largest party led the first negotiations to try to form a new government. ND leader [[Antonis Samaras]] invited all elected parties to participate in a unity government which, while respecting the [[Greek debt crisis#Second rescue package (July 2011 – February 2012)|existing bailout agreement]] ratified in February 2012, would attempt to renegotiate the [[Greek debt crisis#Fifth austerity package – February 2012|austerity terms of the agreement]] as its highest priority. Syriza rejected participation, but Samaras was ultimately able to form a coalition comprising ND, PASOK, and DIMAR on 20 June.<ref>{{Cite web |last=Αρης |first=Ραβανός |date=2012-06-20 |title=Ορκίστηκε πρωθυπουργός ο Αντώνης Σαμαράς |url=https://www.tovima.gr/2012/06/20/politics/orkistike-prwthypoyrgos-o-antwnis-samaras/ |access-date=2022-10-14 |website=Ειδήσεις – νέα – Το Βήμα Online |language=el}}</ref> He became [[Prime Minister of Greece|Prime Minister]] in a cabinet of New Democracy politicians and several independent technocrats, two of whom were nominated by DIMAR, while PASOK chose to remain outside cabinet.<ref>{{Cite web |last=Βασίλης |first=Χιώτης |date=2012-06-24 |title=Μια ντουζίνα τεχνοκράτες για την κυβέρνηση |url=https://www.tovima.gr/2012/06/24/politics/mia-ntoyzina-texnokrates-gia-tin-kybernisi/ |access-date=2022-10-14 |website=Ειδήσεις – νέα – Το Βήμα Online |language=el}}</ref>
+
+==Background==
+By section 37 of the constitution, the [[President of Greece|President of the Republic]] will consecutively give the leaders of the three largest parties in parliament an exploratory mandate to set up a government within three days, until one leader succeeds. If none does, "the President of the Republic shall summon all party leaders, and if the impossibility to form a Cabinet enjoying the confidence of the Parliament is confirmed, he shall attempt to form a Cabinet composed of all parties in Parliament for the purpose of holding parliamentary elections. If this fails, he shall entrust the President of the Supreme Administrative Court or of the Supreme Civil and Criminal Court or of the Court of Auditors to form a Cabinet as widely accepted as possible to carry out elections and dissolve Parliament."<ref>{{cite web|url=http://www.hri.org/docs/syntagma/artcl50.html#A41|title=Constitution of Greece|publisher=Hellenic Resources Network|access-date=16 May 2012}}</ref>
+
+===May election===
+{{main|May 2012 Greek parliamentary election}}
+In the 6 May election, no party won an absolute majority of seats. President [[Karolos Papoulias]], in accordance with the constitution, offered successive exploratory mandates to the leaders of the three largest parties: [[Antonis Samaras]] of [[New Democracy (Greece)|New Democracy]] (ND), [[Alexis Tsipras]] of the [[Coalition of the Radical Left]] (SYRIZA), and [[Evangelos Venizelos]] of [[PASOK]]. Each in turn failed to form a government and returned their mandates to the president.<ref>{{cite news|url=https://www.wsj.com/article/BT-CO-20120512-700890.html|title=Greek President Takes Over Negotiations to Form Coalition Government|work=The Wall Street Journal|date=12 May 2012|access-date=16 May 2012}}{{Dead link|date=August 2023 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+On 13 May, the president followed the terms of section 37 of the constitution and met with all party leaders to find a way of forming a majority government.<ref>{{cite news|url=https://www.bbc.co.uk/news/world-europe-18048946 |title=Greece crisis: Party chiefs in last-ditch talks |publisher=BBC News |date=13 May 2012|access-date=13 May 2012}}</ref> After concluding on the eve of 14 May that it was impossible to form a new ordinary political government, in a last-ditch effort the president asked all the elected political leaders on 15 May if they could support the establishment of a "technocratic" government for a limited term, to guide Greece safely through its economic crisis. After this attempt also failed,<ref>{{cite news| url=https://www.nytimes.com/2012/05/16/world/europe/in-greece-leaders-fail-to-find-consensus-forcing-country-into-new-elections.html?_r=1 | work=The New York Times | first1=Liz | last1=Alderman | first2=Rachel | last2=Donadio | title=Greek President Expected to Name Caretaker Government | date=15 May 2012}}</ref> he asked on 16 May, in full compliance with the constitution, for a [[Caretaker Cabinet of Panayiotis Pikrammenos|caretaker cabinet]] under [[Council of State (Greece)|Council of State]] president [[Panayiotis Pikrammenos]] to be appointed, and to dissolve parliament and hold new elections on 17 June.<ref name="autogenerated2">{{cite news|author=Richard Galpin |url=https://www.bbc.co.uk/news/world-europe-18082552 |title=Greece to hold new election on 17 June |publisher=BBC |date=16 May 2012 |access-date=16 May 2012}}</ref> The formal decree to dissolve the newly elected parliament and call for new elections was jointly signed by President Karolos Papoulias and caretaker Prime Minister Panayiotis Pikrammenos at 19 May, to fully comply with the 30-day constitutional rule.<ref>{{cite web |url=http://www.defencenet.gr/defence/index.php?option=com_content&task=view&id=42270&Itemid=131 |script-title=el:Διαλύθηκε και τυπικά η Βουλή – Προκήρυξη εκλογών |language=el |publisher=DefenceNet |date=19 May 2012 |access-date=19 May 2012 |archive-date=23 May 2012 |archive-url=https://web.archive.org/web/20120523062943/http://www.defencenet.gr/defence/index.php?option=com_content&task=view&id=42270&Itemid=131 |url-status=dead }}</ref>
+
+German Finance Minister [[Wolfgang Schäuble]] said the election would be a referendum on Greece's continuation as a member of the [[eurozone]]. "If Greece—and this is the will of the great majority—wants to stay in the euro, then they have to accept the conditions," he said. "Otherwise it isn't possible. No responsible candidate can hide that from the electorate."<ref name="bberg">{{cite news|url=https://www.bloomberg.com/news/2012-05-15/greek-vote-escalates-crisis-as-schaeuble-raises-euro-exit.html|publisher=Bloomberg News|title=Greek vote escalates crisis as Schaeuble raises Euro-exit|date=15 May 2012|access-date=16 May 2012|first1=Jeff|last1=Black|first2=James G.|last2=Neuger}}</ref> Parallels were also drawn to the proposed [[2011 Greek proposed economy referendum|Greek economy referendum]], with suggestion that the two 2012 elections were a ''de facto'' referendum.<ref>{{cite web|url=http://www.aljazeera.com/indepth/opinion/2012/06/201263112548566574.html |title=Democracy versus the eurozone – Opinion |publisher=Al Jazeera English |access-date=18 June 2012}}</ref>
+
+==Incumbent parliament==
+{{main|List of members of the Hellenic Parliament, May 2012}}
+
+Seven parties were elected at the May 2012 election, but this parliament was short-lived because a coalition government could not be [[Greek government formation, May 2012|formed]]; fresh elections were called.
+
+{| class=wikitable
+|-
+! colspan=2 | Distribution of seats in parliament !! [[May 2012 Greek parliamentary election]]
+|-
+! colspan=4 | Official parties
+|-
+| {{Color box|blue|border=darkgray}} || [[New Democracy (Greece)|New Democracy]] (ND) || 108
+|-
+| {{Color box|#ff8080|border=darkgray}} || [[Syriza]] || 52
+|-
+| {{Color box|green|border=darkgray}} || [[PASOK]] || 41
+|-
+| {{Color box|cyan|border=darkgray}} || [[Independent Greeks]] (ANEL) || 33
+|-
+| {{Color box|red|border=darkgray}} || [[Communist Party of Greece]] (KKE) || 26
+|-
+| {{Color box|#00022D|border=darkgray}} || [[Golden Dawn (Greece)|Golden Dawn]] (XA) || 21
+|-
+| {{Color box|orangered|border=darkgray}} || [[Democratic Left (Greece)|Democratic Left]] (DIMAR) || 19
+|}
+
+==Participating parties==
+A total of 30 parties applied to participate in the June 2012 election.<ref name="29 parties">{{cite web|url=http://www.eklogika.gr/news/9705|title=29 "κόμματα" κατέθεσαν αίτηση στον Άρειο Πάγο για τις εκλογές- Ποια δεν συμμετέχουν|language=el|publisher=Eklogika.gr|date=29 May 2012|access-date=29 May 2012|archive-date=31 May 2012|archive-url=https://web.archive.org/web/20120531210651/http://www.eklogika.gr/news/9705|url-status=dead}}</ref> However, along with the approval of 58 independent candidates, the [[Court of Cassation (Greece)|Supreme Court of Greece]] only granted an approval to participate for the following 21 parties (sorted by their size of votes in the previous election):<ref name="Supreme Court approved 21 parties and rejected 9 parties for the June 2012 election">{{cite web|url=http://www.areiospagos.gr/ekloges_2012_june/anakirixi_june_2012.PDF|script-title=el:Απόφαση Αρείου Πάγου (Α1 Τμήμα) υπ' αρ. 74/2012|language=el|date=2 June 2012|access-date=3 June 2012|archive-date=17 June 2012|archive-url=https://web.archive.org/web/20120617045109/http://www.areiospagos.gr/ekloges_2012_june/anakirixi_june_2012.PDF|url-status=dead}}</ref>
+
+# [[New Democracy (Greece)|New Democracy]] (ND), Antonis Samaras
+# [[Syriza]], Alexis Tsipras
+# [[PASOK]], Evangelos Venizelos
+# [[Independent Greeks]] (ANEL), Panos Kammenos
+# [[Golden Dawn (Greece)|Golden Dawn]] (XA), Nikolaos Michaloliakos
+# [[Communist Party of Greece]] (KKE), Aleka Papariga
+# [[Democratic Left (Greece)|Democratic Left]] (DIMAR), Fotis Kouvelis
+# [[Recreate Greece]] – [[Drasi|Action]] – [[Liberal Alliance (Greece)|Liberal Alliance]] (DX-DRASI-FS), Thanos Tzimeros, Stefanos Manos and Grigoris Vallianatos
+# [[Ecologists Greens]] (OP), six-member committee
+# [[Popular Orthodox Rally]] (LAOS), Yiorgos Karatzaferis
+# [[Front of the Greek Anticapitalist Left|Anticapitalist Left Cooperation for the Overthrow -Front of anticapitalist, revolutionary, communist and radical Left Ecology]] (ANTARSYA), 21-member committee
+# [[I Don't Pay Movement]], Vasilis Papadopoulos
+# [[Union of Centrists]] (EK), Vassilis Leventis
+# [[Pirate Party of Greece]] (KPE), I. Panagopoulos
+# [[Society-Political Party of the Successors of Kapodistria]], Michail Iliadis
+# [[Communist Party of Greece (Marxist-Leninist)]] / [[Marxist-Leninist Communist Party of Greece]] (KKE(M–L) / ML KKE), four-member committee
+# [[Liberal Party (Greece, modern)|Liberal Party]] (LIBERTAS), Manolis Kaligiannis
+# National Resistance Movement (KEAN), Ippokratis Savvouras <small>(sole candidate)</small>
+# Renewing Independent Left, Renewing Right, Renewing Pasok, Renewing New Democracy, No to War, Party of Action, I Give Away Land, I Pardon Debts, I Save Lives, Panagrarian Labour Movement of Greece (PAEKE), Miltiadis Tzalazidis <small>(sole [[perennial candidate]])</small><ref name="campaign">{{cite web|author=Sam Bollier |url=http://www.aljazeera.com/indepth/features/2012/05/20125120322955327.html |title=A guide to Greece's political parties – Features |publisher=Al Jazeera English |access-date=7 May 2012}}</ref>
+# [[Panathinaikos Movement]] (PANKI), Yiorgos Betsikas <small>(one of only two candidates)</small>
+# [[National Hope]], G. Papadopoulos
+
+===Rejected parties===
+The following 9 parties were for various reasons not approved by the Supreme Court:<ref name="Supreme Court approved 21 parties and rejected 9 parties for the June 2012 election"/><ref name="Details about 9 rejected parties">{{cite web|url=http://www.mpa.gr/articleview.php?id=14155|title=Twenty-two combinations and parties will take part in elections|language=el|publisher=AMNA-MRP|date=4 June 2012|access-date=4 June 2012}}</ref>
+# Regional Urban Development (PAA), Nikolos Kolitsis <small>*(will instead campaign as a single independent candidate)</small>
+# Tyrannomachoi, Athanasios Daskalopoulos <small>*(will instead campaign as a single independent candidate)</small><ref name="corrective decision">{{cite web|url=http://www.areiospagos.gr/ekloges_2012_june/134_2012.PDF|title=Corrective decision 134/2012|publisher=Areios Pagos|language=el|date=7 June 2012|access-date=7 June 2012|archive-date=16 June 2012|archive-url=https://web.archive.org/web/20120616214254/http://www.areiospagos.gr/ekloges_2012_june/134_2012.PDF|url-status=dead}}</ref> <!-- was listed as an independent candidate in the B Athinon election district according to http://ekloges.ypes.gr/v2012b/public/index.html?lang=en#%7B%22cls%22:%22level%22,%22params%22:%7B%22level%22:%22ep%22,%22id%22:39%7D%7D -->
+# Greek Vision, Anastasios Tsaneklidis <small>*(will instead campaign as a single independent candidate)</small>
+# Greek White Movement Today's Ideology (ELKSI), Eleftherios Daniilidis <small>*(will instead campaign as a single independent candidate)</small>
+# New Salvation Christian Democracy Party, A. Stoilis
+# Citizens Assembly – Greek Confederacy with Direct Democracy in Action, coalition of independent candidates, G. Kokkas
+# Popular Associations Partisan Social Groups (LEYKO), Konstantinos Ntalios
+# PAME in GESEEP, Theod. Kyragiannis
+# Greek Free Joining (EES), D. Michakis
+
+===Parties declining to participate===
+Compared with the [[May 2012 Greek parliamentary election#Participating parties|May 2012 election]], and in addition to the unapproved parties above, the following nine parties are not participating in the June 2012 election (in order of the size of their vote in the previous election):
+
+# [[Democratic Alliance (Greece)|Democratic Alliance]] (DISY), opting to merge with ND on 22 May.
+# [[Social Agreement]] (KOISY), Louka Katseli
+# No: The coalition of [[Democratic Revival]] and [[United Popular Front]] (EPAM), Stelios Papathemelis and 3-member committee
+# [[National Unity Association]] (SEE), N. Alikakos
+# [[Workers Revolutionary Party (Greece)|Workers Revolutionary Party]] (EEK), Sabetai Matsas
+# [[Organization for the Reconstruction of the Communist Party of Greece|Organisation for the Reconstruction of the Communist Party of Greece]] (OAKKE), 3-member committee
+# [[Organisation of Communist Internationalists of Greece]] (OKDE), 3-member committee
+# Dignity, alliance of independent candidates, Panayiotis Theodoropoulos
+# [[Greek Ecologists]], Dimosthenis Vergis
+
+==Procedure==
+Voting is mandatory;<ref>{{cite web |url=http://www.hellenicparliament.gr/UserFiles/f3c70a23-7696-49db-9148-f24dce6a27c8/001-156%20aggliko.pdf |title=Constitution of Greece |quote=Article 51, Clause 5: The exercise of the right to vote is compulsory. |work=[[Hellenic Parliament]] |access-date=5 November 2011}}</ref> however none of the legally existing penalties or sanctions have ever been enforced.<ref>{{cite web |url=http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |script-title=el:Υποχρεωτική η ψήφος αλλά "παγωμένες" οι κυρώσεις |trans-title=Voting is mandatory, but penalties "frozen" |language=el |publisher=[[Eleftherotypia]] |access-date=7 November 2011 |url-status=dead |archive-url=https://archive.today/20130217164234/http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |archive-date=17 February 2013}}</ref><ref>{{cite web |url=http://www.kerkyra.gr/portal/ekloges/PD_96-2007.doc |script-title=el:Προεδρικό Διάταγμα 96/2007 |trans-title=Presidential Decree 96/2007 |language=el |quote=Article 117, Clause 1: The elector who unjustifiably does not vote is punished with imprisonment of <nowiki>[at least]</nowiki> one month and up to one year.}}</ref> 250 seats will be distributed on the basis of proportional representation, with a threshold of 3% required for entry into parliament. The other 50 seats will be awarded to the party that wins a [[plurality (voting)|plurality]] of votes, with coalitions in that regard not being counted as an overall party but having their votes counted separately for each party in the coalition, according to the [[Elections in Greece#Electoral system|election law]]. Parliamentary majority is achieved by a party or coalition of parties that command at least one half plus one (151 out of 300) of total seats. Blank and invalid votes, as well as votes cast for parties that fall short of the 3% threshold, are disregarded for seat allocation purposes.{{Citation needed|date=May 2012}}
+
+==Opinion polls==
+{{Main|Opinion polling for the June 2012 Greek parliamentary election}}
+[[File:OpinionPollingGreeceLegislativeElectionJun2012.svg|thumb|center|800px|[[Local regression]] trend line of poll results from 6 May to 17 June 2012, with each line corresponding to a political party.]]
+
+Most of the early polls conducted during the 10 days after the election at 6 May—where the political leaders unsuccessfully attempted to form a new government—showed SYRIZA taking the lead in popular support ahead of ND.<ref>{{cite news |author1=Lowen, Mark |url=https://www.bbc.co.uk/news/world-europe-18030786 |title=Greek Pasok leader Evangelos Venizelos hits stalemate |publisher=BBC News |date=6 April 2012 |access-date=16 May 2012}}</ref><ref>{{cite news |author1=Becatoros, Elena |agency=Associated Press |url=https://abcnews.go.com/Business/wireStory/greek-government-talks-final-stretch-16325292#.T6zlxXgRrBw |title=Greek govt talks fail, country closer to new vote |publisher=ABC News|location=United States |date=11 May 2012 |author2=Black, Jeff |author3=Neuger, James G. |url-status=dead |archive-url=https://web.archive.org/web/20120514014734/https://abcnews.go.com/Business/wireStory/greek-government-talks-final-stretch-16325292 |archive-date=14 May 2012 |access-date=6 February 2014}}</ref> This led to accusations from the political leaders at ND, PASOK and DIMAR, that SYRIZA deliberately had derailed all attempts to form a new government, with the sole purpose of pursuing their own interest of possibly growing in size after a new election.{{Citation needed|date=June 2012}} After the new June election was officially called at 16 May,<ref name="autogenerated2"/> there was an apparent change in political momentum, with most of the subsequent opinion polls now indicating that ND had taken the lead in popular support ahead of SYRIZA. 
+According to Greek law, the polling companies were not allowed to publish additional opinion polls after the last working day two weeks ahead of the election, meaning that the last opinion polls were published at 1 June.<ref name="last Kapa poll conducted at 29–31 May">{{cite web|url=http://www.eklogika.gr/news/9749|title=Τέσσερις νέες δημοσκοπήσεις από Κάπα Research, Rass, Public Issue και Marc|language=el|publisher=Eklogika.gr|date=1 June 2012|access-date=1 June 2012|archive-date=3 June 2012|archive-url=https://web.archive.org/web/20120603234806/http://www.eklogika.gr/news/9749|url-status=dead}}</ref> Among all of the last published opinion polls, 9 out of 12 polling companies measured a lead of popular support for ND, while only the two polling companies, VPRC and Public Issue <small>(who both adjust their vote results by performing a weighted prediction of the likely votes of undecided voters based on [[Time Series Analysis]]<ref name="VPRC opinion poll methodology">{{cite web|url=http://www.vprc.gr/uplds/File/teleytaia%20nea/Epikaira/Survey_Identity_May2012.pdf|title=Η ΤΑΥΤΟΤΗΤΑ ΤΗΣ ΕΡΕΥΝΑΣ (The Identity of Research)|language=el|publisher=VPRC|date=30 May 2012|access-date=30 May 2012|archive-date=19 June 2013|archive-url=https://web.archive.org/web/20130619155221/http://www.vprc.gr/uplds/File/teleytaia%20nea/Epikaira/Survey_Identity_May2012.pdf|url-status=dead}}</ref><ref name="Public Issue opinion poll methodology">{{cite web|url=http://www.publicissue.gr/publicissue/varometro-methodology/|title=The Methodology of Political Barometer: The methodology of Public Issue for the assessment of constituency influence of parties|work=Public Issue |language=el|access-date=7 June 2012}}</ref>)</small> believed the current lead of popular support belonged to SYRIZA, and the last polling company Pulse RC predicted it would end up with a draw.
+
+According to Greek law, opinion polls are not allowed to be published after the last working day two weeks ahead of the official election day, and as a result the last date to publish a poll was 1 June 2012.<ref name="last Kapa poll conducted at 29–31 May"/> However, the polling companies are still allowed to conduct opinion polls during the last two weeks of the election campaign for research purpose, as long as the results remain unpublished and secret. Greek banking stocks were up 20% on Thursday 15 June 2012, on reports that a secret poll had indicated that a pro-bailout government was likely to emerge.<ref>{{cite news|url=https://financialpost.com/economy/central-banks-reach-for-their-guns-ahead-of-greek-vote/|title=Central banks reach for their guns ahead of Greek vote|date=15 June 2012|access-date=15 June 2012}}</ref>
+
+According to the analysis of exit poll, SYRIZA had a significant lead for the age groups 18–34 years and 35–54 years, while ND had a significant lead in regards of the age group above 55 years:<ref name="Exit polls for age groups">{{cite web|url=http://www.kathimerini.gr/4dcgi/_w_articles_kathremote_1_17/06/2012_447538| script-title=el:Προβάδισμα του ΣΥΡΙΖΑ στις ηλικίες ως 54 ετών| language=el|publisher=Kathimerini.gr|date=17 June 2012|access-date=17 June 2012}}</ref>
+* Exit poll (18–34 years): '''SYRIZA=33%''', ND=20%, PASOK=6%.
+* Exit poll (35–54 years): '''SYRIZA=34%''', ND=24%, PASOK=8%.
+* Exit poll (> 55 years): SYRIZA=20%, '''ND=39%''', PASOK=17%.
+
+==Campaign==
+Even before the election had been called, [[Democratic Left (Greece)|Democratic Left]] (DIMAR) leader Kouvelis stated that DIMAR would likely not want to participate in a [[Coalition of the Radical Left]] (SYRIZA) led government even after repeated elections, as SYRIZA had declined to participate in a unity government with [[New Democracy (Greece)|New Democracy]] (ND), [[PASOK]], and DIMAR.<ref>{{cite news|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_14/05/2012_442025|publisher=Ekathimerini|title=Democratic Left rejects cooperation with SYRIZA even after possible elections|date=14 May 2012|access-date=16 May 2012}}</ref>
+
+Before the election, it was expected that larger parties would try to form alliances with smaller parties; specifically, ND was in negotiations with [[Democratic Alliance (Greece)|Democratic Alliance]] (DISY), while DISY was also negotiating with [[Drasi|Action]] (DRASI),<ref>{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_14/05/2012_442116 |title=Centrist leader seeks to marshal pro-European forces |publisher=ekathimerini.com |date=9 February 2011 |access-date=17 May 2012}}</ref> and SYRIZA was trying to form an alliance with [[Social Agreement]] (KOISY).<ref>{{cite web |url=https://www.nytimes.com/2012/05/18/world/europe/caretaker-greek-cabinet-is-sworn-in.html|title=Temporary Cabinet Named in Greece as Agency Lowers Nation's Debt Rating|first=Niki|last=Kitsantonis|date=17 May 2012|newspaper=The New York Times|access-date=19 May 2012}}</ref><ref>{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_27011_16/05/2012_442477 |title=Parties switch attention to new elections |publisher=ekathimerini.com |date=9 February 2011 |access-date=17 May 2012}}</ref> There were also rumours of SYRIZA negotiating with the [[Ecologist Greens]] (OP) and [[Front of the Greek Anticapitalist Left|Anticapitalist Left Cooperation for the Overthrow -Front of anticapitalist, revolutionary, communist and radical Left Ecology]] (ANTARSYA).<ref>{{cite news|url=https://www.bbc.co.uk/news/world-europe-18056677 |title=Greece: Trying to understand Syriza |publisher=BBC |access-date=17 May 2012 |date=14 May 2012}}</ref> The other left parties however all ended to decide they would not merge or form a new coalition with SYRIZA. Another important change however happened for SYRIZA on 22 May, where the steering committee decided to transform the "Coalition of the Radical Left", from its 10 coalition parties into a single independent party with the new name "Syriza Unionist Social Front".<ref>{{cite news|url=http://www.kathimerini.gr/4dcgi/_w_articles_kathremote_1_22/05/2012_443394|title=Ενιαίο πολιτικό κόμμα ο ΣΥΡΙΖΑ [Single political party SYRIZA]|language=el|publisher=kathimerini.gr|date=22 May 2012|access-date=22 May 2012}}</ref> The driving force behind the transformation from coalition to a united party, was the current Greek election law, stipulating that any coalitions participating in a parliamentary election should have their votes split up for each party in the coalition, before determining who became the largest party in the election and thus qualified to win the 50 extra bonus seats in the parliament. So the transformation by itself, greatly increased the chance of SYRIZA also to win bonus seats in the election.
+
+ND and DISY announced a complete merger of the two parties into an overall united party on 21 May,<ref>{{cite news|url=https://www.wsj.com/article/BT-CO-20120521-711429.html|title=Greek Conservatives Join Forces With Liberal Party|work=The Wall Street Journal|date=21 May 2012|access-date=26 May 2012}}{{Dead link|date=August 2023 |bot=InternetArchiveBot |fix-attempted=yes }}</ref><ref>{{cite web |url=http://www.euractiv.com/elections/greece-bakoyannis-gives-lifeline-new-democracy-news-512867 |title=Greece's Bakoyannis gives lifeline to New Democracy |publisher=EurActiv |date=22 May 2012 |access-date=26 May 2012 |archive-date=25 May 2012 |archive-url=https://web.archive.org/web/20120525071452/http://www.euractiv.com/elections/greece-bakoyannis-gives-lifeline-new-democracy-news-512867 |url-status=dead }}</ref> and the following three parties announced on the same day an agreement to run the election as a new joint coalition: [[Recreate Greece]] – [[Drasi|Action]] – [[Liberal Alliance (Greece)|Liberal Alliance]] (DX-DRASI-FS).<ref>{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_21/05/2012_443034 |title=Parties forge alliances ahead of June vote |publisher=ekathimerini.com |access-date=26 May 2012}}</ref>
+
+[[Social Agreement]] announced at 19 May their main goal was to establish a new "left government", and in order to achieve such a goal, they would abstain to participate in the election, and instead use all their energy to arrange meetings with all other progressive left parties, with the purpose of creating a convergence program for the parties to make formation of a new "left government" possible after the elections in June.<ref>{{cite web|url=http://www.koinonikisymfonia.gr/%CF%80%CE%B5%CF%81%CE%B9%CE%B5%CF%87%CF%8C%CE%BC%CE%B5%CE%BD%CE%BF/%CE%BD%CE%AD%CE%BF/794/1%CE%B7%CF%82-%CF%80%CE%B1%CE%BD%CE%B5%CE%BB%CE%BB%CE%AE%CE%BD%CE%B9%CE%B1-%CF%83%CF%85%CE%BD%CE%AC%CE%BD%CF%84%CE%B7%CF%83%CE%B7-%CF%83%CF%84%CE%B5%CE%BB%CE%B5%CF%87%CF%8E%CE%BD-%CF%84%CE%B7%CF%82-%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%BA%CE%B7%CF%83-%CF%83%CF%85%CE%BC%CF%86%CF%89%CE%BD%CE%B9%CE%B1%CF%83 |title=1st National Meeting executives SOCIAL AGREEMENT |language=el|publisher=Social Agreement (koinonikisymfonia.gr)|date=19 May 2012 |access-date=3 June 2012}}</ref> On 28 May the [[Democratic Left (Greece)|Democratic Left]] (DIMAR) however repeated their previous stance, that it would only work with SYRIZA to form a "left government", on the condition that there were guarantees of staying within the eurozone, and this would according to DIMAR require SYRIZA to drop their idea of a unilateral cancellation of the "memorandum" (a nickname for: "The bailout deal that the previous Greek government agreed to implement with the [[European Commission|Commission]], [[European Central Bank|ECB]] and [[International Monetary Fund|IMF]]").<ref>{{cite news|last=Petrakis |first=Maria |url=https://www.bloomberg.com/news/2012-05-28/greek-democratic-left-demands-euro-pledge-to-back-syriza.html |title=Greek Democratic Left Demands Euro Pledge to Back Syriza |publisher=Bloomberg News |date=28 May 2012 |access-date=18 June 2012}}</ref> As none of the other left parties (OP, ANTARSYA and KKE), neither wanted to accept signing the proposed agreement of a unilateral rejection of the "memorandum" in favour of SYRIZAs new "National Recovery Plan", the attempt by Social Agreement to form a multilateral agreement between "all progressive left parties" ahead of the election failed. Instead only a small bilateral agreement between SYRIZA and Social Agreement was signed, outlining what the cornerstones of the new policy should be, if the election ended with a parliamentary majority for SYRIZA to form a one party government.<ref>{{cite web|url=http://www.koinonikisymfonia.gr/%CF%80%CE%B5%CF%81%CE%B9%CE%B5%CF%87%CF%8C%CE%BC%CE%B5%CE%BD%CE%BF/%CE%BD%CE%AD%CE%BF/795/%CE%BF%CE%BC%CE%B9%CE%BB%CE%AF%CE%B1-%CF%80%CF%81%CE%BF%CE%AD%CE%B4%CF%81%CE%BF%CF%85-%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%BA%CE%B7%CF%83-%CF%83%CF%85%CE%BC%CF%86%CF%89%CE%BD%CE%B9%CE%B1%CF%83-%CE%BB%CE%BF%CF%8D%CE%BA%CE%B1%CF%82-%CF%84-%CE%BA%CE%B1%CF%84%CF%83%CE%AD%CE%BB%CE%B7-%CF%83%CF%84%CE%B7%CE%BD-1%CE%B7-%CF%80%CE%B1%CE%BD%CE%B5%CE%BB%CE%BB%CE%AE%CE%BD%CE%B9%CE%B1-%CF%83%CF%85%CE%BD%CE%AC%CE%BD%CF%84%CE%B7 |title=Speech by President SOCIAL AGREEMENT Lucas T. Katseli the first nationwide meeting of party executives. |language=el|publisher=Social Agreement (koinonikisymfonia.gr)|date=21 May 2012 |access-date=3 June 2012}}</ref> On 7 June, the executive committee of Social Agreement decided they did not want to merge with SYRIZA, and reaffirmed they neither wanted to participate in any political coalitions, because they believed it was needed for them to stay as an independent neutral party, in order best to help creating a consensus among the left parties to form a new SYRIZA led government.<ref>{{cite web|url=http://www.koinonikisymfonia.gr/%CF%80%CE%B5%CF%81%CE%B9%CE%B5%CF%87%CF%8C%CE%BC%CE%B5%CE%BD%CE%BF/%CE%BD%CE%AD%CE%BF/850/%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%AF%CE%BD%CF%89%CF%83%CE%B7-%CE%B9%CE%B4%CF%81%CF%85%CF%84%CE%B9%CE%BA%CE%AE%CF%82-%CE%B4%CE%B9%CE%BF%CE%B9%CE%BA%CE%BF%CF%8D%CF%83%CE%B1%CF%82-%CE%B5%CF%80%CE%B9%CF%84%CF%81%CE%BF%CF%80%CE%AE%CF%82-%CF%84%CE%B7%CF%82-%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%BA%CE%B7%CF%83-%CF%83%CF%85%CE%BC%CF%86%CF%89%CE%BD%CE%B9%CE%B1%CF%83 |title=Notice of Executive Committee Founding Social Agreement |language=el|publisher=Social Agreement (koinonikisymfonia.gr)|date=7 June 2012 |access-date=7 June 2012}}</ref>
+
+On 7 June, an arrest warrant was issued for [[Ilias Kasidiaris]] from [[Golden Dawn (Greece)|Golden Dawn]] (XA), after he during a political debate broadcast by ANT-1 TV, as reported by the newspaper Kathimerini: "threw water at SYRIZA's [[Rena Dourou]] and then repeatedly slapped Communist Party hopeful [[Liana Kanelli]]", before the televised signal was interrupted.<ref name="Arrest warrant for Kasidiaris">{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_07/06/2012_445749|title=Arrest warrant for Golden Dawn spokesman after attack during TV talk show|publisher=Ekathimerini|date=7 June 2012|access-date=7 June 2012|url-status=dead|archive-url=https://web.archive.org/web/20120608223230/http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_07/06/2012_445749|archive-date=8 June 2012}}</ref><ref name="Video clip of Kasidiaris punching">{{cite web|url=https://www.youtube.com/watch?v=VheRFTMZV14|title=ANT1 – ΕΠΙΘΕΣΗ ΞΥΛΟΔΑΡΜΟΣ ΚΑΣΙΔΙΑΡΗ ΣΤΗΝ Λ.ΚΑΝΝΕΛΗ |language=el|via=YouTube|date=7 June 2012|access-date=7 June 2012}}</ref><!--The youtube source is supplementing the Kathimerini source, and should be kept for readers as an option to check out the televised pictures, to make up their own opinion about how serious the reported incident was-->
+
+The [[caretaker government]] and all parties, except for the leader of Golden Dawn, jointly condemned the TV show attack by Kasidiaris with the following statements:<ref name="Government and all parties condemn Golden Dawn">{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_07/06/2012_445768 |title=Government, parties condemn Golden Dawn spokesman's TV show attack |publisher=Ekathimerini|date=7 June 2012|access-date=7 June 2012}}</ref> The spokesman{{who|date=June 2012}} from the caretaker government [[Dimitris Tsiodras]] said: "This attack is an attack against every democratic citizen. The least that any democratic citizen could expect is for Mr Kasidiaris's party, Golden Dawn, to condemn these actions unreservedly." ND, PASOK, SYRIZA and [[Independent Greeks|ANEL]] also jointly agreed, not to take part in any television or radio panel discussions with Golden Dawn candidates.{{Citation needed|date=June 2012}} An opinion poll published at 1 June by GPO, had indicated that 60% of the votes received by Golden Dawn in the May election, came from Greeks who wanted to express their opposition to the political establishment, while less than 30% of those voting for the party actually supported its extreme views on immigration. A spokesperson from PASOK said: "This young man proved today that he represents a neo-Nazi group, which apart from being far-right is also cowardly and thuggish" and called for those who previously voted for the party to "think again" before casting their June vote. ANEL leader [[Panos Kammenos]] launched the same message by saying "the neo-Nazis have been unmasked on TV. People who voted for the Nazi thugs should react when casting their vote next time."{{Citation needed|date=June 2012}} [[Popular Orthodox Rally|LAOS]]' [[Georgios Karatzaferis]], said Golden Dawn was damaging the country's patriotic front: "It took us 10 years to gain respect and dignity for the patriotic movement. We won't let the party of [[Nikolaos Michaloliakos]] and the parliamentary gang of Mr Kasidiaris to ridicule what we have built all these years. It is time for them to leave political life. Fascism will not pass in Greece."{{Citation needed|date=June 2012}}
+
+During the campaign, the 8 largest parties presented some political ultimatums about a possible government formation after the election:
+{| class="wikitable" style="text-align:left;"
+|-
+! Party name
+! Ultimatums to participate in a new government formation
+|-
+| [[Recreate Greece|DX]]-[[Drasi|DRASI]]-[[Liberal Alliance (Greece)|FS]]<ref>{{cite web |url=http://www.kathimerini.gr/4dcgi/_w_articles_kathremote_1_05/06/2012_445497|title=S. Manos: "We will support the government that will fight for our stay in the eurozone" |language=el|publisher=Ekathimerini|date=5 June 2012|access-date=6 June 2012}}</ref>
+| 1) No ultimatum. Support those offering the most ambitious Memorandum revision <small>(with reduction of public sector, and faster speed of economic + tax + pension reforms).</small>
+|-
+| [[Coalition of the Radical Left|SYRIZA]]<ref>{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_01/06/2012_445042|title=Tsipras sets out SYRIZA's plan for governing – Socialist PASOK and Democratic Left slam rising leftist's economic policy proposals |publisher=Ekathimerini|date=1 June 2012|access-date=5 June 2012}}</ref><ref>{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_01/06/2012_444972|title=Tsipras sets out SYRIZA's plan for rejecting memorandum |publisher=Ekathimerini|date=1 June 2012|access-date=5 June 2012}}</ref>
+| 1) Needs to be a SYRIZA led "left government". <br />2) Needs to do a unilateral cancellation of the EU/IMF memorandum <small>(without any guarantees for a continued membership of the euro).</small><br />3) Needs to implement core elements of SYRIZA's newly formulated "National Recovery Plan" <small>(with a.o. public expenditures increased from 36% to 46% of GDP).</small>
+|-
+| [[Golden Dawn (Greece)|XA]]<ref>{{cite web|url=http://www.xryshaygh.com/index.php/kinima/thesis |script-title=el:Χρυσή Αυγή – Λαϊκός Σύνδεσμος {{pipe}} Οι Θέσεις μας |language=el |publisher=Xryshaygh.com |access-date=18 June 2012}}</ref>
+| 1) Needs to deport all illegal immigrants outside the borders of Greece.<br /> 2) Needs to do a written termination of the EU/IMF Memorandum.
+|}
+
+===EU influence===
+Few hours after the public announcement of the failed attempt by the Greek president to form a new government on 15 May, some Greek officials claimed that German Chancellor [[Angela Merkel]] had suggested to the Greek president during a telephone call, that he should consider to launch a "euro referendum" along with the new "legislative election".<ref name="autogenerated1"/> The Greek media and the heads of ND, PASOK, SYRIZA, KKE, and the interim prime minister, all went out strongly to criticise that Merkel purportedly had made such advice.{{citation needed|date=November 2021}}<ref>{{cite web|url=https://www.google.com/hostednews/afp/article/ALeqM5hv4ZTSmw9hd_hokw1cz3Fo2OfIpA?docId=CNG.73302069c1cfc1b61f105e55b53bd1ba.581 |archive-url=https://archive.today/20120903191350/http://www.google.com/hostednews/afp/article/ALeqM5hv4ZTSmw9hd_hokw1cz3Fo2OfIpA?docId=CNG.73302069c1cfc1b61f105e55b53bd1ba.581 |url-status=dead |archive-date=3 September 2012 |title=AFP: Greece bridles at Merkel referendum suggestion |access-date=26 May 2012}}</ref><ref>{{cite web|url=http://derstandard.at/1336697288272/Griechenland-Verwirrung-um-Merkel-Vorschlag-fuer-Euro-Referendum |title=Verwirrung um Merkel-Vorschlag für Euro-Referendum – Griechenland in der Krise|language=de|publisher=Derstandard.at |date=19 May 2012 |access-date=26 May 2012}}</ref> One day later it became clear the entire debate had been based on a translated misunderstanding, as Merkel officially denied ever to have made such a proposition to the Greek president. Merkel insisted that she said the election was "in principle...an indirect referendum on euro membership", as the outcome of the election potentially could lead to a development with Greece leaving the euro, if the election was won by parties supporting a Greek rejection of all commitments signed in the Memorandum.<ref>{{cite web|url=http://en.ria.ru/world/20120518/173543263.html |title=German Govt. Spokeswoman Denies Merkel Referendum Statement |publisher=RIA Novosti |date=18 May 2012 |access-date=26 May 2012}}</ref> British Prime Minister [[David Cameron]], representing a neutral nation outside the euro, a few days later completely agreed with Merkel's analysis, that the Greek parliamentary election in principle was "an indirect referendum on euro membership".<ref>{{cite news|url=https://www.bbc.co.uk/news/uk-politics-18139454 |title=Nick Clegg warns that Eurozone collapse will fuel 'extremism' |publisher=BBC |date=21 May 2012 |access-date=26 May 2012}}</ref>
+
+An EU summit ended on 24 May with repeated calls for Greece to stick to the terms of the EU/IMF memorandum, if they wanted to receive more funds to tackle its debt problem and current economic crisis.<ref name="autogenerated1">{{cite news|author=Mark Lowen |url=https://www.bbc.co.uk/news/world-us-canada-18121414 |title=Merkel 'suggests Greek referendum on euro membership' |publisher=BBC News|date=18 May 2012 |access-date=26 May 2012}}</ref><ref>{{cite web|url=http://www.aljazeera.com/news/europe/2012/05/201252401643302215.html |title=EU summit ends with warning for Greece |publisher=Al Jazeera English |date=4 October 2011 |access-date=26 May 2012}}</ref>
+
+In the wake of the discussions, SYRIZA's leader Tsipras visited some of the main European cities,<ref>{{cite web |url=http://www.thomhartmann.com/forum/2012/05/greece-democracy-could-put-end-banksters%E2%80%99-austerity-experiment |title=In Greece, democracy could put an end to the banksters' austerity experiment |publisher=Thom Hartmann |date=26 March 2012 |access-date=26 May 2012 |archive-date=22 February 2014 |archive-url=https://web.archive.org/web/20140222035904/http://www.thomhartmann.com/forum/2012/05/greece-democracy-could-put-end-banksters%E2%80%99-austerity-experiment |url-status=dead }}</ref> to clarify his stance of wishing to unilaterally cancel the Memorandum and at the same time having Greece stay within the eurozone.<ref>{{cite news|url=http://cnnpressroom.blogs.cnn.com/2012/05/17/tsipiras-to-amanpour-we-dont-want-greece-outside-the-euro/ |archive-url=https://web.archive.org/web/20120520011950/http://cnnpressroom.blogs.cnn.com/2012/05/17/tsipiras-to-amanpour-we-dont-want-greece-outside-the-euro/ |url-status=dead |archive-date=20 May 2012 |title=Tsipras to Amanpour: "We don't want Greece outside the euro..." |publisher=CNN Pressroom |access-date=26 May 2012 |date=17 May 2012}}</ref> When the French Finance Minister [[Pierre Moscovici]] on 5 June repeated the European message that a continued euro membership was conditional on the next Greek government continuing to respect the signed commitments in the Memorandum, as the EU would only be willing to accept a re-negotiation of some subterms, Tsipras claimed this was political bluffing and a new message compared to what the French government previously had told him.<ref>{{cite web|url=http://www.kathimerini.gr/4dcgi/_w_articles_kathremote_1_04/06/2012_445261|title=Tsipras: H Greece does not turn in the Memorandum|language=el|publisher=Kathimerini|date=4 June 2012|access-date=4 June 2012}}</ref>
+
+==Results==
+[[File:June 2012 Greek legislative election - Detailed Results.svg|thumb|Results, showing the seats won by each party in each electoral district.]]
+[[File:June 2012 Greek legislative election - Municipal Units Results.png|thumb|Results, showing the winning party in each municipal unit.
+{{legend|{{party color|New Democracy (Greece)}}|[[New Democracy (Greece)|ND]] (712)}}
+{{legend|{{party color|Syriza}}|[[SYRIZA]] (280)}}
+{{legend|{{party color|PASOK}}|[[PASOK]] (22)}}
+{{legend|{{party color|Democratic Left (Greece)}}|[[Democratic Left (Greece)|DIMAR]] (6)}}
+{{legend|{{party color|Communist Party of Greece}}|[[Communist Party of Greece|KKE]] (4)}}]]
+
+{{Election results
+|image=[[File:Parliament of Greece June 2012.svg]]
+|party1=[[New Democracy (Greece)|New Democracy]]|votes1=1825497|sw1=+10.81|seats1=129|sc1=+21
+|party2=[[Syriza]]|votes2=1655022|sw2=+10.10|seats2=71|sc2=+19
+|party3=[[PASOK]]|votes3=756024|sw3=–0.90|seats3=33|sc3=–8
+|party4=[[Independent Greeks]]|votes4=462406|sw4=–3.11|seats4=20|sc4=–13
+|party5=[[Golden Dawn (Greece)|Golden Dawn]]|votes5=426025|sw5=–0.05|seats5=18|sc5=–3
+|party6=[[Democratic Left (Greece)|Democratic Left]]|votes6=384986|sw6=+0.14|seats6=17|sc6=–2
+|party7=[[Communist Party of Greece]]|votes7=277227|sw7=–3.98|seats7=12|sc7=–14
+|party8=[[Recreate Greece]]–[[Drassi]]–[[Liberal Alliance (Greece)|Liberal Alliance]]|votes8=98140|sw8=–2.36|seats8=0|sc8=0
+|party9=[[Popular Orthodox Rally]]|votes9=97099|sw9=–1.31|seats9=0|sc9=0
+|party10=[[Ecologist Greens]]|votes10=54408|sw10=–2.05|seats10=0|sc10=0
+|party11=[[I Don't Pay Movement]]|votes11=23699|sw11=–0.49|seats11=0|sc11=0
+|party12=[[Antarsya]]|votes12=20416|sw12=–0.86|seats12=0|sc12=0
+|party13=[[Society – Political Party of the Successors of Kapodistrias|Society]]|votes13=17770|sw13=–0.16|seats13=0|sc13=0
+|party14=[[Union of Centrists]]|votes14=17145|sw14=–0.33|seats14=0|sc14=0
+|party15=[[Pirate Party of Greece]]|votes15=14170|sw15=–0.28|seats15=0|sc15=0
+|party16=[[Panathinaikos Movement]]|votes16=12459|sw16=+0.20|seats16=0|sc16=0
+|party17=Marxist–Leninist Communist Parties ([[Communist Party of Greece (Marxist–Leninist)|KKE (m-l)]]–[[Marxist–Leninist Communist Party of Greece|M-L KKE]])|votes17=7592|sw17=–0.13|seats17=0|sc17=0
+|party18=[[National Hope]]|votes18=4290|sw18=New|seats18=0|sc18=New
+|party19=[[Liberal Party (Greece, modern)|Liberal Party]]|votes19=623|sw19=–0.05|seats19=0|sc19=0
+|party20=National Resistance Movement|votes20=81|sw20=±0.00|seats20=0|sc20=0
+|party21=Panagrarian Labour Movement of Greece|votes21=0|sw21=±0.00|seats21=0|sc21=0
+|party22=Independents|votes22=385|sw22=–0.05|seats22=0|sc22=0
+|total_sc=0
+|invalid=61334
+|electorate=9947876
+|source=[http://ekloges-prev.singularlogic.eu/v2012b/public/index.html?lang=en#%7B%22cls%22:%22level%22,%22params%22:%7B%22level%22:%22epik%22,%22id%22:1%7D%7D Ministry of Interior]
+}}
+
+Due to unforeseen circumstances,{{clarify|date=June 2012}} voting at the 18th polling station of the Athens A' Electoral District was aborted. In accordance with Article 102 of the electoral law, a new election will be held on 24 June and the 539 registered voters will be asked to cast their ballot again.<ref>{{cite web|url=http://www1.ypes.gr/UserFiles/f0ff9297-f516-40ff-a70e-eca84e2ec9b9/egk42_19062012.pdf |access-date=20 June 2012 |url-status=dead |archive-url=https://web.archive.org/web/20150628235938/http://www.ypes.gr/UserFiles/f0ff9297-f516-40ff-a70e-eca84e2ec9b9/egk42_19062012.pdf |archive-date=28 June 2015 }}</ref>
+
+===By region===
+{| class=wikitable style=text-align:right
+|- style="background-color:#E9E9E9"1
+! Region || ND<br />(%) || SYRIZA<br />(%) || PASOK<br />(%) || ANEL<br />(%) || XA<br />(%)|| DIMAR<br />(%) || KKE<br />(%)
+|- 
+| align="left"| Achaea || 25.66 || '''32.17''' || 13.49 || 6.73 || 5.93 || 6.37 || 4.36 
+|-
+| align="left"| Aetolia-Akarnania || '''32.65''' || 25.26 || 14.90 || 5.30 || 7.59 || 4.94 || 4.92 
+|-
+| align="left"| Argolida || '''36.27''' || 21.49 || 14.44 || 5.33 || 9.44 || 4.76 || 3.08 
+|-
+| align="left"| Arkadia || '''34.64''' || 22.94 || 14.50 || 5.72 || 7.33 || 5.53 || 3.72 
+|-
+| align="left"| Arta || '''35.83''' || 29.15 || 12.83 || 4.86 || 4.43 || 4.23 || 4.86 
+|-
+| align="left"| Athens A || '''30.92''' || 26.96 || 8.72 || 6.31 || 7.81 || 7.37 || 4.74 
+|-
+| align="left"| Athens B || 26.22 || '''31.43''' || 8.54 || 7.38 || 6.38 || 7.72 || 5.36 
+|-
+| align="left"| Attica || 26.45 || '''30.19''' || 7.70 || 9.50 || 9.96 || 5.62 || 4.09 
+|-
+| align="left"| Boeotia || 24.33 || '''30.66''' || 11.52 || 8.36 || 8.77 || 5.99 || 4.69 
+|-
+| align="left"| Cephalonia || 27.66 || '''30.74''' || 10.15 || 5.87 || 7.59 || 4.46 || 8.77
+|-
+| align="left"| Chalkidiki || '''34.90''' || 22.48 || 14.64 || 8.77 || 6.20 || 5.34 || 2.71 
+|-
+| align="left"| Chania || 20.43 || '''33.77''' || 13.77 || 8.37 || 5.48 || 6.93 || 3.76
+|-
+| align="left"| Chios || '''34.18''' || 18.43 || 19.02 || 5.77 || 5.05 || 7.81 || 4.02 
+|-
+| align="left"| Corfu || 24.37 || '''34.21''' || 10.55 || 6.98 || 6.56 || 5.44 || 7.06
+|-
+| align="left"| Corinthia || '''31.01''' || 24.67 || 14.21 || 6.91 || 9.99 || 5.47 || 2.17
+|- 
+| align="left"| Cyclades || '''30.61''' || 26.67 || 11.45 || 9.64 || 5.52 || 7.47 || 2.89
+|-
+| align="left"| Dodecanese || '''32.38''' || 22.88 || 16.68 || 9.55 || 5.97 || 4.73 || 2.64
+|-
+| align="left"| Drama || '''35.81''' || 17.43 || 16.77 || 10.05 || 5.84 || 5.12 || 2.23
+|-
+| align="left"| Elis || '''30.45''' || 26.21 || 16.55 || 6.04 || 7.61 || 5.13 || 3.50
+|-
+| align="left"| Euboea || 24.64 || '''29.82''' || 12.06 || 9.28 || 8.55 || 5.48 || 4.08
+|-
+| align="left"| Evros || '''39.82''' || 14.91 || 16.66 || 8.10 || 6.74 || 4.77 || 2.65
+|-
+| align="left"| Evrytania || '''38.82''' || 20.70 || 17.97 || 5.18 || 5.32 || 5.61 || 2.24
+|-
+| align="left"| Florina || '''33.98''' || 23.72 || 15.98 || 6.89 || 5.66 || 4.64 || 3.68
+|-
+| align="left"| Grevena || '''35.39''' || 18.52 || 19.34 || 4.58 || 5.34 || 5.61 || 6.04
+|-
+| align="left"| Imathia || '''30.16''' || 23.63 || 14.86 || 8.80 || 7.92 || 4.91 || 4.29
+|-
+| align="left"| Ioannina || '''32.36''' || 27.15 || 14.07 || 5.09 || 4.59 || 6.32 || 4.91
+|-
+| align="left"| Heraklion || 20.05 || '''33.61''' || 18.61 || 8.01 || 3.45 || 7.86 || 2.98
+|-
+| align="left"| Karditsa || '''34.45''' || 25.04 || 13.52 || 5.35 || 6.59 || 4.57 || 5.76
+|-
+| align="left"| Kastoria || '''39.12''' || 17.45 || 14.13 || 10.01 || 7.56 || 4.04 || 2.33
+|-
+| align="left"| Kavala || '''34.59''' || 21.15 || 14.86 || 8.35 || 6.65 || 5.15 || 3.49
+|-
+| align="left"| Kilkis || '''36.14''' || 19.02 || 14.27 || 7.11 || 7.79 || 4.67 || 5.38
+|-
+| align="left"| Kozani || '''31.72''' || 23.33 || 14.38 || 8.65 || 5.95 || 5.72 || 4.41
+|-
+| align="left"| Laconia || '''40.99''' || 17.47 || 14.60 || 4.81 || 10.87 || 3.74 || 3.54
+|-
+| align="left"| Larissa || '''30.47''' || 25.12 || 12.77 || 7.12 || 6.50 || 5.79 || 6.24
+|-
+| align="left"| Lasithi || 26.76 || '''27.07''' || 23.82 || 6.28 || 2.59 || 5.65 || 2.09
+|-
+| align="left"| Lefkada || '''31.17''' || 26.82 || 11.77 || 4.56 || 6.09 || 5.35 || 8.55
+|-
+| align="left"| Lesvos || '''27.75''' || 23.11 || 14.16 || 7.97 || 5.27 || 5.46 || 10.75
+|-
+| align="left"| Magnesia || 27.78 || '''30.69''' || 9.58 || 8.14 || 7.43 || 5.96 || 4.80
+|-
+| align="left"| Messenia || '''41.59''' || 21.55 || 11.65 || 4.11 || 7.76 || 4.44 || 4.13
+|-
+| align="left"| Naxos || '''30.61''' || 26.67 || 11.45 || 9.64 || 5.52 || 7.47 || 2.89
+|-
+| align="left"| Pella || '''35.85''' || 18.36 || 17.18 || 7.55 || 7.35 || 5.26 || 2.75
+|-
+| align="left"| Phocis || '''33.60''' || 23.05 || 12.47 || 7.66 || 7.05 || 5.35 || 4.96
+|-
+| align="left"| Phthiotis || '''33.29''' || 24.46 || 13.67 || 7.43 || 7.64 || 4.98 || 3.37
+|-
+| align="left"| Pieria || '''35.85''' || 18.58 || 14.99 || 8.73 || 6.98 || 5.73 || 3.49
+|-
+| align="left"| Piraeus A || '''29.68''' || 28.15 || 8.44 || 8.82 || 8.23 || 6.32 || 3.93
+|-
+| align="left"| Piraeus B || 18.63 || '''36.31''' || 7.94 || 9.35 || 9.28 || 5.73 || 6.57
+|-
+| align="left"| Preveza || '''34.11''' || 26.23 || 14.81 || 4.75 || 5.55 || 4.88 || 5.44
+|-
+| align="left"| Rethymno || 24.10 || '''28.23''' || 21.77 || 6.85 || 4.13 || 6.63 || 2.40
+|-
+| align="left"| Rhodope || '''27.28''' || 19.75 || 20.54 || 4.27 || 4.19 || 17.74 || 1.93
+|-
+| align="left"| Samos || 24.61 || '''25.50''' || 10.79 || 5.68 || 5.93 || 4.55 || 18.29
+ |-
+| align="left"| Serres || '''40.14''' || 16.34 || 14.90 || 7.68 || 7.13 || 4.60 || 3.18
+|-
+| align="left"| Thesprotia || '''34.32''' || 23.32 || 17.50 || 5.36 || 5.27 || 5.58 || 3.43
+|-
+| align="left"| Thessaloniki A || '''27.75''' || 26.95 || 10.23 || 8.92 || 6.78 || 7.45 || 4.50
+|-
+| align="left"| Thessaloniki B || '''31.91''' || 23.40 || 11.12 || 9.16 || 7.75 || 6.12 || 4.10
+|-
+| align="left"| Trikala || '''33.47''' || 22.84 || 14.65 || 5.58 || 5.56 || 7.15 || 6.25
+|-
+| align="left"| Xanthi || 26.48 || '''38.56''' || 9.74 || 7.13 || 4.89 || 4.33 || 3.35
+|-
+| align="left"| Zakynthos || 28.34 || '''34.74''' || 11.73 || 4.09 || 5.54 || 4.21 || 7.56
+|}
+
+==Reactions==
+[[Eurozone]] finance ministers were quick to issue a statement that read the result "should allow for the formation of a government that will carry the support of the electorate to bring Greece back on a path of sustainable growth...The Eurogroup reiterates its commitment to assist Greece in its adjustment effort in order to address the many challenges the economy is facing." It also said the "troika" of the European Commission, European Central Bank and International Monetary Fund would re-visit Athens to continue discussions on the bailout agreement.<ref>[http://www.consilium.europa.eu/uedocs/cms_Data/docs/pressdata/en/ecofin/131027.pdf Eurogroup statement on 2012 Greek elections]</ref> On his way to the [[2012 G-20 Mexico summit]], British prime minister [[David Cameron]] warned of delayed government formation and said that "the outcome of the Greek election looks clear in terms of a commitment to stay in the eurozone and to accept the terms of the memorandum. But I think those parties that want that to happen can't afford to delay and position themselves. If you are a Greek political party and want to stay in the eurozone and accept the consequences that follow you have got to get on with it and help form a government. A delay could be very dangerous."<ref name="tele"/> European Union president [[Herman Van Rompuy]] issued a statement that read: "We will continue to stand by Greece."<ref name="bloom"/> He added that "we are confident that the new government will take ownership of the adjustment program to which the Greek authorities had committed earlier this year." [[European Commission]] President [[Jose Manuel Barroso]] reiterated a willingness to visit Greece when a new government is formed to keep the country on track to continue receiving the bailout money.<ref>{{cite news|last=Baker |first=Luke |url=https://www.reuters.com/article/us-g20-europe-vanrompuy-idUSBRE85H1AQ20120618 |title=EU confident Greece will adhere to bailout: Van Rompuy |work=Reuters|date= 18 June 2012|access-date=3 July 2012}}</ref>
+
+New Democracy's Antonis Samaras said that "there's no time to lose or leeway for small party games. The country must be governed." PASOK's Evangelos Venizelos said that "there's not even a day to lose" in the need to form a new government.<ref name="bloom">{{cite news|last=Stearns |first=Jonathan |url=https://www.bloomberg.com/news/2012-06-17/greece-races-as-cash-dwindles-with-europe-seeking-return-to-cuts.html |title=Greece Races as Cash Dwindles With Europe Seeking Return to Cuts |publisher=Bloomberg News |access-date=18 June 2012 |date=18 June 2012}}</ref> Samaras also said the election was a mandate to stay within the eurozone.<ref>{{cite web|author=John Psaropoulos |url=http://www.aljazeera.com/indepth/features/2012/06/2012618102935771328.html |title=Greece results bring relief but no remedy – Features |publisher=Al Jazeera English |access-date=18 June 2012}}</ref> Golden Dawn's [[Nikolaos Michaloliakos]] said that he "would like to thank the hundreds of thousands of Greeks who did not change their vote, despite the effort of wretched propaganda by the paid stooges on TV. We will continue the fight for a Greece that belongs to Greeks." In [[Thessaloniki]], Golden Dawn's supporters celebrated the result and set off flares and fireworks.<ref name="hpost"/>
+
+The following day, [[financial market]]s initially rose on the news of ND's plurality, but later came down as the possible implications became known.<ref name="tele">{{cite news|author=G20 summit |url=https://www.telegraph.co.uk/finance/g20-summit/9338840/G20-summit-Greece-must-get-on-with-it-or-face-dangerous-consequences-warns-David-Cameron.html |title=G20 summit: Greece must 'get on with it' or face dangerous consequences, warns David Cameron |work=The Telegraph|date= 18 June 2012|access-date=18 June 2012 |location=London}}</ref> On 19 June, European and American financial markets rose on speculation of the imminence of a new government that would have at least a modicum of support for the bailout programme.<ref>{{cite news|last=Nazareth |first=Rita |url=https://www.bloomberg.com/news/2012-06-19/u-s-stock-index-futures-fluctuate-citigroup-falls.html |title=U.S. Stocks Advance to One-Month High as Fed Meets |publisher=Bloomberg News |date=19 June 2012 |access-date=3 July 2012}}</ref>
+
+==Analysis==
+The ''[[Huffington Post]]'' read Golden Dawn's popularity as a "symptom of the alienation and hardship that their society is experiencing."<ref name="hpost">{{cite news|url=http://www.huffingtonpost.com/2012/06/17/golden-dawn-election-results_n_1604097.html |archive-url=https://web.archive.org/web/20120618041238/http://www.huffingtonpost.com/2012/06/17/golden-dawn-election-results_n_1604097.html |url-status=dead |archive-date=18 June 2012 |title=Golden Dawn, Greek Far Right Party, Returns To Parliament |work=HuffPost|access-date=18 June 2012 |date=17 June 2012}}</ref> The statement was echoed by ''[[Fox News]]''.<ref>{{cite news|url=https://www.foxnews.com/world/greece-far-right-party-returns-to-parliament/ |title=Greece: far-right party returns to parliament |publisher=Fox News |date=7 April 2010 |access-date=18 June 2012}}</ref> The [[BBC]] cited Greece's [[debt-to-GDP ratio]] and forecasts to ask if an exit from the eurozone was only delayed.<ref>{{cite news|url=https://www.bbc.co.uk/news/business-18489360 |title=BBC News – Greece: Euro exit delayed? |publisher=BBC News|date=1 January 1970 |access-date=18 June 2012}}</ref> ''[[Al Jazeera English|Al Jazeera]]'' said the May election was a vote out of anger over the austerity measures, but that this was a vote out of fear after the in terms of a more defined future. It cited Samaras' question of staying within the eurozone or returning to the [[Modern drachma|drachma]].<ref>{{cite web|url=http://blogs.aljazeera.com/blog/europe/why-greeks-voted-way-they-did |title=Why Greeks voted the way they did {{pipe}} Al Jazeera Blogs |publisher=Blogs.aljazeera.com |access-date=18 June 2012}}</ref> It also asked if a "Grexit" (Greek exit) from the eurozone was inevitable and cited this as Europe's "Lehman moment" in reference to the [[bankruptcy of Lehman Brothers]]. It further cited the [[Royal Bank of Scotland]]'s assertion that there was a 90 percent chance of a Greek exit from the eurozone within 12–18 months, while [[Citigroup]] estimated a 50–75 percent chance of an exit. [[UBS]] suggested a [[write-off]] of 60 billion euros of Greece's debts, as opposed to between 225 billion and 800 billion euros if Greece were to leave the eurozone. Greece was already expected to be unable to pay pensions and civil servant salaries by mid-July should there be no more external funds coming into the country.<ref>{{cite web|url=http://blogs.aljazeera.com/blog/europe/why-grexit-inevitable |title=Why 'Grexit' is inevitable {{pipe}} Al Jazeera Blogs |publisher=Blogs.aljazeera.com |access-date=18 June 2012}}</ref> ''[[Foreign Affairs]]'' suggested that the election determined whether Greece would exit the eurozone and decide the fate of the entire postwar European project.<ref>{{cite magazine|author=Stathis N. Kalyvas |url=http://www.foreignaffairs.com/articles/137710/stathis-n-kalyvas/greece-votes-itself-in-the-foot |title=Greece Votes Itself in the Foot |publisher=Foreign Affairs |date=12 June 2012 |access-date=18 June 2012}}</ref><ref>{{cite news| url=https://www.nytimes.com/2012/06/18/world/europe/greek-elections.html?_r=1&ref=world | work=The New York Times | first=Rachel | last=Donadio | title=Greece Pro-Bailout Party Wins Election | date=17 June 2012}}</ref>
+
+==Government formation==
+{{main|Cabinet of Antonis Samaras}}
+
+New Democracy announced it was working towards building a "pro-euro" coalition.<ref>{{cite web |url=http://www.aljazeera.com/news/europe/2012/06/201261716157457770.html |title=Pro-euro parties clinch Greek polls – Europe |publisher=Al Jazeera English |date=4 October 2011 |access-date=18 June 2012}}</ref> The next day Samaras was tasked with forming a new government within the stipulated three days.<ref>{{cite news|author=Chris Morris |url=https://www.bbc.co.uk/news/world-europe-18490930 |title=BBC News – Antonis Samaras begins urgent Greece coalition talks |publisher=BBC News|date=1 January 1970 |access-date=18 June 2012}}</ref> SYRIZA announced that it would not join a coalition government which would include a party that insists on going ahead with the austerity measures demanded by the "troika." However, PASOK's Evangelos Venizelos met with Samaras and then announced that "the most crucial thing for us right now is to achieve the greatest possible range of consensus, and this must happen by [19 June] at the latest;" he then went on to criticise Tsipras' refusal to join the government in saying that "you can't have some people choosing the easy position of being in opposition and lying in wait for the government to fail – or rather trying to create the conditions for the government, that is the country, to fail."<ref name="aljazeera1">{{cite web|url=http://www.aljazeera.com/news/europe/2012/06/2012618173626287447.html |title=Greek leader seeks 'salvation' government – Europe |publisher=Al Jazeera English |access-date=3 July 2012}}</ref> On 19 June, ND suggested it was on the verge of forming a coalition government with PASOK and DIMAR, though the latter's Fotis Kouvelis said that he would only offer conditional support. The same morning Samaras met with Kouvelis to gauge support for a three-party coalition. ''[[Ta Nea]]'' exclaimed in an [[op-ed]] that "political leaders should be aware of the fact that this government is Greece's last chance to remain in the eurozone. The Greek people are ready to reward the parties that manage to ease austerity and punish those that raise voices of dissent."<ref>{{cite news|agency=Reuters|url=http://economictimes.indiatimes.com/news/international-business/greece-elections-conservative-new-democracy-poised-to-clinch-coalition-deal-with-pasok/articleshow/14265425.cms |title=Greece elections: Conservative New Democracy poised to clinch coalition deal with PASOK |work=The Economic Times |date=19 June 2012 |access-date=3 July 2012}}</ref> ND then claimed to have a preliminary agreement with PASOK in order to form a [[national unity government|government of national salvation]].<ref name="aljazeera1"/>
+
+On 20 June, ND announced a coalition government with PASOK and DIMAR after resuming talks for a common policy programme. Greek media speculated on who would be in the cabinet, including suggestions that the Finance Ministry portfolio would be given to [[Vassilis Rapanos]], the president of [[National Bank of Greece]]. PASOK and DIMAR were said to limit their participitation in a new government so as not to be responsible for its actions. They also opposed the inclusion of cabinet members who were previously in the government that approved the bailout programme. Kouvelis said that DIMAR's conditions for joining the coalition government would include an extension of the timetable to meet the target to cut Greece's budget deficit, as well as cutting the [[minimum wage]] and revoking the austerity measures that had "decimated society."<ref>{{cite news| url=https://www.nytimes.com/2012/06/21/world/europe/greece-poised-to-form-new-coalition.html | work=The New York Times | first1=Rachel | last1=Donadio | first2=Liz | last2=Alderman | title=Antonis Samaras Is Sworn in as Greek Prime Minister | date=20 June 2012}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://www.igraphics.gr/en/multimedia/2012/06/elections2012b igraphics.gr], election results visualized. Distribution maps of every party for further analysis.
+
+{{Greek elections}}
+
+[[Category:2012 Greek parliamentary elections| 2]]
+[[Category:Parliamentary elections in Greece|2012 06]]
+[[Category:2012 in Greek politics]]
+[[Category:Greek government-debt crisis]]
+[[Category:June 2012 in Greece|Parliamentary]]
+[[Category:2012 elections in Europe|Greece 2]]
+[[Category:2012 elections in Greece|Parliamentary 2]]

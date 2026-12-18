@@ -1,0 +1,128 @@
+{{Short description|none}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 1993 Greek parliamentary election
+| previous_year = 1993
+| next_election = 2000 Greek parliamentary election
+| next_year = 2000
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 22 September 1996
+| image_size = 130x130px
+
+| image1 = Konstantinos Simitis 2012-01-23.jpg
+| leader1 = [[Costas Simitis]]
+| party1 = PASOK
+| last_election1 = 46.88%, 170 seats
+| seats1 = '''162'''
+| seat_change1 = {{decrease}} 8
+| popular_vote1 = '''2,813,245'''
+| percentage1 = '''41.49%'''
+| swing1 = {{decrease}}5.39 [[Percentage point|pp]]
+
+| image2 = 
+| leader2 = [[Miltiadis Evert]]
+| party2 = New Democracy (Greece)
+| last_election2 = {{nowrap|39.30%, 111 seats}}
+| seats2 = 108
+| seat_change2 = {{decrease}} 3
+| popular_vote2 = 2,584,765
+| percentage2 = 38.12%
+| swing2 = {{decrease}}1.18 [[Percentage point|pp]]
+
+| image3 = Aleka Papariga 2009 (cropped).jpg
+| leader3 = [[Aleka Papariga]]
+| party3 = Communist Party of Greece
+| last_election3 = 4.54%, 9 seats
+| seats3 = 11
+| seat_change3 = {{increase}} 2
+| popular_vote3 = 380,167
+| percentage3 = 5.60%
+| swing3 = {{increase}}1.06 [[Percentage point|pp]]
+
+| image4 = Nikos Konstantopoulos 2013 cropped.jpg
+| leader4 = [[Nikos Konstantopoulos]]
+| party4 = Synaspismos
+| leaders_seat4 =
+| last_election4 = 2.94%, 0 seats
+| seats4 = 10
+| seat_change4 = {{increase}} 10
+| popular_vote4 = 347,051
+| percentage4 = 5.12%
+| swing4 = {{increase}}2.18 [[Percentage point|pp]]
+
+| image5 = 
+| leader5 = [[Dimitris Tsovolas]]
+| party5 = Democratic Social Movement
+| last_election5 = –
+| seats5 = 9
+| seat_change5 = ''New''
+| popular_vote5 = 300,617
+| percentage5 = 4.43%
+| swing5 = ''New''
+
+| map_image = 1996 Greek Legislative Election Map.svg
+| map_caption = Results by constituency
+| map_size = 350px
+
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Costas Simitis]]
+| before_party = PASOK
+| after_election = [[Costas Simitis]]
+| after_party = PASOK
+}}{{Politics of Greece}}
+
+Parliamentary elections were held in [[Greece]] on 22 September 1996.<ref name=NS>[[Dieter Nohlen]] & Philip Stöver (2010) ''Elections in Europe: A data handbook'', p830 {{ISBN|978-3-8329-5609-7}}</ref> The ruling [[PASOK]] of [[Costas Simitis]] was re-elected, defeating the liberal-conservative [[New Democracy (Greece)|New Democracy]] party of [[Miltiadis Evert]].
+
+==Results==
+{{Election results
+|image=[[File:Greek legislative election 1996.svg]]
+|party1=[[PASOK]]|votes1=2814779|seats1=162|sc1=–8
+|party2=[[New Democracy (Greece)|New Democracy]]|votes2=2586089|seats2=108|sc2=–3
+|party3=[[Communist Party of Greece]]|votes3=380046|seats3=11|sc3=+2
+|party4=[[Synaspismos]]|votes4=347236|seats4=10|sc4=+10
+|party5=[[Democratic Social Movement]]|votes5=300954|seats5=9|sc5=New
+|party6=[[Political Spring]]|votes6=199686|seats6=0|sc6=–10
+|party7=[[Union of Centrists]]|votes7=48659|seats7=0|sc7=0
+|party8=[[Greek Ecologists|Union of Ecologists]]|votes8=19931|seats8=0|sc8=0
+|party9=[[Party of Greek Hunters]]|votes9=17472|seats9=0|sc9=0
+|party10=[[National Political Union (1984)|National Party – National Political Union]]|votes10=16495|seats10=0|sc10=0
+|party11=[[Party of Hellenism]]|votes11=12216|seats11=0|sc11=New
+|party12=[[Left Struggle]]|votes12=10416|seats12=0|sc12=0
+|party13=[[Alternative Ecologists]]|votes13=5708|seats13=0|sc13=New
+|party14=[[Golden Dawn (Greece)|Golden Dawn]]|votes14=4537|seats14=0|sc14=New
+|party15=[[Ecologists of Greece]]|votes15=4138|seats15=0|sc15=0
+|party16=[[Marxist–Leninist Communist Party of Greece]]|votes16=4019|seats16=0|sc16=New
+|party17=[[Organization for the Reconstruction of the Communist Party of Greece|Organization for the Reconstruction of the KKE]] – [[Rainbow (Greece)|Rainbow]]|votes17=3534|seats17=0|sc17=0
+|party18=Pensioners-Labourers-Farmers-Youth Alliance|votes18=2519|seats18=0|sc18=New
+|party19=[[Fighting Socialist Party of Greece]]|votes19=2113|seats19=0|sc19=0
+|party20=Olympic Party|votes20=1614|seats20=0|sc20=0
+|party21=Party of Greek Workers|votes21=238|seats21=0|sc21=New
+|party22=Greek Orthodox National Popular Revolutionary Party|votes22=163|seats22=0|sc22=New
+|party23={{ill|Christopistía|el|Χριστοπιστία}}|votes23=71|seats23=0|sc23=0
+|party24=Free Democracy|votes24=64|seats24=0|sc24=New
+|party25=Hellenic White Movement of Contemporary Ideology|votes25=49|seats25=0|sc25=0
+|party26=Panhellenic Orthodox Democratic Movement|votes26=42|seats26=0|sc26=New
+|party27=Labour Class|votes27=31|seats27=0|sc27=New
+|party28=Human Rights Party|votes28=12|seats28=0|sc28=0
+|party29=Party of Responsible Citizens|votes29=2|seats29=0|sc29=0
+|party30=Hellenic European Party|votes30=1|seats30=0|sc30=0
+|party31=Independents|votes31=611|seats31=0|sc31=0
+|invalid=198759
+|total_sc=0
+|electorate=9145598
+|source=Nohlen & Stöver
+}}
+
+==References==
+{{reflist}}
+
+{{Greek elections}}
+
+[[Category:Parliamentary elections in Greece]]
+[[Category:1990s in Greek politics]]
+[[Category:1996 elections in Europe|Greece]]
+[[Category:1996 elections in Greece|Parliamentary]]
+[[Category:September 1996 in Europe|Greece]]

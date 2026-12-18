@@ -1,8 +1,9 @@
 // Lager land/<land>/data/kart.json: kommunene i GISCO LAU 2024 slått sammen til områdene i omrader.json.
 //   polen:    gminy → powiater (TERYT, fire siffer fra GISCO-koden)
 //   tsjekkia: obce → okresy (ČSÚ-kodelisten pscoco, skrevet av scripts/tsjekkia/bygg_data.py)
+//   hellas:   lokalsamfunn → valgkretsene fra 2019 (koblingen lau_krets.json, skrevet av scripts/hellas/bygg_data.py)
 // Kilde: © EuroGeographics for de administrative grensene (GISCO, LAU 2024).
-// Kjør: python3 scripts/kart/hent_lau.py polen=PL tsjekkia=CZ, bygg dataene, deretter node bygg_lau_omrader_kart.mjs <land>
+// Kjør: python3 scripts/kart/hent_lau.py polen=PL tsjekkia=CZ hellas=EL, bygg dataene, deretter node bygg_lau_omrader_kart.mjs <land>
 import { readFileSync, writeFileSync } from "node:fs";
 import { topology } from "topojson-server";
 import { presimplify, simplify, quantile } from "topojson-simplify";
@@ -17,9 +18,13 @@ const OPPSETT = {
     min: 77, keep: 0.35,
     area: (() => { const m = JSON.parse(readFileSync(file("data/tsjekkia/raw/kart/obec_okres.json"))); return (id) => m[id.slice(3)]; })(),
   },
+  hellas: {
+    min: 59, keep: 0.12,
+    area: (() => { const m = JSON.parse(readFileSync(file("data/hellas/raw/kart/lau_krets.json"))); return (id) => m[id.slice(3)]; })(),
+  },
 };
 const cfg = OPPSETT[land];
-if (!cfg) throw new Error("Bruk: node bygg_lau_omrader_kart.mjs polen|tsjekkia");
+if (!cfg) throw new Error("Bruk: node bygg_lau_omrader_kart.mjs polen|tsjekkia|hellas");
 
 const lau = JSON.parse(readFileSync(file(`data/${land}/raw/kart/lau_2024.json`)));
 const obj = Object.values(lau.objects)[0];

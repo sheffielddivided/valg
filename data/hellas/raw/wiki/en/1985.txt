@@ -1,0 +1,324 @@
+{{short description|none}}
+{{good article}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 1981 Greek parliamentary election
+| previous_year = 1981
+| next_election = June 1989 Greek parliamentary election
+| next_year = Jun&nbsp;1989
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 2 June 1985
+| registered = 8,008,647
+| turnout = 80.19% ({{decrease}} 1.31[[Percentage point|pp]])
+| image1 = Andreas Papandreou.jpg
+| leader1 = [[Andreas Papandreou]]
+| party1 = PASOK
+| last_election1 = 48.07%, 172 seats
+| seats1 = '''161'''
+| seat_change1 = {{decrease}} 11
+| popular_vote1 = '''2,916,735'''
+| percentage1 = '''45.82%'''
+| swing1 = {{decrease}} 2.25[[Percentage point|pp]]
+
+| image2 = Mitsotakis 1992.jpg
+| leader2 = [[Konstantinos Mitsotakis]]
+| party2 = New Democracy (Greece)
+| last_election2 = 35.88%, 115 seats
+| seats2 = 126
+| seat_change2 = {{increase}} 11
+| popular_vote2 = 2,599,681
+| percentage2 = 40.84%
+| swing2 = {{increase}} 4.96[[Percentage point|pp]]
+
+| image4 = Charilaos Florakis.JPG|
+| leader4 = [[Charilaos Florakis]]
+| party4 = Communist Party of Greece
+| last_election4 = 10.94%, 13 seats
+| seats4 = 12
+| seat_change4 = {{decrease}} 1
+| popular_vote4 = 629,525
+| percentage4 = 9.89%
+| swing4 = {{decrease}} 1.05[[Percentage point|pp]]
+
+| image5 = LeonKyrkos(Cropped).jpg
+| leader5 = [[Leonidas Kyrkos]]
+| party5 = Communist Party of Greece (Interior)
+| last_election5 = 1.35%, 0 seats
+| seats5 = 1
+| seat_change5 = {{increase}} 1
+| popular_vote5 = 117,135	
+| percentage5 = 1.84%
+| swing5 = {{increase}} 0.49[[Percentage point|pp]]
+
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Andreas Papandreou]]
+| before_party = PASOK
+| after_election = [[Andreas Papandreou]]
+| after_party = PASOK
+}}
+
+Parliamentary elections were held in [[Greece]] on 2 June 1985. The governing political party, [[PASOK]] of [[Andreas Papandreou]], was re-elected, defeating the [[Liberal conservatism|liberal conservative]] [[New Democracy (Greece)|New Democracy]] party of [[Konstantinos Mitsotakis]]. 
+
+The election campaign was dominated by the ongoing [[1985 Greek constitutional crisis|constitutional crisis]] initiated by Papandreou in March 1985 to advance his preferred candidate, [[Christos Sartzetakis]], for the [[president of Greece]]. At the same time, he proposed [[Constitutional amendment|constitutional revisions]] to remove the presidential powers that were acting as [[checks and balances]] on Papandreou's position. The [[1985 Greek presidential election|presidential vote]] took place amid intense political tension and accusations of constitutional violations, ending with Sartzetakis becoming president. Mitsotakis, as leader of the opposition, denounced the presidential election as illegal and vowed to remove Sartzetakis if his party won, deepening the constitutional crisis.
+
+The confrontation at the presidential election carried over to the parliamentary election campaigns, which [[political polarization|polarized]] Greek society. On one side, Papandreou invoked memories of the [[Greek Civil War]] (1946–1949) and [[Greek Junta|Junta]] (1967–1974), associating New Democracy with the [[authoritarianism|authoritarian]] Right of the past, while on the other side, Mitsotakis warned the public of Papandreou's [[Totalitarianism|totalitarian]] designs. However, Sartzetakis' election ultimately benefited Papandreou and his party, securing victory in the general elections by consolidating support from the Left, even as they lost ground in the Center amid Greece's worsening economy under his leadership.
+
+After the election, all political parties accepted Sartzetakis as president, ending the constitutional crisis, despite a later court ruling designating the election of Sartzetakis as unconstitutional. The [[Greek constitutional amendment of 1986|constitutional amendments that came into effect in 1986]] substantially strengthened Papandreou's executive authority. However, the monopoly of power and dominance of Papandreou caused strategic reevaluation and alignment in the New Democracy and communist parties, [[Communist Party of Greece]] (KKE) and [[Communist Party of Greece (Interior)|KKE-Interior]], leading to Papandreou losing the [[Prime minister|premiership]] in [[June 1989 Greek parliamentary election|1989]].{{sfn|Kapetanyannis|1993|pp=89–91}}
+
+== Background on the constitutional crisis ==
+{{main|1985 Greek constitutional crisis}}
+{{further|Economic policies of Andreas Papandreou}}
+
+In 1985, Papandreou provoked a constitutional crisis by denying [[Konstantinos Karamanlis]] a second presidential term and supporting [[Supreme Civil and Criminal Court of Greece|Supreme Court]] justice Christos Sartzetakis instead.{{sfn|Featherstone|Papadimitriou|2015|p=87}} His choice sparked further controversy, as it was tied to proposals of [[constitutional reform]]s aimed at increasing the power of his position by weakening the presidential powers, which had served as checks and balances on the [[Executive (government)|executive branch]] led by the prime minister.{{sfn|Featherstone|2012|p=183}}{{sfn|Katsoudas|1987|p=28}}{{sfn|Clogg|1985|pp=105–110}} The [[1985 Greek presidential election|election of the new president]] took place in March 1985 under a tense and confrontational atmosphere due to Papandreou's dubious constitutional procedures.{{sfn|Clogg|1985|p=109}} The leader of the opposition, Konstantinos Mitsotakis, denounced the vote as illegal and vowed that if New Democracy won the elections, Sartzetakis would not be president by bringing the legality of the process to the [[Council of State (Greece)|Council of State]] ({{langx|el|Συμβούλιο Επικρατείας}}), further deepening the constitutional crisis.{{sfn|Clogg|1985|pp=110–111}}{{sfn|Kalyvas|1997|p=97}}
+
+Scholars argued that the crisis was motivated by Papandreou's desire to divert the Greek electorate's attention away from the worsening state of the Greek economy ([[unemployment]] increased under PASOK from 2.7% in 1980 to 7.8% in 1985,{{sfn|IMF, Greece's unemployment}} annual [[inflation]] of the order of 20%,{{sfn|IMF, Greece's inflation rate}} and widening [[Balance of trade|trade deficits]]).{{sfn|Koliopoulos|Veremis|2009|pp=164–166}}{{sfn|Featherstone|1990b|p=108}} According to a public opinion survey by [[Eurobarometer]], the number of Greeks who believed that the economic situation worsened increased from 37.7% in 1983 to 70.2% in 1985, while those who believed that it improved fell from 31.5% to 12.8% in the same period.{{sfn|Pappas|2014|p=32}}
+
+== Election campaigns ==
+[[File:Pasok-1981.svg|thumb|right|The logo of PASOK in the elections of 1981]]
+
+Both parties continued their confrontations over the constitutional crisis in their election campaigns, where the political polarization reached new heights. Mitsotakis declared, "In voting, the Greek people will also be voting for a president"{{sfn|Clogg|1985|p=110}} and also warned that there is a danger of sliding towards an authoritarian one-party state.{{sfn|Clogg|2013|p=194}} The president's office responded, "The president of the republic will remain the vigilant guardian of the constitution."{{sfn|Clogg|1987|p=115}} From PASOK, [[Agamemnon Koutsogiorgas]] described what was at stake not as "oranges and tomatoes but the confrontation between two worlds."{{sfn|Koliopoulos|Veremis|2009|p=166}} Papandreou followed this by characterizing the upcoming elections as a fight between [[Black-and-white dualism|light and darkness]] in his rallies, implying that PASOK represented the "forces of light" since its logo was a rising sun.{{sfn|Koliopoulos|Veremis|2009|p=166}} Papandreou further argued that every vote against PASOK was a vote for the return of the Right, associating the Right of the mid-1980s with the authoritarian and pro-monarchy elements of the Right in the pre-1974 era, with the slogan "Vote PASOK to prevent a return of the Right."{{sfn|Clogg|1987|p=108}} The communists, persecuted by the Right in the 1950s, protested against Papandreou's dwelling on the past, pointing out that the 1980s were not the same as the 1950s.{{sfn|Clogg|1987|p=108}} ''[[The Economist]]'' magazine described Greece as a "country divided," tearing itself apart and opening the wounds of the [[Greek Civil War]].{{sfn|Close|2004|p=267}} 
+
+Two days before the 2 June elections,{{sfn|Dimitras|1985}} Karamanlis broke his silence and urged Greeks to be cautious in their voting (without explicitly advising whom to vote for), commenting that PASOK had brought "confusion and uncertainty."{{sfn|Clogg|1985|p=111}} However, Karamanlis' statement was not broadcast on TV and radio, which were controlled by the governing party, i.e., PASOK.{{sfn|Clogg|1985|p=111}}
+
+== Electoral system ==
+Since the establishment of the [[Third Hellenic Republic]], Greece conducted parliamentary elections under successive iterations of a system known as "reinforced [[proportional representation]]", which was engineered to produce stable single-party majorities in the 300-seat [[Hellenic Parliament]]. The framework distributed parliamentary seats through a multi-tiered mechanism involving primary constituency rounds and subsequent distributions. In the initial round, seats were assigned locally using an electoral quota, leaving unallocated residual seats. Access to these remaining seats in higher-tier distributions was restricted to political parties that exceeded national vote thresholds, disproportionately reallocating unassigned seats to the leading party. This multi-step mechanism was modified in February 1985 ahead of the 1985 elections through Law 1516/1985. The law, while it removed the vote thresholds, recalibrated the distribution of seats to favor the leading party at the expense of the second and provide a minor boost to third parties.{{sfn|Dimitras|1985|p=261}}{{sfn|Featherstone|1987|pp=38–42}}
+
+== Results ==
+{{Politics of Greece}}
+{{Andreas Papandreou sidebar}}
+In the event, PASOK was re-elected with 45.82% of the vote, losing approximately 2.3% from 1981, while New Democracy increased its share of the vote by 4.98% to 40.84%.{{sfn|Koliopoulos|Veremis|2009|pp=166–167}} Papandreou's gamble worked to his benefit because he gained from far-left voting blocs covering the losses from the centrist voters, and appealed to socialist voters who rejected Karamanlis' perceived hindrance of PASOK's policies.{{sfn|Clogg|1985|pp=111–112}}{{sfn|McDonald|1985|p=134}}{{sfn|Koliopoulos|Veremis|2009|p=167}} 
+
+Papandreou had the upper hand over Mitsotakis because he argued that a vote for Mitsotakis was a vote for a constitutional anomaly,{{sfn|Clogg|1987|p=116}} convincing a significant fraction of Greek voters.{{sfn|McDonald|1985|p=134}}{{sfn|Clogg|1987|p=116}} Historian [[Richard Clogg]] argued that the large-scale rally by Mitsotakis on the Thursday prior to the 2 June election at [[Syntagma Square]] may have panicked communists into voting for PASOK; the communist parties lost a significant share of the vote.{{sfn|Clogg|1987|p=113}}
+
+{{Election results
+|image=[[File:Greek legislative election 1985.svg]]
+|party1=[[PASOK]]|votes1=2916735|seats1=161|sc1=–11
+|party2=[[New Democracy (Greece)|New Democracy]]|votes2=2599681|seats2=126|sc2=+11
+|party3=[[Communist Party of Greece]]|votes3=629525|seats3=12|sc3=–1
+|party4=[[Communist Party of Greece (Interior)]]|votes4=117135|seats4=1|sc4=+1
+|party5=[[National Political Union (1984)|National Political Union]]|votes5=37965|seats5=0|sc5=New
+|party6=[[Liberal Party (Greece, modern)|Liberal Party]]|votes6=10551|seats6=0|sc6=0
+|party7=[[Fighting Socialist Party of Greece]]|votes7=10369|seats7=0|sc7=New
+|party8=[[Revolutionary Communist Movement of Greece|Revolutionary Communist Movement]]|votes8=6951|seats8=0|sc8=0
+|party9=Communist Left|votes9=5383|seats9=0|sc9=New
+|party10=[[Vasilis Leventis|Eleftheroi]]|votes10=5212|seats10=0|sc10=New
+|party11=International Workers' Union – Trotskyists|votes11=3685|seats11=0|sc11=0
+|party12=Hellenic Christian Social Union|votes12=251|seats12=0|sc12=New
+|party13=Patriotic Right|votes13=172|seats13=0|sc13=New
+|party14=Olympic Democracy|votes14=162|seats14=0|sc14=0
+|party15=Enlighten Movement|votes15=49|seats15=0|sc15=New
+|party16=Greens–Ecological Party–Hellenic Alternative Green Movement|votes16=5|seats16=0|sc16=New
+|party17=Independents|votes17=21263|seats17=0|sc17=0
+|invalid=57372
+|total_sc=0
+|electorate=8008647
+|source=Ministry of the Interior,{{sfn|Ministry of the Interior|p=16|loc=Table: Αριθμός Εδρών κάθε κόμματος απο τη Α', τη Β' και τη Γ' κατανομή καθώς απο την κατανομή των βουλεύτικών εδρών επικρατείας}} Nohlen & Stöver{{sfn|Nohlen|Stöver|2010|p=830}}
+}}
+
+===Results by constituency===
+The parliamentary results by constituency are presented in the table below.{{sfn|Ministry of the Interior|p=14|loc=Table: Πίνακας αποτελεσμάτων της ψηφοφορίας}}
+
+{| class="wikitable sortable"  style="text-align:center"
+!! rowspan="2" style="width:120px"|Constituency!! colspan="2"|PASOK!! colspan="2"|ND!! colspan="2"|KKE!! colspan="2"|KKE-IN
+|-
+!%!!±!!%!!±!!%!!±!!%!!±
+|-
+| align="left"| [[Achaea]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''52.53'''||{{decrease}} 3.39 || 36.14||{{increase}} 5.52 || 8.84||{{decrease}} 0.35 || 1.42||{{increase}} 0.38
+|-
+| align="left"| [[Aetolia-Akarnania]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''46.27'''||{{decrease}} 2.06 || 41.67||{{increase}} 1.77 || 9.90||{{increase}} 0.59 || 1.11||{{increase}} 0.46
+|-
+| align="left"| [[Argolis]] || 43.50||{{decrease}} 1.03 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''48.86'''||{{increase}} 2.03 || 5.12||{{decrease}} 0.17 || 1.05||{{increase}} 0.36
+|-
+| align="left"| [[Arkadia]] || 44.85||{{decrease}} 0.06 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.13'''||{{increase}} 2.23 || 7.37||{{decrease}} 0.08 || 1.28||{{increase}} 0.51
+|-
+| align="left"| [[Arta (regional unit)|Arta]] || 41.82||{{decrease}} 0.59 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.93'''||{{decrease}} 0.59 || 9.91||{{increase}} 0.65 || 1.26||{{increase}} 0.50
+|-
+| align="left"| [[Athens A]] || 39.76||{{decrease}} 4.68 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.05'''||{{increase}} 9.63 || 10.64||{{decrease}} 1.99 || 4.37||{{increase}} 1.11
+|-
+| align="left"| [[Athens B]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.99'''||{{decrease}} 3.74 || 34.79||{{increase}} 8.43 || 15.51 ||{{decrease}} 2.53 || 3.56||{{increase}} 0.81
+|-
+| align="left"| [[Attica (constituency)|Attica]] || 43.54||{{decrease}} 6.04 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.10'''||{{increase}} 9.25 || 9.66||{{decrease}} 1.07 || 1.49||{{increase}} 0.62
+|-
+| align="left"| [[Boeotia (constituency)|Boeotia]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''47.60'''||{{decrease}} 5.26 || 40.01||{{increase}} 4.96 || 9.26 ||{{increase}} 0.10 || 1.71||{{increase}} 0.64
+|-
+| align="left"| [[Cephalonia (constituency)|Kephalonia]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.07'''||{{increase}} 1.51 || 37.33||{{increase}} 4.37 || 15.63||{{decrease}} 1.69 || 1.74 ||{{increase}} 0.53
+|-
+| align="left"| [[Chalkidiki (constituency)|Chalkidiki]] || 44.70||{{decrease}} 1.27 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''47.82'''||{{increase}} 1.97 || 5.45||{{decrease}} 0.05 || 1.01||{{increase}} 0.20
+|-
+| align="left"| [[Chania (constituency)|Chania]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''54.96'''||{{decrease}} 0.30 || 31.16||{{increase}} 6.05 || 10.44 ||{{decrease}} 1.52 || 1.29||{{increase}} 0.49
+|-
+| align="left"| [[Chios (constituency)|Chios]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''52.33'''||{{increase}} 3.36 || 39.09||{{decrease}} 3.59 || 5.91 ||{{decrease}} 0.27 || 1.65||{{increase}} 0.64
+|-
+| align="left"| [[Corfu (constituency)|Corfu]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''51.05'''||{{increase}} 0.27 || 34.66||{{increase}} 0.62 || 11.15 ||{{decrease}} 0.47 || 1.97||{{increase}} 0.52
+|-
+| align="left"| [[Corinthia (constituency)|Corinthia]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''47.34'''||{{decrease}} 3.57 || 45.50||{{increase}} 5.19 || 4.34 ||{{decrease}} 0.27 || 1.40||{{increase}} 0.64
+|- 
+| align="left"| [[Cyclades (constituency)|Cyclades]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''48.12'''||{{increase}} 1.10 || 45.39||{{decrease}} 0.36 || 4.31 ||{{decrease}} 0.25 || 1.14||{{increase}} 0.47
+|-
+| align="left"| [[Dodecanese (constituency)|Dodecanese]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''56.67'''||{{decrease}} 1.52 || 36.10||{{increase}} 5.81 || 5.08 ||{{increase}} 0.19 || 1.12||{{increase}} 0.32
+|-
+| align="left"| [[Drama  (constituency)|Drama]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''47.69'''||{{decrease}} 0.78 || 46.31||{{increase}} 2.57 || 3.71 ||{{decrease}} 0.80 || 0.99||{{increase}} 0.25
+|-
+| align="left"| [[Elis (constituency)|Elis]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''50.22'''||{{decrease}} 1.98 || 41.61||{{increase}} 1.17 || 5.99  ||{{increase}} 0.28 || 1.03||{{increase}} 0.51
+|-
+| align="left"| [[Euboea (constituency)|Euboea]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''50.31'''||{{decrease}} 4.74 || 40.19||{{increase}} 8.12 || 7.29 ||{{decrease}} 0.21 || 1.07||{{increase}} 0.44
+|-
+| align="left"| [[Evros (constituency)|Evros]] || 44.56||{{decrease}} 1.26 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''47.67'''||{{increase}} 6.82 || 5.39||{{increase}} 0.01 || 0.94||{{increase}} 0.21
+|-
+| align="left"| [[Evrytania (constituency)|Evrytania]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''49.88'''||{{decrease}} 3.28 || 43.23||{{increase}} 2.00 || 5.08 ||{{increase}} 0.85 || 0.83||{{increase}} 0.47
+|-
+| align="left"| [[Florina (constituency)|Florina]] || 42.79||{{increase}} 3.28 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''47.72'''||{{decrease}} 0.97 || 6.88||{{increase}} 0.25 || 0.90||{{increase}} 0.27
+|-
+| align="left"| [[Grevena (constituency)|Grevena]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''46.55'''||{{decrease}} 1.37 || 39.17||{{increase}} 5.00 || 11.56 ||{{decrease}} 0.75 || 1.26||{{increase}} 0.30
+|-
+| align="left"| [[Heraklion (constituency)|Heraklion]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''64.32'''||{{decrease}} 1.58 || 26.02||{{increase}} 6.82 || 7.38 ||{{decrease}} 1.08 || 1.19||{{increase}} 0.35
+|-
+| align="left"| [[Imathia (constituency)|Imathia]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''47.82'''||{{decrease}} 2.41 || 40.51||{{increase}} 4.45 || 9.13 ||{{decrease}} 1.08 || 1.28||{{increase}} 0.44
+|-
+| align="left"| [[Ioannina (constituency)|Ioannina]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.60'''||{{decrease}} 1.21 || 38.25||{{decrease}} 1.63 || 13.92 ||{{increase}} 2.24 || 1.67||{{increase}} 0.54
+|-
+| align="left"| [[Karditsa (constituency)|Karditsa]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.20'''||{{increase}} 0.35 || 40.89||{{decrease}} 0.08 || 12.22 ||{{increase}} 0.08 || 1.18||{{increase}} 0.43
+|-
+| align="left"| [[Kastoria (constituency)|Kastoria]] || 38.95||{{decrease}} 0.83 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''53.81'''||{{increase}} 1.45 || 4.31||{{increase}} 0.13 || 0.99||{{increase}} 0.36
+|-
+| align="left"| [[Kavala (constituency)|Kavala]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''47.45'''||{{decrease}} 1.13 || 42.79||{{increase}} 3.93 || 7.30 ||{{decrease}} 1.51 || 1.17||{{increase}} 0.13
+|-
+| align="left"| [[Kilkis (constituency)|Kilkis]] || 41.90||{{increase}} 1.24 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.37'''||{{increase}} 4.52 || 9.23||{{decrease}} 1.98 || 0.98||{{increase}} 0.10
+|-
+| align="left"| [[Kozani (constituency)|Kozani]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.65'''||{{increase}} 0.56 || 44.28||{{increase}} 0.17 || 7.72 ||{{increase}} 0.26 || 1.24||{{increase}} 0.42
+|-
+| align="left"| [[Laconia (constituency)|Laconia]] || 34.87||{{increase}} 0.55 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''56.92'''||{{increase}} 3.12 || 5.46||{{decrease}} 0.04 || 1.02||{{increase}} 0.44
+|-
+| align="left"| [[Larissa (constituency)|Larissa]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.00'''||{{decrease}} 1.06 || 39.21||{{increase}} 3.01 || 14.15 ||{{decrease}} 1.15 || 1.42||{{increase}} 0.40
+|-
+| align="left"| [[Lasithi (constituency)|Lasithi]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''61.59'''||{{decrease}} 1.65 || 31.14||{{increase}} 1.89 || 5.93 ||{{increase}} 0.19 || 0.65||{{increase}} 0.23
+|-
+| align="left"| [[Lefkada (constituency)|Lefkada]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''41.15'''||{{increase}} 1.29 || 35.53||{{decrease}} 2.06 || 19.06 ||{{increase}} 0.02 || 3.06||{{increase}} 0.84
+|-
+| align="left"| [[Lesbos (constituency)|Lesbos]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.48'''||{{increase}} 4.58 || 30.23||{{decrease}} 1.16 || 22.58 ||{{decrease}} 3.46 || 1.62||{{increase}} 0.19
+|-
+| align="left"| [[Magnesia (constituency)|Magnesia]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.41'''||{{decrease}} 0.98 || 39.02||{{increase}} 3.75 || 12.96 ||{{decrease}} 1.52 || 1.39||{{increase}} 0.16
+|-
+| align="left"| [[Messenia (constituency)|Messenia]] || 40.86||{{decrease}} 1.25 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''48.70'''||{{increase}} 2.90 || 7.83||{{decrease}} 0.37 || 1.12||{{increase}} 0.51
+|-
+| align="left"| [[Pella (constituency)|Pella]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''49.13'''||{{decrease}} 1.56 || 43.08||{{increase}} 3.66 || 5.49 ||{{decrease}} 0.61 || 0.93||{{increase}} 0.31
+|-
+| align="left"| [[Phocis (constituency)|Phocis]] || 42.41||{{decrease}} 3.89 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''48.11'''||{{increase}} 4.88 || 6.73||{{increase}} 0.19 || 1.23||{{increase}} 0.59
+|-
+| align="left"| [[Phthiotis (constituency)|Phthiotis]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.45'''||{{decrease}} 2.89 || 45.06||{{increase}} 5.17 || 6.90 ||{{decrease}} 0.54 || 1.26||{{increase}} 0.50
+|-
+| align="left"| [[Pieria (constituency)|Pieria]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''46.22'''||{{decrease}} 1.84 || 44.73||{{increase}} 3.94 || 6.62 ||{{decrease}} 1.09 || 0.99||{{increase}} 0.21
+|-
+| align="left"| [[Piraeus A]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.08'''||{{decrease}} 4.09 || 42.54||{{increase}} 8.37 || 9.55 ||{{decrease}} 2.65 || 2.66||{{increase}} 0.74
+|-
+| align="left"| [[Piraeus B]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''49.33'''||{{decrease}} 1.83 || 29.70||{{increase}} 6.61 || 17.13 ||{{decrease}} 4.15 || 2.64||{{increase}} 0.55
+|-
+| align="left"| [[Preveza (constituency)|Preveza]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''42.96'''||{{decrease}} 3.22 || 42.73||{{increase}} 1.60 || 11.60 ||{{increase}} 1.30 || 1.22||{{increase}} 0.31
+|-
+| align="left"| [[Rethymno (constituency)|Rethymno]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''57.20'''||{{increase}} 6.05 || 34.33||{{increase}} 9.66 || 6.03 ||{{increase}} 0.45 || 0.97||{{increase}} 0.38
+|-
+| align="left"| [[Rhodope (constituency)|Rhodope]] || 30.42||{{decrease}} 20.41 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''49.92'''||{{increase}} 10.06 || 2.90||{{decrease}} 1.21 || 0.65||{{increase}} 0.13
+|-
+| align="left"| [[Samos (constituency)|Samos]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''40.99'''||{{increase}} 7.20 || 36.20||{{decrease}} 5.01 || 19.30 ||{{decrease}} 1.82 || 2.48||{{decrease}} 0.02
+|-
+| align="left"| [[Serres (constituency)|Serres]] || 43.04||{{decrease}} 2.26 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''47.75'''||{{increase}} 3.70 || 6.68||{{decrease}} 0.86 || 1.03||{{increase}} 0.31
+|-
+| align="left"| [[Thesprotia (constituency)|Thesprotia]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''49.37'''||{{decrease}} 6.31 || 39.11||{{increase}} 4.35 || 8.61 ||{{increase}} 1.34 || 1.58||{{increase}} 0.67
+|-
+| align="left"| [[Thessaloniki A]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.67'''||{{decrease}} 2.96 || 41.21||{{increase}} 8.39 || 10.31 ||{{decrease}} 2.79 || 2.66||{{increase}} 0.58
+|-
+| align="left"| [[Thessaloniki B]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''44.47'''||{{decrease}} 2.28 || 44.14||{{increase}} 5.58 || 9.14 ||{{decrease}} 1.39 || 1.06||{{increase}} 0.23
+|-
+| align="left"| [[Trikala (constituency)|Trikala]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''45.31'''||{{decrease}} 2.71 || 38.31||{{increase}} 3.27 || 13.61 ||{{decrease}} 0.12 || 1.04||{{increase}} 0.19
+|-
+| align="left"| [[Xanthi (constituency)|Xanthi]] || 32.22||{{decrease}} 2.62 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.97'''||{{increase}} 9.15 || 2.35||{{decrease}} 0.43 || 0.85||{{increase}} 0.12
+|-
+| align="left"| [[Zakynthos (constituency)|Zakynthos]] || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''43.84'''||{{increase}} 0.72 || 38.80||{{increase}} 1.71 || 14.97||{{decrease}} 0.86 || 1.58||{{increase}} 0.18
+|-
+| colspan=9 style="text-align:left;"| Source: Ministry of the Interior{{sfn|Ministry of the Interior|p=14|loc=Table: Πίνακας αποτελεσμάτων της ψηφοφορίας}}
+|}
+
+== Aftermath ==
+After the election results, Mitsotakis accepted Sartzetakis as president and the head of state.{{sfn|Clogg|1985|p=112}}
+However, the Athens One-Member Magistrates' Court ruled that the President's election had been "irregular" and "amounted to an abrogation of [[popular sovereignty]]".{{efn|"[...] ''κατάργηση στη συγκεκριμένη περίπτωση του Εκλογικού Σώματος ως οργάνου εξουσίας και κατάλυση στην πράξη της αρχής της λαϊκής κυριαρχίας.''"{{sfn|Magistrate's Court ruling|pp=563–574}} }} The court further held that the subsequent political legitimacy conferred by PASOK's victory in the 1985 election did not negate the unconstitutional nature of the original act.{{efn|"[...] ''ανεξάρτητα του ζητήματος της θεμελίωσης της νομιμοποιήσεως της εξουσίας του Προέδρου της Δημοκρατίας στη κανονιστική δύναμη των πραγμάτων που ρύθμισαν οι εκλογές και της αναγνωρίσεως του αποτελέσματος της ρυθμίσεως''".{{sfn|Magistrate's Court ruling|p=574}} }}  Constitutional scholar Christos Papastylianos called the latter an example that displays the limits of judicial jurisdiction in Greece; the courts can deem an action as unconstitutional but are unable to prevent it.{{sfn|Papastylianos|2023|p=25}} Papandreou's [[Greek constitutional amendment of 1986|constitutional proposals took effect in 1986]].{{sfn|Greek Constitution|1986}}
+
+===PASOK government and austerity===
+After the election victory, Papandreou's government applied to the EEC for a $1.75 billion loan to deal with the widening foreign trade deficit (8.7% of GDP).{{sfn|Koliopoulos|Veremis|2009|p=167}}{{sfn|Liakos|Doumanis|2023|p=332}} However, the EEC imposed [[austerity]] measures as a precondition for the loan. The stabilization package was implemented by [[Costas Simitis]] as Minister of Finance.{{sfn|Koliopoulos|Veremis|2009|p=167}}{{sfn|Jouganatos|1992|p=144}} Papandreou touted the loan as a lifeline for the economy of Greece because if they had not, then the [[International Monetary Fund]] (IMF) would have imposed more severe austerity measures.{{sfn|Siani-Davies|2017|p=35}} Simitis' policies had the intended outcome, with the inflation reduced from 23% in 1986 to 13.5% in 1988,{{sfn|IMF, Greece's inflation rate}} and the Public Sector Borrowing Requirement fell from approximately 18% of GDP in 1985 to 13% of GDP in 1987. However, Papandreou was shaken by a widespread backlash, with long-running strikes and demonstrations by farmers and major unions in early 1987.{{sfn|Close|2014|p=158}} With the 1989 elections approaching, Papandreou forced Simitis to resign from his ministerial position in November 1987, and the reforms were abandoned, returning to populist policies.{{sfn|Featherstone|Papadimitriou|2015|p=142}}{{sfn|Matsaganis|1999|p=9}}{{sfn|Koliopoulos|Veremis|2009|p=167}} Greece started to fall behind in terms of convergence with EEC goals, economic competitiveness, dependence on EEC and state subsidies, investment, inflation, and growth.{{sfn|Liakos|Doumanis|2023|p=332}}
+
+===New Democracy leadership speculations and fracture===
+Despite New Democracy's increased share of the vote, PASOK's 5% lead, combined with concerns over the party’s two consecutive electoral defeats (in 1981 under [[Georgios Rallis]] and in 1985 under Mitsotakis), sparked doubts among New Democracy's old guard about Mitsotakis's future as party leader. Facing internal dissent, Mitsotakis resigned in 1985 but later stood unopposed for re-election at the party congress, winning the backing of 82 of New Democracy's 126 deputies, 11 more than in 1984.{{sfn|Clogg|1987|p=169}} His former rival for the leadership, [[Konstantinos Stephanopoulos]], abstained from the vote and subsequently left New Democracy to establish a new political party, [[Democratic Renewal]], taking nine MPs with him. Stephanopoulos criticized the ND leadership for its weak campaign performance in 1985 and for appearing to prioritize the interests of employers over those of workers.{{sfn|Clogg|1987|p=169}}
+
+===Unholy alliance===
+Papandreou's electoral dominance frustrated the communist parties, which suffered a decline in their share of the vote.{{sfn|Kapetanyannis|1993|p=85}} According to political scientist Vasilis Kapetanyannis, there was growing resentment towards PASOK for its authoritarian practices and [[monopoly]] of power, while at the same time, it utilized the Left's ideology and voting power.{{sfn|Kapetanyannis|1993|pp=87, 89}} In the {{ill|local elections of October 1986|el|Ελληνικές_αυτοδιοικητικές_εκλογές_1986}}, KKE party chose not to support candidates of PASOK in the three major municipalities ([[Athens]], [[Piraeus]], and [[Thessaloniki]]), which provided an opportunity for ND to obtain a new power basis to challenge PASOK.{{sfn|Kapetanyannis|1993|pp=85–86}} This alignment was both novel and unexpected within Greek society, given not only the parties' conflicting ideologies but also their positions on opposing sides of the Civil War.{{sfn|Clogg|2013|pp=197–198}} PASOK described this unannounced collaboration as "unholy alliance."{{sfn|Kapetanyannis|1993|p=86}}
+
+The alignment between conservatives and communists against Papandreou strengthened as a series of growing [[corruption]] scandals, most notably the [[Koskotas scandal|Koskotas]] and the [[Yugoslav corn scandal|Yugoslav corn]] affairs, began to engulf Papandreou's second administration. These scandals ultimately culminated in the "katharsis" after the [[June 1989 Greek parliamentary election|June 1989 elections]], when the two groups formed a coalition government with a limited mandate to investigate PASOK's corruption, which led to the indictment of Papandreou over the Koskotas scandal.{{sfn|Koliopoulos|Veremis|2009|p=170}}
+
+==Footnotes==
+=== Notes ===
+{{notelist}}
+=== Footnotes ===
+{{reflist|20em}}
+
+== Sources ==
+{{refbegin}}
+'''Constitutions of Greece'''
+* {{cite news|publisher = [[:el:Εθνικό Τυπογραφείο|National Printing Office]] | work = [[Government Gazette (Greece)]] ΦΕΚ A 23/1986 | title=Greek Constitution of 1986|language= el | url = https://search.et.gr/el/fek/?fekId=709872 | ref={{harvid|Greek Constitution|1986}} }}
+
+'''Court decisions'''
+* {{cite court |litigants= |litigants-force-plain= |vol=84464/1985 |reporter= |opinion= Αρχείον Νομολογίας |pinpoint= |court= Magistrate's Court (Μονομελούς Πλημμελειοδικείου Αθηνών) |date= 1985 |url= |quote= |postscript= | ref= {{harvid|Magistrate's Court ruling}} }}
+{{refend}}
+
+{{refbegin|indent=yes}}
+'''Books'''
+* {{Cite book |editor-last1= Carabott |editor-first1= Philip |editor-last2 = Sfikas |editor-first2=Thanassis D. | title= The Greek Civil War: Essays on a Conflict of Exceptionalism and Silences | date = 2004 | publisher =Ashgate |location = Surrey |language=en | isbn = 9780754641322| url= {{GBurl|VvocAAAAYAAJ}} }}
+** {{harvc | last = Close |first = David | in = Carabott | in2 = Sfikas | c = The Road to Reconciliation | pages = 257–278 | year = 2004 }}
+* {{Cite book |last=Clogg |first= Richard | author-link=Richard Clogg | title= Parties and Elections in Greece: The Search for Legitimacy | date = 1987 | publisher =Duke University Press |location = North Carolina |language=en | isbn = 0822307944| url={{GBurl|nia7QgAACAAJ}} }}
+* {{Cite book |editor-last=Clogg |editor-first= Richard | editor-link=Richard Clogg | editor-mask= 6 | title= Greece, 1981–89: The Populist Decade | date = 1993 | publisher =Palgrave Macmillan |location = London & New York |language=en | isbn = 9781349230563 | url= {{GBurl|PzdAjwEACAAJ}} }}
+** {{harvc | last = Kapetanyannis |first = Vasilis | in = Clogg | c = The Left in the 1980s: Too Little, Too Late | pages = 65–93 | year =1993 }}
+* {{Cite book |last=Clogg |first= Richard | title= A Concise History of Greece | date = 2013 | publisher =Cambridge University Press |location = Cambridge |language=en | isbn = 9781107656444| url={{GBurl|M492AgAAQBAJ}} }}
+* {{Cite book |last=Close |first= David H. | title= Greece since 1945: Politics, Economy and Society | date = 2014 | publisher =Taylor & Francis |language=en |location = London & New York| isbn = 978-1-317-88001-1| url={{GBurl|4kugBAAAQBAJ}} }}
+* {{Cite book |editor-last1=Featherstone |editor-first1=Kevin| editor-last2=Katsoudas |editor-first2=Dimitrios K. |title=Political Change in Greece: Before and After the Colonels |date=1987 |publisher=Taylor & Francis|location = London & New York |language=en|isbn=9781000992144 |url={{GBurl|DR7QEAAAQBAJ}} }}
+** {{harvc | last = Katsoudas |first = Dimitrios K. | in = Featherstone | in2 = Katsoudas | c = The Constitutional Framework | pages = 14–33 | year =1987 }}
+** {{harvc | last = Featherstone| first = Kevin | in = Featherstone | in2 = Katsoudas | c = Elections and Voting Behavior | pages = 34–63 | year =1987}}
+* {{Cite book |last1=Featherstone |first1=Kevin| last2=Papadimitriou |first2=Dimitris | author1-mask= 6 |title=Prime Ministers in Greece, The Paradox of Power |date=2015 |publisher=Oxford University Press |location=Oxford|language=en|isbn=9780198717171|url={{GBurl|lO6kCQAAQBAJ}} }}
+* {{Cite book | last1=Jouganatos |first1=George A. |title=The Development of the Greek Economy, 1950-1991, An Historical, Empirical, and Econometric Analysis|date=1992 |publisher=Greenwood Press | location = Westport & London | language=en |isbn=9780313283444 | url=https://www.bloomsbury.com/us/development-of-the-greek-economy-19501991-9780313283444/}} <!-- academic review: https://doi.org/10.1353/mgs.2010.0402 -->
+* {{Cite book |last1=Koliopoulos|first1=John S. |author-link1=John S. Koliopoulos|last2=Veremis| first2=Thanos M. |author-link2= :el: Θάνος Βερέμης |title=Modern Greece a History since 1821 |date=2009 |publisher=Wiley-Blackwell|location=Oxford|language=en|isbn=9781444314830|url={{GBurl|qumwwKbI0TQC}} }}
+* {{Cite book |last1=Liakos|first1=Antonis |author-link1=:el:Αντώνης Λιάκος|last2=Doumanis |first2=Nicholas |author-link2=Nicholas Doumanis|title=The Edinburgh History of the Greeks, 20th and Early 21st Centuries: Global Perspectives |date=2023 |publisher=Edinburgh University Press |location = Edinburgh |language=en|isbn=978-1-4744-1084-7|url={{GBurl|HD3WsgEACAAJ}} }}
+* {{cite book | editor-last1 = Nohlen | editor-first1 = Dieter |editor-link1 = Dieter Nohlen | editor-last2 = Stöver | editor-first2 = Philip | title = Elections in Europe: A data Handbook | year = 2010 | publisher = Nomos | location = Baden-Baden | isbn = 978-3-8329-5609-7 | url = {{GBurl|zUbQRQAACAAJ}} }}
+* {{cite book | last = Pappas | first = Takis | title = Populism and Crisis Politics in Greece | publisher =  Palgrave Macmillan | year =  2014 | language = el | location = New York | isbn = 9781137410580 | url ={{GBurl|7mIGBAAAQBAJ}} }}
+* {{Cite book | editor-last=Pridham |editor-first=Geoffrey |title=Securing Democracy |date=2012 |publisher= Taylor & Francis |location = London & New York |language=en|isbn=9781134975419 |url={{GBurl|VphdUZqvT7QC}} }}
+** {{harvc | last = Featherstone |first = Kevin | in = Pridham | c = Political Parties and Democratic Consolidation in Greece | pages = 179-202 | year = 2012 }}
+* {{Cite book | last=Siani-Davies |first=Peter|title=Crisis in Greece |date=2017 |publisher=Oxford University Press|location = Oxford|language=en|isbn=9780190911539|url={{GBurl|pWlNDwAAQBAJ}} }}
+{{refend}}
+
+{{refbegin}}
+'''Journal'''
+* {{cite journal| last =Clogg| first= Richard| journal=The Journal of Modern Hellenism|volume=2 |issue=1|pages=103–112 |date=1985 |title= The 1985 Constitutional Crisis in Greece |url= https://journals.sfu.ca/jmh/index.php/jmh/article/download/51/45 |issn=0743-7749}}
+* {{Cite journal |last=Dimitras |first=Panayote Elias |date=1985 |title=The Greek Parliamentary Election of 1985 |url=https://www.sciencedirect.com/science/article/abs/pii/0261379485900198 |journal=Electoral Studies |volume=4 |issue=3 |pages=261–265 |doi=10.1016/0261-3794(85)90019-8 |issn=0261-3794|url-access=subscription }}
+* {{cite journal| last = Featherstone| first = Kevin |journal=West European Politics |volume=13|issue=1|pages=101–115|date=1990b |title=The 'Party‐State' in Greece and the Fall of Papandreou|doi=10.1080/01402389008424782 |url=http://dx.doi.org/10.1080/01402389008424782|url-access=subscription}}
+* {{cite journal| last=Kalyvas | first= Stathis N. |author-link= Stathis Kalyvas|journal= Journal of the Hellenic Diaspora |volume=23|issue=1 |pages=83–104|date=1997 |title=Polarization in Greek Politics: PASOK's First Four Years, 1981-1985 |url = https://scholarship.tricolib.brynmawr.edu/collections/854b17c3-d5c6-4a19-9fec-b125e0d78bf4 }}
+* {{cite journal| last1=Matsaganis | first1= Manos | journal=Oficina do CES |volume=149 |pages=1–23 |date=1999 |title=Welfare Policies in Greece since the Early 1980s| url = https://estudogeral.uc.pt/bitstream/10316/90558/1/Welfare%20Policies%20in%20Greece.pdf }}
+* {{cite journal| last=McDonald| first= Robert |journal=The World Today |volume=41|issue=7 |pages=133–136|date=1985 |title=Greece after PASOK's Victory|url = https://www.jstor.org/stable/40395748 |jstor= 40395748}}
+{{refend}}
+
+{{refbegin}}
+'''Web and other sources'''
+* {{Citation | last = Papastylianos | first = Christos | year = 2023 | title = Σύνταγμα, Ερμηνεία κατ' Άρθρο, Άρθρο 120 | trans-title = Constitution, Interpretation per Article, Article 120 | language = el | url = https://www.syntagmawatch.gr/to-syntagma-mou/syntagma-kata-arthro-ermineia/}}
+* {{cite web|title=Greece's Unemployment (%)|url=https://www.imf.org/external/datamapper/LUR@WEO/GRC?zoom=GRC&highlight=GRC|publisher=International Monetary Fund | ref = {{harvid|IMF, Greece's unemployment}} }}
+* {{cite web|title=Greece's Inflation Rate (%)|url=https://www.imf.org/external/datamapper/PCPIPCH@WEO/GRC|publisher=International Monetary Fund | ref = {{harvid|IMF, Greece's inflation rate}} }} 
+* {{cite web| work = Ministry of the Interior |title = Αποτελέσματα των Βουλευτικών Εκλογών της 2ας Ιουλίου | url = http://ekloges-info.ypes.gr/archive/ΕΘΝΙΚΕΣ%20ΕΚΛΟΓΕΣ/ΑΠΟΤΕΛΕΣΜΑΤΑ%20ΕΘΝΙΚΩΝ%20(ΒΟΥΛΕΥΤΙΚΩΝ)%20ΕΚΛΟΓΩΝ/ΑΠΟΤΕΛΕΣΜΑΤΑ_ΒΟΥΛΕΥΤΙΚΕΣ_1985_06_02/PDF/ΑΠΟΤΕΛΕΣΜΑΤΑ_ΒΟΥΛΕΥΤΙΚΕΣ_02061985.pdf |
+archive-url = https://web.archive.org/web/20210602214857/http://ekloges-info.ypes.gr/archive/%CE%95%CE%98%CE%9D%CE%99%CE%9A%CE%95%CE%A3%20%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3/%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91%20%CE%95%CE%98%CE%9D%CE%99%CE%9A%CE%A9%CE%9D%20(%CE%92%CE%9F%CE%A5%CE%9B%CE%95%CE%A5%CE%A4%CE%99%CE%9A%CE%A9%CE%9D)%20%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%A9%CE%9D/%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91_%CE%92%CE%9F%CE%A5%CE%9B%CE%95%CE%A5%CE%A4%CE%99%CE%9A%CE%95%CE%A3_1985_06_02/PDF/%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91_%CE%92%CE%9F%CE%A5%CE%9B%CE%95%CE%A5%CE%A4%CE%99%CE%9A%CE%95%CE%A3_02061985.pdf | archive-date=2 June 2021 | ref = {{harvid|Ministry of the Interior}} }}
+{{refend}}
+
+{{Greek elections}}
+
+[[Category:Parliamentary elections in Greece]]
+[[Category:1985 elections in Europe|Greece]]
+[[Category:1985 elections in Greece|Parliamentary]]
+[[Category:1980s in Greek politics]]
+[[Category:June 1985 in Europe|Greece]]
+[[Category:Andreas Papandreou]]
+[[Category:Konstantinos Mitsotakis]]

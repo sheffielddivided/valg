@@ -1,0 +1,458 @@
+{{Κουτί πληροφοριών εκλογών
+|εκλογή_όνομα       = Ελληνικές βουλευτικές εκλογές Ιανουαρίου 2015
+|χώρα               = Ελλάδα
+|είδος              = κοινοβουλευτική
+|ενεξελίξει         = no
+|προηγούμενη_εκλογή = Ελληνικές βουλευτικές εκλογές Ιουνίου 2012
+|προηγούμενη_έτος   = 2012 ΙΙ
+|προηγούμενη_μέλη   = Κατάλογος Ελλήνων βουλευτών (Ιούνιος 2012)
+|επόμενη_εκλογή     = Ελληνικές βουλευτικές εκλογές Σεπτεμβρίου 2015
+|επόμενη_έτος       = 2015 ΙΙ
+|επόμενη_μέλη       = Κατάλογος Ελλήνων βουλευτών (Ιανουάριος 2015)
+|συμμετοχή          = 6.330.356 (63,87%)({{increase}}1,40%)
+|έδρες_προς_εκλογή  = Οι 300 έδρες της [[Βουλή των Ελλήνων|Βουλής των Ελλήνων]]
+|πλειοψηφία_έδρες   = 151
+|εκλογή_ημερομηνία  = 25 Ιανουαρίου 2015
+
+|εικόνα1            = [[Αρχείο:Alexis Tsipras die 16 Ianuarii 2012.jpg|150x150px]]
+|ηγέτης1            = [[Αλέξης Τσίπρας]]
+|κόμμα1             = Συνασπισμός Ριζοσπαστικής Αριστεράς
+|τελευταία_εκλογή1  = 71 έδρες, 26,89%
+|έδρες1             = 149
+|έδρες_αλλαγή1      = {{increase}} 78
+|αριθμός_ψήφων1     = 2.245.978
+|ποσοστό1           = 36,34%
+|μεταβολή1          = {{increase}}9,45%
+
+|εικόνα2            = [[Αρχείο:Antonis Samaras 2014 (cropped).jpg|150x150px]]
+|ηγέτης2            = [[Αντώνης Σαμαράς]]
+|κόμμα2             = Νέα Δημοκρατία (Ελλάδα)
+|τελευταία_εκλογή2  = 129 έδρες, 29,66%
+|έδρες2             = 76
+|έδρες_αλλαγή2      = {{decrease}} 53 
+|αριθμός_ψήφων2     = 1.718.694
+|ποσοστό2           = 27,81%
+|μεταβολή2          = {{decrease}}1,85%
+
+|εικόνα3            = [[File:Νικόλαος Μιχαλολιάκος 2020.jpg|150x150px|]]
+|ηγέτης3            = [[Νίκος Μιχαλολιάκος]]
+|κόμμα3             = Χρυσή Αυγή
+|τελευταία_εκλογή3  = 18 έδρες, 6,92%
+|έδρες3             = 17
+|έδρες_αλλαγή3      = {{decrease}} 1 
+|αριθμός_ψήφων3     = 388.387
+|ποσοστό3           = 6,28%
+|μεταβολή3          = {{decrease}}0,64%
+
+|εικόνα4            = [[Αρχείο:Stavros Theodorakis 2014a cropped.jpg|150x150px]]
+|ηγέτης4            = [[Σταύρος Θεοδωράκης]]
+|κόμμα4             = Το Ποτάμι
+|τελευταία_εκλογή4  = ''Νέο''
+|έδρες4             = 17
+|έδρες_αλλαγή4      = {{increase}} 17
+|αριθμός_ψήφων4     = 373.924
+|ποσοστό4           = 6,05%
+|μεταβολή4          = ''Νέο''
+
+|εικόνα5            = [[Αρχείο:Dimitris Koutsoumpas May 2016.jpg|150x150px]]
+|ηγέτης5            = [[Δημήτρης Κουτσούμπας]]
+|κόμμα5             = Κομμουνιστικό Κόμμα Ελλάδας
+|τελευταία_εκλογή5  = 12 έδρες, 4,50%
+|έδρες5             = 15
+|έδρες_αλλαγή5      = {{increase}} 3
+|αριθμός_ψήφων5     = 338.188
+|ποσοστό5           = 5,47%
+|μεταβολή5          = {{increase}}0,97%
+
+|εικόνα6            = [[File:Panos Kammenos 2015 (cropped).jpg|150x150px]]
+|ηγέτης6            = [[Πάνος Καμμένος]]
+|κόμμα6             = Ανεξάρτητοι Έλληνες
+|τελευταία_εκλογή6  = 20 έδρες, 7,51%
+|έδρες6             = 13
+|έδρες_αλλαγή6      = {{decrease}} 7 
+|αριθμός_ψήφων6     = 293.683
+|ποσοστό6           = 4,75%
+|μεταβολή6          = {{decrease}}2,76%
+
+|εικόνα7            = [[Αρχείο:Venizelos in Vienna (2014).jpg|150x150px]]
+|ηγέτης7            = [[Ευάγγελος Βενιζέλος]]
+|κόμμα7             = Πανελλήνιο Σοσιαλιστικό Κίνημα
+|τελευταία_εκλογή7  = 33 έδρες, 12,28%
+|έδρες7             = 13
+|έδρες_αλλαγή7      = {{decrease}} 20
+|αριθμός_ψήφων7     = 289.469
+|ποσοστό7           = 4,68%
+|μεταβολή7          = {{decrease}}7,60%
+
+|χάρτης_εικόνα  = Greek legislative elections 2015 map.svg
+|χάρτης_μέγεθος = 
+|χάρτης_λεζάντα = Οι [[Εκλογική περιφέρεια|εκλογικές περιφέρειες της Ελλάδας]] της Ελλάδας με το χρώμα του πλειοψηφούντος κόμματος.<br />
+<span style="color:#FA8072;">■</span> [[ΣΥ.ΡΙΖ.Α.]] <span style="color:#1569C7;">■</span> [[Νέα Δημοκρατία|Ν.Δ.]]
+
+|τίτλος      = Πρωθυπουργός
+|μετάτίτλος  = Επόμενος Πρωθυπουργός
+|πριν_εκλογή = [[Αντώνης Σαμαράς]] 
+|πριν_κόμμα  = Νέα Δημοκρατία (Ελλάδα)
+|μετά_εκλογή = [[Αλέξης Τσίπρας]]
+|μετά_κόμμα  = Συνασπισμός Ριζοσπαστικής Αριστεράς
+}}
+
+Οι '''[[Βουλή των Ελλήνων|ελληνικές βουλευτικές]] [[εκλογές]] του Ιανουαρίου 2015''' διεξήχθησαν στις 25 Ιανουαρίου. Ήταν [[Πρόωρες_εκλογές#Ελλάδα|πρόωρες εκλογές]] που διενήργησε η [[Κυβέρνηση Αντώνη Σαμαρά 2012|Κυβέρνηση Σαμαρά]] και προκλήθηκαν από την αδυναμία εκλογής [[Πρόεδρος της Ελληνικής Δημοκρατίας|Προέδρου της Δημοκρατίας]] από τη [[Βουλή των Ελλήνων]]. 
+
+Πρώτο κόμμα ήρθε ο [[Συνασπισμός Ριζοσπαστικής Αριστεράς]] με 36,34% και 149 έδρες, δεύτερο κόμμα η [[Νέα Δημοκρατία]] με 27,81% και 76 έδρες, τρίτο κόμμα η [[Χρυσή Αυγή]] με 6,28% και 17 έδρες, τέταρτο κόμμα το [[Το Ποτάμι|Ποτάμι]] με 6,05% και 17 έδρες, πέμπτο κόμμα το [[Κομμουνιστικό Κόμμα Ελλάδας]] με 5,47% και 15 έδρες έκτο κόμμα οι [[Ανεξάρτητοι Έλληνες]] με 4,75% και 13 έδρες, έβδομο και τελευταίο κόμμα το [[Πανελλήνιο Σοσιαλιστικό Κίνημα]] με 4,68% και 13 έδρες. Η κατανομή των εδρών έγινε με το σύστημα της [[Ενισχυμένη αναλογική|ενισχυμένης αναλογικής]]. 
+
+Η [[αποχή]] άγγιξε το 36,13% των εγγεγραμμένων ψηφοφόρων. 
+
+Μετά το αποτέλεσμα των εκλογών σχηματίστηκε η [[Κυβέρνηση Αλέξη Τσίπρα Ιανουαρίου 2015]].
+
+==Πολιτικό πλαίσιο==
+Ο μοναδικός υποψήφιος για την [[Πρόεδρος της Ελληνικής Δημοκρατίας|Προεδρία της Δημοκρατίας]], [[Σταύρος Δήμας]], ο οποίος στηρίχτηκε από τη [[Νέα Δημοκρατία]], το [[Πανελλήνιο Σοσιαλιστικό Κίνημα|ΠΑΣΟΚ]] και κάποιους ανεξάρτητους βουλευτές, δε συγκέντρωσε τον απαιτούμενο αριθμό των 180 ψήφων για εκλογή του στην τρίτη ψηφοφορία που έγινε στις 29 Δεκεμβρίου 2014 και έτσι, σύμφωνα με το [[Σύνταγμα της Ελλάδας]], η Βουλή διαλύθηκε και προκηρύχθηκαν εκλογές για τις [[25 Ιανουαρίου]] [[2015]].<ref>{{cite web|title=Θυροκολλήθηκε στη Βουλή το Π.Δ. για τις εκλογές|url=http://www.nooz.gr/greece/8urokolli8ike-sti-vouli-to-pd-gia-tis-ekloges|publisher=Nooz.gr|accessdate=1 Ιανουαρίου 2015|date=31 Δεκεμβρίου 2014|archiveurl=https://web.archive.org/web/20150106113746/http://www.nooz.gr/greece/8urokolli8ike-sti-vouli-to-pd-gia-tis-ekloges|archivedate=2015-01-06|url-status=dead}}</ref> Ο [[ΣΥΡΙΖΑ]] υπό την ηγεσία του [[Αλέξης Τσίπρας|Αλέξη Τσίπρα]] κέρδισε τις εκλογές<ref>{{cite web|last=Weaver|first=Matthew|title=Tsipras declares end to 'vicious cycle of austerity' after Syriza wins Greek election – as it happened|url=http://www.theguardian.com/world/live/2015/jan/25/greek-election-syriza-confident-of-victory-live-updates|publisher=The Guardian|accessdate=25 Ιανουαρίου 2015}}</ref> και ύστερα από συνεννόηση με τον αρχηγό των Ανεξαρτήτων Ελλήνων, [[Πάνος Καμμένος|Πάνο Καμμένο]], συμφωνήθηκε η δημιουργία κυβέρνησης συνασπισμού, υποστηριζόμενη από τα δύο κόμματα. Μετά την εντολή σχηματισμού κυβέρνησης από τον [[Πρόεδρος της Δημοκρατίας (Ελλάδα)|Πρόεδρο της Δημοκρατίας]], σχηματίστηκε η [[Κυβέρνηση Αλέξη Τσίπρα Ιανουαρίου 2015|πρώτη Κυβέρνηση Τσίπρα]].<ref name="synergasia">{{cite web|last=Αντωνίου|first=Δώρα|title=Στο Μέγαρο Μαξίμου ο Αλέξης Τσίπρας|url=http://www.kathimerini.gr/800974/article/epikairothta/politikh/sto-megaro-ma3imoy-o-ale3hs-tsipras|publisher=Η Καθημερινή|accessdate=26 Ιανουαρίου 2015|date=26 Ιανουαρίου 2015}}</ref> Για πρώτη φορά η πλειοψηφία των βουλευτών ορκίστηκε με πολιτικό όρκο.<ref>{{cite news|url=http://www.tovima.gr/politics/article/?aid=674043|title=Ορκίστηκε η νέα Βουλή|author=Λάμπρος Σταυρόπουλος|date=5 Φεβρουαρίου 2015|newspaper=Το Βήμα|accessdate=7 Φεβρουαρίου 2015|url-status=dead}}</ref> Η νέα Βουλή που προέκυψε συνήλθε στις 5 Φεβρουαρίου του 2015 και την επομένη μέρα εκλέχτηκε [[πρόεδρος της Βουλής των Ελλήνων]] η [[Ζωή Κωνσταντοπούλου]].<ref>{{Cite news|url=http://www.kathimerini.gr/802545/article/epikairothta/politikh/rekor-yhfwn-kai-antidrasewn-gia-thn-k-kwnstantopoyloy|title=Πρόεδρος της Βουλής με ρεκόρ ψήφων η Ζωή Κωνσταντοπούλου|author=Γιώργος Σ. Μπουρδάρας|newspaper=Η Καθημερινή|date=7 Φεβρουαρίου 2015|accessdate=7 Φεβρουαρίου 2015}}</ref>
+
+==Κόμματα που συμμετείχαν==
+Για τις εκλογές κατέθεσαν δηλώσεις συμμετοχής στον [[Άρειος Πάγος|Άρειο Πάγο]] 21 κόμματα, τέσσερις συνασπισμοί κομμάτων και ένας συνδυασμός ανεξάρτητων υποψηφίων.<ref>{{Cite news|url = http://www.kathimerini.gr/799176/article/epikairothta/politikh/21-kommata-kai--4-synaspismoi|title = 21 κόμματα και 4 συνασπισμοί|last = |first = |date = 13 Ιανουαρίου 2015|work = Η Καθημερινή|accessdate = 3 Νοεμβρίου 2023|via = }}</ref>
+
+Ωστόσο, στις 15 Ιανουαρίου 2015, ο Άρειος Πάγος, αποφάσισε ότι συνολικά 18 κόμματα και τέσσερις συνασπισμοί κομμάτων πληρούσαν τις απαραίτητες προϋποθέσεις για τη συμμετοχή τους στις επικείμενες εκλογές.<ref>"[http://www.naftemporiki.gr/story/902098/areios-pagos-sunolika-18-kommata-kai-tesseris-sunaspismoi-stis-ekloges Άρειος Πάγος: Συνολικά 18 κόμματα και τέσσερις συνασπισμοί στις εκλογές]", ''naftemporiki.gr''</ref> Συγκεκριμένα, απορρίφθηκαν το [[Κόμμα Φιλελευθέρων (Ελλάδα, 1980)|Κόμμα Φιλελευθέρων]] (Εμμ. Καλλιγιάννης), η [[Εθνική Ελπίδα]] (Γεώργ. Παπαδόπουλος), το Ελληνικό Κίνημα Άμεσης Δημοκρατίας - Δημοβούλιο Πολιτών (Γ.Κόκκας) και ο Συνδυασμός Ανεξάρτητων Υποψηφίων «Αξιοπρέπεια» (Δ. Κλαπάκης).<ref>{{Cite web|title = Άρειος Πάγος: Συνολικά 18 κόμματα και τέσσερις συνασπισμοί στις εκλογές|url = http://www.star.gr/Pages/Politiki.aspx?art=260140&artTitle=areios_pagos_synolika_18_kommata_kai_tesseris_synaspismoi_stis_ekloges|website = star.gr|accessdate = 2015-08-29|archiveurl = https://web.archive.org/web/20150717053205/http://www.star.gr/Pages/Politiki.aspx?art=260140&artTitle=areios_pagos_synolika_18_kommata_kai_tesseris_synaspismoi_stis_ekloges|archivedate = 2015-07-17|url-status = dead}}</ref>
+
+Σε κάποιες περιπτώσεις αποφασίστηκε η κοινή κάθοδος κομμάτων ως συνασπισμών ή με μορφές εκλογικής συνεργασίας και υποστήριξης:
+
+* Μαζί με τον [[Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία|ΣΥΡΙΖΑ]], κατήλθαν οι [[Οικολόγοι Πράσινοι]], που είχαν και συμμετοχή σε ψηφοδέλτια του ΣΥΡΙΖΑ, η [[Η Κοινωνία Πρώτα|Κοινωνία Πρώτα]] και οι κινήσεις Πράττω και Αριστερή Προοπτική.<ref>[http://www.thetoc.gr/politiki/article/pou-tha-kateboun-stis-ekloges-oi-korufaioi-tou-suriza Πού θα κατέβουν στις εκλογές οι κορυφαίοι του ΣΥΡΙΖΑ |thetoc.gr<!-- Bot generated title -->]</ref><ref>{{Cite web |url=http://www.efsyn.gr/arthro/synergasia-me-syriza-apofasisan-oi-oikologoi-prasinoi |title=Συνεργασία με ΣΥΡΙΖΑ αποφάσισαν οι Οικολόγοι Πράσινοι <nowiki>{{!}}</nowiki> Η Εφημερίδα των Συντακτών<!-- Bot generated title --> |accessdate=2015-01-04 |archive-date=2015-01-05 |archive-url=https://web.archive.org/web/20150105030539/http://www.efsyn.gr/arthro/synergasia-me-syriza-apofasisan-oi-oikologoi-prasinoi |url-status= }}</ref>
+* Το [[Το Ποτάμι|Ποτάμι]] υποστήριξαν η [[Δράση (πολιτικό κόμμα)|Δράση]], η κίνηση Ευρώπη-Οικολογία, καθώς και οι [[Μεταρρυθμιστές για τη Δημοκρατία και την Ανάπτυξη]].<ref>{{Cite web |url=http://www.drassi.gr/index.php?id=6262&title=%CE%95%CE%BA%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AE%20%CF%85%CF%80%CE%BF%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BE%CE%B7%20%CF%84%CE%BF%CF%85%20%CE%A0%CE%BF%CF%84%CE%B1%CE%BC%CE%B9%CE%BF%CF%8D%20%CE%B1%CF%80%CF%8C%20%CF%84%CE%B7%20%CE%94%CF%81%CE%AC%CF%83%CE%B7 |title=Δράση. Περιβάλλον Παιδεία Πολιτισμός - Εκλογική υποστήριξη του Ποταμιού από τη Δράση<!-- Bot generated title --> |accessdate=2015-01-04 |archive-date=2015-01-26 |archive-url=https://web.archive.org/web/20150126100537/http://www.drassi.gr/index.php?id=6262&title=%CE%95%CE%BA%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AE%20%CF%85%CF%80%CE%BF%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BE%CE%B7%20%CF%84%CE%BF%CF%85%20%CE%A0%CE%BF%CF%84%CE%B1%CE%BC%CE%B9%CE%BF%CF%8D%20%CE%B1%CF%80%CF%8C%20%CF%84%CE%B7%20%CE%94%CF%81%CE%AC%CF%83%CE%B7 |url-status=dead }}</ref>
+* Οι [[Ανεξάρτητοι Έλληνες]] συμμετείχαν σε συνασπισμό κομμάτων με την Εθνική Πατριωτική Συμμαχία, το Αγροτικό Κτηνοτροφικό Κόμμα Ελλάδας, το [[Λαϊκές Ενώσεις Υπερκομματικών Κοινωνικών Ομάδων|ΛΕΥΚΟ]], την Πυρίκαυστο Ελλάδα και το [[Χριστιανοδημοκρατικό Κόμμα Ανατροπής]].
+* Εκλογική συνεργασία αποφάσισαν η [[Δημοκρατική Αριστερά|ΔΗΜΑΡ]] και οι [[Πράσινοι - Αλληλεγγύη|Πράσινοι]].<ref>{{Cite web |url=http://www.dim-ar.gr/?p=2986 |title=Απόφαση της Κεντρικής Επιτροπής και του Διαρκούς Συνεδρίου της ΔΗΜΑΡ |accessdate=2015-01-04 |archive-date=2015-01-15 |archive-url=https://web.archive.org/web/20150115190654/http://www.dim-ar.gr/?p=2986 |url-status= }}</ref><ref>[http://www.kathimerini.gr/797824/article/epikairothta/politikh/katevainei-aytonomh-stis-ekloges-h-dhmar Κατεβαίνει αυτόνομη στις εκλογές η ΔΗΜΑΡ], ''Η ΚΑΘΗΜΕΡΙΝΗ''</ref>
+* Εκλογικό συνασπισμό έκαναν η [[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή|ΑΝΤΑΡΣΥΑ]] με τη Μετωπική Αριστερή Συμπόρευση—ΜΑΡΣ
+* Κοινή εκλογική κάθοδο αποφάσισαν και το [[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)|ΚΚΕ (μ-λ)]] με το [[Μαρξιστικό-Λενινιστικό Κομμουνιστικό Κόμμα Ελλάδας|Μ-Λ ΚΚΕ]].
+
+==Δημοσκοπήσεις==
+[[Αρχείο:ElectionMonthlyAverageGraphGreece2015.png|thumb|center|450px|Μέσος όρος αποτελεσμάτων δημοσκοπήσεων ανά δεκαπενθήμερο (Ιούνιος 2012 - Ιανουάριος 2015). Κάθε γραμμή αντιστοιχεί σε ένα πολιτικό κόμμα. {{ΓραμμήΛεζάντας|#1569C7 solid 5px|ΝΔ}}{{ΓραμμήΛεζάντας|#FA8072 solid 5px|ΣυΡιζΑ}}{{ΓραμμήΛεζάντας|#2D902D solid 5px|ΠαΣοΚ}}{{ΓραμμήΛεζάντας|#38A3E7 solid 5px|ΑνΕλ}}{{ΓραμμήΛεζάντας|#212221 solid 5px|ΧΑ}}{{ΓραμμήΛεζάντας|#FF4100 solid 5px|ΔημΑρ}}{{ΓραμμήΛεζάντας|#C80000 solid 5px|ΚΚΕ}}{{ΓραμμήΛεζάντας|#9C514A solid 5px|Το Ποτάμι}}{{ΓραμμήΛεζάντας|#E70C21 solid 5px|ΚιΔηΣο}}]]
+{{clear}}
+
+==Aποτελέσματα==
+{| class="wikitable" style="text-align:right; font-size:95%"
+|+ Σύνοψη αποτελεσμάτων βουλευτικών εκλογών 25ης Ιανουαρίου 2015
+|-
+| colspan="8"| [[File:Parliament of Greece January 2015.svg|300px|center]]
+|-  style="background:#e9e9e9; text-align:center;"
+|-
+!style="background-color:#E9E9E9" align=left valign=top rowspan=2 colspan=2|Κόμμα
+!style="background-color:#E9E9E9" align=left valign=top rowspan=2|Επικεφαλής
+!colspan="3" cellpadding="10" style="background-color:#E9E9E9"|Ψήφοι
+!colspan="2" style="background-color:#E9E9E9"|Έδρες
+|- style="background-color:#E9E9E9"
+!Αριθμός
+!%&nbsp;
+!align="center"|±&nbsp;%
+!align="center"|Αριθμός
+!align="center"|±
+|-
+|style="background-color:{{Συνασπισμός Ριζοσπαστικής Αριστεράς/meta/color}}"| 
+|align=left|[[Συνασπισμός Ριζοσπαστικής Αριστεράς]] <sup>1</sup>
+|align=left|[[Αλέξης Τσίπρας]]
+|align="right"|2.245.978
+|align="center"|'''36,34
+|align="center"|{{Green|+9,45}}
+|align="center"|'''149
+|align="center"|{{Green|+78}}
+|-
+|style="background-color:{{Νέα Δημοκρατία (Ελλάδα)/meta/color}}"| 
+|align=left|[[Νέα Δημοκρατία]]
+|align=left|[[Αντώνης Σαμαράς]]
+|align="right"|1.718.694
+|align="center"|'''27,81
+|align="center"|{{Red|-1,85}}
+|align="center"|'''76
+|align="center"|{{Red|-53}}
+|-
+|style="background-color:{{Χρυσή Αυγή/meta/color}}"| 
+|align=left|[[Λαϊκός Σύνδεσμος - Χρυσή Αυγή|Χρυσή Αυγή]]
+|align=left|[[Νίκος Μιχαλολιάκος]]
+|align="right"|388.387
+|align="center"|'''6,28
+|align="center"|{{red|-0,64}}
+|align="center"|'''17
+|align="center"|{{red|-1}}
+|-
+|style="background-color:{{Το Ποτάμι/meta/color}}"| 
+|align=left|[[Το Ποτάμι]]
+|align=left|[[Σταύρος Θεοδωράκης]]
+|align="right"|373.924
+|align="center"|'''6,05
+|align="center"|''Νέο
+|align="center"|'''17
+|align="center"|''Νέο
+|-
+|style="background-color:{{Κομμουνιστικό Κόμμα Ελλάδας/meta/color}}"| 
+|align=left|[[Κομμουνιστικό Κόμμα Ελλάδας]]
+|align=left|[[Δημήτρης Κουτσούμπας]]
+|align="right"|338.188
+|align="center"|'''5,47
+|align="center"|{{green|+0,97}}
+|align="center"|'''15
+|align="center"|{{green|+3}}
+|-
+|style="background-color:{{Ανεξάρτητοι Έλληνες/meta/color}}"| 
+|align=left|[[Ανεξάρτητοι Έλληνες]] <sup>2</sup>
+|align=left|[[Πάνος Καμμένος]]
+|align="right"|293.683
+|align="center"|'''4,75
+|align="center"|{{red|-2,76}}
+|align="center"|'''13
+|align="center"|{{red|-7}}
+|-
+|style="background-color:{{Πανελλήνιο Σοσιαλιστικό Κίνημα/meta/color}}"| 
+|align=left|[[Πανελλήνιο Σοσιαλιστικό Κίνημα]]
+|align=left|[[Ευάγγελος Βενιζέλος]]
+|align="right"|289.469
+|align="center"|'''4,68
+|align="center"|{{red|-7,60}}
+|align="center"|'''13
+|align="center"|{{red|-20}}
+|-
+| colspan="8" style="background:silver;"| 
+|-
+|style="background-color:#E70C21"| 
+|align=left|[[Κίνημα Δημοκρατών Σοσιαλιστών]]
+|align=left|[[Γιώργος Α. Παπανδρέου|Γιώργος Παπανδρέου]]
+|align="right"|152.557
+|align="center"|'''2,54'''
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:{{Ένωση Κεντρώων/meta/color}}"| 
+|align=left|[[Ένωση Κεντρώων]]
+|align=left|[[Βασίλης Λεβέντης]]
+|align="right"|110.923
+|align="center"|'''1,79
+|align="center"|{{green|+1,51}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:blue"| 
+|align=left|[[Τελεία (πολιτικό κόμμα)|Τελεία]]
+|align=left|[[Απόστολος Γκλέτσος]]
+|align="right"|109.500
+|align="center"|'''1,77
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:{{Λαϊκός Ορθόδοξος Συναγερμός/meta/color}}"| 
+|align=left|[[Λαϊκός Ορθόδοξος Συναγερμός]]
+|align=left|[[Γιώργος Καρατζαφέρης]]
+|align="right"|63.669
+|align="center"|'''1,03
+|align="center"|{{red|-0,55}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#800000"| 
+|align=left|[[Αντικαπιταλιστική Αριστερή Συνεργασία για την Ανατροπή]] - Μ.ΑΡ.Σ
+|align=left|διοικούσα επιτροπή
+|align="right"|39.497
+|align="center"|'''0,64
+|align="center"|{{green|+0,31}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:{{Δημοκρατική Αριστερά/meta/color}}"| 
+|align=left| [[Πράσινοι - Αλληλεγγύη|Πράσινοι]]-[[Δημοκρατική Αριστερά]] <sup>3</sup>
+|align=left|[[Φώτης Κουβέλης]]
+|align="right"|29.820
+|align="center"|'''0,49
+|align="center"|{{red|-5,76}}
+|align="center"|'''-
+|align="center"|{{red|-17}}
+|-
+|style="background-color:#CF1020"| 
+|align=left|[[Κομμουνιστικό Κόμμα Ελλάδας (μαρξιστικό-λενινιστικό)|Κομμουνιστικό Κόμμα Ελλάδας (μ-λ)]]<br />[[Μαρξιστικό-Λενινιστικό Κομμουνιστικό Κόμμα Ελλάδας|Μ-Λ Κομμουνιστικό Κόμμα Ελλάδας]]
+|align=left|''διοικούσα επιτροπή''
+|align="right"|7.999
+|align="center"|'''0,13
+|align="center"|{{green|+0,01}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:#FF9966"| 
+|align=left|[[Ένωση Δημοκρατικής Εθνικής Μεταρρύθμισης]]
+|align=left| Απόστολος Πόντας
+|align="right"|7.615
+|align="center"|'''0,12
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:green"| 
+|align=left|[[Οικολόγοι Ελλάδας|Ελληνική Λαϊκή Δημοκρατική Απελευθέρωση]]
+|align=left|Κωνσταντίνος Παπανικόλας
+|align="right"|4.740
+|align="center"|'''0,08
+|align="center"|''Νέο
+|align="center"|'''-
+|align="center"|''Νέο
+|-
+|style="background-color:red"| 
+|align=left|[[Εργατικό Επαναστατικό Κόμμα|Εργατικό Επαναστατικό Κόμμα - Τροτσκιστές]] <sup>4</sup>
+|align=left|[[Σάββας Μιχαήλ]]
+|align="right"|2.363
+|align="center"|'''0,04
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:{{Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας/meta/color}}"| 
+|align=left|[[Οργάνωση Κομμουνιστών Διεθνιστών Ελλάδας]] <sup>4</sup>
+|align=left|διοικούσα επιτροπή
+|align="right"|1.854
+|align="center"|'''0,03
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:"| 
+|align=left|Ανεξάρτητοι ή μεμονωμένοι υποψήφιοι
+|align=left| - 
+|align="right"| 1.301
+|align="center"|'''0,02
+|align="center"|-
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:"|
+|align=left|Κίνημα Εθνικής Αντίστασης
+|align=left|[[Ιπποκράτης Σαββούρας]]
+|align="right"|618
+|align="center"|'''0,01
+|align="center"|{{green|+0,01}}
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:"| 
+|align=left|Ελληνικό Λευκό Κίνημα Σημερινής Ιδεολογίας
+|align=left|Ελευθέριος Δανιηλίδης
+|align="right"|76
+|align="center"|'''<0,01
+|align="center"|±0,00
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:"| 
+|align=left|Ριζοσπαστικό Ορθόδοξο Μέτωπο Αλληλεγγύης
+|align=left|Άγγελος Λιακόπουλος
+|align="right"|16
+|align="center"|'''<0,01
+|align="center"|±0,00
+|align="center"|'''-
+|align="center"|-
+|-
+|style="background-color:"| 
+|align=left|Παναγροτικό Εργατικό Κίνημα Ελλάδος<ref>https://www.kathimerini.gr/politics/799426/poia-kommata-symmetechoyn-kai-poia-apokleistikan-apo-tis-ekloges/</ref>
+|align=left|[[Μιλτιάδης Τζαλαζίδης]]
+|align="right"|1
+|align="center"|'''<0,01
+|align="center"|±0,00
+|align="center"|'''-
+|align="center"|-
+|-
+| colspan="8" style="background:#e9e9e9;"| 
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Σύνολο
+| 6.180.872 || style="text-align:center;"| 100 || style="background:#e9e9e9;"|
+| style="text-align:center;"| 300 || style="background:#e9e9e9;"|
+|-
+| colspan="8" style="background:#e9e9e9;"| 
+|-
+| style="text-align:left;" colspan="3"| Έγκυρα
+| 6.180.872 || 97,64 ||
+| style="background:#e9e9e9;" colspan="6" rowspan="6"|
+|-
+| style="text-align:left;" colspan="3"| Άκυρα
+| 114.654 || 1,81 ||
+|-
+| style="text-align:left;" colspan="3"| Λευκά
+| 34.830 || 0,55 ||
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Ψήφισαν
+| 6.330.356 || 63,62 ||
+|-
+| style="text-align:left;" colspan="3"| [[Αποχή]]
+| 3.619.328 || 35,38 ||
+|- style="font-weight:bold;"
+| style="text-align:left;" colspan="3"| Εγγεγραμμένοι
+| 9.949.684 || style="background:#e9e9e9;" colspan="2"|
+|-
+| colspan="8" style="background:#e9e9e9;"| 
+|-
+| style="text-align:left;" colspan="8"| Πηγή: [https://ekloges-prev.singularlogic.eu/v2015a/v/public/index.html#{"cls":"main","params":{%7D%7D [Υπουργείο Εσωτερικών]
+|-
+! colspan="8" style="background:#FDFDFD;"| Σημειώσεις:
+|-
+| colspan="8" style="background:#FDFDFD;"| {{collapsible list|
+<sup>1</sup>Τα αποτελέσματα του [[Συνασπισμός Ριζοσπαστικής Αριστεράς|Συνασπισμού Ριζοσπαστικής Αριστεράς]] συγκρίνονται με τα αποτελέσματα του [[ΣΥ.ΡΙΖ.Α.]] και των [[Οικολόγοι Πράσινοι|Οικολόγων Πρασίνων]] των [[Ελληνικές βουλευτικές εκλογές Ιουνίου 2012|εκλογών του Ιουνίου 2012]].<br /><sup>2</sup>Πρόκειται για εκλογικό συνασπισμό των κομμάτων: [[Ανεξάρτητοι Έλληνες]], [[Αγροτικό Κτηνοτροφικό Κόμμα Ελλάδας]], [[Λαϊκές Ενώσεις Υπερκομματικών Κοινωνικών Ομάδων|Λ.Ε.Υ.Κ.Ο.]], [[Πυρίκαυστος Ελλάδα]] και [[Χριστιανοδημοκρατικό Κόμμα Ελλάδος]]. Τα αποτελέσματα συγκρίνονται με αυτά των [[Ανεξάρτητοι Έλληνες|ΑΝ.ΕΛ.]] των [[Ελληνικές βουλευτικές εκλογές Ιουνίου 2012|εκλογών του Ιουνίου 2012]].<br /><sup>3</sup>Τα αποτελέσματα του συνδυασμού [[Πράσινοι - Αλληλεγγύη|Πράσινοι]]-[[Δημοκρατική Αριστερά]] συγκρίνονται με τα αποτελέσματα της [[Δημοκρατική Αριστερά|Δημοκρατικής Αριστεράς]] των [[Ελληνικές βουλευτικές εκλογές Ιουνίου 2012|εκλογών του Ιουνίου 2012]].<br /><sup>4</sup>Τα κόμματα δε συμμετείχαν στις [[Ελληνικές βουλευτικές εκλογές Ιουνίου 2012|εκλογές του Ιουνίου 2012]].
+}}
+|}
+
+{| class="wikitable"
+|+Τα μεγαλύτερα και μικρότερα ποσοστά ανά κόμμα
+!Κόμμα
+!Μεγ. ποσοστό
+!%
+!Μικ. ποσοστό
+!%
+|-
+|[[Αρχείο:Flag red HEX-DC143C.svg|23px]] [[ΣΥΡΙΖΑ]]
+|[[Εκλογική περιφέρεια Ροδόπης|Ροδόπη]]
+|style="text-align: center;"|'''48,45
+|[[Εκλογική περιφέρεια Σερρών|Σέρρες]]
+|style="text-align: center;"|'''26,24
+|-
+|[[Αρχείο:Flag blue HEX-619EFB.svg|23px]] [[Νέα Δημοκρατία]]
+|[[Εκλογική περιφέρεια Χίου|Χίος]]
+|style="text-align: center;"|'''38,89
+|[[Εκλογική περιφέρεια Ηρακλείου|Ηράκλειο]]
+|style="text-align: center;"|'''18,53
+|-
+|[[File:600px Nero.svg|23px]] [[Λαϊκός Σύνδεσμος - Χρυσή Αυγή|Χρυσή Αυγή]]
+|[[Εκλογική περιφέρεια Λακωνίας|Λακωνία]]
+|style="text-align: center;"|'''10,47
+|[[Εκλογική περιφέρεια Ηρακλείου|Ηράκλειο]]
+|style="text-align: center;"|'''2,81
+|-
+|[[File:Flag blue HEX-99CBFF.svg|23px]] [[Το Ποτάμι|Ποτάμι]]
+|[[Εκλογική περιφέρεια Ροδόπης|Ροδόπη]]
+|style="text-align: center;"|'''12,70
+|[[Εκλογική περιφέρεια Άρτας|Άρτα]]
+|style="text-align: center;"|'''3,36
+|-
+|[[Αρχείο:600px solid HEX-FF0000.svg|23px]] [[Κομμουνιστικό Κόμμα Ελλάδας|ΚΚΕ]]
+|[[Εκλογική περιφέρεια Σάμου|Σάμος]]
+|style="text-align: center;"|'''15,08
+|[[Εκλογική περιφέρεια Ροδόπης|Ροδόπη]]
+|style="text-align: center;"|'''1,84
+|-
+|[[File:600px Blu e Azzurro.svg|23px]] [[Ανεξάρτητοι Έλληνες|ΑΝΕΛ]]
+|[[Νομός Κοζάνης|Κοζάνη]]
+|style="text-align: center;"|'''6,73
+|[[Εκλογική περιφέρεια Θεσπρωτίας|Θεσπρωτία]]
+|style="text-align: center;"|'''2,42
+|-
+|[[Αρχείο:Flag green HEX-00CC00.svg|23px]] [[Πανελλήνιο Σοσιαλιστικό Κίνημα|ΠΑΣΟΚ]]
+|[[Εκλογική περιφέρεια Λακωνίας|Λακωνία]]
+|style="text-align: center;"|'''10,99
+|[[Εκλογική περιφέρεια Χανίων|Χανιά]]
+|style="text-align: center;"|'''2,88
+|}
+
+== Δείτε επίσης ==
+* [[Κατάλογος Ελλήνων βουλευτών (Ιανουάριος 2015)]]
+* [[Κυβέρνηση Αλέξη Τσίπρα Ιανουαρίου 2015]]
+
+== Σημειώσεις και πηγές ==
+<references />
+
+== Εξωτερικοί σύνδεσμοι ==
+* [http://ekloges-prev.singularlogic.eu/v2015a/v/public/index.html#{%22cls%22:%22main%22,%22params%22:{%7D%7D Υπουργείο Εσωτερικών - Αποτελέσματα εκλογών Ιανουαρίου 2015]
+* Γιάννης Μαυρής : «Από το 2012 στο 2015. Γιατί η Ν.Δ. έχασε τις εκλογές» [https://www.avgi.gr/politiki/128857_apo-2012-sto-2015-giati-i-nd-ehase-tis-ekloges]
+
+{{Ελληνικές εκλογές}}
+[[Κατηγορία:Ελληνικές βουλευτικές εκλογές|Ελληνικές βουλευτικές εκλογές 2015]]
+[[Κατηγορία:Εκλογές του 2015]]

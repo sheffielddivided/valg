@@ -1,0 +1,527 @@
+{{Short description|none}}
+{{Expand Greek|topic=gov|Ελληνικές βουλευτικές εκλογές Μαΐου 2023|date=April 2023}}
+{{Use dmy dates|date=March 2023}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 2019 Greek parliamentary election
+| previous_year = 2019
+| next_election = June 2023 Greek parliamentary election
+| next_year = Jun&nbsp;2023
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| opinion_polls = Opinion polling for the May 2023 Greek parliamentary election
+| registered = 9,946,082
+| turnout = 61.76% ({{increase}} 3.98 [[Percentage point|pp]])
+| election_date = 21 May 2023
+| image_size = 130x130px
+| image1 = Kyriakos Mitsotakis (2021-12-08) 03 (cropped).jpg
+| leader1 = [[Kyriakos Mitsotakis]]
+| party1 = New Democracy (Greece)
+| last_election1 = 39.85%, 158 seats
+| seats1 = '''146'''
+| seat_change1 = {{decrease}} 12
+| popular_vote1 = '''2,407,750'''
+| percentage1 = '''40.79%'''
+| swing1 = {{increase}} 0.94 [[Percentage point|pp]]
+| image2 = Alexis Tsipras, prime minister of Greece (cropped).jpg
+| leader2 = [[Alexis Tsipras]]
+| party2 = Syriza
+| last_election2 = 31.53%, 86 seats
+| seats2 = 71
+| seat_change2 = {{decrease}} 15
+| popular_vote2 = 1,184,621
+| percentage2 = 20.07%
+| swing2 = {{decrease}} 11.46 [[Percentage point|pp]]
+| color3 = {{party color|Panhellenic Socialist Movement (2016)}}
+| image3 = Nikos Androulakis PASOK.jpg
+| leader3 = [[Nikos Androulakis]]
+| party3 = PASOK – Movement for Change
+| last_election3 = 8.10%, 22 seats
+| seats3 = 41
+| seat_change3 = {{increase}} 19
+| popular_vote3 = 676,165
+| percentage3 = 11.46%
+| swing3 = {{increase}} 3.36 [[Percentage point|pp]]
+| image4 = Dimitris Koutsoumpas in 2023.jpg
+| leader4 = [[Dimitris Koutsoumpas]]
+| party4 = Communist Party of Greece
+| last_election4 = 5.30%, 15 seats
+| seats4 = 26
+| seat_change4 = {{increase}} 11
+| popular_vote4 = 426,628
+| percentage4 = 7.23%
+| swing4 = {{increase}} 1.93 [[Percentage point|pp]]
+| image5 = Member of the European Parliament Kyriakos Iosif Velopoulos.jpg
+| leader5 = [[Kyriakos Velopoulos]]
+| party5 = Greek Solution
+| last_election5 = 3.70%, 10 seats
+| seats5 = 16
+| seat_change5 = {{increase}} 6
+| popular_vote5 = 262,498
+| percentage5 = 4.45%
+| swing5 = {{increase}} 0.75 [[Percentage point|pp]]
+
+| map_image = 2023 Greek Legislative Election Map.svg
+| map_caption = Results by constituency
+| map_size = 350px
+
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Kyriakos Mitsotakis]] | before_party = New Democracy (Greece)
+| after_election = [[Ioannis Sarmas]] | after_party = [[Caretaker government|Caretaker]]
+}}
+
+Snap parliamentary elections were held in [[Greece]] on 21 May 2023<ref>{{Cite web |date=2023-04-22 |title=Στις 11 ο Μητσοτάκης στη Σακελλαροπούλου: Διαλύεται η Βουλή, τι θα επικαλεστεί για τις πρόωρες εκλογές |url=https://www.thetoc.gr/politiki/article/stis-11-o-mitsotakis-sti-sakellaropoulou-dialuetai-i-bouli-ti-tha-epikalestei-gia-tis-proores-ekloges/ |access-date=2023-04-22 |website=The TOC |language=el |archive-date=22 April 2023 |archive-url=https://web.archive.org/web/20230422172152/https://www.thetoc.gr/politiki/article/stis-11-o-mitsotakis-sti-sakellaropoulou-dialuetai-i-bouli-ti-tha-epikalestei-gia-tis-proores-ekloges/ |url-status=live }}</ref><ref>[https://www.ekathimerini.com/news/1207570/pm-officially-sets-may-21-election-date// PM officially sets May 21 election date] {{Webarchive|url=https://web.archive.org/web/20230328090708/https://www.ekathimerini.com/news/1207570/pm-officially-sets-may-21-election-date/ |date=28 March 2023 }} Kathimerini, 28 March 2023</ref><ref>{{cite web |title=PM requests dissolution of Parliament, proclamation of elections |url=https://www.ekathimerini.com/news/1209353/pm-requests-dissolution-of-parliament-and-proclamation-of-elections/ |access-date=2023-04-22 |website=eKathimerini  |archive-date=22 April 2023 |archive-url=https://web.archive.org/web/20230422192950/https://www.ekathimerini.com/news/1209353/pm-requests-dissolution-of-parliament-and-proclamation-of-elections/ |url-status=live }}</ref> to elect all 300 members of the [[Hellenic Parliament]]. They were the first elections since 1990 to be held without a seat bonus, due to amendments to the electoral law made in 2016. The elections instead used a system of proportional representation.<ref>{{cite web |date=2023-05-15 |title=Extremely complex yet surprisingly simple |url=https://www.ips-journal.eu/topics/democracy-and-society/extremely-complex-yet-surprisingly-simple-6699/ |access-date=2023-05-18 |website=IPS |language=en-GB |archive-date=15 May 2023 |archive-url=https://web.archive.org/web/20230515141344/https://www.ips-journal.eu/topics/democracy-and-society/extremely-complex-yet-surprisingly-simple-6699/ |url-status=live }}</ref>
+
+The [[New Democracy (Greece)|New Democracy]] of Prime Minister [[Kyriakos Mitsotakis]] achieved victory, winning a plurality. As the election did not result in any party gaining a majority, and no coalition government was formed by any of the parties eligible to do so, Mitsotakis called for [[June 2023 Greek parliamentary election|another snap election in June]].<ref>{{Cite web|url=https://abcnews.go.com/Business/wireStory/greeces-center-landslide-election-victory-new-vote-form-99500712|archive-url=https://web.archive.org/web/20230522084804/https://abcnews.go.com/Business/wireStory/greeces-center-landslide-election-victory-new-vote-form-99500712|url-status=dead|archive-date=22 May 2023|title=Greece faces new election in weeks, after center right triumphs but falls short of majority|first=Nicholas|last=Paphitis|website=ABC News}}</ref><ref>{{Cite web|url=https://www.euronews.com/2023/05/21/greek-election-live-blog-mitsotakis-takes-the-lead-headed-to-second-vote|title=Greek voters face new election in June as New Democracy seeks majority|date=21 May 2023|website=Euronews}}</ref><ref>{{cite web |date=22 May 2023 |title=Mitsotakis calls for second Greek election, possibly on June 25 |url=https://www.politico.eu/article/kyriakos-mitsotakis-new-democracy-greece-election-june-25/ |access-date=22 May 2023 |website=Politico |language=en}}</ref> On 24 May 2023, as required by Greece's constitution, President [[Katerina Sakellaropoulou]] appointed [[Ioannis Sarmas]] to be the [[Caretaker government|caretaker prime minister]] for the interim.<ref>{{cite news |last1=Papadimas |first1=Lefteris |title=Greece appoints caretaker PM ahead of June repeat election |url=https://www.reuters.com/world/europe/greek-party-leaders-meet-coalition-talks-open-way-new-elections-2023-05-24/ |access-date=25 May 2023 |publisher=Reuters |date=25 May 2023}}</ref>
+
+==Background==
+On 8 February 2023 Parliament voted to prohibit parties led nominally or actually by convicts from running in the elections, a provision possibly applicable in the case of the [[National Party – Greeks]] party. [[New Democracy (Greece)|New Democracy]] and [[PASOK – Movement for Change|PASOK]] voted for the law, while the [[Communist Party of Greece]], [[Greek Solution]] and [[MeRA25]] voted against, with [[Syriza]] voting present.<ref>{{cite web |title=Far-right party banned from upcoming election in Greece |url=https://abcnews.go.com/Business/wireStory/party-banned-upcoming-election-greece-97000274 |publisher=[[ABC News (United States)|ABC News]] |access-date=10 February 2023 |archive-date=10 February 2023 |archive-url=https://web.archive.org/web/20230210122821/https://abcnews.go.com/Business/wireStory/party-banned-upcoming-election-greece-97000274 |url-status=dead }}</ref><ref>{{cite web |title=Greek parliament approves amendment to exclude far-right party from elections |url=https://www.aa.com.tr/en/europe/greek-parliament-approves-amendment-to-exclude-far-right-party-from-elections/2812348 |access-date=10 February 2023 |archive-date=10 February 2023 |archive-url=https://web.archive.org/web/20230210122819/https://www.aa.com.tr/en/europe/greek-parliament-approves-amendment-to-exclude-far-right-party-from-elections/2812348 |url-status=live }}</ref>
+
+Prime Minister [[Kyriakos Mitsotakis]] visited [[President of Greece|President]] [[Katerina Sakellaropoulou]] on 22 April 2023 in order to request the dissolution of the Parliament due to a ''national issue of extraordinary importance'' (pursuant to Article 41 of the [[Constitution of Greece]]); the issue cited was the need of political stability for the achievement of [[investment-grade]].<ref>{{cite web |title=Μητσοτάκης: Εκλογές με εθνικό λόγο την επενδυτική βαθμίδα |url=https://www.news247.gr/ekloges/mitsotakis-gia-tin-ependytiki-vathmida-apaiteitai-politiki-statherotita.10015458.html |website=News 24/7 |date=2023-04-22 |access-date=2023-05-17 |language=el |archive-date=15 May 2023 |archive-url=https://web.archive.org/web/20230515194638/https://www.news247.gr/ekloges/mitsotakis-gia-tin-ependytiki-vathmida-apaiteitai-politiki-statherotita.10015458.html |url-status=live }}</ref><ref name=":0">{{cite web |title=PM requests dissolution of Parliament, proclamation of elections |url=https://www.ekathimerini.com/news/1209353/pm-requests-dissolution-of-parliament-and-proclamation-of-elections/ |website=eKathimerini  |date=2023-04-22 |access-date=2023-05-17 |archive-date=22 April 2023 |archive-url=https://web.archive.org/web/20230422192950/https://www.ekathimerini.com/news/1209353/pm-requests-dissolution-of-parliament-and-proclamation-of-elections/ |url-status=live }}</ref> The election day was set for Sunday 21 May,<ref name=":0" /> a day before the end of the 30-day period within which elections must be held following the dissolution of the Parliament.{{Citation needed|date=May 2023}}
+
+A large number of parties, mostly of the [[far right]], were stopped from running in the elections either because of legal or bureaucratic reasons.<ref>{{cite web |title=Exclusion of far-right parties narrows field for election |url=https://www.dw.com/en/exclusion-of-far-right-parties-narrows-field-for-election/a-65591108 |website=[[Deutsche Welle]] |access-date=20 May 2023 |archive-date=19 May 2023 |archive-url=https://web.archive.org/web/20230519033828/https://www.dw.com/en/exclusion-of-far-right-parties-narrows-field-for-election/a-65591108 |url-status=live }}</ref>
+
+==Electoral system==
+{{see also|Elections in Greece|List of parliamentary constituencies of Greece|Apportionment in the Hellenic Parliament}}
+[[File:Greek elections 21 May 2023 ballot box c.jpg|thumb|Ballot box in a Greek election centre]]
+[[File:Greek elections 21 May 2023 voting forms c.jpg|thumb|right|Ballots in a Greek election centre]]
+The electoral law under which the 2023 elections were held was passed in 2016 by the [[SYRIZA]]-[[Independent Greeks|ANEL]] [[coalition government]].{{sfn|Law 4406{{endash}}ΦΕΚ 113/2016}} Under the Constitution, amendments to the electoral law come into effect starting from the second election to be held following their passage, unless they pass with a supermajority.<ref>Akis Georgakellos and Harris Mylonas. 2023. "[https://foreignpolicy.com/2023/05/19/greece-elections-mitsotakis-tsipras-economy-politics-electoral-reform An Election Won’t End Greece’s Troubles: Sunday’s vote is unlikely to yield a new government]," ''Foreign Policy'', May 19.</ref>
+
+[[SYRIZA]]-[[Independent Greeks|ANEL]]'s 2016 law established a [[proportional representation|purely proportional system]] with a 3% electoral threshold. It ditched the 50-seat [[majority bonus]], which had been in place since [[1990 Greek parliamentary election|1990]].{{Citation needed|date=May 2023}}
+
+In January 2020, soon after returning to power, [[New Democracy (Greece)|New Democracy]], which has always been a proponent of majority bonuses since 1974, passed a new electoral law to reinstate the bonus, albeit under a different formula. The party list with the most votes would receive up to 50 extra seats, benefitting disproportionally under a new sliding scale: It gets at least 20 extra seats (assuming it receives at least 25% of the vote) plus another extra seat for every half percentage point between 25% and 40%, for a total of 50 extra seats when reaching at least 40% of the vote. Only the remaining seats (at least 250) are proportionally distributed among all parties above 3% (including the largest party itself).<ref>{{cite web |date=24 January 2020 |title=Parliament votes to change election law |url=http://www.ekathimerini.com/248820/article/ekathimerini/news/parliament-votes-to-change-election-law |url-status=live |archive-url=https://web.archive.org/web/20200125025345/http://www.ekathimerini.com/248820/article/ekathimerini/news/parliament-votes-to-change-election-law |archive-date=25 January 2020 |access-date=25 January 2020 |website=eKathimerini }}</ref>
+This 2020 law would take effect starting from the next Greek election after the May 2023 election (which turned about to be just a month later in June 2023, as election winners New Democracy wanted the extra seats to gain an absolute majority of seats).<ref>Akis Georgakellos and Harris Mylonas. 2023. "[https://foreignpolicy.com/2023/05/19/greece-elections-mitsotakis-tsipras-economy-politics-electoral-reform An Election Won’t End Greece’s Troubles: Sunday’s vote is unlikely to yield a new government]," ''Foreign Policy'', May 19; {{cite web |title=Parliament votes to change election law |url=http://www.ekathimerini.com/248820/article/ekathimerini/news/parliament-votes-to-change-election-law |website=eKathimerini  |date=24 January 2020 |access-date=25 January 2020 |archive-date=25 January 2020 |archive-url=https://web.archive.org/web/20200125025345/http://www.ekathimerini.com/248820/article/ekathimerini/news/parliament-votes-to-change-election-law |url-status=live }}</ref>
+
+A 2019 law granted the right to vote for Greeks abroad which have lived for two years in Greece during the previous 35 years and who have submitted a [[tax return]] during the year of the election or the previous year. Voters from abroad choose the national-wide ballot of their desired party without choosing candidates, and their vote is counted equally in final results.<ref>{{Cite web |url=https://www.kathimerini.gr/politics/1055771/me-syntriptiki-pleiopsifia-to-nomoschedio-gia-tin-psifo-ton-apodimon/ |title=Με συντριπτική πλειοψηφία το νομοσχέδιο για την ψήφο των αποδήμων |date=12 December 2019 |access-date=21 May 2023 |archive-date=22 December 2022 |archive-url=https://web.archive.org/web/20221222211932/https://www.kathimerini.gr/politics/1055771/me-syntriptiki-pleiopsifia-to-nomoschedio-gia-tin-psifo-ton-apodimon/ |url-status=live }}</ref> In this election only 22,857 people from the [[Greek diaspora]] were registered as voters, much fewer than expected, because of the legal restrictions in place.<ref>{{Cite web |url=https://www.tanea.gr/2023/05/19/politics/orgi-gia-ton-apokleismo-ton-apodimon-apo-tis-ekloges/ |title=Οργή για τον αποκλεισμό των αποδήμων από τις εκλογές |date=19 May 2023 |access-date=21 May 2023 |archive-date=19 May 2023 |archive-url=https://web.archive.org/web/20230519100945/https://www.tanea.gr/2023/05/19/politics/orgi-gia-ton-apokleismo-ton-apodimon-apo-tis-ekloges |url-status=live }}</ref><ref>{{Cite web|url=https://www.protothema.gr/politics/article/1373317/ekloges-2023-sto-80-i-summetohi-ton-ellinon-tou-exoterikou-pou-kai-posoi-psifisan/|title=Εκλογές 2023: Στο 80% η συμμετοχή των Ελλήνων του εξωτερικού - Πού και πόσοι ψήφισαν|date=21 May 2023|website=ProtoThema}}</ref>
+
+[[compulsory voting|Voting was theoretically compulsory]], with voter registration being automatic,<ref>{{cite web |url=http://www.hellenicparliament.gr/UserFiles/f3c70a23-7696-49db-9148-f24dce6a27c8/001-156%20aggliko.pdf |title=Constitution of Greece |quote=Article 51, Clause 5: The exercise of the right to vote is compulsory. |work=[[Hellenic Parliament]] |access-date=5 November 2011 |archive-date=14 November 2017 |archive-url=https://web.archive.org/web/20171114142907/http://www.hellenicparliament.gr/UserFiles/f3c70a23-7696-49db-9148-f24dce6a27c8/001-156%20aggliko.pdf |url-status=live }}</ref> but, just as it happened in previous years, none of the penalties and sanctions in place for those who did not vote were enforced.<ref>{{cite web |url=http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |script-title=el:Υποχρεωτική η ψήφος αλλά "παγωμένες" οι κυρώσεις |trans-title=Voting is mandatory, but penalties "frozen" |language=el |work=[[Eleftherotypia]] |access-date=7 November 2011 |archive-url=https://archive.today/20130217164234/http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |archive-date=17 February 2013}}</ref>
+
+==Campaign==
+[[File:KKE general election gathering.jpg|thumb|right|The general secretary of the Communist Party of Greece [[Dimitris Koutsoumpas]] in the general election gathering of the Communist Party in Syntagma square, Athens]]
+Officially, the election period began on 22 April, although the parties had begun to intensify their campaigning in the days after the first announcement of the date of election.{{Citation needed|date=May 2023}}  The Greek politicians have employed various methods to outreach their positions, such as town hall meetings, speeches in cafes and squares, methods which are employed both by [[Kyriakos Mitsotakis]] and [[Alexis Tsipras]].{{Citation needed|date=May 2023}}
+
+[[New Democracy (Greece)|New Democracy]] campaigned on reform and opening of Greece worldwide, while associating Syriza, the rival party, with [[populism]].<ref>{{cite web |last=Τσιλιόπουλος |first=Ευθύμιος |date=2023-05-02 |title=Greek elections: Campaign with town hall meetings and social media – What Mitsotakis changes and what he's keeping from the 2019 pre-election model |url=http://www.ot.gr/2023/05/02/english-edition/greek-elections-campaign-with-town-hall-meetings-and-social-media-what-mitsotakis-changes-and-what-hes-keeping-from-the-2019-pre-election-model/ |access-date=2023-05-18 |website=Οικονομικός Ταχυδρόμος |language=el |archive-date=18 May 2023 |archive-url=https://web.archive.org/web/20230518001015/https://www.ot.gr/2023/05/02/english-edition/greek-elections-campaign-with-town-hall-meetings-and-social-media-what-mitsotakis-changes-and-what-hes-keeping-from-the-2019-pre-election-model/ |url-status=live }}</ref> New Democracy's campaign focuses on [[tax cuts]], investment promises and lower unemployment promises, as well generically on the economy, bringing up their overall management of the Greek economy,<ref>{{cite news |last=Varvitsioti |first=Eleni |date=2023-05-21 |title=Greece premier Mitsotakis routs rivals in parliamentary election |work=Financial Times |url=https://www.ft.com/content/3813adf2-8531-47f8-b7b9-7a5e465167d3 |access-date=2023-05-21}}</ref> with Greece being named the Top Economic Performer for 2022 by ''[[The Economist]]''.<ref name=":132">{{cite web |last=Kokkinidis |first=Tasos |date=2022-12-21 |title=Greece Named Top Economic Performer for 2022 by the Economist |url=https://greekreporter.com/2022/12/21/greece-named-top-economic-performer-2022-economist/ |access-date=2022-12-21 |website=GreekReporter |language=en-US |archive-date=31 March 2023 |archive-url=https://web.archive.org/web/20230331140733/https://greekreporter.com/2022/12/21/greece-named-top-economic-performer-2022-economist/ |url-status=live }}</ref> This was in particular due to Greece in 2022 being able to repay ahead of schedule 2.7 billion euros ($2.87 billion) of loans owed to [[Eurozone]] countries under the first bailout it received during its [[Greek government-debt crisis|decade-long debt crisis]], along with being on the verge of reaching investment-grade rating.<ref name=":142">{{cite news |date=2022-12-15 |title=Greece repays euro zone bailout loans early for first time-source |publisher=Reuters |url=https://www.reuters.com/markets/europe/greece-repays-euro-zone-bailout-loans-early-first-time-source-2022-12-15/ |access-date=2022-12-21 |archive-date=12 January 2023 |archive-url=https://web.archive.org/web/20230112043905/https://www.reuters.com/markets/europe/greece-repays-euro-zone-bailout-loans-early-first-time-source-2022-12-15/ |url-status=live }}</ref><ref name=":12">{{cite news |last1=Arnold |first1=Martin |last2=Varvitsioti |first2=Eleni |last3=McDougall |first3=Mary |date=2023-05-14 |title=Greece's 'greatest turnround': from junk to investment grade |work=Financial Times |url=https://www.ft.com/content/fcef4f83-f8db-4059-ae9b-34c4c871cb41 |access-date=2023-05-21 |archive-date=19 May 2023 |archive-url=https://web.archive.org/web/20230519024354/https://www.ft.com/content/fcef4f83-f8db-4059-ae9b-34c4c871cb41 |url-status=live }}</ref>
+
+[[Syriza]]'s campaign focused on the [[2022 Greek wiretapping scandal|2022 wiretapping scandal]], blaming New Democracy for the inadequate safety measures that resulted on the [[Tempi rail crash]],<ref name="auto1">{{cite web |last=Psaropoulos |first=John |title=Greece prepares for elections that may herald a new political era |url=https://www.aljazeera.com/news/2023/4/28/greece-prepares-for-elections-that-may-herald-a-new-political-era |access-date=2023-05-18 |website=Al Jazeera |archive-date=19 May 2023 |archive-url=https://web.archive.org/web/20230519041241/https://www.aljazeera.com/news/2023/4/28/greece-prepares-for-elections-that-may-herald-a-new-political-era |url-status=live }}</ref> as well as the [[Housing inequality|housing crisis]], the problems of the [[middle class]], the lack of trust of the citizens in Mitsotakis, and other issues.{{Citation needed|date=May 2023}}
+
+[[PASOK]], once one of the two main parties, had a campaign focusing on [[meritocracy]], green transition, a strong [[healthcare system]] and transparency. Its leader, [[Nikos Androulakis]], decried both Mitsotakis and Tsipras because they supported [[austerity measures]]. He insisted that a coalition government, in order to participate in it, must have a nonpartisan leader voted on consensus.<ref name="auto1"/>
+
+The [[Communist Party of Greece]] campaigned on workers' issues, such as the exploitation of workers from employers and bad working conditions in many companies, the [[Tempi train crash|Tempi rail crash]] and the infrastructure from earlier governments, stopping Greek support to Ukraine, and the housing crisis and living standards. It also emphasized in their campaign that "each vote that goes to the Communist Party, remains there and strengthens the struggle".<ref>{{cite web |script-title=el:Δ. Κουτσούμπας: Δυνατό ΚΚΕ για να είναι δυνατός ο λαός και όχι η επόμενη αντιλαϊκή κυβέρνηση |url=https://www.amna.gr/home/article/731040 |access-date=2023-05-18 |website=Amna |archive-date=21 May 2023 |archive-url=https://web.archive.org/web/20230521081906/https://www.amna.gr/home/article/731040 |url-status=live }}</ref><ref>{{cite web |title=Κουτσούμπας από Σύνταγμα: Η ψήφος του ΚΚΕ δεν παζαρεύεται |url=https://www.ieidiseis.gr/politiki/198368/live-streaming-i-omilia-tou-dimitri-koutsoympa-sto-syntagma |access-date=2023-05-18 |website=Ieidiseis |language=el-gr |archive-date=18 May 2023 |archive-url=https://web.archive.org/web/20230518094944/https://www.ieidiseis.gr/politiki/198368/live-streaming-i-omilia-tou-dimitri-koutsoympa-sto-syntagma |url-status=live }}</ref> It opposed the border disputes with Turkey and any other country, which, according to the Communist Party, were encouraged by [[NATO]], the United States, and the [[European Union]]. It supported the people-friendly energy planning, and claimed that under the 2023 circumstances, energy was a way of profit for the capital. It supported [[public education]], the legalisation of [[illegal migrants]] living and working in the country, as well a free health system. It claimed that the justice system is subordinated in the logic that prioritises profit over human life.<ref>{{cite web|url=https://www.cnn.gr/afieroma/item/55/i-aktinografia-ton-eklogon-kke|title=Η "ΑΚΤΙΝΟΓΡΑΦΙΑ" ΤΩΝ ΕΚΛΟΓΩΝ: ΚΚΕ|website=CNN|language=el|accessdate=2023-05-18|archive-date=21 May 2023|archive-url=https://web.archive.org/web/20230521081352/https://www.cnn.gr/afieroma/item/55/i-aktinografia-ton-eklogon-kke|url-status=live}}</ref>
+
+Greek Solution supported [[economic patriotism]], structural changes in the economy in order to reduce the dependency on [[tourism]], the expansion of the [[territorial waters]] to 12 miles from the coast, green transition and  the exploitation of the country's natural resources.<ref>{{Cite web|url=https://www.cnn.gr/afieroma/item/57/i-aktinografia-ton-eklogon-elliniki-lysi|title=Η "ΑΚΤΙΝΟΓΡΑΦΙΑ" ΤΩΝ ΕΚΛΟΓΩΝ: Ελληνική Λύση|website=CNN|language=el|accessdate=2023-05-18|archive-date=21 May 2023|archive-url=https://web.archive.org/web/20230521081540/https://www.cnn.gr/afieroma/item/57/i-aktinografia-ton-eklogon-elliniki-lysi|url-status=live}}</ref>
+
+MeRA25 supported a "break off from the Brussels directives and the interests of the [[oligarchy]]", the introduction of a free savings system (Dimitra), the abolition of [[mandatory conscription]], and a change in the status of NATO membership for Greece. It supported the abolition of the energy exchange, and opposed the division of the world in geopolitical blocks. It also opposed the exploitation of the natural resources of Greece. It supported an educational reform, an independent judicial system, public health and public education.<ref>{{Cite web|url=https://www.cnn.gr/afieroma/item/56/i-aktinografia-ton-eklogon-mera25|title=Η "ΑΚΤΙΝΟΓΡΑΦΙΑ" ΤΩΝ ΕΚΛΟΓΩΝ: ΜέΡΑ25|website=CNN|language=el|accessdate=2023-05-18|archive-date=21 May 2023|archive-url=https://web.archive.org/web/20230521081630/https://www.cnn.gr/afieroma/item/56/i-aktinografia-ton-eklogon-mera25|url-status=live}}</ref>
+
+=== Main party slogans===
+{| class="wikitable" style="font-size:97%; text-align:left;"
+! style="text-align:left;" colspan="2"| Party or alliance
+! Original slogan
+! English translation
+|-
+| width="1" bgcolor="{{party color|New Democracy (Greece)}}"|
+| [[New Democracy (Greece)|ND]]
+| «ΣΤΑΘΕΡΑ ΤΟΛΜΗΡΑ ΜΠΡΟΣΤΑ»
+| "FIRMLY BRAVELY FORWARD"
+|-
+| bgcolor="{{party color|Syriza}}"|
+| [[Syriza|SYRIZA]]
+| «Δικαιοσύνη Παντού»
+| "Justice Everywhere"
+|-
+| bgcolor="{{party color|PASOK}}"|
+| [[PASOK – Movement for Change|PASOK-KINAL]]
+| «Η κοινωνία στο προσκήνιο!»
+| "Society at the forefront!"
+|-
+| bgcolor="{{party color|Communist Party of Greece}}"|
+| [[Communist Party of Greece|KKE]]
+| «ΜΟΝΟΙ ΤΟΥΣ ΚΑΙ ΟΛΟΙ ΜΑΣ»
+| "THEM ALONE AND ALL OF US"
+|-
+| bgcolor="{{party color|Greek Solution}}"|
+| [[Greek Solution|EL]]
+| «Πρώτα η Ελλάδα, Πρώτα οι Έλληνες»
+| "Greece First, Greeks First"
+|-
+| bgcolor="{{party color|MeRA25}}"|
+| [[MeRA25|MERA25]]
+| «Όλα μπορούν να είναι αλλιώς!»
+| "Everything can be different!"
+|-
+| bgcolor="{{party color|Course of Freedom}}" |
+| [[Course of Freedom|PE]]
+| «Δώσε Ζωή στην Βουλή»
+| "Give life to the parliament"
+|-
+| bgcolor="{{Party color|Victory (Greek political party)}}"|
+| [[Victory (Greek political party)|NIKH]]
+| «Διεκδικούμε την Ελλάδα που μας αξίζει»
+| "We claim the Greece we deserve"
+|}
+New Democracy also used the motto {{Langx|el|Η Ελλάδα δε γυρίζει πίσω|lit=Greece is not going back}}, a prominent motto of the party under [[Konstantinos Mitsotakis]]' leadership during the [[1993 Greek parliamentary election|1993 parliamentary elections]].<ref>{{Cite web |title=Κυρ. Μητσοτάκης: Η Ελλάδα δεν γυρίζει πίσω - Η Ελλάδα προχωράει μπροστά (vid) |url=https://www.liberal.gr/politiki/kyr-mitsotakis-i-ellada-den-gyrizei-piso-i-ellada-prohoraei-mprosta |access-date=2023-05-17 |website=Liberal |language=el |archive-date=17 May 2023 |archive-url=https://web.archive.org/web/20230517194334/https://www.liberal.gr/politiki/kyr-mitsotakis-i-ellada-den-gyrizei-piso-i-ellada-prohoraei-mprosta |url-status=live }}</ref><ref>{{Cite web |title=Κωστής Χατζηδάκης στη "ΜτΚ": Η Ελλάδα δεν θα γυρίσει πίσω! |url=https://www.makthes.gr/kostis-chatzidakis-sti-mtk-644409 |access-date=2023-05-17 |website=Makedonia |language=el |archive-date=21 May 2023 |archive-url=https://web.archive.org/web/20230521082039/https://www.makthes.gr/kostis-chatzidakis-sti-mtk-644409 |url-status=live }}</ref><ref>{{Cite web |date=2023-05-17 |title=Τάκης Θεοδωρικάκος: "Μήνυμα νίκης της ΝΔ" – "Η Ελλάδα δεν γυρίζει πίσω!" |url=https://www.ereportaz.gr/takis-theodorikakos-minyma-nikis-tis-nd-i-ellada-den-gyrizei-piso/ |access-date=2023-05-17 |website=eReportaz |language=el |archive-date=17 May 2023 |archive-url=https://web.archive.org/web/20230517194337/https://www.ereportaz.gr/takis-theodorikakos-minyma-nikis-tis-nd-i-ellada-den-gyrizei-piso/ |url-status=live }}</ref> Additionally, ΚΚΕ supplemented its main slogan with: {{Langx|el|#ΤΩΡΑ_ΚΚΕ|lit=#NOW_ΚΚΕ}},<ref>{{Cite web |last=Epochi |first= Synchroni |title=ΤΩΡΑ ΙΣΧΥΡΟ ΚΚΕ - ΕΚΛΟΓΕΣ 2023 |url=https://www.rizospastis.gr/page.do?publDate=17%2F5%2F23&pageNo=14&id=19128 |access-date=2023-05-17 |website=Rizospastis |archive-date=17 May 2023 |archive-url=https://web.archive.org/web/20230517083452/https://www.rizospastis.gr/page.do?publDate=17/5/23&id=19128&pageNo=14 |url-status=live }}</ref> while PASOK-KINAL also used a secondary motto in speeches and TV spots: {{Langx|el|Απόφαση Αλλαγής|lit=Decision for Change}}<ref>{{Cite web |date=2023-03-28 |title=ΠΑΣΟΚ-ΚΙΝΑΛ: "Κάνε τον θυμό, Απόφαση Αλλαγής" - Η καμπάνια για τις εκλογές {{!}} LiFO |url=https://www.lifo.gr/now/politics/ekloges-2023-me-synthima-kane-ton-thymo-apofasi-allagis-ekkinei-i-kampania-toy-pasok |access-date=2023-05-17 |website=Lifo |language=el |archive-date=18 April 2023 |archive-url=https://web.archive.org/web/20230418003751/https://www.lifo.gr/now/politics/ekloges-2023-me-synthima-kane-ton-thymo-apofasi-allagis-ekkinei-i-kampania-toy-pasok |url-status=live }}</ref><ref>{{Cite web |date=2023-04-14 |title=ΠΑΣΟΚ-ΚΙΝΑΛ: "Στις 21 Μαΐου απόφαση αλλαγής του καχεκτικού και ξεπερασμένου δικομματισμού" |url=https://www.tanea.gr/2023/04/14/politics/pasok-kinal-stis-21-maiou-apofasi-allagis-tou-kaxektikou-kai-kseperasmenou-dikommatismou/ |access-date=2023-05-17 |website=ΤΑ ΝΕΑ |language=el |archive-date=17 May 2023 |archive-url=https://web.archive.org/web/20230517194329/https://www.tanea.gr/2023/04/14/politics/pasok-kinal-stis-21-maiou-apofasi-allagis-tou-kaxektikou-kai-kseperasmenou-dikommatismou/ |url-status=live }}</ref> Also, Greek Solution occasionally used: {{Langx|el|Παίρνουμε την Ελλάδα στα χέρια μας!|lit=We take Greece onto our own hands!}}
+
+===Candidates' debates===
+On 29 April, a cross-party meeting chaired by interim Interior Minister [[Calliope Spanou]] reached an agreement to hold a six party leaders' debate on 10 May. The debate took place at 10 May 2023, 11 days before the elections. In the debate, the leaders of all 6 political parties of the Greek Parliament participated, along with 6 journalists representing all major Greek TV networks.<ref>{{cite web|title=Greek Legislative elections debate video|url=https://www.youtube.com/watch?v=R3olwxqyW-w|website=Youtube| date=10 May 2023 |access-date=11 May 2023|archive-date=11 May 2023|archive-url=https://web.archive.org/web/20230511193656/https://www.youtube.com/watch?t=4502&v=R3olwxqyW-w|url-status=live}}</ref> There were 6 rounds for 6 themes. The first (1st) theme concerned: Economy, Growth and Development, the second (2nd): Foreign policy and Defense, the third (3rd): State, Institutions and Transparency, the fourth (4th) Health, education and social welfare, the fifth (5th) Energy and the Environment, and the sixth (6th): New Generation (i.e., the youth). Each journalist had 30 seconds to make a question to a candidate and 15 seconds for a follow-up question.<ref name="auto">{{Cite web |title=Ντιμπέιτ πολιτικών αρχηγών: Οι θεματικές ενότητες και η διαδικασία |url=https://www.kathimerini.gr/politics/562412311/ntimpeit-politikon-archigon-oi-thematikes-enotites-kai-i-diadikasia/ |access-date=2023-05-14 |website=eKathimerini  |date=10 May 2023 |archive-date=14 May 2023 |archive-url=https://web.archive.org/web/20230514080651/https://www.kathimerini.gr/politics/562412311/ntimpeit-politikon-archigon-oi-thematikes-enotites-kai-i-diadikasia/ |url-status=live }}</ref> The candidates had 90 seconds to answer the first question and 45 seconds for the follow-up.<ref name="auto"/> The journalists asking the questions were [[Sia Kosioni]], [[Antonis Sroiter]], [[Mara Zacharea]], [[Rania Tzima]], [[Panagiotis Stathis]] and [[Georgios Papadakis journalist|Georgios Papadakis]].<ref>{{cite web |title=Debate information |url=https://www.neolaia.gr/2023/05/10/ekloges-2023-debate-thematikes/ |website=Neolaia |access-date=19 May 2023}}</ref>
+
+{| class="wikitable" style="font-size:98%; text-align:center;"
+|-
+! colspan="11"| 2023 Greek parliamentary election debate
+|-
+! rowspan="3"| Date
+! rowspan="3"| Time
+! rowspan="3"| Organisers
+! rowspan="3"| Moderator(s)
+! colspan="7"| {{small|&nbsp;&nbsp;}} {{Colors|black|#D0FFD0|&nbsp;P&nbsp;}} {{small|Present &nbsp;}} {{Colors|black|#ffffdd|&nbsp;A&nbsp;}} {{small|Absent invitee}} {{Colors|black|#FFD0D0|&nbsp;N&nbsp;}} {{small|Non-invitee&nbsp;}}
+|-
+! scope="col" style="width:4em;"| [[New Democracy (Greece)|ND]]<br/>{{small|Mitsotakis}}
+! scope="col" style="width:4em;"| [[Syriza]]<br/>{{small|Tsipras}}
+! scope="col" style="width:4em;"| [[PASOK – Movement for Change|PASOK-KINAL]]<br/>{{small|Androulakis}}
+! scope="col" style="width:4em;"| [[Communist Party of Greece|KKE]]<br/>{{small|Koutsoumpas}}
+! scope="col" style="width:4em;"| [[Greek Solution|EL]]<br/>{{small|Velopoulos}}
+! scope="col" style="width:4em;"| [[MeRA25]]<br/>{{small|Varoufakis}}
+! rowspan="2"|  Refs
+|-
+! style="background:{{party color|New Democracy (Greece)}};"|
+! style="background:{{party color|Syriza}};"|
+! style="background:{{party color|PASOK}};"|
+! class="sortable" style="background:{{party color|Communist Party of Greece}};"|
+! style="background:{{party color|Greek Solution}};"|
+! style="background:{{party color|MeRA25}}"|
+|-
+| style="white-space:nowrap; text-align:left;"| 10 May 2023
+| style="white-space:nowrap; text-align:left;"| 9:00PM
+| style="white-space:nowrap; text-align:left;"| [[ERT1]]{{efn|{{nowrap|{{Small|Was also broadcast on all 6 nationwide TV channels, <br />[[Alpha TV]], [[ANT1]], [[Mega Channel]], [[Open TV]],[[Skai TV]], [[Star Channel (Greek TV channel)|Star Channel]]}}}}}}
+| style="white-space:nowrap; text-align:left;"| [[Giorgos Kouvaras]]
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| <ref name="debates">{{cite news |date=29 April 2023 |url=https://greekreporter.com/2023/04/29/greek-party-leaders-debate/ |title=Greek Party Leaders' Debate Set for May 10 |language=en |work=Greek Reporter |access-date=4 May 2023 |archive-date=4 May 2023 |archive-url=https://web.archive.org/web/20230504001425/https://greekreporter.com/2023/04/29/greek-party-leaders-debate/ |url-status=live }}</ref>
+|}
+{{notelist}}
+
+==Opinion polls==
+{{main|Opinion polling for the May 2023 Greek parliamentary election}}
+[[File:OpinionPollingGreeceLegislativeElection2023.svg|thumb|center|800px|[[Local regression]] trend line of poll results from 7 July 2019 to July 2023, with each line corresponding to a political party.]]
+
+==Contesting parties, alliances and independents==
+On 2 May 2023, the [[Supreme Civil and Criminal Court of Greece|Supreme Court]] ruled that 27 political parties, 8 alliances and one independent had met the criteria to contest the election. The names of the 36 entities are listed below in alphabetical order.<ref>{{Cite web |last=Μάνδρου |first=Ιωάννα |date=2023-05-02 |title=Εκλογές 2023: Ποια κόμματα κόπηκαν, ποια πέρασαν |url=https://www.kathimerini.gr/politics/562398670/ekloges-2023-poia-kommata-kopikan-poia-perasan/ |access-date=2023-05-23 |website=Kathimerini}}</ref> 
+{{div col|colwidth=20em}}
+# [[United Popular Front]]
+# [[Antarsya|Front of the Greek Anticapitalist Left (ANTARSYA)]] 
+# [[Assembly of Greeks]]
+# [[Breath of Democracy]]
+# [[Communist Party of Greece]]
+# [[Communist Party of Greece (Marxist–Leninist)]]
+# [[Course of Freedom]]
+# [[Greek Ecologists|Dimosthenis Vergis - Greek Ecologists]]
+# [[EAN (Political Party)|EAN]]
+# [[Ecologist Greens|Ecologist Greens - Green Unity]]
+# [[MeRA25|European Realistic Disobedience Front - Alliance for the Rupture (MeRA25)]]
+# [[Free Again (Greece)|Free Again]]
+# [[Greek Solution]]
+# [[Greek Vision]]
+# [[Green Movement (Greece)|Green Movement]]
+# [[Marxist–Leninist Communist Party of Greece]]
+# [[Movement 21 (Greece)|Movement 21]]
+# [[Movement of the Poor]]
+# [[National Creation]]
+# [[New Democracy (Greece)|New Democracy]]
+# [[New Structure]]
+# [[Northern League – Krama]]
+# [[Now All Together]]
+# [[Organisation of Internationalist Communists of Greece]]
+# [[Organization for the Reconstruction of the Communist Party of Greece]]
+# [[PASOK – Movement for Change]]
+# [[Political Initiative]]
+# {{ill|Smoking Groups for Art and Artistic Creation|lt=Smoking Groups for Art and Artistic Creation|el|Καπνιστικές Ομάδες για την Τέχνη και την Εικαστική Συγκρότηση}}
+# [[Social (Political Party)|Social]]
+# {{ill|Society of Values|lt=Society of Values|el|Κοινωνία Αξιών}} – [[Liberal Alliance (Greece)|Liberal Alliance]]
+# [[Stefanos Proitsis]] (Independent)
+# [[Syriza|Coalition of Radical Left – Progressive Alliance (SYRIZA)]]
+# [[Union of Centrists]]
+# [[Unite Freedom Alliance]]
+# [[Unity – Truth]]
+# [[Victory (Greek political party)|Victory]]
+{{div col end}}
+
+==Results==
+{{Main|List of members of the Hellenic Parliament, May 2023}}
+[[File:2023 Greek legislative election - Municipal Units Results.png|thumb|Results, showing the winning party in each municipal unit. [[New Democracy (Greece)|New Democracy]] won a total of 990 units (97%), the largest number recorded since the [[Kapodistrias reform]] of 1998.
+{{legend|{{party color|New Democracy (Greece)}}|[[New Democracy (Greece)|ND]] (990)}}
+{{legend|{{party color|Syriza}}|[[SYRIZA]] (24)}}
+{{legend|{{party color|PASOK}}|[[PASOK]] (7)}}
+{{legend|{{party color|Communist Party of Greece}}|[[Communist Party of Greece|KKE]] (3)}}]]
+
+{{Election results
+|image=[[File:Hellenic-one-month-Parliament_2023.svg]]
+|party1=[[New Democracy (Greece)|New Democracy]]|votes1=2407750|seats1=146|sc1=–12
+|party2=[[Syriza]]|votes2=1184621|seats2=71|sc2=–15
+|party3=[[PASOK – Movement for Change]]|votes3=676165|seats3=41|sc3=+19
+|party4=[[Communist Party of Greece]]|votes4=426628|seats4=26|sc4=+11
+|party5=[[Greek Solution]]|votes5=262498|seats5=16|sc5=+6
+|party6=[[Victory (Greek political party)|Victory]]|votes6=172260|seats6=0|sc6=New
+|party7=[[Course of Freedom]]|votes7=170424|seats7=0|sc7=0
+|party8=[[MeRA25]]|votes8=155107|seats8=0|sc8=–9
+|party9=[[Alliance of Subversion]]{{efn|Coalition of [[United Popular Front]], Party of Justice, [[Party of Greek Hunters]], [[Agricultural Livestock Party of Greece]], Party of Greek Borrowers, Citizen Shield - Direct Democracy, [[Democratic Social Movement]], Forward}}|votes9=53346|seats9=0|sc9=New
+|party10=[[National Creation]]|votes10=48036|seats10=0|sc10=New
+|party11=[[Unite – Freedom Alliance]]|votes11=37305|seats11=0|sc11=New
+|party12=[[Ecologist Greens|Ecologist Greens – Green Unity]]|votes12=35201|seats12=0|sc12=New
+|party13=[[Movement 21 (Greece)|Movement 21]]|votes13=34914|seats13=0|sc13=New
+|party14=[[Antarsya]]|votes14=31759|seats14=0|sc14=0
+|party15=[[Breath of Democracy]]|color15=#375B7A|votes15=27619|seats15=0|sc15=New
+|party16=[[Union of Centrists]]|votes16=22471|seats16=0|sc16=0
+|party17=[[Free Again (political party)|Free Again]]|votes17=20443|seats17=0|sc17=New
+|party18={{ill|Movement of the Poor of Greece|el|Κίνημα Φτωχών Ελλάδος}}|votes18=18479|seats18=0|sc18=New
+|party19=[[EAN (political party)|EAN...]]|votes19=15174|seats19=0|sc19=New
+|party20={{ill|Green Movement (Greece)|lt=Green Movement|el|Πράσινο Κίνημα (Ελλάδα)}}|votes20=14627|seats20=0|sc20=New
+|party21=[[Now All Together]]|votes21=14036|seats21=0|sc21=New
+|party22=[[Communist Party of Greece (Marxist–Leninist)]]|votes22=12747|seats22=0|sc22=0
+|party23=[[Assembly of Greeks]]|votes23=12743|seats23=0|sc23=0
+|party24={{ill|Smoking Groups for Art and Visual Composition|el|Καπνιστικές Ομάδες για την Τέχνη και την Εικαστική Συγκρότηση}}|votes24=11521|seats24=0|sc24=New
+|party25=[[Unity – Truth]]|votes25=11401|seats25=0|sc25=New
+|party26=[[Political Initiative]]{{efn|Coalition of [[Democratic Revival]] and [[Christian Democracy (Greece)]]}}|votes26=6079|seats26=0|sc26=New
+|party27={{ill|Society of Values|lt=Society of Values|el|Κοινωνία Αξιών}}–[[Liberal Alliance (Greece)|Liberal Alliance]]|votes27=5866|seats27=0|sc27=New
+|party28=[[Northern League – Krama]]|votes28=5430|seats28=0|sc28=New
+|party29=[[Marxist–Leninist Communist Party of Greece]]|votes29=3922|seats29=0|sc29=0
+|party30=[[Organisation of Internationalist Communists of Greece]]|votes30=1930|seats30=0|sc30=0
+|party31=[[SOCIAL – Modern Democratic Party]]|votes31=1014|seats31=0|sc31=New
+|party32=[[Organization for the Reconstruction of the Communist Party of Greece|Organization for the Reconstruction of the KKE]]|votes32=1010|seats32=0|sc32=0
+|party33=[[New Structure]]|votes33=70|seats33=0|sc33=New
+|party34=[[Greek Vision]]|color34=#FFD249|votes34=12|seats34=0|sc34=New
+|party35=[[Greek Ecologists]]|votes35=0|seats35=0|sc35=0
+|party36=Independents|votes36=155|seats36=0|sc36=0
+|total_sc=0
+|invalid=123318
+|blank=34959
+|electorate=9813595
+|source=[http://ekloges-prev.singularlogic.eu/2023/may/v/home/en/parties/ Ministry of Interior]
+}}
+{{bar box
+|title=Vote share (in %)
+|titlebar=#ddd
+|width=589px
+|barwidth=400px
+|bars=
+{{bar percent|ND|{{party color|New Democracy (Greece)}}|40.79}}
+{{bar percent|Syriza|{{party color|Coalition of the Radical Left}}|20.07}}
+{{bar percent|PASOK-KINAL|{{party color|Movement for Change (Greece)}}|11.46}}
+{{bar percent|KKE|{{party color|Communist Party of Greece}}|7.23}}
+{{bar percent|EL|{{party color|Greek Solution}}|4.45}}
+{{bar percent|NIKI|{{party color|Victory (Greek political party)}}|2.92}}
+{{bar percent|PE|{{party color|Course of Freedom}}|2.89}}
+{{bar percent|MeRA25|{{party color|MeRA25}}|2.63}}
+{{bar percent|EPAM|#58AAFE|0.90}}
+{{bar percent|ED|{{party color|National Creation}}|0.81}}
+{{bar percent|ESE|#FF5F00|0.63}}
+{{bar percent|OP|{{party color|Ecologist Greens}}|0.60}}
+{{bar percent|K21|#551225|0.59}}
+{{bar percent|ANT.AR.SY.A|{{party color|Antarsya}}|0.54}}
+{{bar percent|Others|#777777|3.49}}
+}}
+{{bar box
+|title=Parliamentary seats
+|titlebar=#ddd
+|width=589px
+|barwidth=400px
+|bars=
+{{bar percent|ND|{{party color|New Democracy (Greece)}}|48.67}}
+{{bar percent|Syriza|{{party color|Coalition of the Radical Left}}|23.67}}
+{{bar percent|PASOK-KINAL|{{party color|Movement for Change (Greece)}}|13.67}}
+{{bar percent|KKE|{{party color|Communist Party of Greece}}|8.67}}
+{{bar percent|EL|{{party color|Greek Solution}}|5.33}}
+}}
+
+===Results by region===
+
+{|class="wikitable sortable" style=text-align:right
+!! rowspan="2"|Constituency!!colspan="2"|ND!! colspan="2"|SYRIZA!! colspan="2"|PASOK!! colspan="2"|KKE!! colspan="2"|EL!! colspan="2"|Victory!! colspan="2"|PE!! colspan="2"|MERA25
+|-
+!%!!±!!%!!±!!%!!±{{efn|Compared to KINAL}}!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±
+|-
+| align="left"| Achaea || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''33.95'''||{{increase}} 1.52 || 27.01||{{decrease}} 13.26 || 12.42||{{increase}} 3.51 || 6.80||{{increase}} 1.35 || 3.68||{{increase}} 0.44 || 3.72||''New'' || 2.93||{{increase}} 1.33 || 2.50||{{decrease}} 0.64
+|-
+| align="left"| Aetolia-Akarnania || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.48''' ||{{decrease}} 1.47|| 25.84||{{decrease}} 8.09 || 13.53||{{increase}} 3.29 || 6.28||{{increase}} 1.35 || 2.51||{{increase}} 0.82 || 3.03||''New'' || 1.73||{{increase}} 0.84 || 1.69||{{decrease}} 0.44
+|-
+| align="left"| Argolis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.53'''||{{increase}} 0.10 || 17.75||{{decrease}} 7.24 || 15.59||{{increase}} 0.75 || 5.12||{{increase}} 1.56 || 3.63||{{increase}} 0.38 || 2.85||''New'' || 2.28||{{increase}} 1.13 || 2.93||{{decrease}} 0.19
+|-
+| align="left"| Arkadia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''40.73''' ||{{decrease}} 1.83|| 19.14||{{decrease}} 11.00 || 17.84||{{increase}} 7.03 || 6.44||{{increase}} 1.90 || 3.21||{{increase}} 0.46 || 2.02||''New'' || 2.20||{{increase}} 1.13 || 1.97||{{decrease}} 0.70
+|-
+| align="left"| Arta || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.69'''||{{decrease}} 2.30 || 31.75||{{decrease}} 8.19 || 10.96||{{increase}} 2.52 || 7.50||{{increase}} 2.67 || 2.41||{{increase}} 0.98 || 1.91||''New'' || 1.50||{{increase}} 0.84 || 2.42||{{increase}} 0.44
+|-
+| align="left"| Athens A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.18'''||{{decrease}} 0.14 || 22.55||{{decrease}} 8.74 || 6.70||{{increase}} 1.54 || 8.60||{{increase}} 2.23 || 3.02||{{increase}} 0.44 || 1.96||''New'' || 3.35||{{increase}} 1.84 || 3.60||{{decrease}} 0.24
+|-
+| align="left"| Athens B1 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.02'''||{{increase}} 0.21 || 18.76||{{decrease}} 9.46 || 7.42||{{increase}} 1.83 || 8.63||{{increase}} 2.44 || 2.69||{{increase}} 0.15 || 2.07||''New'' || 3.18||{{increase}} 1.79 || 3.50||{{decrease}} 0.65
+|-
+| align="left"| Athens B2 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''34.46'''||{{increase}} 4.77 || 22.73||{{decrease}} 15.87 || 8.80||{{increase}} 2.80 || 11.40||{{increase}} 2.75 || 4.09||{{increase}} 0.58 || 2.24||''New'' || 4.01||{{increase}} 2.28 || 3.32||{{decrease}} 0.96
+|-
+| align="left"| Athens B3 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.56'''||{{increase}} 2.07 || 20.54||{{decrease}} 11.49 || 7.54||{{increase}} 1.82 || 9.68||{{increase}} 2.55 || 3.36||{{increase}} 0.37 || 2.06||''New'' || 3.44||{{increase}} 1.93 || 3.41||{{decrease}} 1.03
+|-
+| align="left"| East Attica || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.51'''||{{increase}} 2.38 || 17.62||{{decrease}} 11.98 || 8.15||{{increase}} 3.12 || 6.86||{{increase}} 1.90 || 4.89||{{increase}} 0.04 || 2.34||''New'' || 3.32||{{increase}} 1.71 || 2.74||{{decrease}} 1.13
+|-
+| align="left"| West Attica || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.90'''||{{increase}} 7.62 || 18.20||{{decrease}} 18.04 || 7.43||{{increase}} 2.19 || 9.13||{{increase}} 3.20 || 6.69||{{increase}} 1.45 || 2.56||''New'' || 3.09||{{increase}} 1.51 || 2.19||{{decrease}} 1.01
+|-
+| align="left"| Boeotia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.26'''||{{increase}} 1.01 || 20.85||{{decrease}} 11.42 || 13.97||{{increase}} 4.27 || 8.90||{{increase}} 1.89 || 4.00||{{increase}} 0.61 || 2.63||''New'' || 2.82||{{increase}} 1.38 || 2.27||{{decrease}} 1.14
+|-
+| align="left"| Cephalonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.67'''||{{decrease}} 1.27 || 26.08||{{decrease}} 6.37 || 9.74||{{increase}} 3.92 || 10.95||{{increase}} 1.43 || 2.92||{{increase}} 0.43 || 1.06||''New'' || 3.53||{{increase}} 1.75 || 2.73||{{decrease}} 0.72
+|-
+| align="left"| Chalkidiki || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.92'''||{{decrease}} 2.67 || 15.27||{{decrease}} 9.05 || 14.05||{{increase}} 3.68 || 4.59||{{increase}} 1.45 || 6.79||{{increase}} 2.46 || 5.39||''New'' || 2.94||{{increase}} 1.03 || 2.71||{{decrease}} 1.10
+|-
+| align="left"| Chania || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.15'''||{{increase}} 7.10 || 20.64||{{decrease}} 16.71 || 10.92||{{increase}} 4.38 || 7.19||{{increase}} 2.17 || 3.47||{{increase}} 0.34 || 1.94||''New'' || 3.00||{{increase}} 0.58 || 3.28||{{decrease}} 1.57
+|-
+| align="left"| Chios || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.14'''||{{increase}} 0.49 || 12.36||{{decrease}} 9.78 || 19.30||{{increase}} 4.36 || 6.78||{{increase}} 2.00 || 3.01||{{increase}} 0.58 || 1.72||''New'' || 2.24||{{increase}} 0.88 || 2.23||{{decrease}} 0.66
+|-
+| align="left"| Corfu || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.08'''||{{increase}} 1.94 || 19.99||{{decrease}} 14.42 || 12.32||{{increase}} 4.82 || 8.66||{{increase}} 1.67 || 3.37||{{increase}} 0.97 || 1.76||''New'' || 5.09||{{increase}} 2.96 || 3.15||{{decrease}} 1.69
+|-
+| align="left"| Corinthia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.60'''||{{decrease}} 0.20 || 19.85||{{decrease}} 10.88 || 14.14||{{increase}} 5.67 || 4.14||{{increase}} 1.34 || 3.97||{{decrease}} 0.14 || 3.58||''New'' || 2.75||{{increase}} 1.22 || 2.46||{{decrease}} 1.22
+|- 
+| align="left"| Cyclades || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''47.55'''||{{increase}} 4.00 || 15.95||{{decrease}} 12.37 || 11.28||{{increase}} 2.76 || 5.63||{{increase}} 1.43 || 3.64||{{increase}} 0.76 || 2.24||''New'' || 2.87||{{increase}} 1.02 || 2.88||{{decrease}} 1.22
+|-
+| align="left"| Dodecanese || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''49.93'''||{{increase}} 8.65 || 14.89||{{decrease}} 14.84 || 13.42||{{increase}} 3.05 || 4.00||{{increase}} 0.80 || 4.62||{{increase}} 0.75 || 2.22||''New'' || 2.80||{{increase}} 1.10 || 1.83||{{decrease}} 1.18
+|-
+| align="left"| Drama || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.41'''||{{decrease}} 4.49 || 13.89||{{decrease}} 8.83 || 16.93||{{increase}} 4.62 || 3.93||{{increase}} 1.15 || 6.90||{{increase}} 0.20 || 5.33||''New'' || 2.92||{{increase}} 1.35 || 2.11||{{decrease}} 0.99
+|-
+| align="left"| Elis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.69'''||{{increase}} 1.66 || 23.91||{{decrease}} 10.91 || 19.29||{{increase}} 4.50 || 5.00||{{increase}} 1.38 || 3.36||{{increase}} 0.48 || 1.52||''New'' || 2.12||{{increase}} 0.84 || 1.38||{{decrease}} 0.83
+|-
+| align="left"| Euboea || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.16'''||{{increase}} 0.55 || 18.85||{{decrease}} 16.06 || 15.23||{{increase}} 6.70 || 7.14||{{increase}} 2.16 || 5.22||{{increase}} 1.06 || 2.26||''New'' || 3.42||{{increase}} 1.46 || 2.48||{{decrease}} 0.66
+|-
+| align="left"| Evros || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.31'''||{{decrease}} 1.68 || 18.67||{{decrease}} 8.88 || 12.34||{{increase}} 4.17 || 3.88||{{increase}} 0.93 || 8.72||{{increase}} 2.86 || 2.82||''New'' || 1.64||{{increase}} 0.83 || 1.61||{{decrease}} 0.78
+|-
+| align="left"| Evrytania || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.17'''||{{decrease}} 3.70 || 22.82||{{decrease}} 6.72 || 11.24||{{increase}} 1.30 || 5.48||{{increase}} 2.69 || 2.91||{{increase}} 0.77 || 3.21||''New'' || 1.55||{{increase}} 0.70 || 1.79||{{decrease}} 0.05
+|-
+| align="left"| Florina || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''38.12'''||{{decrease}} 0.90 || 24.74||{{decrease}} 10.77 || 13.12||{{increase}} 6.88 || 4.89||{{increase}} 1.82 || 4.71||{{decrease}} 2.56 || 4.02||''New'' || 2.05||{{increase}} 0.95 || 2.34||{{decrease}} 0.44
+|-
+| align="left"| Grevena || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.31'''||{{increase}} 1.15 || 21.85||{{decrease}} 7.64 || 12.97||{{increase}} 3.08 || 6.88||{{increase}} 1.06 || 2.91||{{increase}} 0.17 || 2.50||''New'' || 1.66||{{increase}} 0.82 || 1.52||{{decrease}} 0.80
+|-
+| align="left"| Imathia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''40.87'''||{{decrease}} 1.05 || 17.65||{{decrease}} 9.33 || 11.33||{{increase}} 3.09 || 5.81||{{increase}} 1.13 || 7.81||{{increase}} 2.18 || 4.57||''New'' || 2.83||{{increase}} 1.12 || 1.94||{{decrease}} 1.12
+|-
+| align="left"| Ioannina || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.93'''||{{increase}} 0.51 || 24.36||{{decrease}} 11.94 || 14.51||{{increase}} 4.98 || 7.15||{{increase}} 2.16 || 2.95||{{increase}} 0.61 || 2.48||''New'' || 1.74||{{increase}} 0.72 || 2.15||{{decrease}} 0.64
+|-
+| align="left"| Heraklion || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.47'''||{{increase}} 5.32 || 22.93||{{decrease}} 20.29 || 21.81||{{increase}} 10.43 || 5.12||{{increase}} 1.55 || 2.25||{{increase}} 0.07 || 1.34||''New'' || 1.76||{{increase}} 0.76 || 2.90||{{decrease}} 1.13
+|-
+| align="left"| Karditsa || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.38'''||{{increase}} 1.47 || 19.81||{{decrease}} 10.64 || 13.70||{{increase}} 4.28 || 7.27||{{increase}} 1.67 || 2.71||{{increase}} 0.22 || 1.88||''New'' || 1.53||{{increase}} 0.78 || 1.50||{{decrease}} 0.37
+|-
+| align="left"| Kastoria || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.84'''||{{decrease}} 3.39 || 21.00||{{decrease}} 6.10 || 8.61||{{increase}} 1.61 || 3.81||{{increase}} 1.28 || 5.06||{{increase}} 2.33 || 3.91||''New'' || 2.17||{{increase}} 1.16 || 2.51||{{decrease}} 0.47
+|-
+| align="left"| Kavala || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.65'''||{{increase}} 1.10 || 16.16||{{decrease}} 10.04 || 11.13||{{increase}} 2.65 || 5.31||{{increase}} 1.13 || 5.37||{{decrease}} 0.49 || 4.37||''New'' || 2.58||{{increase}} 0.99 || 2.43||{{decrease}} 0.70
+|-
+| align="left"| Kilkis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''40.61'''||{{decrease}} 1.74 || 13.65||{{decrease}} 9.57 || 17.34||{{increase}} 6.13 || 6.44||{{increase}} 1.39 || 6.93||{{increase}} 1.77 || 5.25||''New'' || 2.46||{{increase}} 1.06 || 1.82||{{decrease}} 0.88
+|-
+| align="left"| Kozani || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''38.63'''||{{decrease}} 0.76 || 20.74||{{decrease}} 10.65 || 13.21||{{increase}} 2.91 || 6.13||{{increase}} 1.49 || 4.48||{{increase}} 0.47 || 4.89||''New'' || 2.25||{{increase}} 0.86 || 2.26||{{decrease}} 0.70
+|-
+| align="left"| Laconia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''49.78'''||{{decrease}} 0.13 || 13.82||{{decrease}} 5.81 || 15.21||{{increase}} 0.82 || 5.17||{{increase}} 1.60 || 3.89||{{increase}} 0.70 || 1.69||''New'' || 2.60||{{increase}} 1.60 || 1.66||{{decrease}} 0.35
+|-
+| align="left"| Larissa || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''40.23'''||{{increase}} 0.93 || 19.83||{{decrease}} 11.42 || 11.91||{{increase}} 3.12 || 8.60||{{increase}} 2.35 || 4.02||{{decrease}} 0.32 || 3.31||''New'' || 2.13||{{increase}} 0.94 || 2.50||{{decrease}} 0.31
+|-
+| align="left"| Lasithi || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.98'''||{{increase}} 5.56 || 17.76||{{decrease}} 16.81 || 21.48||{{increase}} 6.08 || 4.68||{{increase}} 1.75 || 2.36||{{decrease}} 0.28 || 1.61||''New'' || 2.23||{{increase}} 0.91 || 2.70||{{decrease}} 0.38
+|-
+| align="left"| Lefkada || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.43'''||{{decrease}} 1.94 || 19.92||{{decrease}} 8.27 || 12.00||{{increase}} 2.40 || 11.40||{{increase}} 3.24 || 1.64||{{increase}} 0.34 || 1.46||''New'' || 2.13||{{increase}} 1.09 || 2.53||{{decrease}} 0.28
+|-
+| align="left"| Lesbos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''40.51'''||{{increase}} 1.52 || 15.92||{{decrease}} 13.09 || 14.54||{{increase}} 5.97 || 13.00||{{increase}} 2.96 || 3.42||{{increase}} 0.80 || 2.16||''New'' || 1.77||{{increase}} 0.73 || 1.84||{{decrease}} 0.41
+|-
+| align="left"| Magnesia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.59'''||{{increase}} 4.83 || 19.24||{{decrease}} 12.92 || 8.10||{{increase}} 1.52 || 7.22||{{increase}} 1.89 || 4.13||{{decrease}} 0.21 || 3.13||''New'' || 3.54||{{increase}} 2.05 || 2.81||{{decrease}} 0.97
+|-
+| align="left"| Messenia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.27'''||{{decrease}} 0.10 || 20.98||{{decrease}} 9.68 || 10.97||{{increase}} 4.12 || 6.75||{{increase}} 2.06 || 3.98||{{increase}} 0.63 || 2.01||''New'' || 2.09||{{increase}} 1.09 || 2.45||{{decrease}} 0.57
+|-
+| align="left"| Pella || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.05'''||{{decrease}} 1.24 || 19.02||{{decrease}} 9.50 || 13.07||{{increase}} 3.76 || 3.77||{{increase}} 1.18 || 7.10||{{increase}} 1.50 || 6.13||''New'' || 2.44 ||{{increase}} 0.84|| 1.53||{{decrease}} 0.97
+|-
+| align="left"| Phocis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.23'''||{{increase}} 1.48 || 19.31||{{decrease}} 9.85 || 9.82||{{increase}} 2.47 || 8.01||{{increase}} 1.97 || 3.13||{{increase}} 0.12 || 1.90||''New'' || 2.40||{{increase}} 1.17 || 1.93||{{decrease}} 1.07
+|-
+| align="left"| Phthiotis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.05'''||{{increase}} 0.26 || 20.87||{{decrease}} 10.77 || 11.37||{{increase}} 3.78 || 6.82||{{increase}} 2.44 || 3.88||{{increase}} 0.69 || 2.36||''New'' || 2.06||{{increase}} 0.68 || 1.84||{{decrease}} 0.74
+|-
+| align="left"| Pieria || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.09'''||{{decrease}} 6.36 || 15.33||{{decrease}} 8.00 || 12.44||{{increase}} 3.92 || 5.20||{{increase}} 1.22 || 7.56||{{increase}} 1.83 || 7.46||''New'' || 2.44||{{increase}} 0.94 || 2.06||{{decrease}} 0.72
+|-
+| align="left"| Piraeus A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''48.55'''||{{increase}} 4.82 || 18.19||{{decrease}} 11.53 || 5.93||{{increase}} 0.99 || 7.44||{{increase}} 1.93 || 3.50||{{increase}} 0.11 || 2.26||''New'' || 3.61||{{increase}} 1.91 || 2.57||{{decrease}} 1.31
+|-
+| align="left"| Piraeus B || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.44'''||{{increase}} 7.25 || 20.75 ||{{decrease}} 17.47|| 7.41||{{increase}} 2.32 || 10.83||{{increase}} 2.81 || 4.70||{{increase}} 0.50 || 2.34||''New'' || 4.28||{{increase}} 2.22 || 2.93||{{decrease}} 1.47
+|-
+| align="left"| Preveza || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.19'''||{{decrease}} 1.28 || 23.44||{{decrease}} 10.94 || 13.89||{{increase}} 5.64 || 7.39||{{increase}} 1.90 || 2.34||{{increase}} 0.95 || 1.25||''New'' || 1.54||{{increase}} 0.76 || 1.81||{{decrease}} 0.26
+|-
+| align="left"| Rethymno || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.10'''||{{increase}} 0.55 || 21.03||{{decrease}} 15.96 || 21.47||{{increase}} 11.65 || 4.44 ||{{increase}} 1.11|| 2.10||{{decrease}} 0.20 || 2.46||''New'' || 2.41||{{increase}} 0.16 || 2.02||{{decrease}} 1.43
+|-
+| align="left"| Rhodope || 27.06||{{decrease}} 10.78 || style="background:{{party color|Syriza}}; color:white;"| '''33.18'''||{{increase}} 6.01 || 22.63||{{increase}} 0.69 || 3.55||{{decrease}} 0.70 || 4.20||{{increase}} 1.63 || 1.87||''New'' || 1.11||{{increase}} 0.57 || 1.98||{{increase}} 0.60
+|-
+| align="left"| Samos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.52'''||{{increase}} 2.39 || 17.59||{{decrease}} 11.49 || 8.93||{{increase}} 2.08 || 16.52||{{increase}} 2.05 || 6.15||{{increase}} 2.85 || 1.44||''New'' || 2.51||{{increase}} 0.58 || 2.44||{{decrease}} 0.37
+|-
+| align="left"| Serres || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.98'''||{{decrease}} 1.06 || 14.78||{{decrease}} 8.47 || 10.92||{{increase}} 2.24 || 4.78||{{increase}} 1.37 || 6.97||{{increase}} 0.86 || 4.10||''New'' || 2.37||{{increase}} 1.28 || 1.86||{{decrease}} 1.27
+|-
+| align="left"| Thesprotia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.66'''||{{increase}} 1.52 || 22.67||{{decrease}} 8.87 || 14.77||{{increase}} 1.49 || 5.49||{{increase}} 1.76 || 2.58||{{increase}} 0.77 || 1.76||''New'' || 1.73||{{increase}} 0.94 || 1.81||{{decrease}} 0.69
+|-
+| align="left"| Thessaloniki A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''34.15'''||{{decrease}} 1.37 || 19.70||{{decrease}} 11.61 || 7.94||{{increase}} 1.89 || 7.44||{{increase}} 2.14 || 8.35||{{increase}} 2.96 || 4.58||''New'' || 4.52||{{increase}} 2.33 || 3.32||{{decrease}} 1.44
+|-
+| align="left"| Thessaloniki B || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''40.07'''||{{decrease}} 2.95 || 15.15||{{decrease}} 9.99 || 10.17||{{increase}} 3.52 || 6.20||{{increase}} 1.59 || 7.93||{{increase}} 2.28 || 5.63||''New'' || 3.67||{{increase}} 1.95 || 2.45||{{decrease}} 1.61
+|-
+| align="left"| Trikala || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.01'''||{{increase}} 0.61 || 20.09||{{decrease}} 9.45 || 12.18||{{increase}} 2.47 || 7.60||{{increase}} 1.47 || 2.65||{{decrease}} 0.20 || 3.35||''New'' || 1.45||{{increase}} 0.61 || 1.84||{{decrease}} 0.21
+|-
+| align="left"| Xanthi || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.89'''||{{decrease}} 0.89 || 26.54||{{decrease}} 13.06 || 18.26||{{increase}} 9.48 || 2.84||{{increase}} 0.65 || 4.02||{{increase}} 0.58 || 2.79||''New'' || 1.65||{{increase}} 0.57 || 1.92||{{decrease}} 0.43
+|-
+| align="left"| Zakynthos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''40.96'''||{{decrease}} 0.95 || 20.90||{{decrease}} 10.54 || 10.87||{{increase}} 5.50 || 10.81||{{increase}} 1.77 || 2.50||{{increase}} 0.29 || 1.54||''New'' || 1.99||{{increase}} 0.77 || 2.39||{{decrease}} 0.93
+|}
+
+===Seat allocation with the current system===
+The seat allocation for the May 2023 election was done using purely proportional representation. Had a 50-seat bonus for the winning party been granted, as would have been the case in any other post-2007 election, the seats by region would have been allocated as following:
+
+{| class="wikitable sortable"  style="text-align:center"
+!! rowspan="2"|Region!! colspan="2"|ND!! colspan="2"|SYRIZA !! colspan="2"|PASOK!! colspan="2"|KKE!! colspan="2"|EL
+|-
+!S!!±!!S!!±!!S!!±!!S!!±!!S!!±
+|-
+| align="left"| Attica || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''50'''||{{increase}} 3 || style="background:{{party color|Syriza}}; color:white;"| '''17'''||{{decrease}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''5'''||{{decrease}} 1 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''11'''||{{steady}} 0 || style="background:{{party color|Greek Solution}}; color:white;"| '''6'''||{{steady}} 0
+|-
+| align="left"| Central Greece || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''9'''||{{increase}} 3 || style="background:{{party color|Syriza}}; color:white;"| '''3'''||{{steady}} 0 || style="background:{{party color|PASOK}}; color:white;"| '''2'''||{{decrease}} 1 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{decrease}} 1 ||–||{{decrease}} 1
+|-
+| align="left"| Central Macedonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''31'''||{{increase}} 7 || style="background:{{party color|Syriza}}; color:white;"| '''8'''||{{decrease}} 4 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{decrease}} 2 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''2'''||{{steady}} 0 || style="background:{{party color|Greek Solution}}; color:white;"| '''4'''||{{decrease}} 1
+|-
+| align="left"| Crete || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''8'''||{{increase}} 1 || style="background:{{party color|Syriza}}; color:white;"| '''3'''||{{steady}} 0 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{steady}} 0 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{decrease}} 1 ||–||{{steady}} 0
+|-
+| align="left"| Eastern Macedonia and Thrace || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''9'''||{{increase}} 1 || style="background:{{party color|Syriza}}; color:white;"| '''4'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''3'''||{{steady}} 0 ||–||{{steady}} 0 || style="background:{{party color|Greek Solution}}; color:white;"| '''1'''||{{steady}} 0
+|-
+| align="left"| Epirus || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''5'''||{{increase}} 1 || style="background:{{party color|Syriza}}; color:white;"| '''3'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{steady}} 0 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{steady}} 0 ||–||{{steady}} 0
+|-
+| align="left"| Ionian Islands || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''4'''||{{steady}} 0 || style="background:{{party color|Syriza}}; color:white;"| '''1'''||{{steady}} 0 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{steady}} 0 ||–||{{steady}} 0 ||–||{{steady}} 0
+|-
+| align="left"| North Aegean || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''3'''||{{steady}} 0 || style="background:{{party color|Syriza}}; color:white;"| '''1'''||{{steady}} 0 || style="background:{{party color|PASOK}}; color:white;"| '''2'''||{{steady}} 0 ||–||{{steady}} 0 ||–||{{steady}} 0
+|-
+| align="left"| Peloponnese || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''9'''||{{increase}} 1 || style="background:{{party color|Syriza}}; color:white;"| '''4'''||{{steady}} 0 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{decrease}} 1 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{steady}} 0 ||–||{{steady}} 0
+|-
+| align="left"| South Aegean || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''7'''||{{increase}} 1 || style="background:{{party color|Syriza}}; color:white;"| '''1'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{steady}} 0 ||–||{{steady}} 0 ||–||{{steady}} 0
+|-
+| align="left"| Thessaly || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''13'''||{{increase}} 4 || style="background:{{party color|Syriza}}; color:white;"| '''4'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{decrease}} 2 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''2'''||{{decrease}} 1 || style="background:{{party color|Greek Solution}}; color:white;"| '''1'''||{{steady}} 0
+|-
+| align="left"| Western Greece || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''11'''||{{increase}} 2 || style="background:{{party color|Syriza}}; color:white;"| '''5'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''3'''||{{steady}} 0 ||style="background:{{party color|Communist Party of Greece}}; color:white;"| '''2'''||{{steady}} 0 ||–||{{decrease}} 1
+|-
+| align="left"| Western Macedonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''5'''||{{increase}} 1 || style="background:{{party color|Syriza}}; color:white;"| '''2'''||{{steady}} 0 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{steady}} 0 ||–||{{decrease}} 1 ||–||{{steady}} 0
+|-
+| align="left"| Greece || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''7'''||{{steady}} 0 || style="background:{{party color|Syriza}}; color:white;"| '''4'''||{{steady}} 0 || style="background:{{party color|PASOK}}; color:white;"| '''2'''||{{steady}} 0 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{steady}} 0 || style="background:{{party color|Greek Solution}}; color:white;"| '''1'''||{{steady}} 0
+|- 
+! align="left"| Total || style="background:{{party color|New Democracy (Greece)}}; color:white;"| 171||{{increase}} 25 || style="background:{{party color|Syriza}}; color:white;"| 60||{{decrease}} 11 || style="background:{{party color|PASOK}}; color:white;"| 34||{{decrease}} 7 || style="background:{{party color|Communist Party of Greece}}; color:white;"| 22||{{decrease}} 4 || style="background:{{party color|Greek Solution}}; color:white;"| 13||{{decrease}} 3
+|}
+
+== Analysis ==
+Prime Minister [[Kyriakos Mitsotakis]] of centre-right party [[New Democracy (Greece)|New Democracy]] routed his main rivals in the parliamentary election, unexpectedly increasing his party's share of the vote but falling just short of an outright majority. With half of votes counted, ruling New Democracy secured more than 40 per cent, building a lead of around 20 points over its nearest rival, [[Alexis Tsipras]]'s [[Syriza]] party.<ref name=":1">{{cite news |last=Varvitsioti |first=Eleni |title=Greece premier Mitsotakis routs rivals in parliamentary election |work=Financial Times |url=https://www.ft.com/content/3813adf2-8531-47f8-b7b9-7a5e465167d3 |date=2023-05-21 |access-date=2023-05-21}}</ref>
+
+=== Aftermath ===
+Mitsotakis declared victory, adding he would call a snap election. He said: "Greece needs a government that believes in reforms, and this cannot happen with a fragile government, New Democracy has the approval of the citizens to govern independently and strongly."<ref name=":1" />
+
+==See also==
+* [[List of members of the Hellenic Parliament, May 2023]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+===Works cited===
+*{{Citation |url=http://www.et.gr/idocs-nph/search/pdfViewerForm.html?args=5C7QrtC22wFHp_31M9ESQXdtvSoClrL8NXGWS3cU8Kt5MXD0LzQTLWPU9yLzB8V68knBzLCmTXKaO6fpVZ6Lx9hLslJUqeiQT0KQWhles74cYXM24iMng4dV6SZbxmK4oRQd575yNXQ. |script-title=el:Εφημερίδα της Κυβερνήσεως τη Ελληνικής Δημοκρατίας |volume=A |issue=133 |date=27 July 2016 |publisher=National Publishing House |location=Athens |language=Greek |trans-title=[[Government Gazette (Greece)|Government Gazette of the Hellenic Republic]] |access-date=12 February 2019 |ref = {{harvid|Law 4406–ΦΕΚ 113/2016}}}}
+
+{{Greek elections}}
+
+[[Category:2023 elections in Europe|Greece 1]]
+[[Category:2023 elections in Greece|Parliamentary 1]]
+[[Category:May 2023 in Greece|Greek election]]
+[[Category:Parliamentary elections in Greece|2023 05]]

@@ -1,0 +1,386 @@
+{{short description|none}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = June 2012 Greek parliamentary election
+| previous_year = {{nowrap|Jun 2012}}
+| next_election = September 2015 Greek parliamentary election
+| next_year = {{nowrap|Sept 2015}}
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| opinion_polls = Opinion polling for the January 2015 Greek parliamentary election
+| registered = 9,949,684
+| turnout = 63.62% ({{increase}} 1.13[[Percentage point|pp]])
+| election_date = 25 January 2015
+| image1 = {{CSS image crop|Image =Alexis Tsipras, prime minister of Greece (cropped).jpg |bSize = 103|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader1 = [[Alexis Tsipras]]
+| party1 = Syriza
+| last_election1 = 26.89%, 71 seats
+| seats1 = '''149'''
+| seat_change1 = {{increase}} 78
+| popular_vote1 = '''2,245,978'''
+| percentage1 = '''36.34%'''
+| swing1 = {{increase}} 9.45[[Percentage point|pp]]
+| image2 = {{CSS image crop|Image =Antonis Samaras (13581157435).jpg|bSize = 370|cWidth = 97|cHeight = 130|oTop = 20|oLeft = 163}}
+| leader2 = [[Antonis Samaras]]
+| party2 = New Democracy (Greece)
+| last_election2 = 29.66%, 129 seats
+| seats2 = 76
+| seat_change2 = {{decrease}} 53
+| popular_vote2 = 1,718,694
+| percentage2 = 27.81%
+| swing2 = {{decrease}} 1.85[[Percentage point|pp]]
+| image3 = {{CSS image crop|Image =Nikolaos Michaloliakos (2012-06-17).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader3 = [[Nikolaos Michaloliakos]]
+| party3 = Golden Dawn (Greece)
+| last_election3 = 6.92%, 18 seats
+| seats3 = 17
+| seat_change3 = {{decrease}} 1
+| popular_vote3 = 388,387
+| percentage3 = 6.28%
+| swing3 = {{decrease}} 0.64[[Percentage point|pp]]
+| image4 = {{CSS image crop|Image =Stavros Theodorakis 2014 (cropped).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader4 = [[Stavros Theodorakis]]
+| party4 = The River (Greece)
+| last_election4 = –
+| seats4 = 17
+| seat_change4 = ''New''
+| popular_vote4 = 373,924
+| percentage4 = 6.05%
+| swing4 = ''New''
+| image5 = {{CSS image crop|Image =Dimitris Koutsoumpas May 2016.jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader5 = [[Dimitris Koutsoumpas]]
+| party5 = Communist Party of Greece
+| last_election5 = 4.50%, 12 seats
+| seats5 = 15
+| seat_change5 = {{increase}} 3
+| popular_vote5 = 338,188
+| percentage5 = 5.47%
+| swing5 = {{increase}} 0.97[[Percentage point|pp]]
+| image6 = {{CSS image crop|Image =Panos Kammenos 2013 (cropped).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader6 = [[Panos Kammenos]]
+| party6 = Independent Greeks
+| last_election6 = 7.51%, 20 seats
+| seats6 = 13
+| seat_change6 = {{decrease}} 7
+| popular_vote6 = 293,683
+| percentage6 = 4.75%
+| swing6 = {{decrease}} 2.76[[Percentage point|pp]]
+| image7 = {{CSS image crop|Image =Venizelos in Vienna (2014).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader7 = [[Evangelos Venizelos]]
+| party7 = PASOK
+| last_election7 = 12.28%, 33 seats
+| seats7 = 13
+| seat_change7 = {{decrease}} 20
+| popular_vote7 = 289,469
+| percentage7 = 4.68%
+| swing7 = {{decrease}} 7.60[[Percentage point|pp]]
+| map_image = January 2015 Greek legislative election - Vote Strength.svg
+| map_caption = Results by constituency
+| map_size = 350px
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Antonis Samaras]]
+| before_party = New Democracy (Greece)
+| after_election = [[Alexis Tsipras]]
+| after_party = Syriza
+}}
+
+Parliamentary elections were held in [[Greece]] on 25 January 2015 to elect all 300 members of the [[Hellenic Parliament]] in accordance with the [[Constitution of Greece|constitution]]. The election was held earlier than scheduled due to the failure of the Greek parliament to [[2014–15 Greek presidential election|elect a new president on 29 December 2014]].<ref name=aje29dec>{{cite web|url=http://www.aljazeera.com/news/europe/2014/12/greece-parliament-fails-elect-president-20141229104433854668.html|title=Greece parliament fails to elect president |publisher=Al Jazeera|date=29 December 2014|access-date=29 December 2014}}</ref>
+
+[[Syriza]] won a parliamentary election for the first time, winning 36% of votes and 149 seats, just two short of an [[majority government|absolute majority]]. The [[centre-right]] [[New Democracy (Greece)|New Democracy]] (ND), the outgoing party of government, saw only a small decline from 30% to 28%, but in falling to second place suffered its worst showing to date in terms of seats. Five other parties passed the 3% [[electoral threshold]] to gain representation, all winning 5–6% of votes: the [[far-right]] [[Golden Dawn (Greece)|Golden Dawn]] (XA), the [[social-liberal]] [[The River (Greece)|To Potami]], the [[Communist Party of Greece]] (KKE), the [[right-wing populist]] [[Independent Greeks]] (ANEL), and the [[centre-left]] [[PASOK]]. XA became the third largest party for the first time, while Potami debuted in fourth place. Formerly one of Greece's two major parties, PASOK collapsed even further to become the smallest party in Parliament, winning just 4.7% of votes and 13 seats.<ref>{{cite web|title=Parliamentary Elections January 2015|url=http://ekloges-prev.singularlogic.eu/v2015a/v/public/index.html?lang=en#{%22cls%22:%22main%22,%22params%22|publisher=[[Ministry of the Interior (Greece)|Ministry of Interior]]|access-date=14 February 2021}}</ref>
+
+Syriza was in a clear position to lead a new government, winning close to a majority thanks to the [[majority bonus system]]. Though they had been expected to seek an agreement with Potami,<ref>{{cite web|title=Greek Elections 2015 Results|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_25/01/2015_546507|work=Kathimerini|access-date=25 January 2015}}</ref> Syriza instead formed a coalition with the right-wing, anti-austerity ANEL on 26 January.<ref>{{cite web|first1=Paul|last1=Tugwell|first2=Eleni|last2=Chrepatitle|title=Tsipras forges anti-austerity coalition in challenge to EU|work=[[Kathimerini]]|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_26/01/2015_546532|date=26 January 2015|access-date=26 January 2015}}</ref> Syriza leader [[Alexis Tsipras]] subsequently became [[Prime Minister of Greece|Prime Minister]].
+
+==Background==
+{{main|Greek government-debt crisis}}
+Greece suffered three distinct [[Greek government-debt crisis|economic recessions]] in the turmoil of the [[2008 financial crisis]] <small>(Q3-Q4 2007, Q2-2008 until Q1-2009, and Q3-2009 until Q4-2013)</small>,<ref name="Greek GDP data for 2005–2014">{{cite web |url=http://www.statistics.gr/portal/page/portal/ESYE/BUCKET/A0704/PressReleases/A0704_SEL84_DT_QQ_03_2014_01_E_EN.pdf |title=Quarterly National Accounts: 3rd Quarter 2014 (Flash Estimates) and revised data 1995 Q1-2014 Q2 |publisher=Hellenic Statistical Authority (ELSTAT) |date=14 November 2014 |url-status=dead |archive-url=https://web.archive.org/web/20141114111915/http://www.statistics.gr/portal/page/portal/ESYE/BUCKET/A0704/PressReleases/A0704_SEL84_DT_QQ_03_2014_01_E_EN.pdf |archive-date=14 November 2014}}</ref> with private markets becoming inaccessible as a lending source since May 2010 (due to a [[debt-to-GDP ratio]] exceeding 146%), leaving the state to choose between conditional [[Economic Adjustment Programme for Greece|bailout funding]] from the [[European troika|Troika]] ([[Eurogroup]], [[International Monetary Fund|IMF]], and [[European Central Bank|ECB]]) or a [[sovereign default]] along with being forced to leave the eurozone. The outgoing government chose to accept the offered conditional bailout funding, outlining a certain level of economic reforms, privatization and austerity to be achieved throughout the programme period from May 2010 until March 2016. In return, Greece was scheduled to receive €245.6 billion of long-term bailout loans (with an interest rate [[Moratorium (law)|moratorium]] until 2020). The country was also rewarded by private creditors accepting a [[debt restructuring]] deal that cut the debt burden of the state by €127.1 billion in 2012 while also transforming the remaining debt pile from short-term bonds with high interest rates to long-term bonds with low interest rates.
+
+The [[Cabinet of Antonis Samaras|incumbent government]] was formed after the [[June 2012 Greek parliamentary election|June 2012 election]] by [[New Democracy (Greece)|New Democracy]], [[PASOK]] and [[Democratic Left (Greece)|Democratic Left]] (DIMAR). [[Antonis Samaras]] of New Democracy was Prime Minister. PASOK and DIMAR declined to participate in Samaras' cabinet, which was thus composed of New Democracy members and [[Independent (politics)|independents]].<ref>{{cite web|url=https://www.bbc.co.uk/news/world-18531604|title=Antonis Samaras announces cabinet|publisher=[[BBC News]]|date=21 June 2012|access-date=24 March 2013}}</ref> By April 2013, the government held 167 seats, down from 179 elected in the 2012 election.<ref name="smallmaj">{{cite web |title=Small majority for austerity raises big doubts |url=http://www.athensnews.gr/portal/8/58735 |url-status=dead |work=[[Athens News]] |date=24 March 2013 |access-date=24 March 2014 |archive-url=https://web.archive.org/web/20130125051055/http://www.athensnews.gr/portal/8/58735 |archive-date=25 January 2013}}</ref> Of those, nine were expelled for voting against austerity packages, and three left voluntarily.<ref name="smallmaj" />
+
+On 21 June 2013 DIMAR chose to withdraw from the governing coalition in protest at the unilateral closure of the state-owned [[Hellenic Broadcasting Corporation]] (ERT) ten days earlier, an action opposed by both DIMAR and PASOK.<ref name="gdw">{{cite news |url=https://www.theguardian.com/world/2013/jun/21/democratic-left-withdraws-greek-coalition|title=Democratic Left withdraws from Greek coalition government|work=[[The Guardian]]|date=21 June 2013|access-date=23 June 2013|location=London|first=Helena|last=Smith}}</ref><ref name="bbcdw">{{cite news|url=https://www.bbc.co.uk/news/world-europe-23002435|title=Greece's Democratic Left party defects from coalition|publisher=BBC News|date=21 June 2013|access-date=23 June 2013}}</ref><ref name="nytdw">{{cite news|url=https://www.nytimes.com/2013/06/22/world/europe/smallest-coalition-partner-quits-greek-government.html?_r=0|title=One Coalition Partner Quits Greek Government|work=[[The New York Times]]|date=21 June 2013|access-date=23 June 2013|first1=Niki|last1=Kitsantonis|first2=Rachel|last2=Donadio}}</ref><ref name="kdw">{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_21/06/2013_505309|title=Democratic Left confirms it is withdrawing from government|work=[[Kathimerini]]|date=21 June 2013|access-date=23 June 2013}}</ref><ref name="edw">{{cite web|url=http://www.enetenglish.gr/?i=news.en.politics&id=1212|title=Democratic Left leaves government|work=Eleftherotypia |date=21 June 2013|access-date=23 June 2013}}</ref> and incriminated by Greece's highest administrative court, the [[Council of State (Greece)|Council of State]].<ref name="bbcdw" /><ref name="nytdw" /><ref name="edw" /> DIMAR's withdrawal left the government with a slim three-seat majority of 153 seats.<ref name="nytdw" /><ref name="kdw" /><ref name="edw" /> Antonis Manitakis, the [[Ministry of Administrative Reform and e-Governance (Greece)|Minister of Administrative Reform]], and [[Antonis Roupakiotis]], the [[Ministry of Justice, Transparency and Human Rights (Greece)|Minister of Justice]], both independents, also submitted their resignation to the government.<ref name="kdw" /><ref name="edw" />
+
+DIMAR said that while they would still work with the government on a case-by-case basis,<ref name="edw" /> following another election the party could also work with a SYRIZA-led government.<ref>{{cite web|url=http://www.capital.gr/NewsTheme.asp?id=1821572|title=I. Michelogiannakis: "We can work with SYRIZA" (in Greek)|work=Capital|location=Greece|date=22 June 2013|access-date=23 June 2013}}</ref>
+
+===Third bailout package===
+{{main|Third bailout package (Greece)}}
+In an interview with ''[[Bild]]'' on 10 February 2014, Samaras insisted that Greece did not need a new bailout, despite reports in Germany that the Greek Finance Ministry was working on a plan for one.<ref name="samarasd1">{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_10/02/2014_537226|title=Greece does not need third bailout, Samaras tells Bild|work=[[Kathimerini]]|date=10 February 2014|access-date=10 February 2014}}</ref><ref name="samarasd2">{{cite web|url=http://www.amna.gr/english/articleview.php?id=5039|title=PM Samaras: Greece does not need a third bailout|agency=[[Athens-Macedonian News Agency]]|date=10 February 2014|access-date=10 February 2014}}</ref> The German Finance Ministry estimated that a third bailout (if established) would have a size between 10 and 20 billion euros.<ref name="samarasd1" />
+
+Both of the latest bailout programme audit reports, released independently by the European Commission and IMF in June 2014, revealed that after transfer of the scheduled bailout funds and full implementation of the agreed adjustment package in 2012, there would be a forecast financing gap of €5.6 billion in 2014, €12.3 billion in 2015 and €0bn in 2016. The new forecast financing gaps, were needed either to be covered by the government's additional lending from private capital markets - or a third additional bailout loan, but could alternatively also be countered by additional fiscal improvements through expenditure reductions, revenue hikes or increased amount of privatizations.<ref name="EC fourth review 2014">{{cite web|url=http://ec.europa.eu/economy_finance/publications/occasional_paper/2014/pdf/ocp192_en.pdf|title=Occasional Papers 192: The Second Economic Adjustment Programme for Greece. Fourth Review, April 2014|work=Table 11. Greece Financing Needs 2012–2016|publisher=European Commission|date=18 June 2014}}</ref><ref name="IMF fifth review 2014">{{cite web|url=http://crisisobs.gr/wp-content/uploads/2014/06/cr14151.pdf|title=IMF Country Report No. 14/151: Greece - Fifth Review under the Extended Arrangement under the Extended Fund Facility, and Request for Waiver of Nonobservance of Performance Criterion and Rephasing of Access; Staff Report; Press Release; and Statement by the Executive Director for Greece|work=Table 14. Greece: State Government Financing Requirements and Sources, 2013–16|publisher=IMF|date=9 June 2014}}</ref> Due to an improved outlook for the Greek economy, with achievement of a sustained government [[structural surplus]] since 2012 - along with both a decline of the unemployment rate and return of positive real GDP growth in 2014,<ref name="Greek GDP data for 2005–2014"/><ref name="EC Autumn 2014 forecast for Greece">{{cite web|url=http://ec.europa.eu/economy_finance/eu/forecasts/2014_autumn/el_en.pdf|title=European Economic Forecast Autumn 2014 - 8.Greece|publisher=European Commission|date=4 November 2014}}</ref> it was possible for the Greek government to [[Greek government-debt crisis#Return to bond market|return to the bond market]] during the course of 2014 - for the purpose to fully fund its new extra financing gaps by additional private capital.<ref>{{cite web|url=http://www.newsbomb.gr/global/news/story/503449/greek-economy-to-grow-by-29-pct-in-2015--draft-budget%E2%80%8F|title=Greek economy to grow by 2.9 pct in 2015, draft budget|publisher=Newsbomb.gr|date=6 October 2014}}</ref> A total of €6.1bn was raised from the sale of three-year and five-year bonds in 2014, and the outgoing ND led government planned to cover its forecast financing gap for 2015 by a continued additional sale of seven-year and ten-year bonds in 2015.<ref>{{cite web|url=http://www.independent.ie/business/world/greece-plans-new-bond-sales-and-confirms-growth-target-for-next-year-30641471.html|title=Greece plans new bond sales and confirms growth target for next year|publisher=Irish Independent|date=6 October 2014}}</ref>
+
+During the second half of 2014, the Greek government again negotiated with the Troika. The negotiations were this time about how to comply with the programme requirements, to ensure activation of the payment of its last scheduled eurozone bailout tranche in December 2014, and about a potential update of its remaining bailout programme for 2015–16. When calculating the impact of the 2015 fiscal budget presented by the Greek government, there were a disagreement, with the calculations of the Greek government showing it fully complied with the goals of its agreed ''"Midterm fiscal plan 2013–16",'' while the Troika calculations were less optimistic and concluded that a financing gap of €2.5bn existed (which would have to be covered by additional austerity measures).<ref name="Troika negotiations in autumn 2014">{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite2_1_16/11/2014_544644|title=Analysis: Markets keep government in check|work=Kathimerini|date=16 November 2014}}</ref> As the Greek government insisted its calculations were more accurate than those presented by the Troika, it submitted an unchanged fiscal budget bill to the parliament, which was passed by 155 against 134 votes on  7 December.<ref name="Fiscal budget 2015 passed by parliament">{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_08/12/2014_545225|title=Greek Parliament passes 2015 budget as leaders clash|work=Kathimerini|date=8 December 2014}}</ref> The [[Eurogroup]] met on 8 December and agreed to support a technical two-month extension of the part of the Greek bailout programme under its guidance, making time both for completion of the long-awaited fifth final programme review and assessing the possibility for the [[European Stability Mechanism]] to set up a precautionary Enhanced Conditions Credit Line (ECCL){{efn|The ECCL instrument is often used as a follow-up precautionary measure, when a state has exited its sovereign bailout programme, functioning as an extra backup guarantee mechanism with transfers only taking place if adverse financial/economic circumstances materialize, but with the positive effect that its sole existence help calm down financial markets - making it more safe for investors to buy government bonds - and hereby it will aid the attempt for the government to raise funding capital from the private capital market.<ref name="Troika negotiations in autumn 2014"/>}} in place by 1 March 2015.<ref name="Eurogroup December 2014">{{cite web|url=http://www.consilium.europa.eu/uedocs/cms_data/docs/pressdata/en/ecofin/146112.pdf|title=Eurogroup statement on Greece - 8 December 2014|publisher=Eurogroup|date=8 December 2014}}</ref> As part of the review of the bailout programme, the outgoing ND led government had proposed to the Troika, immediately to end the previously agreed and continuing IMF bailout programme for 2015–16, replacing it with the transfer of €11bn unused bank recapitalization funds currently held as reserve by [[Hellenic Financial Stability Fund]] (HFSF) (funds in excess from the part of the bailout programme under the guidance of the eurozone), along with establishment of the precautionary ECCL.<ref name="Troika negotiations in autumn 2014"/> In December, the Troika announced it was willing to accept this plan by the Greek government of an early exit from the bailout programme accompanied by setting up an precautionary ECCL, conditional the fifth review of the existing bailout programme first had found Greece in full compliance with its terms.<ref>{{cite web|url=http://www.hri.org/news/greek/ana/2014/14-12-17.ana.html#10|title=German finance ministry forwards to Bundestag Greece's requests for extension and precautionary credit line|agency=Athens News Agency|date=17 December 2014}}</ref>
+
+The election scene is expected to take place between pro- and anti-bailout parties. The parties being pro-bailout (ND, Pasok and Potami) argues there is no viable alternative compared to respecting and completing the existing bailout programme under the guidance of the eurozone - so that it can be exited and replaced by a precautionary ECCL on 1 March 2015. While the anti-bailout left-wing [[Coalition of the Radical Left]] (SYRIZA) party, argues it will be better to tear apart the existing bailout programme - followed by an attempt to negotiate a new creditor agreement with better terms for Greece.
+
+===Presidential election===
+{{main|Greek presidential election, 2014–15}}
+
+On 8 December 2014 Samaras announced that the [[2014 Greek presidential election|presidential election]] would be brought forward by a few months. The first round of voting was held on 17 December, the second on 23 December and the third on 29 December.<ref>{{cite news|url=http://news.in.gr/greece/article/?aid=1231369522|title=Στις 17 Δεκεμβρίου η πρώτη ψηφοφορία για την εκλογή Προέδρου Δημοκρατίας|language=el|publisher=in.gr|date=8 December 2014|access-date=11 December 2014}}</ref> On 9 December 2014, Samaras had announced the candidacy of ND politician [[Stavros Dimas]], jointly supported by the ruling ND–PASOK coalition, for the presidency.<ref>{{cite news|url=http://news.in.gr/greece/article/?aid=1231369674|title=Σαμαράς: Ο Σταύρος Δήμας υποψήφιος Πρόεδρος Δημοκρατίας|language=el|publisher=in.gr|date=9 December 2014|access-date=11 December 2014}}</ref>
+
+In the event of no super-majority after the third ballot the [[Greek Constitution]] requires the Parliament to be dissolved within ten days of the vote and snap elections to be called.<ref>{{cite news|url=http://news.in.gr/greece/article/?aid=1231369542|title=Τι προβλέπει το Σύνταγμα για την εκλογή Προέδρου της Δημοκρατίας|language=el|publisher=in.gr|date=8 December 2014|access-date=11 December 2014}}</ref> As the ND–PASOK coalition did not have enough seats in Parliament to ensure the election of a President by itself, there was a high possibility of an impasse on the choice, requiring a snap election.
+
+On 29 December 2014, after failing to elect a presidential candidate in the third round of voting with the required 180 votes,<ref name=aje29dec/> prime minister Samaras asked incumbent president [[Karolos Papoulias]] to dissolve the parliament. On 31 December, Papoulias formally dissolved the parliament by [[presidential decree|decree]] and set the new election to be held on 25 January and the new parliament to reconvene on 5 February 2015.<ref>{{cite web|url=https://www.wsj.com/articles/greek-parliament-formally-dissolved-campaigning-begins-1420021930|title=Greek Parliament Formally Dissolved, Campaigning Begins|last=Granitsas|first=Alkman|work=[[The Wall Street Journal]]|date=2014-12-31|access-date=2015-01-04}}</ref>
+
+===Financial market reaction to the call of a premature election===
+The snap parliamentary elections called because of political opposition in the Greek parliament to elect a new Greek president, threatened to endanger the recently gained Greek recovery, according to several international economic analysts.<ref name="Greek recovery endangered by election">{{cite web|url=https://money.cnn.com/2014/12/23/news/economy/greece-election-risk/|archive-url=https://web.archive.org/web/20141227214132/http://money.cnn.com/2014/12/23/news/economy/greece-election-risk|url-status=dead|archive-date=December 27, 2014|title=Stakes rise for Greece as risky election looms|publisher=CNN|date=23 December 2014}}</ref><ref name="DPA 29-12-2014">{{cite web|url=http://www.dpa-international.com/news/international/early-elections-for-greece-after-parliament-fails-to-pick-president-a-43736464.html|title=Early elections for Greece after parliament fails to pick president|publisher=DPA International|date=29 December 2014|url-status=dead|archive-url=https://web.archive.org/web/20141229153222/http://www.dpa-international.com/news/international/early-elections-for-greece-after-parliament-fails-to-pick-president-a-43736464.html|archive-date=29 December 2014}}</ref><ref name="Reuters 29-12-2014">{{cite web|url=http://uk.reuters.com/article/uk-greece-vote-result-idUKKBN0K70NH20141229|title=Greece heads to election after PM Samaras loses vote on president|work=Reuters|date=29 December 2014}}{{dead link|date=September 2024|bot=medic}}{{cbignore|bot=medic}}</ref> The rising political uncertainty also caused the Troika to suspend all scheduled remaining financial aid to Greece under its bailout programme, while noting its support would only resume pending the formation of a new-elect government respecting the already negotiated conditions.<ref name="Bailout suspended until formation of a new-elect government">{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite2_1_29/12/2014_545787|title=IMF suspends aid to Greece ahead of new elections|work=Kathimerini|date=29 December 2014}}</ref> Opinion polls ahead of the election provided the anti-bailout party [[Coalition of the Radical Left|Syriza]] - which announced it would not comply with the previously negotiated terms in the bailout agreement and demand a "write down on most of the nominal value of debt, so that it becomes sustainable" - with a lead, causing adverse developments on financial markets, with the [[Athens Stock Exchange]] suffering an accumulated loss of roughly 30% since the start of December 2014, and the interest rate of the ten-year government bond rising from a low of 5.6% in September 2014<ref name="Financial market response to election polls">{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite1_1_05/01/2015_545943|title=Greek parties embark on election amid debate on euro|work=Kathimerini |agency=Bloomberg|date=5 January 2015}}</ref> to 10.6% on 7 January 2015.<ref name="Greek interest rate on 7 Jan 2015">{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite2_1_07/01/2015_546000|title=Greek 10-year bond yields exceed 10 pct for first time since 2013|work=Kathimerini |agency=Bloomberg|date=7 January 2015}}</ref> According to the ECB Executive Board member from France, "It is illegal and contrary to the treaty to reschedule a debt of a state held by a central bank", meaning such a thing would be incompatible with continued membership of the eurozone.<ref>{{cite web |url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite2_1_09/01/2015_546061 |title=Greek debt held by ECB cannot be restructured, says Coeure |work=Kathimerini |agency=Reuters |date=9 January 2015}}</ref> However, the risk of a [[Greek withdrawal from the eurozone]] as a result of the upcoming elections were assessed by economists from [[Commerzbank]] only to be around 25%, assuming the election would end with the same result as measured by the opinion polls in early January.<ref>{{cite web|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite2_1_05/01/2015_545953|title='Grexit' is back: A Greek exit from the euro raises fears of fiscal contagion|work=Kathimerini |agency=Bloomberg|date=5 January 2015}}</ref>
+
+==Electoral system==
+9,808,760 registered voters were called up to vote, as voting in Greece is [[Compulsory voting|mandatory]].<ref>{{cite web |url=http://www.hellenicparliament.gr/UserFiles/f3c70a23-7696-49db-9148-f24dce6a27c8/001-156%20aggliko.pdf |title=Constitution of Greece |quote=Article 51, Clause 5: The exercise of the right to vote is compulsory. |work=[[Hellenic Parliament]] |access-date=5 November 2011}}</ref> However, none of the legally existing penalties or sanctions<ref>{{cite web |url=http://www.kerkyra.gr/portal/ekloges/PD_96-2007.doc |script-title=el:Προεδρικό Διάταγμα 96/2007 |trans-title=Presidential Decree 96/2007 |language=el |quote=Article 117, Clause 1: The elector who unjustifiably does not vote is punished with imprisonment of <nowiki>[at least]</nowiki> one month and up to one year.}}</ref> have ever been enforced.<ref>{{cite web |url=http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |script-title=el:Υποχρεωτική η ψήφος αλλά "παγωμένες" οι κυρώσεις |trans-title=Voting is mandatory, but penalties "frozen" |language=el |work=[[Eleftherotypia]] |access-date=7 November 2011 |url-status=dead |archive-url=https://archive.today/20130217164234/http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |archive-date=17 February 2013}}</ref> Rigid restrictions required citizens to cast the ballot in the specific voting district they have been registered to. Combined with the absence of [[absentee ballot]]s, [[early voting]] procedures or voting procedures for [[expatriate]] Greeks, many Greeks simply couldn't afford travelling to "their" voting district. With the rising number of expatriates, the turnout was expected to be below the turnout of the 2012 elections.<ref>{{cite web|title=Elections 2015 Facts & Figures|work=[[Kathimerini]]|url=http://www.ekathimerini.com/4dcgi/_w_articles_wsite3_1_21/01/2015_546422|date=21 January 2015|access-date=25 January 2015}}</ref>
+
+250 seats were distributed on the basis of proportional representation, with a [[Election threshold|threshold]] of 3% required for entry into parliament. [[Blank vote|Blank]] and invalid votes, as well as votes cast for parties that fall short of the 3% threshold, are disregarded for seat allocation purposes. 50 additional seats were awarded as a [[Majority bonus system|majority bonus]] to the party that wins a [[Plurality (voting)|plurality]] of votes, with coalitions in that regard not being counted as an overall party but having their votes counted separately for each party in the coalition, according to the [[Elections in Greece#Electoral system|election law]]. Parliamentary majority is achieved by a party or coalition of parties that command at least one half plus one (151 out of 300) of total seats.
+
+==Opinion polls==
+{{main|Opinion polling for the January 2015 Greek parliamentary election}}
+<gallery widths="500px" heights="250px">
+File:ElectionMonthlyAverageGraphGreece2015.png|Graph of polling from the June 2012 election to the January 2015 election, showing 15-day average trend lines
+File:GreecePollingSinceJune2012Election.png|Graph of polling from the June 2012 election to the January 2015 election, showing 8-poll moving average trend lines
+</gallery>
+
+==Outgoing parliament==
+{|class="wikitable" style="text-align:center; font-size:100%; margin-bottom:0"
+|+ Distribution of seats in parliament 2012−2015
+|- bgcolor="#E9E9E9"
+! align="left" colspan="2" width="300" | Party
+! width="100" | 17 Jun 2012<br/><small>(Election)</small>
+! width="100" | 31 Dec 2014<br/><small>(Dissolution)</small>
+! width="100" | 6 Jan 2015<br/><small>(Pre-election)</small>{{efn|name=HypotheticPostDissolutionParliament| After dissolution, a number of MPs changed their party allegiance as a consequence of various events. This is how the parliament would have looked on the hypothesis that it had not been dissolved until election day.}}
+|-
+| width="1" bgcolor="{{party color|New Democracy (Greece)}}" |
+| align="left" | [[New Democracy (Greece)|New Democracy]] (ND)
+| {{Composition bar|129|300|hex={{party color|New Democracy (Greece)}}}}
+| {{Composition bar|127|300|hex={{party color|New Democracy (Greece)}}}}
+| {{Composition bar|131|300|hex={{party color|New Democracy (Greece)}}}}
+|-
+| bgcolor="{{party color|Coalition of the Radical Left}}" |
+| align="left" | [[Coalition of the Radical Left]] (SYRIZA)
+| {{Composition bar|71|300|hex={{party color|Coalition of the Radical Left}}}}
+| {{Composition bar|71|300|hex={{party color|Coalition of the Radical Left}}}}
+| {{Composition bar|71|300|hex={{party color|Coalition of the Radical Left}}}}
+|-
+| bgcolor="{{party color|PASOK}}" |
+| align="left" | [[PASOK]]
+| {{Composition bar|33|300|hex={{party color|PASOK}}}}
+| {{Composition bar|28|300|hex={{party color|PASOK}}}}
+| {{Composition bar|22|300|hex={{party color|PASOK}}}}
+|-
+| bgcolor="{{party color|Independent Greeks}}" |
+| align="left" | [[Independent Greeks]] (ANEL)
+| {{Composition bar|20|300|hex={{party color|Independent Greeks}}}}
+| {{Composition bar|12|300|hex={{party color|Independent Greeks}}}}
+| {{Composition bar|12|300|hex={{party color|Independent Greeks}}}}
+|-
+| bgcolor="{{party color|Golden Dawn (Greece)}}" |
+| align="left" | [[Golden Dawn (political party)|Golden Dawn]] (ΧΑ)
+| {{Composition bar|18|300|hex={{party color|Golden Dawn (Greece)}}}}
+| {{Composition bar|16|300|hex={{party color|Golden Dawn (Greece)}}}}
+| {{Composition bar|16|300|hex={{party color|Golden Dawn (Greece)}}}}
+|-
+| bgcolor="{{party color|Democratic Left (Greece)}}" |
+| align="left" | [[Democratic Left (Greece)|Democratic Left]] (DIMAR)
+| {{Composition bar|17|300|hex={{party color|Democratic Left (Greece)}}}}
+| {{Composition bar|9|300|hex={{party color|Democratic Left (Greece)}}}}
+| {{Composition bar|8|300|hex={{party color|Democratic Left (Greece)}}}}
+|-
+| bgcolor="{{party color|Communist Party of Greece}}" |
+| align="left" | [[Communist Party of Greece]] (KKE)
+| {{Composition bar|12|300|hex={{party color|Communist Party of Greece}}}}
+| {{Composition bar|12|300|hex={{party color|Communist Party of Greece}}}}
+| {{Composition bar|12|300|hex={{party color|Communist Party of Greece}}}}
+|-
+| bgcolor="#B0C4DE" |
+| align="left" | [[Independent Democratic MPs]] (ADIV)
+| {{Composition bar|0|300|hex=#B0C4DE}}
+| {{Composition bar|17|300|hex=#B0C4DE}}
+| {{Composition bar|13|300|hex=#B0C4DE}}
+|-
+| bgcolor="{{party color|The River (Greece)}}" |
+| align="left" | [[The River (Greece)|River]] (Potami)
+| {{Composition bar|0|300|hex={{party color|The River (Greece)}}}}
+| {{Composition bar|3|300|hex={{party color|The River (Greece)}}}}
+| {{Composition bar|3|300|hex={{party color|The River (Greece)}}}}
+|-
+| bgcolor="{{party color|Movement of Democratic Socialists (Greece)}}" |
+| align="left" | [[Movement of Democratic Socialists]] (KIDISO)
+| {{Composition bar|0|300|hex={{party color|Movement of Democratic Socialists (Greece)}}}}
+| {{Composition bar|0|300|hex={{party color|Movement of Democratic Socialists (Greece)}}}}
+| {{Composition bar|6|300|hex={{party color|Movement of Democratic Socialists (Greece)}}}}
+|-
+| bgcolor="#878787" |
+| align="left" | [[Independent politician|Independents]]
+| {{Composition bar|0|300|hex=#878787}}
+| {{Composition bar|5|300|hex=#878787}}
+| {{Composition bar|6|300|hex=#878787}}
+|}
+
+==Results==
+[[File:January 2015 Greek legislative election - Detailed Results.svg|thumb|Results, showing the seats won by each party in each electoral district.]]
+[[File:January 2015 Greek legislative election - Municipal Units Results.png|thumb|Results, showing the winning party in each municipal unit.
+{{legend|{{party color|Syriza}}|[[SYRIZA]] (644)}}
+{{legend|{{party color|New Democracy (Greece)}}|[[New Democracy (Greece)|ND]] (377)}}
+{{legend|{{party color|Independent Greeks}}|[[Independent Greeks|ANEL]] (2)}}
+{{legend|{{party color|Movement of Democratic Socialists}}|[[Movement of Democratic Socialists|KIDISO]] ([[Kalentzi|1]])}}]]
+
+{{Election results
+|image=[[File:Parliament of Greece January 2015.svg]]
+|party1=[[Syriza]]|votes1=2245978|sw1=+8.57|seats1=149|sc1=+78
+|party2=[[New Democracy (Greece)|New Democracy]]|votes2=1718694|sw2=–1.85|seats2=76|sc2=–53
+|party3=[[Golden Dawn (Greece)|Popular Association–Golden Dawn]]|votes3=388387|sw3=–0.64|seats3=17|sc3=–1
+|party4=[[The River (Greece)|The River]]|votes4=373924|sw4=New|seats4=17|sc4=New
+|party5=[[Communist Party of Greece]]|votes5=338188|sw5=+0.97|seats5=15|sc5=+3
+|party6=[[Independent Greeks]]|votes6=293683|sw6=–2.76|seats6=13|sc6=–7
+|party7=[[PASOK]]|votes7=289469|sw7=–7.60|seats7=13|sc7=–20
+|party8=[[Movement of Democratic Socialists]]|votes8=152557|sw8=New|seats8=0|sc8=New
+|party9=[[Union of Centrists]]|votes9=110923|sw9=+1.50|seats9=0|sc9=0
+|party10=[[Teleia (political party)|Teleia]]|votes10=109500|sw10=New|seats10=0|sc10=New
+|party11=[[Popular Orthodox Rally]]|votes11=63669|sw11=–0.55|seats11=0|sc11=0
+|party12=[[Antarsya]]–[[Frontal Left Convergence|MARS]]|votes12=39497|sw12=+0.32|seats12=0|sc12=0
+|party13=[[Democratic Left (Greece)|Democratic Left]]–[[Greens – Solidarity|Greens]]|votes13=29820|sw13=–5.77|seats13=0|sc13=–17
+|party14=Marxist–Leninist Communist Parties ([[Communist Party of Greece (Marxist–Leninist)|KKE (m–l)]]/[[Marxist–Leninist Communist Party of Greece|M–L KKE]])|votes14=7999|sw14=+0.01|seats14=0|sc14=0
+|party15={{ill|Democratic National Reform Union|el|Ένωση Δημοκρατικής Εθνικής Μεταρρύθμισης}}|votes15=7615|sw15=New|seats15=0|sc15=New
+|party16=[[Ecologists of Greece|Greek People's Democratic Liberation]]|votes16=4740|sw16=New|seats16=0|sc16=New
+|party17=[[Workers Revolutionary Party (Greece)|Workers Revolutionary Party]]|votes17=2363|sw17=New|seats17=0|sc17=New
+|party18=[[Organisation of Internationalist Communists of Greece|Organisation of Internationalist Communists]]|votes18=1854|sw18=New|seats18=0|sc18=New
+|party19=National Resistance Movement|votes19=618|sw19=+0.01|seats19=0|sc19=0
+|party20=Greek White Movement of Today's Ideology|votes20=76|sw20=New|seats20=0|sc20=New
+|party21=Radical Orthodox Solidarity Front|votes21=16|sw21=New|seats21=0|sc21=New
+|party22=Panagrarian Labour Movement of Greece|votes22=1|sw22=±0.00|seats22=0|sc22=0
+|party23=Independents|votes23=1301|sw23=+0.01|seats23=0|sc23=0
+|total_sc=0
+|invalid=149484
+|electorate=9949684
+|source=[http://ekloges-prev.singularlogic.eu/v2015a/v/public/index.html?lang=en#%7B%22cls%22:%22level%22,%22params%22:%7B%22level%22:%22epik%22,%22id%22:1%7D%7D Ministry of Interior]
+}}
+
+===By constituency===
+{| class="wikitable sortable"  style="text-align:center"
+!! rowspan="2" style="width:120px"|Constituency!! colspan="2"|SYRIZA!! colspan="2"|ND!! colspan="2"|XA!! colspan="2"|River!! colspan="2"|KKE!! colspan="2"|ANEL!! colspan="2"|PASOK!! colspan="2"|KIDISO!! colspan="2"|EK!! colspan="2"|Teleia
+|-
+!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±
+|-
+| align="left"| Achaea || style="background:{{party color|Syriza}}; color:white;"| '''43.07'''||{{increase}} 10.90 || 20.59||{{decrease}} 5.07 || 4.82||{{decrease}} 1.11 || 5.33||''New'' || 5.51||{{increase}} 1.15 || 5.85||{{decrease}} 0.88 || 3.89||{{decrease}} 9.60|| 5.87||''New'' || 1.25||{{increase}} 1.03 || 1.52||''New''
+|-
+| align="left"| Aetolia-Akarnania || style="background:{{party color|Syriza}}; color:white;"| '''36.52'''||{{increase}} 11.26 || 29.21||{{decrease}} 3.44 || 6.42||{{decrease}} 1.17 || 4.13||''New'' || 5.66||{{increase}} 0.74 || 3.31||{{decrease}} 1.99 || 6.05||{{decrease}} 8.85|| 4.81||''New'' || 0.83||{{increase}} 0.66 || 1.23||''New''
+|-
+| align="left"| Argolis || 32.29||{{increase}} 10.80 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''33.76'''||{{decrease}} 2.51 || 7.32||{{decrease}} 2.12 || 5.02||''New'' || 3.59||{{increase}} 0.51 || 2.91||{{decrease}} 2.62 || 6.65||{{decrease}} 7.79|| 3.19||''New'' || 1.06||{{increase}} 0.84 || 1.80||''New''
+|-
+| align="left"| Arkadia || 30.13||{{increase}} 7.19 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.13'''||{{increase}} 1.49 || 5.83||{{decrease}} 1.50 || 4.95||''New'' || 4.35||{{increase}} 0.63 || 2.65||{{decrease}} 3.07 || 8.20||{{decrease}} 6.30|| 3.11||''New'' || 1.08||{{increase}} 0.85 || 1.23||''New''
+|-
+| align="left"| Arta || style="background:{{party color|Syriza}}; color:white;"| '''44.14'''||{{increase}} 14.99 || 30.04||{{decrease}} 5.79 || 3.76||{{decrease}} 0.67 || 3.37||''New'' || 5.11||{{increase}} 0.25 || 2.49||{{decrease}} 2.37 || 5.27||{{decrease}} 7.56|| 2.60||''New'' || 0.73||{{increase}} 0.57 || 0.75||''New''
+|-
+| align="left"| Athens A || style="background:{{party color|Syriza}}; color:white;"| '''33.61'''||{{increase}} 6.65 || 30.07||{{decrease}} 0.85 || 7.05||{{decrease}} 0.76 || 7.23||''New'' || 6.04||{{increase}} 1.30 || 4.40||{{decrease}} 1.91 || 3.47||{{decrease}} 5.25|| 2.19||''New'' || 1.68||{{increase}} 1.37 || 1.38||''New''
+|-
+| align="left"| Athens B || style="background:{{party color|Syriza}}; color:white;"| '''37.09'''||{{increase}} 5.66 || 25.66||{{decrease}} 0.56 || 5.73||{{decrease}} 0.65 || 7.67||''New'' || 6.93||{{increase}} 1.57 || 4.90||{{decrease}} 2.48 || 3.40||{{decrease}} 5.14|| 2.07||''New'' || 1.78||{{increase}} 1.48 || 1.80||''New''
+|-
+| align="left"| Attica || style="background:{{party color|Syriza}}; color:white;"| '''37.09'''||{{increase}} 6.90 || 25.91||{{decrease}} 0.54 || 8.44||{{decrease}} 1.52 || 6.12||''New'' || 5.36||{{increase}} 1.27 || 5.93||{{decrease}} 3.57 || 3.01||{{decrease}} 4.69|| 1.61||''New'' || 1.40||{{increase}} 1.14 || 2.44||''New''
+|-
+| align="left"| Boeotia || style="background:{{party color|Syriza}}; color:white;"| '''41.55'''||{{increase}} 10.89 || 22.69||{{decrease}} 1.64 || 6.65||{{decrease}} 2.12 || 4.57||''New'' || 6.96||{{increase}} 2.27 || 4.83||{{decrease}} 3.53 || 4.22||{{decrease}} 7.30|| 2.50||''New'' || 1.06||{{increase}} 0.81 || 2.22||''New''
+|-
+| align="left"| Cephalonia || style="background:{{party color|Syriza}}; color:white;"| '''38.25'''||{{increase}} 7.51 || 28.92||{{decrease}} 1.26 || 6.05||{{decrease}} 1.54|| 3.89||''New'' || 9.34||{{increase}} 0.57 || 3.67||{{decrease}} 2.20 || 4.44||{{decrease}} 5.71|| 1.43||''New'' || 1.00||{{increase}} 0.79 || 0.87||''New''
+|-
+| align="left"| Chalkidiki || style="background:{{party color|Syriza}}; color:white;"| '''33.51'''||{{increase}} 11.03 || 33.00||{{decrease}} 1.90 || 6.24||{{increase}} 0.04|| 4.54||''New'' || 3.23||{{increase}} 0.52 || 5.21||{{decrease}} 3.56 || 7.19||{{decrease}} 7.45|| 0.97||''New'' || 2.63||{{increase}} 2.36 || 1.32||''New''
+|-
+| align="left"| Chania || style="background:{{party color|Syriza}}; color:white;"| '''43.07'''||{{increase}} 9.30 || 19.81||{{decrease}} 0.62 || 4.29||{{decrease}} 1.19|| 12.16||''New'' || 4.80||{{increase}} 1.04 || 5.75||{{decrease}} 2.62 || 2.87||{{decrease}} 10.90|| 2.09||''New'' || 1.19||{{increase}} 1.03 || 1.35||''New''
+|-
+| align="left"| Chios || 27.11||{{increase}} 8.68 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''38.89'''||{{increase}} 4.74 || 4.69||{{decrease}} 0.36 || 6.32||''New'' || 5.53||{{increase}} 1.51 || 2.43||{{decrease}} 3.34 || 6.83||{{decrease}} 12.19|| 2.56||''New'' || 1.24||{{increase}} 1.05 || 1.52||''New''
+|-
+| align="left"| Corfu || style="background:{{party color|Syriza}}; color:white;"| '''44.91'''||{{increase}} 10.70 || 21.89||{{decrease}} 2.48 || 5.70||{{decrease}} 0.86|| 4.83||''New'' || 6.93||{{decrease}} 0.13 || 5.56||{{decrease}} 1.42 || 3.88||{{decrease}} 6.67|| 2.35||''New'' || 1.19||{{increase}} 0.94 || 0.93||''New''
+|-
+| align="left"| Corinthia || style="background:{{party color|Syriza}}; color:white;"| '''36.77'''||{{increase}} 12.10 || 29.83||{{decrease}} 1.18 || 7.29||{{decrease}} 2.70|| 5.52||''New'' || 2.95||{{increase}} 0.78 || 4.13||{{decrease}} 2.78 || 4.58||{{decrease}} 9.63|| 2.66||''New'' || 1.68||{{increase}} 1.47 || 2.02||''New''
+|- 
+| align="left"| Cyclades || style="background:{{party color|Syriza}}; color:white;"| '''35.12'''||{{increase}} 8.45 || 31.59||{{increase}} 0.98 || 5.07||{{decrease}} 0.45|| 6.76||''New'' || 4.15||{{increase}} 1.26 || 4.99||{{decrease}} 4.65 || 4.89||{{decrease}} 6.56|| 1.96||''New'' || 1.54||{{increase}} 1.29 || 1.77||''New''
+|-
+| align="left"| Dodecanese || style="background:{{party color|Syriza}}; color:white;"| '''33.26'''||{{increase}} 10.38 || 32.59||{{increase}} 0.21 || 5.53||{{decrease}} 0.44|| 4.86||''New'' || 3.34||{{increase}} 0.70 || 5.32||{{decrease}} 4.23 || 7.78||{{decrease}} 8.90|| 2.27||''New'' || 1.41||{{increase}} 1.25 || 1.75||''New''
+|-
+| align="left"| Drama || 26.69||{{increase}} 9.26 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''34.51'''||{{decrease}} 1.30 || 5.99||{{increase}} 0.15 || 8.34||''New'' || 3.04||{{increase}} 0.81 || 5.05||{{decrease}} 5.00 || 7.26||{{decrease}} 9.51|| 1.89||''New'' || 2.43||{{increase}} 2.08 || 1.88||''New''
+|-
+| align="left"| Elis || style="background:{{party color|Syriza}}; color:white;"| '''37.89'''||{{increase}} 11.68 || 26.90||{{decrease}} 3.55 || 6.04||{{decrease}} 1.57|| 3.80||''New'' || 4.17||{{increase}} 0.67 || 3.75||{{decrease}} 2.29 || 8.14||{{decrease}} 8.41|| 4.83||''New'' || 0.72||{{increase}} 0.54 || 1.63||''New''
+|-
+| align="left"| Euboea || style="background:{{party color|Syriza}}; color:white;"| '''40.51'''||{{increase}} 10.69 || 23.70||{{decrease}} 0.94 || 6.96||{{decrease}} 1.59|| 5.27||''New'' || 4.98||{{increase}} 0.90 || 5.13||{{decrease}} 4.15 || 5.31||{{decrease}} 6.75|| 2.40||''New'' || 1.21||{{increase}} 0.92 || 2.34||''New''
+|-
+| align="left"| Evros || 26.69||{{increase}} 11.78 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.08'''||{{decrease}} 2.74 || 7.50||{{increase}} 0.76 || 5.36||''New'' || 3.26||{{increase}} 0.61 || 5.32||{{decrease}} 2.78 || 6.55||{{decrease}} 11.11|| 2.21||''New'' || 1.73||{{increase}} 1.38 || 1.59||''New''
+|-
+| align="left"| Evrytania || style="background:{{party color|Syriza}}; color:white;"| '''37.13'''||{{increase}} 16.43 || 32.70||{{decrease}} 6.12 || 4.38||{{decrease}} 0.94|| 6.99||''New'' || 2.90||{{increase}} 0.66 || 3.22||{{decrease}} 1.96 || 4.32||{{decrease}} 13.65|| 3.96||''New'' || 1.01||{{increase}} 0.84 || 1.27||''New''
+|-
+| align="left"| Florina || style="background:{{party color|Syriza}}; color:white;"| '''36.29'''||{{increase}} 12.57 || 35.02||{{increase}} 1.04 || 5.01||{{decrease}} 0.65|| 3.56||''New'' || 3.76||{{increase}} 0.08 || 3.94||{{decrease}} 2.95 || 4.77||{{decrease}} 11.21|| 1.97||''New'' || 1.38||{{increase}} 1.15 || 1.61||''New''
+|-
+| align="left"| Grevena || 31.48||{{increase}} 12.96 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''33.16'''||{{decrease}} 2.23 || 5.83||{{increase}} 0.49 || 3.81||''New'' || 6.73||{{increase}} 0.69 || 2.62||{{decrease}} 1.96 || 8.12||{{decrease}} 11.22|| 3.47||''New'' || 1.21||{{increase}} 1.00 || 1.22||''New''
+|-
+| align="left"| Heraklion || style="background:{{party color|Syriza}}; color:white;"| '''47.85'''||{{increase}} 14.24 || 18.53||{{decrease}} 1.52 || 2.81||{{decrease}} 0.64|| 7.87||''New'' || 3.89||{{increase}} 0.91 || 4.37||{{decrease}} 3.64 || 5.91||{{decrease}} 12.70|| 5.09||''New'' || 1.00||{{increase}} 0.84 || 1.12||''New''
+|-
+| align="left"| Imathia || style="background:{{party color|Syriza}}; color:white;"| '''33.94'''||{{increase}} 10.31 || 28.87||{{decrease}} 1.29 || 7.48||{{decrease}} 0.44|| 5.01||''New'' || 4.92||{{increase}} 0.63 || 5.38||{{decrease}} 3.42 || 5.27||{{decrease}} 9.59|| 1.87||''New'' || 2.52||{{increase}} 2.20 || 2.08||''New''
+|-
+| align="left"| Ioannina || style="background:{{party color|Syriza}}; color:white;"| '''39.57'''||{{increase}} 12.42 || 28.23||{{decrease}} 4.13 || 4.34||{{decrease}} 0.25|| 5.49||''New'' || 5.54||{{increase}} 0.63 || 3.16||{{decrease}} 1.93 || 5.59||{{decrease}} 8.48|| 3.19||''New'' || 1.20||{{increase}} 1.03 || 1.07||''New''
+|-
+| align="left"| Karditsa || style="background:{{party color|Syriza}}; color:white;"| '''38.91'''||{{increase}} 13.87 || 30.02||{{decrease}} 4.43 || 6.42||{{decrease}} 0.17|| 3.60||''New'' || 6.01||{{increase}} 0.25 || 3.34||{{decrease}} 2.01 || 5.12||{{decrease}} 8.40|| 2.35||''New'' || 0.83||{{increase}} 0.59 || 1.60||''New''
+|-
+| align="left"| Kastoria || 27.08||{{increase}} 9.63 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''38.78'''||{{decrease}} 0.34 || 7.67||{{increase}} 0.11 || 5.24||''New'' || 3.63||{{increase}} 1.30 || 4.08||{{decrease}} 5.93 || 4.84||{{decrease}} 9.29|| 2.96||''New'' || 2.00||{{increase}} 1.76 || 1.50||''New''
+|-
+| align="left"| Kavala || style="background:{{party color|Syriza}}; color:white;"| '''31.27'''||{{increase}} 10.12 || 31.21||{{decrease}} 3.38|| 7.11||{{increase}} 0.46|| 5.54||''New'' || 4.27||{{increase}} 0.78 || 5.87||{{decrease}} 2.48 || 6.12||{{decrease}} 8.74|| 1.68||''New'' || 2.57||{{increase}} 2.23|| 1.84||''New''
+|-
+| align="left"| Kilkis || 29.40||{{increase}} 10.38 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''33.01'''||{{decrease}} 3.13 || 8.60||{{increase}} 0.81 || 3.69||''New'' || 5.94||{{increase}} 0.36 || 4.14||{{decrease}} 2.97 || 6.77||{{decrease}} 7.50|| 1.43||''New'' || 2.66||{{increase}} 2.24 || 1.45||''New''
+|-
+| align="left"| Kozani || style="background:{{party color|Syriza}}; color:white;"| '''33.11'''||{{increase}} 9.78 || 28.13||{{decrease}} 3.59|| 5.29||{{decrease}} 0.66|| 5.75||''New'' || 5.24||{{increase}} 0.83 || 6.73||{{decrease}} 1.92 || 6.47||{{decrease}} 7.91|| 2.54||''New'' || 2.08||{{increase}} 1.77|| 1.76||''New''
+|-
+| align="left"| Laconia || 26.51||{{increase}} 9.04 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.79'''||{{decrease}} 5.20 || 10.47||{{decrease}} 0.40 || 3.66||''New'' || 3.96||{{increase}} 0.42 || 2.74||{{decrease}} 2.07 || 11.00||{{decrease}} 3.60|| 2.06||''New'' || 0.71||{{increase}} 0.56 || 1.13||''New''
+|-
+| align="left"| Larissa || style="background:{{party color|Syriza}}; color:white;"| '''36.14'''||{{increase}} 11.02 || 27.15||{{decrease}} 3.32|| 6.45||{{decrease}} 0.05|| 5.74||''New'' || 6.93||{{increase}} 0.69 || 4.32||{{decrease}} 2.80 || 4.49||{{decrease}} 8.28|| 2.61||''New'' || 1.40||{{increase}} 1.16|| 2.30||''New''
+|-
+| align="left"| Lasithi || style="background:{{party color|Syriza}}; color:white;"| '''43.50'''||{{increase}} 16.43 || 24.84||{{decrease}} 1.92|| 2.81||{{increase}} 0.22|| 8.03||''New'' || 2.91||{{increase}} 0.82 || 3.15||{{decrease}} 3.13 || 6.49||{{decrease}} 17.33|| 4.85||''New'' || 0.92||{{increase}} 0.74|| 1.01||''New''
+|-
+| align="left"| Lefkada || style="background:{{party color|Syriza}}; color:white;"| '''36.00'''||{{increase}} 9.18 || 28.89||{{decrease}} 2.28|| 4.68||{{decrease}} 1.41|| 4.42||''New'' || 9.54||{{increase}} 0.99 || 3.57||{{decrease}} 0.99 || 4.99||{{decrease}} 6.78|| 3.13||''New'' || 0.98||{{increase}} 0.81|| 1.03||''New''
+|-
+| align="left"| Lesbos || style="background:{{party color|Syriza}}; color:white;"| '''32.94'''||{{increase}} 9.83 || 30.39||{{increase}} 2.64|| 4.66||{{decrease}} 0.61|| 4.26||''New'' || 10.81||{{increase}} 0.06 || 5.30||{{decrease}} 2.67 || 5.12||{{decrease}} 9.04|| 1.86||''New'' || 0.93||{{increase}} 0.76|| 1.19||''New''
+|-
+| align="left"| Magnesia || style="background:{{party color|Syriza}}; color:white;"| '''40.28'''||{{increase}} 9.59 || 24.97||{{decrease}} 2.81|| 6.90||{{decrease}} 0.53|| 4.43||''New'' || 5.63||{{increase}} 0.83 || 5.27||{{decrease}} 2.87 || 3.76||{{decrease}} 5.82|| 1.81||''New'' || 1.31||{{increase}} 1.05|| 3.48||''New''
+|-
+| align="left"| Messenia || 31.76||{{increase}} 10.21 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.96'''||{{decrease}} 3.63 || 7.20||{{decrease}} 0.56 || 4.05||''New'' || 4.94||{{increase}} 0.81 || 2.68||{{decrease}} 1.43 || 4.29||{{decrease}} 7.36|| 2.68||''New'' || 0.95||{{increase}} 0.74 || 1.06||''New''
+|-
+| align="left"| Pella || 32.12||{{increase}} 13.76 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''34.02'''||{{decrease}} 1.83 || 7.56||{{decrease}} 0.21 || 4.51||''New'' || 3.49||{{increase}} 0.74 || 3.71||{{decrease}} 3.84 || 5.80||{{decrease}} 11.38|| 1.85||''New'' || 2.66||{{increase}} 2.28 || 1.57||''New''
+|-
+| align="left"| Phocis || style="background:{{party color|Syriza}}; color:white;"| '''34.77'''||{{increase}} 11.72 || 31.76||{{decrease}} 1.84|| 6.55||{{decrease}} 0.50|| 4.12||''New'' || 5.93||{{increase}} 0.97 || 4.02||{{decrease}} 3.64 || 5.00||{{decrease}} 7.47|| 2.76||''New'' || 0.99||{{increase}} 0.79|| 2.02||''New''
+|-
+| align="left"| Phthiotis || style="background:{{party color|Syriza}}; color:white;"| '''35.73'''||{{increase}} 11.27 || 29.09||{{decrease}} 4.20|| 6.24||{{decrease}} 1.40|| 3.97||''New'' || 4.25||{{increase}} 0.88 || 6.07||{{decrease}} 1.36 || 3.58||{{decrease}} 10.09|| 3.41||''New'' || 0.94||{{increase}} 0.71|| 4.12||''New''
+|-
+| align="left"| Pieria || 30.01||{{increase}} 11.43 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''34.07'''||{{decrease}} 1.78 || 7.82||{{increase}} 0.84 || 3.87||''New'' || 4.25||{{increase}} 0.76 || 5.56||{{decrease}} 3.17 || 4.94||{{decrease}} 10.05|| 2.62||''New'' || 2.47||{{increase}} 2.17 || 1.97||''New''
+|-
+| align="left"| Piraeus A || style="background:{{party color|Syriza}}; color:white;"| '''34.40'''||{{increase}} 6.25 || 29.60||{{decrease}} 0.08|| 7.44||{{decrease}} 0.79|| 6.36||''New'' || 5.27||{{increase}} 1.34 || 5.33||{{decrease}} 3.49 || 3.35||{{decrease}} 5.09|| 1.70||''New'' || 1.84||{{increase}} 1.50|| 2.00||''New''
+|-
+| align="left"| Piraeus B || style="background:{{party color|Syriza}}; color:white;"| '''42.06'''||{{increase}} 5.75 || 18.97||{{increase}} 0.34|| 7.80||{{decrease}} 1.48|| 5.53||''New'' || 8.18||{{increase}} 1.61 || 5.56||{{decrease}} 3.79 || 3.13||{{decrease}} 4.81|| 1.48||''New'' || 1.77||{{increase}} 1.39|| 2.63||''New''
+|-
+| align="left"| Preveza || style="background:{{party color|Syriza}}; color:white;"| '''37.94'''||{{increase}} 11.71 || 31.77||{{decrease}} 2.34|| 4.63||{{decrease}} 0.92|| 4.34||''New'' || 6.19||{{increase}} 0.75 || 2.76||{{decrease}} 1.99 || 5.46||{{decrease}} 9.35|| 3.07||''New'' || 0.80||{{increase}} 0.68|| 1.03||''New''
+|-
+| align="left"| Rethymno || style="background:{{party color|Syriza}}; color:white;"| '''39.55'''||{{increase}} 11.32 || 24.73||{{increase}} 0.63|| 3.11||{{decrease}} 1.02|| 9.46||''New'' || 3.21||{{increase}} 0.81 || 4.58||{{decrease}} 2.27 || 6.05||{{decrease}} 15.72|| 4.57||''New'' || 0.96||{{increase}} 0.85|| 0.90||''New''
+|-
+| align="left"| Rhodope || style="background:{{party color|Syriza}}; color:white;"| '''48.53'''||{{increase}} 28.78 || 20.56||{{decrease}} 6.72|| 4.89||{{increase}} 0.70|| 12.70||''New'' || 1.84||{{decrease}} 0.09 || 2.68||{{decrease}} 1.59 || 3.33||{{decrease}} 17.21|| 2.33||''New'' || 0.81||{{increase}} 0.58|| 0.75||''New''
+|-
+| align="left"| Samos || style="background:{{party color|Syriza}}; color:white;"| '''36.17'''||{{increase}} 10.67 || 24.85||{{increase}} 0.24|| 5.54||{{decrease}} 0.39|| 3.95||''New'' || 15.08||{{decrease}} 3.21 || 3.65||{{decrease}} 2.03 || 4.07||{{decrease}} 6.72|| 2.00||''New'' || 1.14||{{increase}} 0.95|| 1.04||''New''
+|-
+| align="left"| Serres || 26.24||{{increase}} 9.90 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.44'''||{{decrease}} 2.70 || 6.43||{{decrease}} 0.70 || 5.71||''New'' || 3.78||{{increase}} 0.60 || 5.50||{{decrease}} 2.18 || 6.20||{{decrease}} 8.70|| 1.74||''New'' || 2.14||{{increase}} 1.82 || 1.62||''New''
+|-
+| align="left"| Thesprotia || 35.90||{{increase}} 12.58 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.61'''||{{increase}} 3.38 || 3.68||{{decrease}} 1.59 || 4.31||''New'' || 3.76||{{increase}} 0.33 || 2.43||{{decrease}} 2.93 || 5.46||{{decrease}} 12.04|| 3.19||''New'' || 0.81||{{increase}} 0.61 || 0.64||''New''
+|-
+| align="left"| Thessaloniki A || style="background:{{party color|Syriza}}; color:white;"| '''34.12'''||{{increase}} 7.17 || 24.84||{{decrease}} 2.91|| 7.07||{{increase}} 0.29|| 7.00||''New'' || 5.61||{{increase}} 1.11 || 5.58||{{decrease}} 3.34 || 4.12||{{decrease}} 6.11|| 1.33||''New'' || 5.12||{{increase}} 4.61|| 1.94||''New''
+|-
+| align="left"| Thessaloniki B || style="background:{{party color|Syriza}}; color:white;"| '''31.64'''||{{increase}} 8.24 || 29.22||{{decrease}} 2.69|| 7.91||{{increase}} 0.16|| 6.00||''New'' || 5.04||{{increase}} 0.94 || 5.89||{{decrease}} 3.27 || 4.29||{{decrease}} 6.83|| 1.16||''New'' || 4.05||{{increase}} 3.65|| 1.90||''New''
+|-
+| align="left"| Trikala || style="background:{{party color|Syriza}}; color:white;"| '''36.16'''||{{increase}} 13.32 || 32.60||{{decrease}} 0.87|| 4.64||{{decrease}} 0.92|| 4.06||''New'' || 6.77||{{increase}} 0.52 || 3.04||{{decrease}} 2.54 || 4.06||{{decrease}} 10.59|| 3.52||''New'' || 1.09||{{increase}} 0.88|| 1.69||''New''
+|-
+| align="left"| Xanthi || style="background:{{party color|Syriza}}; color:white;"| '''45.43'''||{{increase}} 6.87 || 23.56||{{decrease}} 2.92|| 4.79||{{decrease}} 0.10|| 4.51||''New'' || 2.39||{{decrease}} 0.96 || 4.06||{{decrease}} 3.07 || 6.45||{{decrease}} 3.29|| 3.94||''New'' || 1.31||{{increase}} 1.02|| 1.24||''New''
+|-
+| align="left"| Zakynthos || style="background:{{party color|Syriza}}; color:white;"| '''42.99'''||{{increase}} 8.25 || 24.00||{{decrease}} 4.34|| 4.79||{{decrease}} 0.75|| 7.52||''New'' || 8.67||{{increase}} 1.11 || 2.73||{{decrease}} 1.36 || 3.92||{{decrease}} 7.81|| 2.01||''New'' || 0.61||{{increase}} 0.50|| 0.90||''New''
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Greek elections}}
+
+[[Category:2015 elections in Europe|Greece]]
+[[Category:2015 elections in Greece|Parliamentary]]
+[[Category:2015 Greek parliamentary election| 1]]
+[[Category:Greek government-debt crisis]]
+[[Category:Parliamentary elections in Greece|2015 01]]
+[[Category:January 2015 in Greece|Parliamentary]]

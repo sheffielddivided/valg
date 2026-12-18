@@ -18,6 +18,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/portugal/` | Parlamentsvalg 1976–2025: stemmer og seter for alle lister i 22 valgkretser (24 i 1976), d'Hondt uten utjevning, rene flertall med under halvparten av stemmene, utenlandskretsene, kommunekart 2009–2025 og simulator. |
 | `land/polen/` | Sejm-valg 1991–2023: stemmer og seter for alle lister i 10 valg, d'Hondt i 41 valgkretser med sperregrense på 5 og 8 %, flertallet til PiS i 2015 og de tapte stemmene i 1993, landslistene 1991–1997, powiatkart 2001–2023 og simulator (reglene gjenskapt for 1993–2023). |
 | `land/tsjekkia/` | Parlamentsvalg 1990–2025: stemmer og seter for alle lister i 11 valg, tre valgordninger (to skrutinier 1990–1998, d'Hondt i 14 regioner 2002–2017, Imperiali og restmandater fra 2021), sperregrenser for koalisjoner, distriktskart 2002–2025 og simulator (alle valg gjenskapt). |
+| `land/hellas/` | Parlamentsvalg 1974–2023: stemmer og seter for alle lister i 20 valg, forsterket forholdsvalg og bonusseter (40, 50 og glidende 20–50), de to valgene i 2023, kart over valgkretsene i 13 valg, kretsdata 1996–2019 og simulator (setene fra 2007 gjenskapt). |
 | `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
 | `land/australia/` | Valg til Representantenes hus 1949–2025: preferansevalg i enmannskretser, førstepreferanser og seter for alle 30 valg, topartipreferert stemme og de fem valgene der taperen dannet regjering, stemmeplikt og valgdeltakelse, kretser avgjort på preferanser og vunnet bakfra, preferanseflyt og hele opptellingen per krets 2004–2025, kretskart 2004–2025, Senatet (STV) mot huset og simulator (flertallsvalg, forholdstall per delstat og i hele landet). |
 | `land/new-zealand/` | Valg til Representantenes hus 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og MMP fra 1996, stemmer og seter for alle 30 valg, hver valgkrets med vinner og flertall, sperregrensen og hale-regelen (ett kretssete), overheng, splittede stemmer, Māori-kretsene, kretskart 2008–2023 og simulator (MMP på FPP-valgene og omvendt). |
@@ -277,6 +278,20 @@ node tests/tsjekkia.test.mjs
 ```
 
 Testen sjekker antall seter og kretser i hvert valg, at reglene i `valgsystem.js` (begge skrutinier, d'Hondt og Imperiali med sperregrensene for koalisjoner) gjenskaper setene for alle lister i alle 11 valg, de offisielle setetallene 2017–2025 og at distriktene ligger i kartet.
+
+## Data for Hellas
+
+Det greske innenriksdepartementets resultatsider (ekloges.ypes.gr) avviser automatiske nedlastinger, så kildene er Wikipedia (CC BY-SA), som henter tallene fra departementet. `hent_data.py` laster ned wikiteksten med Special:Export: engelske Wikipedias artikler om hvert valg (landsresultatene for alle lister og tabellene med andeler per valgkrets), greske Wikipedias artikler om valgene og om hver valgkrets (stemmer og seter for de fem største partiene). Kretsrader som ikke stemmer med kretsstørrelsen eller med de engelske andelene, tas ut. Kartet er GISCO LAU 2024 (© EuroGeographics), der lokalsamfunnene slås sammen til valgkretsene fra 2019.
+
+```bash
+python3 scripts/hellas/hent_data.py
+python3 scripts/kart/hent_lau.py hellas=EL
+python3 scripts/hellas/bygg_data.py
+cd scripts/kart && npm run hellas && cd ../..
+node tests/hellas.test.mjs
+```
+
+Testen sjekker at hvert valg har 300 seter, at reglene i `valgsystem.js` gjenskaper setene for alle lister fra 2007 (bonus, Hare og største brøk), kjente setetall, den glidende bonusen fra 2023, at kartet har alle 59 kretsene og at kretstallene henger sammen.
 
 ## Data for Irland
 

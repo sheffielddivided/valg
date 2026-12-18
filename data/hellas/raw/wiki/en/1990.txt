@@ -1,0 +1,123 @@
+{{short description|none}}
+{{Use dmy dates|date=December 2021}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = November 1989 Greek parliamentary election
+| previous_year = Nov&nbsp;1989
+| next_election = 1993 Greek parliamentary election
+| next_year = 1993
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 8 April 1990
+| registered = 8,453,695
+| turnout = 79.24% ({{decrease}} 1.46[[Percentage point|pp]])
+| image_size = 130x130px
+
+| image1 = Mitsotakis 1992.jpg
+| leader1 = [[Konstantinos Mitsotakis]]
+| party1 = New Democracy (Greece)
+| last_election1 = 46.19%, 148 seats
+| seats1 = '''150'''
+| seat_change1 = {{increase}} 2
+| popular_vote1 = '''3,088,137'''
+| percentage1 = '''46.89%'''
+| swing1 = {{increase}} 0.70[[Percentage point|pp]]
+
+| image2 = Andreas Papandreou.jpg
+| leader2 = [[Andreas Papandreou]]
+| party2 = PASOK
+| last_election2 = 40.68%, 128 seats
+| seats2 = 123
+| seat_change2 = {{decrease}} 5
+| popular_vote2 = 2,543,042
+| percentage2 = 38.61%
+| swing2 = {{decrease}} 2.07[[Percentage point|pp]]
+
+| image3 = Charilaos Florakis.JPG
+| leader3 = [[Charilaos Florakis]]
+| party3 = Synaspismos
+| last_election3 = 10.97%, 21 seats
+| seats3 = 19
+| seat_change3 = {{decrease}} 2
+| popular_vote3 = 677,059
+| percentage3 = 10.28%
+| swing3 = {{decrease}} 0.69[[Percentage point|pp]]
+
+| map_image = 1990 Greek Legislative Election Map.svg
+| map_caption = Results by constituency
+| map_size = 350px
+
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Xenophon Zolotas]]
+| before_party = Independent (politics)
+| after_election = [[Konstantinos Mitsotakis]]
+| after_party = New Democracy (Greece)
+}}
+
+Early parliamentary elections were held in [[Greece]] on 8 April 1990.<ref name=NS>[[Dieter Nohlen]] & Philip Stöver (2010) ''Elections in Europe: A data handbook'', p830 {{ISBN|978-3-8329-5609-7}}</ref> The conservative [[New Democracy (Greece)|New Democracy]] party of [[Konstantinos Mitsotakis]], was elected, defeating [[PASOK]] of [[Andreas Papandreou]]. In order to be able to command a majority of 151 in the 300-seat Parliament, New Democracy had to secure the support of Theodoros Katsikis, Democratic Renewal's sole MP. Shortly after Mitsotakis was given a confidence vote, the Supreme Special Court, after a mistake in seat calculation was detected, gave a 152nd seat to the coalition of New Democracy and Democratic Renewal.
+
+==Results==
+<onlyinclude>{{Election results
+|image=[[File:Greek legislative election 1990.svg]]
+|party1=[[New Democracy (Greece)|New Democracy]]|votes1=3088137|seats1=150|sc1=+2
+|party2=[[PASOK|Panhellenic Socialist Movement]]|votes2=2543042|seats2=123|sc2=–5
+|party3=[[Synaspismos|Coalition of the Left and Progress]]|votes3=677059|seats3=19|sc3=–2
+|party4=[[Alternative Ecologists]]|votes4=50868|seats4=1|sc4=0
+|party5=[[Democratic Renewal]]|votes5=44077|seats5=1|sc5=New
+|party6=[[Trust (Greek political party)|Trust]]|votes6=29547|seats6=1|sc6=0
+|party7=Independent Coalition in the Department of Samos "Cooperation"|votes7=17098|seats7=1|sc7=New
+|party8=[[Fate (political party)|Fate]]|votes8=16434|seats8=1|sc8=0
+|party9=[[New Left Current]]–Popular Opposition|votes9=14365|seats9=0|sc9=New
+|party10=Kefalonia and Ithaki Democratic Cooperation for Social Progress and Economic Development|votes10=13700|seats10=1|sc10=New
+|party11=Zakynthos Initiative for the Progress-Development Simple Proportional Vote|votes11=12961|seats11=1|sc11=New
+|party12=Democratic Initiative for the Progress and Development of Evritania|votes12=12707|seats12=0|sc12=New
+|party13=Independents Coalition in the Department of Lefkas "Democratic Progressive Cooperation"|votes13=10395|seats13=1|sc13=New
+|party14=[[Renewing Communist Ecological Left|KKE Interior – Renewing Left]]|votes14=8827|seats14=0|sc14=0
+|party15=Kollatos–Independent Political Movement–Ecologic–Hellenic|votes15=7694|seats15=0|sc15=0
+|party16=National Party–[[National Political Union (1984)|National Political Union]]|votes16=6641|seats16=0|sc16=New
+|party17=[[Ecologists of Greece]]|votes17=5787|seats17=0|sc17=0
+|party18=[[Party of Greek Hunters]]|votes18=5060|seats18=0|sc18=New
+|party19=[[Popular Unions of Bipartisan Social Groups]]|votes19=3758|seats19=0|sc19=0
+|party20=Ecologist-Peace Supporters–Greens|votes20=3360|seats20=0|sc20=New
+|party21=[[Greek Ecologists|Union of Ecologists]]|votes21=3158|seats21=0|sc21=New
+|party22=[[Communist Party of Greece (Marxist–Leninist)]]|votes22=2590|seats22=0|sc22=0
+|party23=Nationalist Coalition|votes23=2079|seats23=0|sc23=New
+|party24=[[Marxist–Leninist Communist Party of Greece]]|votes24=1355|seats24=0|sc24=0
+|party25=[[Revolutionary Communist Movement of Greece]]|votes25=1350|seats25=0|sc25=0
+|party26=Self-Governed Movement of Labour Politics|votes26=1174|seats26=0|sc26=0
+|party27=Human Rights Party|votes27=764|seats27=0|sc27=New
+|party28=Olympic Party|votes28=691|seats28=0|sc28=0
+|party29=Hellenic Unity|votes29=210|seats29=0|sc29=New
+|party30=Hellenic European Party|votes30=74|seats30=0|sc30=0
+|party31=Humanism and Peace Party|votes31=71|seats31=0|sc31=0
+|party32=Independents Worker Fighter|votes32=51|seats32=0|sc32=New
+|party33=Greens-Ecological Party of Greece-Hellenic Alternative Green Movement|votes33=42|seats33=0|sc33=0
+|party34=Centre Democratic Party of Greece|votes34=37|seats34=0|sc34=New
+|party35=King Fighter|votes35=27|seats35=0|sc35=New
+|party36=Independent Social Democratic Revival|votes36=15|seats36=0|sc36=0
+|party37=Regional Urban Development|votes37=12|seats37=0|sc37=0
+|party38=Independent Movement of Democratic Revival|votes38=8|seats38=0|sc38=New
+|party39=Flag of Hellenic Democratic Alliance|votes39=7|seats39=0|sc39=New
+|party40=Hellenic Popular Party|votes40=4|seats40=0|sc40=New
+|party41=Self-Respect|votes41=2|seats41=0|sc41=0
+|party42=Independents|votes42=802|seats42=0|sc42=0
+|invalid=112551
+|total_sc=0
+|electorate=8453695
+|source=[http://ekloges-info.ypes.gr/archive/%CE%95%CE%98%CE%9D%CE%99%CE%9A%CE%95%CE%A3%20%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3/%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91%20%CE%95%CE%98%CE%9D%CE%99%CE%9A%CE%A9%CE%9D%20%28%CE%92%CE%9F%CE%A5%CE%9B%CE%95%CE%A5%CE%A4%CE%99%CE%9A%CE%A9%CE%9D%29%20%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%A9%CE%9D/%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91_%CE%92%CE%9F%CE%A5%CE%9B%CE%95%CE%A5%CE%A4%CE%99%CE%9A%CE%95%CE%A3_1990_04_08_1%CE%A4%CE%9F%CE%9C_%CE%A3%CE%A5%CE%93%CE%9A%CE%95%CE%9D%CE%A4%CE%A1%CE%A9%CE%A4%CE%99%CE%9A%CE%91/PDF/%CE%91%CE%A0%CE%9F%CE%A4%CE%95%CE%9B%CE%95%CE%A3%CE%9C%CE%91%CE%A4%CE%91_%CE%92%CE%9F%CE%A5%CE%9B%CE%95%CE%A5%CE%A4%CE%99%CE%9A%CE%95%CE%A3_08041990_1%CE%A4%CE%9F%CE%9C_%CE%A3%CE%A5%CE%93%CE%9A%CE%95%CE%9D%CE%A4%CE%A1%CE%A9%CE%A4%CE%99%CE%9A%CE%91.pdf Ministry of the Interior]
+}}</onlyinclude>
+
+==References==
+{{Reflist}}
+
+{{Greek elections}}
+
+[[Category:Parliamentary elections in Greece]]
+[[Category:1990 elections in Europe|Greece]]
+[[Category:1990 elections in Greece|Parliamentary]]
+[[Category:1990s in Greek politics]]
+[[Category:April 1990 in Europe|Greece]]
+[[Category:Andreas Papandreou]]
+[[Category:Konstantinos Mitsotakis]]

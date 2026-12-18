@@ -1,0 +1,118 @@
+{{Short description|none}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 2000 Greek parliamentary election
+| previous_year = 2000
+| next_election = 2007 Greek parliamentary election
+| next_year = 2007
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 7 March 2004
+| image1 = Kostas Karamanlis 2007-10-18.jpg
+| leader1 = [[Kostas Karamanlis]]
+| party1 = New Democracy (Greece)
+| last_election1 = 42.73%, 125 seats
+| seats1 = '''165'''
+| seat_change1 = {{increase}} 40
+| popular_vote1 = '''3,359,682'''
+| percentage1 = '''45.36%'''
+| swing1 = {{increase}} 2.63[[Percentage point|pp]]
+| image2 = George Papandreou (junior).jpg
+| leader2 = [[George Papandreou]]
+| party2 = PASOK
+| last_election2 = 43.80%, 158 seats
+| seats2 = 117
+| seat_change2 = {{decrease}} 41
+| popular_vote2 = 3,003,275
+| percentage2 = 40.55%
+| swing2 = {{decrease}} 3.25[[Percentage point|pp]]
+| image4 = Aleka Papariga 2009 (cropped).jpg
+| leader4 = [[Aleka Papariga]]
+| party4 = Communist Party of Greece
+| last_election4 = 5.52%, 11 seats
+| seats4 = 12
+| seat_change4 = {{increase}} 1
+| popular_vote4 = 436,573
+| percentage4 = 5.90%
+| swing4 = {{increase}} 0.38[[Percentage point|pp]]
+| image5 = Nikos Konstantopoulos 2013 cropped.jpg
+| leader5 = [[Nikos Konstantopoulos]]
+| party5 = Syriza
+| last_election5 = 3.20%, 6 seats
+| seats5 = 6
+| seat_change5 = {{steady}}
+| popular_vote5 = 241,539
+| percentage5 = 3.26%
+| swing5 = {{increase}} 0.06[[Percentage point|pp]]
+| map_image = 2004 Greek legislative election - Vote Strength.svg
+| map_caption = Results by constituency
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Costas Simitis]]
+| before_party = PASOK
+| after_election = [[Kostas Karamanlis]]
+| after_party = New Democracy (Greece)
+}}
+
+Parliamentary elections were held in [[Greece]] on 7 March 2004.<ref name=NS>[[Dieter Nohlen]] & Philip Stöver (2010) ''Elections in Europe: A data handbook'', p830 {{ISBN|978-3-8329-5609-7}}</ref> The [[New Democracy (Greece)|New Democracy Party]] of [[Kostas Karamanlis]] won the elections, ending eleven years of rule by [[PASOK]]. PASOK was led into the elections by [[George Papandreou]], who succeeded retiring Prime Minister [[Costas Simitis]] as party leader in February.
+
+==Background==
+Greek politics were strongly dynastic. Kostas Karamanlis is the nephew of [[Konstantinos Karamanlis]], who was six times (1955, 1956, 1958, 1961, 1974, 1977) [[Prime Minister of Greece|Prime Minister]] and twice [[President of Greece]] (1980–1985, 1990–1995), and the founder of [[New Democracy (Greece)|New Democracy]] after the [[metapolitefsi|restoration of democracy]] in 1974. George Papandreou is the son of [[Andreas Papandreou]], three times (1981, 1985, 1993) Prime Minister and the founder of [[PASOK]], and the grandson of [[Georgios Papandreou]], a liberal centrist who entered national politics in the 1920s and was twice Prime Minister (1944, 1963). Athens daily ''[[Kathimerini]]'' quoted a voter during the campaign as saying: "We Greeks like to know where our leaders come from. We feel we know these families as well as we know our own."{{citation needed|date=January 2015}}
+
+==Campaign==
+In January New Democracy was leading PASOK in opinion polls by 7%. But Papandreou's election to the party leadership allowed PASOK to regain ground. During February Papandreou campaigned on "the need for change" in Greece, hoping to neutralise the strong sentiment for a change of government. By late February New Democracy's lead in the opinion polls had been cut to 3%.
+
+The [[Athens]] daily ''Kathemerini'' commented: "Now, two weeks before the elections, all opinion polls show PASOK 3 to 4.5 percentage points behind ND. This raises the question of whether PASOK can snatch victory away from ND. The fact is that much is unclear. For example, although PASOK has little support, its leader has a good image in public opinion polls."
+
+The electoral campaign concluded on in the traditional manner, with huge televised mass rallies in the centre of [[Athens]] by each of the major parties. On the evening of 4 March Karamanlis addressed an estimated 200,000 at the ND's concluding rally. PASOK claimed that twice that number attended their rally on 6 March, but these numbers cannot be independently verified. At the ND rally, Karamanlis said that PASOK had been in power too long and had grown lazy and corrupt. At the PASOK rally, Papandreou evoked the memory of his father but said that he would lead a government dedicated to reform and change, as well as action against corruption.
+
+Since publication of opinion polls is banned in the last two weeks of Greek election campaigns, it was not possible to predict the outcome of the election, except to say that ND appeared to have been leading when the last polls were published, and that most commentators expected the result in terms of votes to be close. Greek electoral law ensures, through a complex algorithm of parliamentary seat redistribution, that a party polling a plurality of the vote (that is, more than any other party but also more than 40%) is practically guaranteed a majority in Parliament.
+
+A "threshold" of 3% of the total popular vote is also required by law for a party to be eligible for representation in Parliament.  This provision kept all but the four top-polling parties from securing parliamentary seats.
+
+==Opinion polls==
+{{main|Opinion polling for the 2004 Greek parliamentary election}}
+
+==Results==
+[[File:2004 Greek legislative election - Municipal Units Results.png|thumb|Results, showing the winning party in each municipal unit.
+{{legend|{{party color|New Democracy (Greece)}}|[[New Democracy (Greece)|ND]] (711)}}
+{{legend|{{party color|PASOK}}|[[PASOK]] (311)}}
+{{legend|{{party color|Communist Party of Greece}}|[[Communist Party of Greece|KKE]] (2)}}]]
+The result of the election was not as close as observers expected. It appears that ND regained its earlier lead over PASOK in the two weeks after the last opinion polls, and that the election of George Papandreou as PASOK leader was not sufficient to overcome the desire of the electorate for a change after a long period of PASOK rule.
+
+{{Election results
+|image=[[File:Greek legislative election 2004.svg]]
+|party1=[[New Democracy (Greece)|New Democracy]]|votes1=3360424|seats1=165|sc1=+40
+|party2=[[PASOK]]|votes2=3003988|seats2=117|sc2=–41
+|party3=[[Communist Party of Greece]]|votes3=436818|seats3=12|sc3=+1
+|party4=[[Syriza]]|votes4=241714|seats4=6|sc4=0
+|party5=[[Popular Orthodox Rally]]|votes5=162492|seats5=0|sc5=New
+|party6=[[Democratic Social Movement]]|votes6=132933|seats6=0|sc6=0
+|party7=[[Union of Centrists]]|votes7=19510|seats7=0|sc7=0
+|party8=[[Radical Left Front]]|votes8=11285|seats8=0|sc8=0
+|party9=[[Communist Party of Greece (Marxist–Leninist)]]|votes9=10864|seats9=0|sc9=0
+|party10={{ill|Anti-Capitalist Coalition|el|Αντικαπιταλιστική Συμμαχία}}|votes10=8320|seats10=0|sc10=New
+|party11=[[Hellenic Front]]|votes11=6762|seats11=0|sc11=New
+|party12=[[Marxist–Leninist Communist Party of Greece]]|votes12=4765|seats12=0|sc12=New
+|party13=[[Fighting Socialist Party of Greece]]|votes13=3175|seats13=0|sc13=0
+|party14=[[Liberal Party (Greece, modern)|Liberal Party]]|votes14=2619|seats14=0|sc14=0
+|party15=[[Organization for the Reconstruction of the Communist Party of Greece|Organization for the Reconstruction of the KKE]]|votes15=2097|seats15=0|sc15=0
+|party16={{ill|Christopistía|el|Χριστοπιστία}}|votes16=3|seats16=0|sc16=0
+|party17=Independents|votes17=605|seats17=0|sc17=0
+|invalid=166816
+|total_sc=0
+|electorate=9886807
+|source=Nohlen & Stöver
+}}
+
+==References==
+{{reflist}}
+
+{{Greek elections}}
+
+[[Category:Parliamentary elections in Greece]]
+[[Category:2004 in Greek politics|Parliamentary]]
+[[Category:March 2004 elections in Europe|Greece]]
+[[Category:2004 elections in Greece|Parliamentary]]
+[[Category:March 2004 in Greece|Parliamentary]]

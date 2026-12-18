@@ -1,0 +1,208 @@
+{{short description|none}}
+{{good article}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = 1985 Greek parliamentary election
+| previous_year = 1985
+| next_election = November 1989 Greek parliamentary election
+| next_year = Nov&nbsp;1989
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 18 June 1989
+| registered = 8,302,412
+| turnout = 80.33% ({{increase}} 0.14[[Percentage point|pp]])
+| image_size = 130x130px
+
+| image1 = Mitsotakis 1992.jpg
+| leader1 = [[Konstantinos Mitsotakis]]
+| party1 = New Democracy (Greece)
+| last_election1 = 40.84%, 126 seats
+| seats1 = '''145'''
+| seat_change1 = {{increase}} 19
+| popular_vote1 = '''2,887,488'''
+| percentage1 = '''44.28%'''
+| swing1 = {{increase}}3.44 [[Percentage point|pp]]
+
+| image2 = Andreas Papandreou.jpg
+| leader2 = [[Andreas Papandreou]]
+| party2 = PASOK
+| last_election2 = {{nowrap|45.82%, 161 seats}}
+| seats2 = 125
+| seat_change2 = {{decrease}} 36
+| popular_vote2 = 2,551,518
+| percentage2 = 39.13%
+| swing2 = {{decrease}}6.69 [[Percentage point|pp]]
+
+| image3 = Charilaos Florakis.JPG
+| leader3 = [[Charilaos Florakis]]
+| party3 = Synaspismos
+| last_election3 = –
+| seats3 = 28
+| seat_change3 = ''New''
+| popular_vote3 = 855,944
+| percentage3 = 13.13%
+| swing3 = ''New''
+
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Andreas Papandreou]]
+| before_party = PASOK
+| after_election = [[Tzannis Tzannetakis]]
+| after_party = New Democracy (Greece)
+}}
+
+Parliamentary elections were held in Greece on 18 June 1989.{{sfn|Nohlen|Stöver|2010|p=830}} The liberal-conservative [[New Democracy (Greece)|New Democracy]] party of [[Konstantinos Mitsotakis]], supported by leftist parties under [[Synaspismos]] headed by [[Charilaos Florakis]], defeated the ruling [[PASOK]] party of [[Andreas Papandreou]]. 
+
+The elections took place in a tense and [[political polarization|polarized atmosphere]], amplified by both sides. New Democracy and Leftist parties under [[Synaspismos]] campaigned on accusations of corruption against PASOK amid a series of growing scandals, most notably the [[Koskotas scandal|Koskotas]] and [[Yugoslav corn scandal|Yugoslav corn]] affairs. In response, Papandreou introduced laws aimed at stalling the investigations and used the [[state monopoly]] over [[mass media]] to contain the scandals. Moreover, he changed [[Elections in Greece|the electoral law]] shortly before the elections, a move designed to prevent New Democracy from securing an absolute majority. On election day, multiple election irregularities by the state were reported.
+
+New Democracy secured a 5% lead in the popular vote, but the newly revised electoral law prevented it from forming a government. The second party, PASOK also failed to form a government because the other Leftist parties refused to provide support. The stalemate was broken with the unexpected agreement between New Democracy and Synaspismos to form a short-term government with a limited [[Mandate (politics)|mandate]] of "[[Catharsis|katharsis]]", a thorough investigation of PASOK's corruption. [[Tzannis Tzannetakis]] was chosen as a compromise to lead {{ill|the coalition government|el|Κυβέρνηση_Τζαννή_Τζαννετάκη_1989}} and it was dissolved after the indictment of Papandreou and four of his ministers in connection with the Koskotas scandal on 7 October. This marked the first and, as of 2025, the only occasion when the [[Communist Party of Greece]] (as part of Synaspismos) joined a governing coalition.
+
+==Background==
+{{main|Koskotas scandal}}
+[[George Koskotas]] began working at the Bank of Crete in 1979 and quickly accumulated wealth by falsifying bank records. By 1985, he had purchased the bank and used it to build a growing media empire. His rise drew scrutiny, as investigations into rapid media ownership changes in the mid-1980s raised suspicions among publishers and the judiciary. To evade prosecution, he fled to the United States, where he was arrested on unrelated fraud charges. From prison, Koskotas claimed that more than US$200 million{{Cref2|i|1}} missing from his bank had been [[embezzled]] with the help of several government ministers and even Papandreou. In exchange, he had used his media outlets to support Papandreou's [[socialist]] party ([[PASOK]]), even acquiring conservative newspapers once critical of Papandreou.{{sfn|Afentouli|2003|p=178}}{{sfn|Koutsoukis|2006|p=132}} The allegations sparked international attention and political turmoil.{{sfn|Close|2014|p=158}} 
+
+Several months after the arrest of Koskotas, six ministers (including [[Costas Simitis]]{{sfn|Featherstone|Papadimitriou|2015|p=97}}) resigned in protest of the corruption among the most senior members of PASOK.{{sfn|Close|2014|p=158}} There were demands for a [[vote of no confidence]] against the government, which Papandreou defeated in December 1988 and another one in March 1989.{{sfn|New York Times Mar.|1989}} Still, three members of PASOK voted against the party line, however, Papandreou responded by removing them from PASOK, including [[Antonis Tritsis]], who was a founding member of PASOK.{{sfn|Dobratz|Whitfield|1992|p=170}} 
+
+Despite the rising public frustration with the state of affairs, Papandreou abused his position to stay in power since he had successfully [[1985 Greek constitutional crisis|removed constitutional restraints in 1985]]. Notable actions include but are not limited to the following:
+* Papandreou changed the [[electoral law]] shortly before the elections, a move designed to prevent New Democracy from securing an absolute majority.{{Cref2|ii}}{{sfn|Magone|2003|p=172}}{{sfn|Gallant|2016|p=293}}{{sfn|Clogg|2013|p=196}}
+* [[Spoils system|Bestowing public appointments]] to about 90,000 people to gain additional votes six months before the 1989 elections;{{sfn|Close|2014|p=159}} [[Synaspismos]] political party decried this as a "recruitment orgy."{{sfn|Featherstone|1990|p=112}} Papandreou's blatant patronage reached the point of giving in one of his rallies a public command to the Minister of Finance [[Dimitris Tsovolas]] to "give it all [to them]" ({{langx|el|Τσοβόλα δώσ'τα όλα}}) and the crowd chanted these back.{{sfn|Pappas|2019|p=247}}{{sfn|Siani-Davies|2017|p=35}} 
+* Judicial independence was damaged when Papandreou passed a law via emergency procedures—despite massive backlash from lawyers, judges, and clerks—to prevent the judicial investigation of the Koskotas scandal from advancing to Athens Appeals Court.{{sfn|Magalhaes|Guarnieri|Kaminis|2006|p=185}}
+
+==Campaign==
+
+The election campaigns were conducted under a polarized atmosphere with inflammatory allegations and vitriolic personal attacks, even between the two leaders of the dominant political parties.{{sfn|Featherstone|1990|p=109}} PASOK's programme avoided mentioning the Koskota scandal and instead emphasized economic modernization with slogans, "For Victory and New Progress", and "PASOK is here: certainty for the present, hope for the future."{{sfn|Featherstone|1990|p=106}} New Democracy's campaign strategy was based on [[Economic liberalization|liberalization of the market]], i.e., "free the competitive forces of the market" from the overreaching state, but also criticized PASOK about the scandals with the slogan, "We deserve a better Greece."{{sfn|Featherstone|1990|p=107}} 
+
+On 2 June, [[Avriani]], a tabloid newspaper supporting PASOK, published a transcript of a conversation between Mitsotakis and an unidentified mistress that was supposedly being taped and also claimed to possess '[[pornographic]]' photographs of Mitsotakis but never published them.{{sfn|Featherstone|1990|p=109}} This was in response to the publication of nude photos of sunbathing [[Dimitra Liani]], Papandreou's then-mistress.{{sfn|Featherstone|1990|p=109}} The rhetorical confrontation between the two leaders in the campaigns was personal; Papandreou implied that Mitsotakis was a [[Nazi]] collaborator during [[Axis occupation of Greece|World War II]] and talked about Mitsotakis' "treachery" against his father's government during the constitutional crisis of [[Iouliana]] during the 1965–1967 period.{{sfn|Featherstone|1990|p=110}} On the other side, Mitsotakis, invoking the Koskotas scandal, talked of Papandreou's "little corrupt team that has looted Greece" and that PASOK was led by "a bunch of thieves."{{sfn|Featherstone|1990|p=110}} Papandreou's defense was that the scandal was created and used against him: "The Americans and the Right together with the crook Koskotas are conspiring to otherthrow socialism in Greece."{{sfn|Featherstone|1990|p=110}} 
+
+Despite the friction between the two sides in the newspapers, PASOK had the advantage of being the governing party, having control of the state apparatus that provided radio and television services, which became an unconcealed component of PASOK's propaganda.{{sfn|Clive|1990|p=116}}{{sfn|Featherstone|1990|p=112}} For example, state television programs, including from two foreign cable networks, were interrupted to display Papandreou's final speech at his mass rally in Athens, but no such opportunity was presented for other political leaders.{{sfn|Featherstone|1990|p=112}}
+
+Weeks before the elections, various terrorist groups advocated to the public to spoil their ballots and used bombs against public buildings, including those of [[Ministry of Health (Greece)|Ministry of Health]] and the [[Ministry of Justice (Greece)|Ministry of Justice]].{{sfn|Featherstone|Verney|1990|pp=99–100}}
+
+== Electoral system ==
+{{further|Elections in Greece}}
+Since the establishment of the [[Third Hellenic Republic]], Greece conducted parliamentary elections under successive iterations of a system known as "reinforced [[proportional representation]]", which was engineered to produce stable single-party majorities in the 300-seat [[Hellenic Parliament]].{{sfn|Dimitras|1985|p=261}}{{sfn|Featherstone|1987|pp=38–42}} Prior the June 1989 election, Papandreou further changed the electoral law (Law 1847/1989) to proportional representation making more difficult to secure parliamentary majority.{{sfn|Featherstone|1990|pp=102–103}} Specifically, of the 300 parliamentary seats, 288 were filled through elections held in [[List of parliamentary constituencies of Greece|56 constituencies]]. Five constituencies elected a single representative, while the remaining districts returned between two and 32 members each. Seat allocation occurred in two stages. In the first stage, seats were distributed within each constituency using an [[electoral quota]] calculated according to the "plus one" rule, whereby the number of valid votes cast was divided by the number of seats plus one. In the second stage, any remaining seats were allocated across 13 larger constituencies, which corresponded to [[Regional units of Greece|Greece's 13 regional authorities]]. At this stage, the electoral quota was calculated by dividing the total number of valid votes remaining after the first distribution within each major constituency by the number of unallocated seats, this time without applying the "plus one" rule.{{sfn|Dinas|2020|p=207}}
+
+==Results==
+{{Politics of Greece}}{{Andreas Papandreou sidebar}}
+Irregularities in vote handling and counting were reported on election day. [[Antonis Tritsis]], a PASOK defector and leader of [[Greek Radical Movement]], accused the state officials of not sending his party ballots to many polling stations. Mitsotakis also accused the government of failing to send the election officials to their appointed polling stations or of delaying the opening. Both New Democracy and Synaspismos were irritated by the refusal of the [[Ministry of the Interior (Greece)|Ministry of Interior]] to release the official vote count, which was released a week later.{{sfn|Featherstone|1990|p=113}}
+
+PASOK's electoral percentage dropped to 38%, down from 48% in 1981, primarily due to the fallout from the Koskotas scandal.{{sfn|Dobratz|Whitfield|1992|pp=167–180}} Although Mitsotakis' New Democracy party secured 43%, it was insufficient to form a government, as Papandreou's last-minute change of the electoral law required a party to win 50% of the vote to govern alone. Mitsotakis made an offer to [[Charilaos Florakis]], head of Synaspismos, but it was rejected. Papandreou had designed the electoral law so that PASOK, even if it came in second, could form a government with the backing of other leftist parties, but his offer to Florakis was also rejected.{{sfn|Clive|1990|pp=115–116}}
+
+{{Election results
+|image=[[File:Greek legislative election 1989 June.svg]]
+|party1=[[New Democracy (Greece)|New Democracy]]|votes1=2887488|seats1=145|sc1=19
+|party2=[[Panhellenic Socialist Movement]]|votes2=2551518|seats2=125|sc2=–36
+|party3=[[Coalition of the Left and Progress]]|votes3=855944|seats3=28|sc3=New
+|party4=[[Democratic Renewal]]|votes4=65614|seats4=1|sc4=New
+|party5=[[Trust (Greek political party)|Trust]]|votes5=25099|seats5=1|sc5=New
+|party6=National Party–[[National Political Union (1984)|National Political Union]]|votes6=21149|seats6=0|sc6=0
+|party7=[[Renewing Communist Ecological Left|KKE Interior – Renewing Left]]|votes7=18159|seats7=0|sc7=New
+|party8=[[Greek Socialist Party]]|votes8=13863|seats8=0|sc8=New
+|party9=[[Christian Democracy (Greece)|Christian Democracy]]|votes9=11450|seats9=0|sc9=New
+|party10=[[Fate (political party)|Fate]]|votes10=9064|seats10=0|sc10=New
+|party11=[[Liberal Party (Greece, modern)|Liberal Party]]|votes11=9001|seats11=0|sc11=0
+|party12=Ecologist Movement – Political Renewal|votes12=8182|seats12=0|sc12=New
+|party13=[[Union of the Democratic Centre (Greece)|Union of the Democratic Centre]]|votes13=7770|seats13=0|sc13=New
+|party14=Alternative Anti-Capitalist Cohesion|votes14=6185|seats14=0|sc14=New
+|party15=Direct Democracy|votes15=5939|seats15=0|sc15=New
+|party16=[[Greek Radical Movement]]|votes16=4162|seats16=0|sc16=New
+|party17=Greek Orthodox Movement for Salvation|votes17=3756|seats17=0|sc17=New
+|party18=[[Communist Party of Greece (Marxist–Leninist)]]|votes18=3350|seats18=0|sc18=New
+|party19=[[Revolutionary Communist Movement of Greece]]|votes19=2709|seats19=0|sc19=0
+|party20=[[Fighting Socialist Party of Greece]]|votes20=2317|seats20=0|sc20=0
+|party21=Self-Governed Movement of Labour Politics|votes21=1912|seats21=0|sc21=New
+|party22=[[Marxist–Leninist Communist Party of Greece]]|votes22=1636|seats22=0|sc22=New
+|party23=Labour Anti-Imperialistic Movement|votes23=1432|seats23=0|sc23=New
+|party24=Olympic Party|votes24=1229|seats24=0|sc24=New
+|party25=[[Organization for the Reconstruction of the Communist Party of Greece|Organization for the Reconstruction of the KKE]]|votes25=873|seats25=0|sc25=New
+|party26=Panhellenic Ecological Movement|votes26=403|seats26=0|sc26=New
+|party27=Independent Personalities|votes27=113|seats27=0|sc27=New
+|party28=Integrated Social Union|votes28=65|seats28=0|sc28=New
+|party29=Independent Movement of Democratic Refresh|votes29=54|seats29=0|sc29=New
+|party30=Collaboration Alliance of Independent Candidate MPs|votes30=28|seats30=0|sc30=New
+|party31=Panhellenic Uncommitted Party of Equality|votes31=26|seats31=0|sc31=New
+|party32=Federal Democratic Party of Greece|votes32=25|seats32=0|sc32=New
+|party33=Party of Humanism and Peace|votes33=15|seats33=0|sc33=New
+|party34=Independent Radical Spring Renewal|votes34=10|seats34=0|sc34=New
+|party35=Independent Social Democratic Revival|votes35=10|seats35=0|sc35=New
+|party36=Olympic Democracy|votes36=2|seats36=0|sc36=0
+|party37=Independents|votes37=659|seats37=0|sc37=0
+|invalid=148017
+|total_sc=0
+|electorate=8302412
+|source= Nohlen & Stöver{{sfn|Nohlen|Stöver|2010|p=830}}
+}}
+
+==Aftermath==
+
+The failure of the two major parties to secure enough support to form a government led to a [[hung parliament]]. The impasse was resolved when Florakis announced "a broadly based consensus government under a neutral prime minister" on 27 June 1989. Mitsotakis agreed to step down and [[Tzannis Tzannetakis]] served as prime minister for {{ill|the coalition government|el|Κυβέρνηση Τζαννή Τζαννετάκη 1989}}, marking a historic compromise.{{sfn|Clive|1990|p=116–117}} Despite their opposing ideologies and their division during the [[Greek Civil War]] both sides sought a "katharsis", a thorough investigation into PASOK's corruption.{{sfn|Koliopoulos|Veremis|2009|p=170}}{{sfn|Close|2014|p=159}}{{sfn|Clogg|2013|p=197}} This decision carried significant weight, as failing to bring charges against Papandreou under this coalition would prevent any future government from doing so according to the Greek constitution.{{sfn|Pirounakis|1997|p=256}}{{sfn|Fouskas|1997|p=72}} The participation of Synaspismos in the government also marked the end of the militarized politics of the past, since there was no reaction from the military. Papandreou denounced the collaborative government as "unholy and unprincipled",{{sfn|Clive|1990|p=117}} and he ordered his ministers not to cooperate in the handover of power, and official documents and state treaties went missing.{{sfn|Kaplan|1994|p=277}}
+
+The coalition government indicted Papandreou and four of his ministers on 28 September 1989, after which it was dissolved and new elections took place in [[November 1989 Greek parliamentary election|November 1989]].{{sfn|Koliopoulos|Veremis|2009|p=170}}
+Moreover, to avoid political exploitation from any future omnipotent prime minister, it dismantled some of the state's surveillance infrastructure and granted the first private television [[broadcast license]] to publishers critical to PASOK as a counterbalance to state media.{{sfn|Papathanassopoulos|1990|p=394}}{{sfn|Samatas|1993|p=47}}
+
+==Notes==
+{{Cnote2 Begin|liststyle=lower-roman}}
+{{Cnote2|i|n=2|The size of the money embezzled was unprecedented, as a diplomat based in Athens described it: "A quarter to a third of a billion dollars in a country whose legal economy is only about $42 billion, [...] this thing is [[Drexel Burnham Lambert|Drexel [Burnham] Lambert]], [[Ivan Boesky]] and [[Billy Sol Estes]] rolled into one."{{sfn|Insight Magazine Mar.|1989}} }}
+{{Cnote2|ii| While it is frequent in Greek history for the governing party to change the electoral law for its purposes, Papandreou's electoral law change in 1989 was unique as it personally benefited him to avoid an indictment for the Koskotas scandal and be sentenced to life in prison if convicted.{{sfn|New York Times Jan.|1992}} }}
+{{Cnote2 End}}
+
+==References==
+{{reflist}}
+
+==Sources==
+===Books===
+{{refbegin|indent=yes}}
+* {{Cite book |editor-last1=Bellou |editor-first1= Fotini |editor-last2=Couloumbis|editor-first2=Theodore A. |editor-last3=Kariotis|editor-first3=Theodore C. | title= Greece in the twentieth century | date = 2003 | publisher =Routledge |location = London & New York |language=en | isbn = 9780203045893| url= https://books.google.com/books?id=VAhSDS3w9s4C}}
+** {{harvc | last = Afentouli |first = Ino | in = Bellou | in2 = Couloumbis | in3 = Kariotis | c = The Greek media landscape | pages = 170–182 | year = 2003 }}
+* {{Cite book |last=Clogg |first= Richard | author-link=Richard Clogg | title= A Concise History of Greece | date = 2013 | publisher =Cambridge University Press |location = Cambridge |language=en | isbn = 9781107656444| url=https://books.google.com/books?id=M492AgAAQBAJ }}
+* {{Cite book |last=Close |first= David H. | title= Greece since 1945: Politics, Economy and Society | date = 2014 | publisher =Taylor & Francis |language=en |location = London & New York| isbn = 9781317880011| url=https://books.google.com/books?id=4kugBAAAQBAJ }}
+* {{Cite book |editor-last1=Featherstone |editor-first1=Kevin| editor-last2=Sotiropoulos |editor-first2=Dimitri A. | author1-mask= 6 |title=The Oxford Handbook of Modern Greek Politics |date=2020 |publisher=Oxford University Press |location=Oxford |language=en|isbn=978-0198825104| url=https://books.google.com/books?id=TZr9DwAAQBAJ}}
+** {{harvc | last = Dinas|first = Eias | in = Featherstone |in2=Sotiropoulos | c = The Electoral System| pages = 203–218 | year =2020 }}
+* {{Cite book |editor-last1=Featherstone |editor-first1=Kevin| editor-last2=Katsoudas |editor-first2=Dimitrios K. |title=Political change in Greece: Before and after the colonels |date=1987 |publisher=Taylor & Francis|location = London & New York |language=en|isbn=9781000992144 |url=https://books.google.com/books?id=DR7QEAAAQBAJ}}
+** {{harvc | last = Featherstone| first = Kevin | in = Featherstone | in2 = Katsoudas | c = Elections and Voting Behavior | pages = 34–63 | year =1987}}
+* {{Cite book |last1=Featherstone |first1=Kevin| last2=Papadimitriou |first2=Dimitris | title=Prime Ministers in Greece, The Paradox of Power |date=2015 |publisher=Oxford University Press |location=Oxford|language=en|isbn=978-0198717171|url=https://books.google.com/books?id=lO6kCQAAQBAJ}}
+* {{Cite book | last=Gallant|first= Thomas W.|author-link=Thomas Gallant (historian)|title=Modern Greece: From the war of independence to the present|date=2016 |publisher=Bloomsbury Publishing | location = London |language=en |isbn=9781350014510 |url=https://books.google.com/books?id=eXWbzwEACAAJ}}
+* {{Cite book | editor-last=Garrard|editor-first=James |editor-last2=Newell|editor-first2=John|title=Scandals in past and contemporary politics|date=2006 |publisher=Manchester University Press | location = Manchester |language=en |isbn=9780719065514 |url=https://books.google.com/books?id=nDksFA0DYVAC}}
+** {{harvc | last = Koutsoukis |first = Kleomenis S. | in = Garrard | in2 = Newell | c = Political scandals and crisis management in Greece, 1821-2001| pages = 123–136 | year =2006 }}
+* {{Cite book | editor-last1=Gunther|editor-first1=Richard |editor-last2=Diamandouros|editor-first2=Nikiforos|editor-link2=Nikiforos Diamandouros|editor-last3=Sotiropoulos|editor-first3=Dimitri|title=Democracy and the state in the new southern Europe|date=2006 |publisher=Oxford University Press | location = Oxford|language=en|isbn=9780191513961|url=https://books.google.com/books?id=GQVREAAAQBAJ}}
+** {{harvc | last = Magalhaes |first = Pedro C. | last2 = Guarnieri | first2 = Carlo | last3 = Kaminis | first3 = Yorgos | in = Gunther | in2 = Diamandouros | in3= Sotiropoulos | c = Democratic consolidation, judicial reform, and the judicialization of politics in Southern Europe | pages = 138–196 | year = 2006 }}
+* {{Cite book |last= Kaplan |first= Robert D. | title= Balkan Ghosts, A Journey Through History | date = 1994 | publisher =Vintage Books |location = London |language=en | isbn =  0679749810| url= https://books.google.com/books?id=qRJqbvaC3x8C }}
+* {{Cite book |last1=Koliopoulos|first1=John S. |author-link1=John S. Koliopoulos|last2=Veremis| first2=Thanos M. |author-link2= :el: Θάνος Βερέμης |title=Modern Greece A History Since 1821 |date=2009 |publisher=Wiley-Blackwell|location=Oxford|language=en|isbn=9781444314830|url=https://books.google.com/books?id=qumwwKbI0TQC}}
+* {{Cite book |editor-last=Lodge|editor-first=Juliet |title=The 1989 Election of the European Parliament |date=1990 |publisher=Palgrave Macmillan|location=New York |language=en |isbn=9781349108930| url=https://www.google.com/books/edition/The_1989_Election_of_the_European_Parlia/TDWuCwAAQBAJ?hl=en&gbpv=0}}
+** {{harvc | last = Featherstone |first = Kevin | last2 = Verney| first2 = Susannah | in = Lodge | c = Greece| pages = 90–106 | year = 1990 }}
+* {{Cite book |last= Magone |first=José|title= The Politics of Southern Europe Integration Into the European Union |date=2003 |publisher=ABC-CLIO |location=Santa Barbara |language=en|isbn=9780313051678|url = https://books.google.com/books?id=ElDeEAAAQBAJ}}
+* {{cite book | editor-last1 = Nohlen | editor-first1 = Dieter |editor-link1 = Dieter Nohlen | editor-last2 = Stöver | editor-first2 = Philip | title = Elections in Europe: A data handbook | year = 2010 | publisher = Nomos | location = Baden-Baden | isbn = 978-3-8329-5609-7}}
+* {{Cite book | last=Pappas |first=Takis S. |title=Populism and liberal democracy: A comparative and theoretical analysis |date=2019 |publisher=Oxford University Press|location = Oxford|language=en|isbn=9780192574893|url=https://books.google.com/books?id=nTGPDwAAQBAJ}}
+* {{Cite book | last=Pirounakis |first=Nicholas |title=The Greek Economy Past, Present and Future|date=1997 |publisher=Palgrave Macmillan |location=London|language=en|isbn=978-0333654224|url=https://books.google.com/books?id=pLODDAAAQBAJ}}
+* {{Cite book |editor-last= Sassoon |editor-first= Donald | title= Looking left: European socialism after the Cold War | date = 1997 | publisher =I.B. Taurus |location = London |language=en | isbn = 1860641792| url= https://cir.nii.ac.jp/crid/1130000796123363200}}
+** {{harvc | last = Fouskas |first = Vassilis | in = Sassoon | c = The Left and the crisis of the Third Hellenic Republic, 1989-97 | pages = 64–87 | year = 1997 }}
+* {{Cite book | last=Siani-Davies |first=Peter|title=Crisis in Greece |date=2017 |publisher=Oxford University Press|location = Oxford|language=en|isbn=9780190911539|url=https://books.google.com/books?id=pWlNDwAAQBAJ}}
+{{refend}}
+
+===Journals===
+{{refbegin}}
+* {{cite journal| last =Clive| first= Nigel | journal=Government and Opposition|volume=25 |issue=1|pages=115–122 |date=1990 |title= The Dilemmas of Democracy in Greece | doi= 10.1111/j.1477-7053.1990.tb00750.x|url= https://www.jstor.org/stable/44482490 |jstor=44482490|url-access=subscription}}
+* {{Cite journal |last=Dimitras |first=Panayote Elias |date=1985 |title=The Greek parliamentary election of 1985 |url=https://www.sciencedirect.com/science/article/abs/pii/0261379485900198 |journal=Electoral Studies |volume=4 |issue=3 |pages=261–265 |doi=10.1016/0261-3794(85)90019-8 |issn=0261-3794|url-access=subscription }}
+* {{cite journal| last1 =Dobratz| first1= Betty A. |last2=Whitfield|first2=Stefanie |journal=European Sociological Review |volume=8 |issue=2|pages=167–180 |date=1992 |title= Does Scandal Influence Voters' Party Preference? The Case of Greece during the Papandreou Era |url= https://doi.org/10.1093/oxfordjournals.esr.a036630|doi=10.1093/oxfordjournals.esr.a036630 |jstor=522295|url-access=subscription }}
+* {{cite journal| last=Featherstone |first =Kevin | journal=West European Politics |volume=13|issue=1 |pages=101–115 |date=1990 |title=The 'party‐state' in Greece and the fall of Papandreou |url = https://doi.org/10.1080/01402389008424782 | doi = 10.1080/01402389008424782|url-access=subscription }}
+* {{cite journal| last=Papathanassopoulos |first =Stylianos | journal=Media, Culture & Society |volume=12|issue=3 |pages=387–397 |date=1990 |title=Broadcasting, politics and the state in Socialist Greece |url = https://doi.org/10.1177/016344390012003007 | doi = 10.1177/016344390012003007|url-access=subscription }}
+* {{cite journal| last=Samatas |first = Minas | journal=Journal of the Hellenic Diaspora |volume=19|issue=1 |pages=31–70 |date=1993 |title=The Populist Phase of an Underdeveloped Surveillance Society: Political Surveillance in Post-Dictatorial Greece |url = https://www.researchgate.net/publication/317837964}}
+{{refend}}
+
+===Newspapers===
+{{refbegin}}
+* {{cite news |date=14 March 1989|title=Papandreou Survives No-Confidence Motion|newspaper= The New York Times | url=https://www.nytimes.com/1989/03/14/world/papandreou-survives-no-confidence-motion.html | ref = {{harvid|New York Times Mar.|1989}} }}
+* {{cite news |author=Marlise Simons|title=Greek ex-premier not guilty in bank scandal|newspaper = The New York Times|date=17 January 1992 |url=https://www.nytimes.com/1992/01/17/world/greek-ex-premier-not-guilty-in-bank-scandal.html | ref = {{harvid|New York Times Jan.|1992}} }}
+* {{cite news | title =Awash in Scandal, Greece Wrestles its Political Furies| author = Stephen Brookes | location = Athens | publisher =  Insight Magazine | date = 6 March 1989 | url = http://www.stephenbrookes.com/international/2008/1/9/awash-in-scandal-greece-wrestles-its-political-furies.html | ref = {{harvid|Insight Magazine Mar.|1989}} }}
+{{refend}}
+
+{{Greek elections}}
+
+[[Category:1989 elections in Europe|Greece]]
+[[Category:Parliamentary elections in Greece|1989 06]]
+[[Category:1989 elections in Greece|Parliamentary]]
+[[Category:1980s in Greek politics|1989 06]]
+[[Category:June 1989 in Europe|Greece]]
+[[Category:Andreas Papandreou|1989 06]]
+[[Category:Konstantinos Mitsotakis|1989 06]]

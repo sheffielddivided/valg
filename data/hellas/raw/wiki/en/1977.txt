@@ -1,0 +1,303 @@
+{{short description|none}}
+{{Use dmy dates|date=September 2020}}
+{{Infobox election
+| country = Greece
+| flag_year = old
+| type = parliamentary
+| previous_election = 1974 Greek parliamentary election
+| previous_year = 1974
+| next_election = 1981 Greek parliamentary election
+| next_year = 1981
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| election_date = 20 November 1977
+| registered = 6,403,738
+| turnout = 81.11% ({{increase}} 1.58[[Percentage point|pp]])
+| image_size = 130x130px
+
+| image1 = Bezoek premier Karamanlis van Griekenland Van Agt in gesprek met Karamanlis, Bestanddeelnr 929-6548 (cropped).jpg
+| leader1 = [[Konstantinos Karamanlis]]
+| party1 = New Democracy (Greece)
+| last_election1 = {{nowrap|54.37%, 220 seats}}
+| seats1 = '''171'''
+| seat_change1 = {{decrease}} 49
+| popular_vote1 = '''2,146,365'''
+| percentage1 = '''41.84%'''
+| swing1 = {{decrease}}12.53 [[Percentage point|pp]]
+
+| image2 = Andreas Papandreou.jpg
+| leader2 = [[Andreas Papandreou]]
+| party2 = PASOK
+| last_election2 = 13.58%, 12 seats
+| seats2 = 93
+| seat_change2 = {{increase}} 81
+| popular_vote2 = 1,300,025
+| percentage2 = 25.34%
+| swing2 = {{increase}}11.76 [[Percentage point|pp]]
+
+| image3 = Georgios Mavros MEP portrait.jpg
+| leader3 = [[Georgios Mavros]]
+| party3 = Union of the Democratic Centre (Greece)
+| last_election3 = 20.42%, 60 seats
+| seats3 = 16
+| seat_change3 = {{decrease}} 44
+| popular_vote3 = 612,782
+| percentage3 = 11.95%
+| swing3 = {{decrease}}8.47 [[Percentage point|pp]]
+
+| image4 = Charilaos_Florakis.JPG
+| leader4 = [[Charilaos Florakis]]
+| party4 = Communist Party of Greece
+| last_election4 = 9.47%, 8 seats
+| seats4 = 11
+| seat_change4 = {{increase}} 3
+| popular_vote4 = 480,272
+| percentage4 = 9.36%
+| swing4 = {{decrease}}0.11 [[Percentage point|pp]]
+
+| image5 = Stefanos Stefanopoulos 1965.jpg
+| leader5 = [[Stefanos Stefanopoulos]]
+| party5 = National Alignment 
+| last_election5 = –
+| seats5 = 5
+| seat_change5 = ''New''
+| popular_vote5 = 349,988	
+| percentage5 = 6.82%
+| swing5 = ''New''
+
+| image6 =
+| leader6 = [[Ilias Iliou]]
+| party6 = Progress and Left Forces Alliance
+| last_election6 = 
+| seats6 = 2
+| seat_change6 = 
+| popular_vote6 = 139,356
+| percentage6 = 2.72%
+| swing6 = 
+
+| image7 = Mitsotakis 1992.jpg
+| leader7 = [[Konstantinos Mitsotakis]]
+| party7 = Party of New Liberals
+| last_election7 = –
+| seats7 = 2
+| seat_change7 = ''New''
+| popular_vote7 = 55,494
+| percentage7 = 1.08%
+| swing7 = ''New''
+
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Konstantinos Karamanlis]]
+| before_party = New Democracy (Greece)
+| after_election = [[Konstantinos Karamanlis]]
+| after_party = New Democracy (Greece)
+}}
+
+Parliamentary elections were held in [[Greece]] on 20 November 1977.<ref name=NS>[[Dieter Nohlen]] & Philip Stöver (2010) ''Elections in Europe: A data handbook'', p830 {{ISBN|978-3-8329-5609-7}}</ref> After Prime Minister [[Konstantinos Karamanlis]] called for early elections, his [[New Democracy (Greece)|New Democracy]] party lost a large number of seats, yet still retain an absolute majority in the Parliament.<ref>{{Cite journal |last=Clogg |first=Richard |date=1978 |title=European elections—Greece |url=https://www.tandfonline.com/doi/abs/10.1080/01402387808424203 |journal=West European Politics |volume=1 |issue=2 |doi=10.1080/01402387808424203 |issn=0140-2382|url-access=subscription }}</ref> The big surprise was the success of [[PASOK]], whose socialistic rhetoric remained radical. Because of PASOK's success, the Centrists ([[Union of the Democratic Centre (Greece)|Union of the Democratic Centre]], EDIK, former [[Center Union - New Forces]]) led again by Georgios Mavros) lost half of their power. As a result, [[Andreas Papandreou]], PASOK's leader, became a prominent figure in Greek politics. The Communists ([[Communist Party of Greece]]) and the Nationalists ([[National Alignment]]) managed to amplify their support.
+
+Future [[Prime Minister of Greece]], [[Antonis Samaras]] first won a seat in parliament at this election.
+
+==Results==
+{{Election results
+|image=[[File:1977 parl.svg]]
+|party1=[[New Democracy (Greece)|New Democracy]]|votes1=2146365|seats1=171|sc1=−49
+|party2=[[PASOK|Panhellenic Socialist Movement]]|votes2=1300025|seats2=93|sc2=+81
+|party3=[[Union of the Democratic Centre (Greece)|Union of the Democratic Centre]]|votes3=612786|seats3=16|sc3=+16
+|party4=[[Communist Party of Greece]]|votes4=480272|seats4=11|sc4=–
+|party5=[[National Alignment]]|votes5=349988|seats5=5|sc5=New
+|party6=[[Progress and Left Forces Alliance]]|votes6=139356|seats6=2|sc6=–
+|party7=[[Party of New Liberals]]|votes7=55494|seats7=2|sc7=New
+|party8=[[Revolutionary Communist Movement of Greece|Revolutionary Communist Movement]]|votes8=11895|seats8=0|sc8=0
+|party9=Popular Democratic Unity|votes9=8839|seats9=0|sc9=New
+|party10=[[Workers Revolutionary Party (Greece)|International Workers' Union – Trotskyists]]|votes10=1032|seats10=0|sc10=New
+|party11=Hellenic Christian-Social Union|votes11=777|seats11=0|sc11=New
+|party12=Communist Organisation "Fighter"|votes12=321|seats12=0|sc12=New
+|party13=Labour-Agricultural Party of Greece|votes13=170|seats13=0|sc13=New
+|party14=Farmer Smoke-Producers Party|votes14=84|seats14=0|sc14=New
+|party15=Olympic Democracy|votes15=19|seats15=0|sc15=New
+|party16=Independents|votes16=22348|seats16=0|sc16=New
+|invalid=64120
+|total_sc=0
+|electorate=6403738
+|source=Nohlen & Stöver
+}}
+
+<br><br><br>
+===By constituency===
+{| class="wikitable sortable"  style="text-align:center"
+!! rowspan="2" style="width:120px"|Constituency!! colspan="2"|ND!! colspan="2"|PASOK!! colspan="2"|EDIK{{efn|Compared to EK-ND and DEK}}!! colspan="2"|KKE!! colspan="2"|EP{{efn|Compared to EDE}}!! colspan="2"|Alliance{{efn|Compared to EA}}
+|-
+!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±
+|-
+| align="left"| Achaea || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''40.00'''||{{decrease}} 12.01 || 37.26||{{increase}} 12.45 || 5.67||{{decrease}} 8.62 || 8.14||''New'' || 6.46||{{increase}} 5.94 || 2.02||{{decrease}} 6.11
+|-
+| align="left"| Aetolia-Akarnania || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''49.24'''||{{decrease}} 10.64 || 26.16||{{increase}} 10.33 || 10.18||{{decrease}} 5.34 || 7.58||''New'' || 4.81||{{increase}} 3.36 || 1.25||{{decrease}} 5.77
+|-
+| align="left"| Argolis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.01'''||{{decrease}} 22.02 || 25.50||{{increase}} 9.87 || 10.40||{{decrease}} 2.51 || 3.45||''New'' || 12.40||{{increase}} 10.93 || 0.99||{{decrease}} 0.94
+|-
+| align="left"| Arkadia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''48.74'''||{{decrease}} 16.41 || 21.45||{{increase}} 12.03 || 12.21||{{decrease}} 9.72 || 5.03||''New'' || 11.20||{{increase}} 10.48 || 1.11||{{decrease}} 1.58
+|-
+| align="left"| Arta || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.32'''||{{decrease}} 25.38 || 27.91||{{increase}} 12.53 || 12.60||{{increase}} 0.74 || 6.86||''New'' || 12.06||{{increase}} 8.88 || 1.19||{{decrease}} 3.66
+|-
+| align="left"| Athens A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.83'''||{{decrease}} 11.19 || 22.58||{{increase}} 10.90 || 9.18||{{decrease}} 10.93 || 11.51||''New'' || 6.65||{{increase}} 5.44 || 6.00||{{decrease}} 6.73
+|-
+| align="left"| Athens B || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.14'''||{{decrease}} 10.44 || 27.58||{{increase}} 14.41 || 8.30||{{decrease}} 12.97 || 16.09||''New'' || 5.13||{{increase}} 4.20 || 5.18||{{decrease}} 12.64
+|-
+| align="left"| Attica || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.10'''||{{decrease}} 17.57 || 28.07||{{increase}} 16.13 || 11.09||{{decrease}} 6.19 || 7.62||''New'' || 5.48||{{increase}} 4.72 || 1.80||{{decrease}} 5.28
+|-
+| align="left"| Boeotia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.40'''||{{decrease}} 20.41 || 30.96||{{increase}} 15.39 || 11.99||{{decrease}} 3.42 || 7.37||''New'' || 7.98||{{increase}} 7.60 || 1.71||{{decrease}} 4.49
+|-
+| align="left"| Cephalonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.67'''||{{decrease}} 17.87 || 24.05||{{increase}} 16.30 || 9.76||{{decrease}} 12.42 || 13.06||''New'' || 11.32||''New'' || 2.12||{{decrease}} 10.00
+|-
+| align="left"| Chalkidiki || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''52.82'''||{{decrease}} 13.67 || 25.31||{{increase}} 13.21 || 10.70||{{decrease}} 5.76 || 4.16||''New'' || 4.31||{{increase}} 3.82 || 1.67||{{decrease}} 2.77
+|-
+| align="left"| Chania || 16.01||{{increase}} 0.75 || 23.44||{{increase}} 5.33 || 20.55||{{decrease}} 17.36 || 10.67||''New'' || 0.95||{{increase}} 0.09 || 1.98||{{decrease}} 7.52
+|-
+| align="left"| Chios || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''47.76'''||{{decrease}} 5.43 || 15.67||{{increase}} 4.78 || 27.03||{{decrease}} 2.25 || 5.40||''New'' || 2.01||{{increase}} 1.38 || 2.14||{{decrease}} 3.84
+|-
+| align="left"| Corfu || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.44'''||{{decrease}} 12.83 || 32.07||{{increase}} 9.58 || 7.65||{{decrease}} 11.01 || 10.03||''New'' || 9.96||{{increase}} 9.51 || 2.87||{{decrease}} 7.22
+|-
+| align="left"| Corinthia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''47.09'''||{{decrease}} 16.69 || 29.86||{{increase}} 11.90 || 9.73||{{decrease}} 4.69 || 3.88||''New'' || 6.16||{{increase}} 5.21 || 1.49||{{decrease}} 1.38
+|- 
+| align="left"| Cyclades || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''54.95'''||{{decrease}} 7.96 || 22.92||{{increase}} 12.48 || 12.61||{{decrease}} 11.20 || 3.45||''New'' || 3.04||{{increase}} 2.44 || 2.38||{{increase}} 0.37
+|-
+| align="left"| Dodecanese || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.32'''||{{decrease}} 4.03 || 27.71||{{increase}} 6.70 || 25.06||{{decrease}} 5.73 || 2.72||''New'' || 2.05||{{increase}} 1.61 || 1.15||{{decrease}} 1.24
+|-
+| align="left"| Drama || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.66'''||{{decrease}} 18.91 || 27.28||{{increase}} 9.40 || 7.25||{{decrease}} 8.42 || 3.60||''New'' || 10.23||{{increase}} 9.21 || 1.51||{{decrease}} 3.00
+|-
+| align="left"| Elis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.24'''||{{decrease}} 17.99 || 31.00||{{increase}} 16.22 || 18.11||{{decrease}} 9.70 || 3.70||''New'' || 10.61||{{increase}} 10.10 || 0.95||{{decrease}} 1.65
+|-
+| align="left"| Euboea || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.72'''||{{decrease}} 15.90 || 27.68||{{increase}} 13.49 || 13.08||{{decrease}} 8.83 || 5.28||''New'' || 5.64||{{increase}} 5.13 || 1.05||{{decrease}} 3.52
+|-
+| align="left"| Evros || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''54.73'''||{{decrease}} 9.24 || 21.76||{{increase}} 10.25 || 13.01||{{decrease}} 6.05 || 3.70||''New'' || 4.34||{{increase}} 3.07 || 1.70||{{decrease}} 2.45
+|-
+| align="left"| Evrytania || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.43'''||{{decrease}} 17.85 || 28.44||{{increase}} 15.30 || 13.67||{{decrease}} 7.07 || 3.05||''New'' || 6.75||''New'' || 0.55||{{decrease}} 1.29
+|-
+| align="left"| Florina || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''47.03'''||{{decrease}} 23.60 || 15.62||{{increase}} 9.65 || 19.17||{{increase}} 0.66 || 4.80||''New'' || 8.07||{{increase}} 7.25 || 0.93||{{decrease}} 3.11
+|-
+| align="left"| Grevena || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''32.44'''||{{decrease}} 26.87 || 18.09||{{increase}} 4.62 || 26.98||{{increase}} 5.58 || 8.05||''New'' || 10.32||{{increase}} 9.91 || 1.02||{{decrease}} 4.37
+|-
+| align="left"| Heraklion || 24.90||{{decrease}} 1.35 || style="background:{{party color|Panhellenic Socialist Movement}}; color:white;"| '''35.36'''||{{increase}} 7.56 || 25.09||{{decrease}} 13.65 || 7.23||''New'' || 0.72||{{increase}} 0.52 || 2.18||{{decrease}} 4.79
+|-
+| align="left"| Imathia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.34'''||{{decrease}} 11.58 || 30.62||{{increase}} 14.99 || 10.94||{{decrease}} 9.70 || 8.45||''New'' || 4.16||{{increase}} 3.72 || 2.03||{{decrease}} 6.32
+|-
+| align="left"| Ioannina || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.26'''||{{decrease}} 15.76 || 24.78||{{increase}} 15.15 || 8.57||{{decrease}} 11.37 || 8.11||''New'' || 7.57||{{increase}} 6.93 || 2.51||{{decrease}} 5.23
+|-
+| align="left"| Karditsa || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.52'''||{{decrease}} 16.03 || 26.56||{{increase}} 13.36 || 10.18||{{decrease}} 8.81 || 10.96||''New'' || 14.29||{{increase}} 13.49 || 1.01||{{decrease}} 7.58
+|-
+| align="left"| Kastoria || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.21'''||{{decrease}} 19.18 || 19.49||{{increase}} 14.83 || 9.97||{{decrease}} 12.10 || 2.82||''New'' || 13.49||{{increase}} 12.31 || 1.02||{{decrease}} 0.62
+|-
+| align="left"| Kavala || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''50.50'''||{{decrease}} 6.49 || 23.30||{{increase}} 11.76 || 9.37||{{decrease}} 8.60 || 7.44||''New'' || 3.95||{{increase}} 3.50 || 3.83||{{decrease}} 7.80
+|-
+| align="left"| Kilkis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.98'''||{{decrease}} 14.30 || 23.61||{{increase}} 11.52 || 9.14||{{decrease}} 6.48 || 10.20||''New'' || 11.35||{{increase}} 10.01 || 1.67||{{decrease}} 8.79
+|-
+| align="left"| Kozani || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''49.82'''||{{decrease}} 12.50 || 23.70||{{increase}} 11.55 || 13.58||{{decrease}} 5.42 || 5.60||''New'' || 5.38||{{increase}} 4.87 || 1.77||{{decrease}} 3.75
+|-
+| align="left"| Laconia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''55.00'''||{{decrease}} 21.04 || 16.23||{{increase}} 9.17 || 7.03||{{decrease}} 5.89 || 4.17||''New'' || 16.24||{{increase}} 15.32 || 0.88||{{decrease}} 2.16
+|-
+| align="left"| Larissa || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.90'''||{{decrease}} 16.76 || 22.31||{{increase}} 8.94 || 11.59||{{decrease}} 8.76 || 15.06||''New'' || 10.31||{{increase}} 9.61 || 2.31||{{decrease}} 9.57
+|-
+| align="left"| Lasithi || 29.61||{{decrease}} 0.64 || 26.18||{{increase}} 5.78 || style="background:{{party color|Centre Union}};"| '''30.97'''||{{decrease}} 15.02 || 4.19||''New'' || 0.45||{{increase}} 0.16 || 0.67||{{decrease}} 1.46
+|-
+| align="left"| Lefkada || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''31.89'''||{{decrease}} 15.07 || 16.58||{{increase}} 9.90 || 18.71||{{increase}} 0.49 || 18.05||''New'' || 8.17||{{increase}} 7.33 || 4.52||{{decrease}} 22.62
+|-
+| align="left"| Lesbos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.77'''||{{decrease}} 0.11 || 20.79||{{increase}} 5.65 || 7.96||{{decrease}} 8.81 || 24.37||''New'' || 1.14||{{increase}} 0.49 || 2.20||{{decrease}} 22.34
+|-
+| align="left"| Magnesia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.42'''||{{decrease}} 9.03 || 19.54||{{increase}} 11.05 || 14.16||{{decrease}} 11.06 || 14.52||''New'' || 5.39||''New'' || 3.32||{{decrease}} 11.50
+|-
+| align="left"| Messenia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.43'''||{{decrease}} 19.13 || 23.37||{{increase}} 9.83 || 10.94||{{decrease}} 6.36 || 6.08||''New'' || 14.05||{{increase}} 11.91 || 0.86||{{decrease}} 3.58
+|-
+| align="left"| Pella || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.21'''||{{decrease}} 16.36 || 31.18||{{increase}} 14.18 || 10.98||{{decrease}} 5.28 || 4.56||''New'' || 7.35||{{increase}} 6.08 || 1.36||{{decrease}} 3.42
+|-
+| align="left"| Phocis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''54.88'''||{{decrease}} 11.55 || 23.96||{{increase}} 15.47 || 3.88||{{decrease}} 14.73 || 4.90||''New'' || 10.59||{{increase}} 7.93 || 1.02||{{decrease}} 2.77
+|-
+| align="left"| Phthiotis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.97'''||{{decrease}} 21.57 || 22.68||{{increase}} 14.92 || 14.16||{{decrease}} 6.47 || 5.74||''New'' || 11.01||{{increase}} 9.53 || 1.11||{{decrease}} 3.42
+|-
+| align="left"| Pieria || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.04'''||{{decrease}} 18.98 || 23.81||{{increase}} 12.08 || 15.05||{{decrease}} 2.29 || 6.56||''New'' || 8.29||{{increase}} 7.39 || 1.90||{{decrease}} 5.08
+|-
+| align="left"| Piraeus A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.93'''||{{decrease}} 10.36 || 23.87||{{increase}} 10.97 || 10.97||{{decrease}} 8.55 || 11.04||''New'' || 4.89||{{increase}} 3.90 || 4.20||{{decrease}} 8.06
+|-
+| align="left"| Piraeus B || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''32.41'''||{{decrease}} 7.23 || 26.47||{{increase}} 14.09 || 11.99||{{decrease}} 12.11 || 19.34||''New'' || 2.99||{{increase}} 2.27 || 5.18||{{decrease}} 17.96
+|-
+| align="left"| Preveza || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.21'''||{{decrease}} 14.76 || 34.37||{{increase}} 17.25 || 3.89||{{decrease}} 12.49 || 7.45||''New'' || 8.87||{{increase}} 6.37 || 1.21||{{decrease}} 3.80
+|-
+| align="left"| Rethymno || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''29.49'''||{{decrease}} 5.70 || 24.28||{{increase}} 3.76 || 13.93||{{decrease}} 4.71 || 4.57||''New'' || 0.51||{{increase}} 0.23 || 0.86||{{decrease}} 2.22
+|-
+| align="left"| Rhodope || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.73'''||{{decrease}} 8.97 || 16.68||{{increase}} 9.07 || 17.00||{{decrease}} 22.34 || 2.49||''New'' || 27.31||{{increase}} 20.60 || 0.78||{{decrease}} 0.84
+|-
+| align="left"| Samos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.39'''||{{decrease}} 7.83 || 10.88||{{increase}} 3.67 || 21.54||{{decrease}} 2.97 || 17.58||''New'' || 2.94||{{increase}} 2.28 || 3.07||{{decrease}} 13.30
+|-
+| align="left"| Serres || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''52.55'''||{{decrease}} 14.22 || 23.10||{{increase}} 10.91 || 9.67||{{decrease}} 3.63 || 6.90||''New'' || 5.59||{{increase}} 5.25 || 1.82||{{decrease}} 5.55
+|-
+| align="left"| Thesprotia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''34.10'''||{{decrease}} 27.56 || 30.55||{{increase}} 16.35 || 24.74||{{increase}} 3.07 || 4.55||''New'' || 5.32||{{increase}} 5.03 || 0.75||{{decrease}} 1.40
+|-
+| align="left"| Thessaloniki A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.80'''||{{decrease}} 8.70 || 22.12||{{increase}} 11.20 || 9.02||{{decrease}} 8.30 || 11.98||''New'' || 4.18||{{increase}} 3.14 || 5.51||{{decrease}} 10.36
+|-
+| align="left"| Thessaloniki B || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''46.19'''||{{decrease}} 10.75 || 27.55||{{increase}} 12.62 || 7.45||{{decrease}} 7.92 || 10.01||''New'' || 5.32||{{increase}} 4.52 || 2.03||{{decrease}} 9.80
+|-
+| align="left"| Trikala || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.18'''||{{decrease}} 16.64 || 22.34||{{increase}} 11.16 || 19.46||{{decrease}} 1.74 || 12.10||''New'' || 7.87||{{increase}} 7.25 || 1.13||{{decrease}} 8.49
+|-
+| align="left"| Xanthi || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.86'''||{{decrease}} 8.71 || 22.45||{{increase}} 14.22 || 23.99||{{increase}} 0.35 || 2.07||''New'' || 5.40||{{decrease}} 8.18 || 1.03||{{decrease}} 0.92
+|-
+| align="left"| Zakynthos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.33'''||{{decrease}} 16.81 || 20.39||{{increase}} 15.54 || 7.38||{{decrease}} 25.67 || 15.79||''New'' || 15.25||{{increase}} 14.18 || 2.00||{{decrease}} 5.87
+|}
+
+===Seat allocation with the current system===
+The seat allocation for the 1977 election was done using the 1974-1985 system, which was notorious for greatly favouring only parties that had received more than 17% of the public vote. As a result, ND and PASOK overperformed, grabbing seats from smaller parties (EDIK, KKE and EP). Also, there was no threshold for entering the parliament. As a result, SPAD and KNF managed to gain seats, something that would have been impossible with the current system. The seat allocation by region as it would have been with the current system is presented below:
+
+{| class="wikitable sortable"  style="text-align:center"
+!! rowspan="2"|Region!! colspan="2"|ND!! colspan="2"|PASOK !! colspan="2"|EDIK!! colspan="2"|KKE!! colspan="2"|EP!! colspan="2"|SPAD!! colspan="2"|KNF
+|-
+!S!!±!!S!!±!!S!!±!!S!!±!!S!!±!!S!!±!!S!!±
+|-
+| align="left"| Attica || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''33'''||{{increase}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''17'''||{{decrease}} 6 || style="background:{{party color|Centre Union}};"| '''6'''||{{steady}} 0 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''12'''||{{increase}} 5 || style="background:{{party color|National Alignment}}; color:white;"| '''4'''||{{increase}} 2||–||{{decrease}} 2||–||{{steady}} 0
+|-
+| align="left"| Central Greece || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''12'''||{{decrease}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{decrease}} 1 || style="background:{{party color|Centre Union}};"| '''2'''||{{increase}} 2 ||–||{{steady}} 0 || style="background:{{party color|National Alignment}}; color:white;"| '''1'''||{{increase}} 1||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| Central Macedonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''26'''||{{decrease}} 3 || style="background:{{party color|PASOK}}; color:white;"| '''10'''||{{decrease}} 4 || style="background:{{party color|Centre Union}};"| '''3'''||{{increase}} 2 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''3'''||{{increase}} 2 || style="background:{{party color|National Alignment}}; color:white;"| '''3'''||{{increase}} 3||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| Crete || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''6'''||{{increase}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''5'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''5'''||{{increase}} 1 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{increase}} 1 ||–||{{steady}} 0||–||{{steady}} 0||–||{{decrease}} 2
+|-
+| align="left"| Eastern Macedonia and Thrace || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''12'''||{{steady}} 0 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''1'''||{{increase}} 1 ||–||{{steady}} 0 || style="background:{{party color|National Alignment}}; color:white;"| '''2'''||{{increase}} 1||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| Epirus || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''7'''||{{increase}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''1'''||{{increase}} 1 ||–||{{steady}} 0 ||–||{{steady}} 0||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| Ionian Islands || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''4'''||{{decrease}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''2'''||{{increase}} 1 ||–||{{steady}} 0 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{increase}} 1 ||–||{{steady}} 0||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| North Aegean || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''5'''||{{decrease}} 1 ||–||{{decrease}} 1|| style="background:{{party color|Centre Union}};"| '''2'''||{{increase}} 2 ||style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{steady}} 0 ||–||{{steady}} 0||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| Peloponnese || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''15'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''1'''||{{increase}} 1 ||–||{{steady}} 0 || style="background:{{party color|National Alignment}}; color:white;"| '''3'''||{{increase}} 2||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| South Aegean || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''6'''||{{increase}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{decrease}} 1 || style="background:{{party color|Centre Union}};"| '''1'''||{{steady}} 0 ||–||{{steady}} 0 ||–||{{steady}} 0||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| Thessaly || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''12'''||{{decrease}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''4'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''3'''||{{increase}} 1 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''4'''||{{increase}} 2 || style="background:{{party color|National Alignment}}; color:white;"| '''2'''||{{increase}} 1||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| Western Greece || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''11'''||{{decrease}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''7'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''2'''||{{steady}} 0 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''2'''||{{increase}} 2 || style="background:{{party color|National Alignment}}; color:white;"| '''2'''||{{increase}} 2||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| Western Macedonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''6'''||{{decrease}} 1 || style="background:{{party color|PASOK}}; color:white;"| '''1'''||{{decrease}} 1 || style="background:{{party color|Centre Union}};"| '''2'''||{{increase}} 2||–||{{steady}} 0 ||–||{{steady}} 0||–||{{steady}} 0||–||{{steady}} 0
+|-
+| align="left"| Greece || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''5'''||{{decrease}} 2 || style="background:{{party color|PASOK}}; color:white;"| '''3'''||{{decrease}} 2 || style="background:{{party color|Centre Union}};"| '''2'''||{{increase}} 2 || style="background:{{party color|Communist Party of Greece}}; color:white;"| '''1'''||{{increase}} 1 || style="background:{{party color|National Alignment}}; color:white;"| '''1'''||{{increase}} 1||–||{{steady}} 0||–||{{steady}} 0
+|- 
+! align="left"| Total || style="background:{{party color|New Democracy (Greece)}}; color:white;"| 160||{{decrease}} 11 || style="background:{{party color|PASOK}}; color:white;"| 66||{{decrease}} 27 || style="background:{{party color|Centre Union}};"| 31||{{increase}} 15 || style="background:{{party color|Communist Party of Greece}}; color:white;"| 25||{{increase}} 14 || style="background:{{party color|National Alignment}}; color:white;"| 18||{{increase}} 13||–||{{decrease}} 2||–||{{decrease}} 2
+|}
+
+
+==Aftermath==
+In 1979 Greece became [[European Community]]'s 10th member, despite the opposition of PASOK and the Communists. In October 1980 Greece rejoined [[NATO]] military structure. In 1980, Konstantinos Karamanlis succeeded [[Konstantinos Tsatsos]] as President of the Republic. [[George Rallis]] became Prime Minister and new leader of ND.
+
+==Notes==
+{{noteslist}}
+
+==References==
+{{reflist}}
+
+{{Greek elections}}
+
+[[Category:Parliamentary elections in Greece]]
+[[Category:1977 elections in Europe|Greece]]
+[[Category:1977 elections in Greece|Parliamentary]]
+[[Category:1970s in Greek politics]]
+[[Category:November 1977 in Europe|Greece]]
+[[Category:Konstantinos Karamanlis]]
+[[Category:Andreas Papandreou]]
+[[Category:Konstantinos Mitsotakis]]

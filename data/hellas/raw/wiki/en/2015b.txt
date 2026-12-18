@@ -1,0 +1,2103 @@
+{{Short description|none}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = January 2015 Greek parliamentary election
+| previous_year = Jan&nbsp;2015
+| next_election = 2019 Greek parliamentary election
+| next_year = 2019
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| opinion_polls = Opinion polling for the September 2015 Greek parliamentary election
+| registered = 9,840,525
+| turnout = 56.16% ({{decrease}} 7.46 [[Percentage point|pp]])
+| election_date = 20 September 2015
+| image1 = {{CSS image crop|Image =Alexis Tsipras, prime minister of Greece (cropped).jpg |bSize = 103|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader1 = [[Alexis Tsipras]]
+| party1 = Syriza
+| last_election1 = 36.34%, 149 seats
+| seats1 = '''145'''
+| seat_change1 = {{decrease}} 4
+| popular_vote1 = '''1,926,526'''
+| percentage1 = '''35.46%'''
+| swing1 = {{decrease}} 0.88 [[Percentage point|pp]]
+| image2 = {{CSS image crop|Image=EPP Summit, September 2015, Brussels (21464616690).jpg|bSize = 720|cWidth = 97|cHeight = 130|oTop = 115|oLeft = 425}}
+| leader2 = [[Vangelis Meimarakis]]
+| party2 = New Democracy (Greece)
+| last_election2 = 27.81%, 76 seats
+| seats2 = 75
+| seat_change2 = {{decrease}} 1
+| popular_vote2 = 1,526,400
+| percentage2 = 28.09%
+| swing2 = {{increase}} 0.28 [[Percentage point|pp]]
+| image3 = {{CSS image crop|Image =Nikolaos Michaloliakos (2012-06-17).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader3 = [[Nikolaos Michaloliakos]]
+| party3 = Golden Dawn (Greece)
+| last_election3 = 6.28%, 17 seats
+| seats3 = 18
+| seat_change3 = {{increase}} 1
+| popular_vote3 = 379,722
+| percentage3 = 6.99%
+| swing3 = {{increase}} 0.71 [[Percentage point|pp]]
+| image4 = {{CSS image crop|Image =Fofi Gennimata 2018 (cropped).jpg |bSize = 111|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 10}}
+| leader4 = [[Fofi Gennimata]]
+| party4 = [[Democratic Alignment (2015)|DISY]]
+| last_election4 = 5.16%, 13 seats{{efn|name=DISY}}
+| seats4 = 17
+| seat_change4 = {{increase}} 4
+| popular_vote4 = 341,732
+| percentage4 = 6.29%
+| swing4 = {{increase}} 1.13 [[Percentage point|pp]]
+| image5 = {{CSS image crop|Image =Dimitris Koutsoumpas May 2016.jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader5 = [[Dimitris Koutsoumpas]]
+| party5 = Communist Party of Greece
+| last_election5 = 5.47%, 15 seats
+| seats5 = 15
+| seat_change5 = {{steady}}
+| popular_vote5 = 301,684
+| percentage5 = 5.55%
+| swing5 = {{increase}} 0.08 [[Percentage point|pp]]
+| image6 = {{CSS image crop|Image =Stavros Theodorakis 2014 (cropped).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader6 = [[Stavros Theodorakis]]
+| party6 = The River (Greece)
+| last_election6 = 6.05%, 17 seats
+| seats6 = 11
+| seat_change6 = {{decrease}} 6
+| popular_vote6 = 222,349
+| percentage6 = 4.09%
+| swing6 = {{decrease}} 1.96 [[Percentage point|pp]]
+| image7 = {{CSS image crop|Image =Panos Kammenos 2015 (cropped).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader7 = [[Panos Kammenos]]
+| party7 = Independent Greeks
+| last_election7 = 4.75%, 13 seats
+| seats7 = 10
+| seat_change7 = {{decrease}} 3
+| popular_vote7 = 200,532
+| percentage7 = 3.69%
+| swing7 = {{decrease}} 1.06 [[Percentage point|pp]]
+| image8 = {{CSS image crop|Image =Vassilis Leventis 2015 (cropped).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader8 = [[Vassilis Leventis]]
+| party8 = Union of Centrists
+| last_election8 = 1.79%, 0 seats
+| seats8 = 9
+| seat_change8 = {{increase}} 9
+| popular_vote8 = 186,644
+| percentage8 = 3.44%
+| swing8 = {{increase}} 1.65 [[Percentage point|pp]]
+| map_image = September 2015 Greek legislative election - Vote Strength.svg
+| map_caption = Results by constituency
+| map_size = 350px
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Vassiliki Thanou-Christophilou|Vassiliki Thanou]] ''(interim)''
+| before_party = Independent politician
+| after_election = [[Alexis Tsipras]]
+| after_party = Syriza
+}}
+
+Parliamentary elections were held in [[Greece]] on Sunday, 20 September 2015, following [[Prime Minister of Greece|Prime Minister]] [[Alexis Tsipras]]' announced resignation on 20 August.<ref>{{cite web|url=https://www.bbc.co.uk/news/world-europe-34007859|title=Greece crisis: PM Tsipras 'to hold September election'|work=BBC News |access-date=2015-08-20}}</ref> At stake were all 300 seats in the [[Hellenic Parliament]]. This was a [[snap election]], the sixth since 2007, since new elections were not due until February 2019.<ref name="GreekCons">{{cite web |url=http://www.hri.org/docs/syntagma/artcl80.html#A53 |title=Greek Constitution; Part III. Organization and Functions of the State |publisher=hri.org |access-date=2015-01-26 |archive-date=2015-07-07 |archive-url=https://web.archive.org/web/20150707174223/http://www.hri.org/docs/syntagma/artcl80.html#A53 |url-status=dead }}</ref>
+
+The elections resulted in an unexpectedly-large victory for [[Alexis Tsipras]]' [[Coalition of the Radical Left]] (SYRIZA), which fell just six seats short of an absolute majority and was able to reform its [[Second Cabinet of Alexis Tsipras|coalition government]] with the right-wing [[Independent Greeks]] (ANEL). Opposition center-right [[New Democracy (Greece)|New Democracy]] (ND) remained stagnant at 28% and 75 seats, despite pre-election opinion polls predicting a tie with Syriza or even opening the possibility of a ND government. Far-right [[Golden Dawn (Greece)|Golden Dawn]] (XA) remained the third political force in the country rising slightly to 7%, while the [[Democratic Alignment (2015)|Democratic Alignment]] (comprising [[PASOK]] and [[Democratic Left (Greece)|DIMAR]]) rose to 4th place nationally, as a result of the failure of the [[Communist Party of Greece]] (KKE) to increase its vote tally and the decline of [[The River (Greece)|To Potami]]. The [[Union of Centrists]] (EK) entered Parliament for the first time, while Syriza splinter group [[Popular Unity (Greece)|Popular Unity]] fell short of the required 3% threshold and did not win parliamentary representation.
+
+Turnout was exceptionally low at 56.16%, the lowest ever recorded in a Greek parliamentary election since the restoration of democracy in 1974. Post-election analysis determined that voters' apathy and disaffection with politics and weariness after being continuously called to the polls (this election marked the third vote throughout 2015, after the January 2015 election and the [[2015 Greek bailout referendum|July 2015 referendum]]) were the most likely causes for the low turnout.<ref>{{cite news|author=<!--Staff writer(s); no by-line.--> |title=Voter Turnout in Greek Elections Drops to New Historic Low|url=http://greece.greekreporter.com/2015/09/21/voter-turnout-in-greek-elections-drops-to-new-historic-low-infographic/|newspaper=[[Greek Reporter]]|date=21 September 2015|access-date=21 September 2015}}</ref>
+
+==Background==
+===Third bailout agreement===
+{{see also|Third Economic Adjustment Programme for Greece}}
+Several days after the [[2015 Greek bailout referendum|bailout referendum]], on 12 July 2015, the Greek Prime Minister, [[Alexis Tsipras]] came to an agreement with lenders for a new [[European Stability Mechanism|ESM]] program. Greece will receive a loan of up to €86 billion, which will be received gradually from 2015 until June 2018, including a buffer of up to €25 billion for the banking sector. In return, [[Greece]] will have to streamline the [[Value-added tax|VAT]] system and broaden the tax base to increase revenue, reform the pension system, safeguard the full legal independence of the [[Hellenic Statistical Authority]], automatically cut public spending to generate primary surpluses, reform justice with a view to accelerate the judicial process and reduce costs, implement all [[OECD]] toolkit I recommendations, modernise labour market legislation, modernise and strengthen the Greek administration, revoke the laws passed by the Tsipras government counter to the February 20 agreement—except for the one concerning the "humanitarian crisis"— or identify clear compensatory equivalents for the vested rights that were subsequently created (e.g. for the rehiring of fired public servants), recapitalize the banks, and privatize 50 billion of state assets.<ref>{{cite web|title=Euro Summit statement, 12 July 2015|url=http://www.consilium.europa.eu/en/press/press-releases/2015/07/12-euro-summit-statement-greece/|website=[[European Council]]|publisher=[[Euro Summit]]|date=12 July 2015|access-date=6 August 2015|archive-date=23 September 2015|archive-url=https://web.archive.org/web/20150923230307/http://www.consilium.europa.eu/en/press/press-releases/2015/07/12-euro-summit-statement-greece/|url-status=dead}}</ref> To help support growth and job creation in Greece up to 2020, the [[European Commission]] will help mobilise up to €35 billion to fund investment and economic activity, including in [[Small and medium-sized enterprises|SMEs]]. The [[European Commission Investment Plan for Europe|Investment Plan for Europe]] will also provide funding opportunities for Greece.<ref>{{cite web|title=A New Start for Jobs and Growth in Greece: Commission Mobilises more than €35 billion from the EU Budget|url=http://europa.eu/rapid/press-release_IP-15-5373_en.htm|website=europa.eu|publisher=European Commission|date=15 July 2015|access-date=15 July 2015}}<br/>* {{cite web|title=Euro Summit statement, 12 July 2015|url=http://www.consilium.europa.eu/en/press/press-releases/2015/07/12-euro-summit-statement-greece/|website=European Council|publisher=Euro Summit|date=12 July 2015|access-date=6 August 2015|archive-date=23 September 2015|archive-url=https://web.archive.org/web/20150923230307/http://www.consilium.europa.eu/en/press/press-releases/2015/07/12-euro-summit-statement-greece/|url-status=dead}}</ref>
+
+On 14 August, after a rancorous all-night debate, the [[Hellenic Parliament]] backed the country's new bailout deal, although more than 40 MPs from [[Syriza]] either voted against the deal or abstained, and Tsipras had to rely on the support of three opposition parties: [[New Democracy (Greece)|New Democracy]], [[The River (Greece)|The River]] and [[PASOK]].<ref>{{cite news|last=Hope |first=Kerin|title=Greek Parliament Approves €85bn Bailout after Rancorous Debate|url=https://www.ft.com/content/baaff57e-4211-11e5-b98b-87c7270955cf|newspaper=[[Financial Times]]|location=Athens|date=14 August 2015|access-date=6 September 2015}}</ref> Following the Parliament's decision, the [[Eurogroup]] welcomed the agreement between Greece and its lenders, and initiated the launching of the national procedures required for the approval of the new ESM program. These national procedures were concluded by 19 August, and Greece received the first disbursement of the initial tranche of up to €26 bn.<ref>{{cite web|title=Eurogroup Statement on the ESM Programme for Greece|url=http://www.consilium.europa.eu/en/press/press-releases/2015/08/14-eurogroup-statement/|website=European Council|publisher=Eurogroup|date=14 August 2015|access-date=6 September 2015}}<br/>* {{cite web|title=Eurozone Ministers Approve First Rranche of Greek Bailout Funds|url=http://www.businessinsider.com/afp-eurozone-ministers-approve-first-tranche-of-greek-bailout-funds-2015-8|website=Business Insider|date=19 August 2015|access-date=6 September 2015|archive-date=23 September 2015|archive-url=https://web.archive.org/web/20150923224020/http://www.businessinsider.com/afp-eurozone-ministers-approve-first-tranche-of-greek-bailout-funds-2015-8|url-status=dead}}</ref>
+
+===Government's resignation and snap election===
+Although Tsipras passed the bailout agreement through the Parliament and did not face a [[Motion of no confidence|no-confidence motion]], the fact that 43 of Syriza's 149 MPs had either opposed the bailout or abstained meant that he had effectively lost his parliamentary majority. Therefore, on 20 August, following the first disbursement of the initial tranche of the third bailout agreement, Tsipras submitted the resignation of his government to [[Prokopis Pavlopoulos]], the [[President of Greece]]. Tsipras asked Pavlopoulos for the earliest possible election date (20 September), and publicly argued that "the present Parliament cannot offer a government of majority or a national unity government." In a televised address to the Greek people, Tsipras recognised that he did not achieve the agreement he expected before the January elections. Following Tsipras' resignation, the [[Constitution of Greece|Constitution]] required Pavlopoulos to ask the second- and third-largest party in Parliament to form a government.<ref>{{cite news|author=<!--Staff writer(s); no by-line.--> |title=Greece Crisis: PM Alexis Tsipras Quits and Calls Early Polls|url=https://www.bbc.com/news/world-europe-34007859|agency=[[BBC News]]|date=20 August 2015|access-date=6 September 2015}}<br/>* {{cite news|last1=Maltezou |first1=Renee|last2=Kambas |first2=Michele|title=Tsipras Resigns, Paving Way for snap Greek Election|url=https://www.reuters.com/article/us-eurozone-greece-resignation-idUSKCN0QP1Q820150821|work=[[Reuters]]|location=Athens|date=21 August 2015|access-date=6 September 2015}}</ref>
+
+Some analysts' expectations that these two parties—and especially New Democracy—could waive their three-days exploratory mandate right to accelerate the procedures were not confirmed. [[Vangelis Meimarakis]], the [[Leader of the Opposition (Greece)|Leader of the Opposition]], received the first exploratory mandate on 21 August, stating that he has the "political obligation and responsibility to exhaust all the options".<ref>{{cite news|author=<!--Staff writer(s); no by-line.--> |title=Greece Crisis: PM Alexis Tsipras Quits and Calls Early Polls|url=https://www.bbc.com/news/world-europe-34007859|agency=[[BBC News]]|date=20 August 2015|access-date=6 September 2015}}</ref> Failing to form a government, Meimarakis returned the mandate to the President on 24 August. The same day, [[Panagiotis Lafazanis]], the president of the third-largest party in Parliament, the newly formed [[Popular Unity (Greece)|Popular Unity]], was handed the third and final exploratory mandate. Popular Unity was founded on 21 August by 25 anti-austerity and anti-bailout [[Member of parliament|MPs]], who split from Syriza and were largely affiliated to the party's Left Platform.<ref>{{cite news|author=<!--Staff writer(s); no by-line.--> |title=Lafazanis Receives Exploratory Mandate from President Pavlopoulos|url=http://www.tovima.gr/en/article/?aid=731546|newspaper=[[To Vima]]|date=24 August 2015|access-date=6 September 2015}}<br/>* {{cite news|last=Bird |first=Mike|title=Greece's Election just Split Syriza in two|url=https://www.businessinsider.com/left-platform-split-from-syriza-2015-8|newspaper=[[Business Insider]]|date=21 August 2015|access-date=6 September 2015}}</ref> After having failed to attract coalition partners for a new government, Lafazanis returned the mandate on 27 August. In a meeting with Pavlopoulos, Lafazanis asked the President to set a date for election no earlier than 27 September and to convene a council meeting of political leaders.<ref>{{cite news|author=<!--Staff writer(s); no by-line.--> |title=Lafazanis Calls on Greek Prez to Postpone Elections until Sept. 27|url=http://en.protothema.gr/lafazanis-calls-on-president-pavlopoulos-to-postpone-elections-till-august-27/|newspaper=[[Proto Thema]]|date=24 August 2015|access-date=6 September 2015}}</ref> However, given that Syriza, the [[Independent Greeks]] and the [[Communist Party of Greece|Communist Party]] had made clear that they had no interest in participating in such a meeting, Pavlopoulos opted for entering into telephone consultations with each political leader individually. After the conclusion of these consultations, which proved to be fruitless, Pavlopoulos named [[Vassiliki Thanou-Christophilou|Vassiliki Thanou]], President of the Court of Cassation ([[Court of Cassation (Greece)|Areios Pagos]]), as interim prime minister, with the task of leading Greece to the elections.<ref>{{cite news|author=<!--Staff writer(s); no by-line.--> |title=Election Preamble Coming to an End|url=http://www.ekathimerini.com/200935/article/ekathimerini/news/election-preamble-coming-to-an-end|newspaper=[[Kathimerini]]|date=26 August 2015|access-date=6 September 2015}}<br/>* {{cite news|last=Stamouli |first=Nektaria|title=Greece Names Interim Prime Minister to Lead the Country to Snap Election|url=https://www.wsj.com/articles/greece-a-step-closer-to-formally-calling-election-1440669285|newspaper=[[The Wall Street Journal]]|location=Athens|date=27 August 2015|access-date=6 September 2015}}</ref> On 28 August, Pavlopoulos issued a presidential decree for the dissolution of the Parliament and the holding of a snap parliamentary election on 20 September 2015.<ref>[http://www.et.gr/idocs-nph/search/pdfViewerForm.html?args=5C7QrtC22wE4q6ggiv8WTXdtvSoClrL8yNwbRNbiFj15MXD0LzQTLWPU9yLzB8V68knBzLCmTXKaO6fpVZ6Lx3UnKl3nP8NxdnJ5r9cmWyJWelDvWS_18kAEhATUkJb0x1LIdQ163nV9K--td6SIuTLnLnVLU8EorhRL-TwR82bldss06kBdYGnkuzEPzRj8 Presidential Decree 66 of 28 August 2015]<br/>* {{cite news|author=<!--Staff writer(s); no by-line.--> |title=Greece Vote Set for 20 September as Interim PM Takes Office|url=https://www.bbc.com/news/world-europe-34090771|agency=[[BBC News]]|date=28 August 2015|access-date=6 September 2015}}</ref> The President's decision not to convene the council meeting of political leaders and to call the elections earlier than 27 September was fiercely criticised by Lafazanis; in an official statement, Popular Unity called the President's actions "a raw and provocative violation of both the letter and the spirit of the Constitution". However, other prominent politicians of the Opposition, such as PASOK's [[Evangelos Venizelos]], who is also a professor of Constitutional Law, suggested that Pavlopoulos acted within the rules and without violating the Constitution.<ref>{{cite news|author=<!--Staff writer(s); no by-line.--> |title=Election Preamble Coming to an End|url=http://www.ekathimerini.com/200935/article/ekathimerini/news/election-preamble-coming-to-an-end|newspaper=[[Kathimerini]]|date=26 August 2015|access-date=6 September 2015}}<br/>* {{cite news|last=Sideris |first=Spyros|title=Lafazanis: The President bluntly Violates the Constitution|url=http://www.balkaneu.com/lafazanis-president-bluntly-violates-constitution/|newspaper=Independent Balkan News Agency|date=28 August 2015|access-date=6 September 2015}}</ref>
+
+==Electoral system==
+All voters were required to vote, with registration being automatic and voting being [[compulsory voting|mandatory]].<ref>{{cite web |url=http://www.hellenicparliament.gr/UserFiles/f3c70a23-7696-49db-9148-f24dce6a27c8/001-156%20aggliko.pdf |title=Constitution of Greece |quote=Article 51, Clause 5:  The exercise of the right to vote is compulsory. |work=[[Hellenic Parliament]] |access-date=5 November 2011}}</ref> However, none of the legally existing penalties or sanctions<ref>{{cite web |url=http://www.kerkyra.gr/portal/ekloges/PD_96-2007.doc |script-title=el:Προεδρικό Διάταγμα 96/2007 |trans-title=Presidential Decree 96/2007 |language=el |quote=Article 117, Clause 1:  The elector who unjustifiably does not vote is punished with imprisonment of <nowiki>[at least]</nowiki> one month and up to one year.}}</ref> have ever been enforced.<ref>{{cite web |url=http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |script-title=el:Υποχρεωτική η ψήφος αλλά "παγωμένες" οι κυρώσεις |trans-title=Voting is mandatory, but penalties "frozen" |language=el |work=[[Eleftherotypia]] |access-date=7 November 2011 |url-status=dead |archive-url=https://archive.today/20130217164234/http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |archive-date=2013-02-17 }}</ref>
+
+250 seats are distributed on the basis of proportional representation, with a [[election threshold|threshold]] of 3% required for entry into parliament. [[blank vote|Blank]] and invalid votes, as well as votes cast for parties that fall short of the 3% threshold, are disregarded for seat allocation purposes. 50 additional seats are awarded as a [[majority bonus system|majority bonus]] to the party that wins a [[plurality (voting)|plurality]] of votes, with coalitions in that regard not being counted as an overall party but having their votes counted separately for each party in the coalition, according to the [[Elections in Greece#Electoral system|election law]]. Parliamentary majority is achieved by a party or coalition of parties that command at least one half plus one (151 out of 300) of total seats.
+{{clear}}
+
+==Opinion polls==
+{{see also|Opinion polling for the September 2015 Greek parliamentary election}}
+;Graphical summary
+[[File:OpinionPollingGreeceLegislativeElectionSep2015.svg|thumb|center|800px|[[Local regression]] trend line of poll results from 25 January to 20 September 2015, with each line corresponding to a political party.]]
+
+;Poll results
+The tables below list nationwide voting intention estimates. Refusals are generally excluded from the party vote percentages, while question wording and the treatment of "don't know" responses and those not intending to vote may vary between polling organisations. Polls that show their results without disregarding those respondents who were undecided or said they would abstain from voting (either physically or by voting blank) have been re-calculated by disregarding these numbers from the totals offered through a [[WP:CALC|simple]] [[Rule of three (mathematics)|rule of three]], in order to obtain results comparable to other polls and the official election results. When available, seat projections are displayed below the percentages in a smaller font. 151 seats were required for an [[absolute majority]] in the [[Hellenic Parliament]].
+
+;{{small|Color key:}}
+{{legend2|#EAFFEA|Exit poll|border=1px solid #AAAAAA}}
+
+{| class="wikitable collapsible collapsed" style="text-align:center; font-size:95%; line-height:16px;"
+|- style="height:42px;"
+! style="width:250px;" rowspan="2"| Polling firm/Commissioner
+! style="width:125px;" rowspan="2"| Fieldwork date
+! style="width:50px;" rowspan="2"| Sample size
+! style="width:43px;"| [[File:SYRIZA flags.svg|25px|link=Syriza]]
+! style="width:43px;"| [[File:Nea Dimokratia Logo small.svg|30px|link=New Democracy (Greece)|ND]]
+! style="width:35px;"| [[File:Meandros flag.svg|30px|link=Golden Dawn (Greece)|XA]]
+! style="width:35px; font-size:85%;"| [[The River (Greece)|Potami]]
+! style="width:35px;"| [[File:Logo of the Communist Party of Greece.svg|25px|link=Communist Party of Greece|KKE]]
+! style="width:35px; font-size:90%;"| [[Independent Greeks|ANEL]]
+! style="width:35px;"| [[File:PASOK logo 2012.svg|35px|link=PASOK]]
+! style="width:35px; font-size:85%;"| [[Movement of Democratic Socialists|KIDISO]]
+! style="width:35px;"| [[File:Λογότυπο της Ένωση Κεντρώων.svg|25px|link=Union of Centrists|EK]]
+! style="width:35px;"| [[File:Laiki-enotita.logo.png|30px|link=Popular Unity (Greece)|LAE]]
+! style="width:30px;" rowspan="2"| Lead
+|-
+! style="color:inherit;background:{{party color|Coalition of the Radical Left}};"|
+! style="color:inherit;background:{{party color|New Democracy (Greece)}};"|
+! style="color:inherit;background:{{party color|Golden Dawn (Greece)}};"|
+! style="color:inherit;background:{{party color|The River (Greece)}};"|
+! style="color:inherit;background:{{party color|Communist Party of Greece}};"|
+! style="color:inherit;background:{{party color|Independent Greeks}};"|
+! style="color:inherit;background:{{party color|PASOK}};"|
+! style="color:inherit;background:{{party color|Movement of Democratic Socialists (Greece)}};"|
+! style="color:inherit;background:{{party color|Union of Centrists}};"|
+! style="color:inherit;background:{{party color|Popular Unity (Greece)}};"|
+|-
+| colspan="14" style="background:#A0A0A0"|
+|- style="background:#EFEFEF;"
+| '''September 2015 parliamentary election'''
+| 20 Sep 2015
+| {{N/A}}
+| {{Party shading/Syriza}}| '''35.5'''<br/>{{font|size=75%|font=Verdana|text=145}}
+| 28.1<br/>{{font|size=75%|font=Verdana|text=75}}
+| 7.0<br/>{{font|size=75%|font=Verdana|text=18}}
+| 4.1<br/>{{font|size=75%|font=Verdana|text=11}}
+| 5.6<br/>{{font|size=75%|font=Verdana|text=15}}
+| 3.7<br/>{{font|size=75%|font=Verdana|text=10}}
+| 6.3<br/>{{font|size=75%|font=Verdana|text=17}}
+| –
+| 3.4<br/>{{font|size=75%|font=Verdana|text=9}}
+| 2.9<br/>{{font|size=75%|font=Verdana|text=0}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 7.4
+|-
+| colspan="14" style="background:#A0A0A0"|
+|- style="background:#EAFFEA;"
+| Singular Logic<ref>{{cite web |title=Κυβέρνηση πλειοψηφίας ΣΥΡΙΖΑ - ΑΝΕΛ με 155 έδρες |url=http://tvxs.gr/news/ekloges-septembris-2015/pros-pleiopsifia-syriza-anel-me-154-edres |language=el |work=tvxs |date=20 September 2015}}</ref>
+| 20 Sep 2015 {{small|(21:00)}}
+|?
+| {{Party shading/Syriza}}| '''35.5'''<br/>{{font|size=75%|font=Verdana|text=145}}
+| 28.0<br/>{{font|size=75%|font=Verdana|text=75}}
+| 7.1<br/>{{font|size=75%|font=Verdana|text=19}}
+| 4.0<br/>{{font|size=75%|font=Verdana|text=10}}
+| 5.5<br/>{{font|size=75%|font=Verdana|text=15}}
+| 3.7<br/>{{font|size=75%|font=Verdana|text=10}}
+| 6.4<br/>{{font|size=75%|font=Verdana|text=17}}
+| –
+| 3.4<br/>{{font|size=75%|font=Verdana|text=9}}
+| 2.8<br/>{{font|size=75%|font=Verdana|text=0}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 7.5
+|- style="background:#EAFFEA;"
+| Metron–Alco–GPO–Opinion–Marc–MRB<br/><ref>{{cite web |title=Exit Poll Βουλευτικών εκλογών 20/09/2015 |url=http://www.metronanalysis.gr/wp-content/uploads/2015/09/ExitPoll_cards_21092015.pdf |language=el |work=Metron Analysis |date=20 September 2015}}</ref>
+| 20 Sep 2015 {{small|(20:30)}}
+| 8,000
+| {{Party shading/Syriza}}| '''34.6–<br/>37.0'''
+| 26.8–<br/>29.2
+| 5.6–<br/>6.8
+| 3.8–<br/>4.8
+| 5.7–<br/>6.9
+| 2.6–<br/>3.4
+| 5.5–<br/>6.7
+| –
+| 3.3–<br/>4.3
+| 2.5–<br/>3.3
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 7.8
+|- style="background:#EAFFEA;"
+| Kapa Research/To Vima<ref name="KapaExitPoll">{{cite web |title=Πρωτιά ΣΥΡΙΖΑ με 5 μονάδες δείχνει το exit poll της ΚΑΠΑ Research για το vima.gr |url=https://www.tovima.gr/2015/09/20/politics/prwtia-syriza-me-5-monades-deixnei-to-exit-poll-tis-kapa-research-gia-to-vima-gr/ |language=el |work=To Vima |date=20 September 2015}}</ref>
+| 20 Sep 2015 {{small|(20:00)}}
+| 5,000
+| {{Party shading/Syriza}}| '''33.8'''<br/>{{font|size=75%|font=Verdana|text=144}}
+| 28.5<br/>{{font|size=75%|font=Verdana|text=75}}
+| 7.2<br/>{{font|size=75%|font=Verdana|text=20}}
+| 4.0<br/>{{font|size=75%|font=Verdana|text=10}}
+| 5.8<br/>{{font|size=75%|font=Verdana|text=15}}
+| 3.9<br/>{{font|size=75%|font=Verdana|text=10}}
+| 6.9<br/>{{font|size=75%|font=Verdana|text=17}}
+| –
+| 3.5<br/>{{font|size=75%|font=Verdana|text=9}}
+| 2.9<br/>{{font|size=75%|font=Verdana|text=0}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 5.3
+|- style="background:#EAFFEA;"
+| Metron–Alco–GPO–Opinion–Marc–MRB<br/><ref>{{cite web |title=Το τελικό exit poll: Πρώτος ο ΣΥΡΙΖΑ με 33-35% |url=http://tvxs.gr/news/ekloges-septembris-2015/teliko-exit-poll-protos-o-syriza-me-33-35 |language=el |work=tvxs |date=20 September 2015}}</ref><ref>{{cite web |title=Τελικό exit poll: ΣΥΡΙΖΑ 33-35% -ΝΔ 28,5-30 % -Χρυσή Αυγή 7-8% |url=https://www.iefimerida.gr/news/226966/teliko-exit-poll-syriza-33-35-nd-285-30-hrysi-aygi-7-8 |language=el |work=iefimerida |date=20 September 2015}}</ref><ref>{{cite web |title=Βέβαιη η νίκη του ΣΥΡΙΖΑ, σύμφωνα με το 100% του exit poll – Αναλυτικά οι πιθανές έδρες των κομμάτων |url=https://www.altsantiri.gr/politiki/echit-poll-100-vevei-i-niki-tou-siriza-simfona-me-to-100-tou-exit-poll/ |language=el |work=altsantiri |date=20 September 2015}}</ref>
+| 20 Sep 2015 {{small|(20:00)}}
+| 8,000
+| {{Party shading/Syriza}}| '''33.0–<br/>35.0'''<br/>{{font|size=75%|font=Verdana|text=139/143}}
+| 28.5–<br/>30.0<br/>{{font|size=75%|font=Verdana|text=75/80}}
+| 7.0–<br/>8.0<br/>{{font|size=75%|font=Verdana|text=18/22}}
+| 4.0–<br/>4.5<br/>{{font|size=75%|font=Verdana|text=10/12}}
+| 5.5–<br/>6.5<br/>{{font|size=75%|font=Verdana|text=12/15}}
+| 3.0–<br/>4.0<br/>{{font|size=75%|font=Verdana|text=8/10}}
+| 6.0–<br/>7.0<br/>{{font|size=75%|font=Verdana|text=16/20}}
+| –
+| 3.0–<br/>4.0<br/>{{font|size=75%|font=Verdana|text=8/10}}
+| 2.5–<br/>3.0<br/>{{font|size=75%|font=Verdana|text=0}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 4.5–<br/>5.0
+|- style="background:#EAFFEA;"
+| Kapa Research/To Vima<ref name="KapaExitPoll"/><ref>{{cite web |title=Kapa Research Exit Poll |url=https://www.tovima.gr/files/1/2015/09/20/exit1kp.pdf |language=el |work=altsantiri |date=20 September 2015}}</ref>
+| 20 Sep 2015 {{small|(19:00)}}
+| 5,000
+| {{Party shading/Syriza}}| '''32.0'''<br/>{{font|size=75%|font=Verdana|text=133/136}}
+| 29.5<br/>{{font|size=75%|font=Verdana|text=77/79}}
+| 7.0<br/>{{font|size=75%|font=Verdana|text=18/19}}
+| 5.0<br/>{{font|size=75%|font=Verdana|text=13}}
+| 6.4<br/>{{font|size=75%|font=Verdana|text=17}}
+| 3.5<br/>{{font|size=75%|font=Verdana|text=9}}
+| 6.6<br/>{{font|size=75%|font=Verdana|text=17/18}}
+| –
+| 3.0<br/>{{font|size=75%|font=Verdana|text=0/8}}
+| 3.2<br/>{{font|size=75%|font=Verdana|text=8/9}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 2.5
+|- style="background:#EAFFEA;"
+| PAMAK<ref>{{cite web |title=Πανεπιστήμιο Μακεδονίας: Πρωτιά ΣΥΡΙΖΑ (31-35%) έναντι της ΝΔ (29-33%) δείχνει η εκτίμηση ψήφου |url=http://www.iefimerida.gr/news/226953/panepistimio-makedonias-protia-syriza-31-35-enanti-tis-nd-29-33-deihnei-i-ektimisi |language=el |work=iefimerida |date=20 September 2015}}</ref>
+| 20 Sep 2015 {{small|(19:00)}}
+|?
+| {{Party shading/Syriza}}| '''31.0–<br/>35.0'''
+| 29.0–<br/>33.0
+| 6.0–<br/>8.0
+| 3.5–<br/>5.5
+| 5.0–<br/>7.0
+| 2.5–<br/>4.5
+| 5.0–<br/>7.0
+| –
+| 2.5–<br/>4.5
+| 2.5–<br/>3.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 2.0
+|- style="background:#EAFFEA;"
+| Pulse RC/Action24<ref>{{cite web |title=Εκλογές 2015: Δείτε τα πρώτα επικαιροποιημένα exit polls - ΣΥΡΙΖΑ 30-34,5%, ΝΔ 28,5-33,5% |url=https://www.eirinika.gr/article/123021/ekloges-2015-deite-ta-prota-epikairopoiimena-exit-polls-syriza-30-345-nd-285-335 |language=el |work=eirinika.gr |date=20 September 2015}}</ref><ref>{{cite web |title=ΛΕΠΤΟ ΠΡΟΣ ΛΕΠΤΟ ΕΚΛΟΓΙΚΑ ΑΠΟΤΕΛΕΣΜΑΤΑ |url=https://www.f-news.gr/lepto-pros-lepto-eklogika-apotelesmata/ |language=el |work=FNews |date=20 September 2015}}</ref>
+| 20 Sep 2015 {{small|(19:00)}}
+|?
+| {{Party shading/Syriza}}| '''29.5–<br/>34.5'''
+| 28.5–<br/>33.5
+| 5.0–<br/>8.0
+| 4.5–<br/>7.5
+| 4.5–<br/>7.5
+| 1.5–<br/>4.5
+| 5.0–<br/>8.0
+| –
+| 2.0–<br/>5.0
+| 2.0–<br/>5.0
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.0
+|- style="background:#EAFFEA;"
+| Metron–Alco–GPO–Opinion–Marc–MRB<br/><ref>{{cite web |title=Exit poll: ΣΥΡΙΖΑ 30-34%, ΝΔ 28,5-32,5% -Τρίτο κόμμα Χρυσή Αυγή 6,5-8% |url=http://www.iefimerida.gr/news/226935/exit-poll-syriza-30-34-nd-285-325-trito-komma-hrysi-aygi-65-8 |language=el |work=iefimerida |date=20 September 2015}}</ref><ref>{{cite web |title=Η πρώτη εκτίμηση εδρών με βάση το exit poll |url=https://tvxs.gr/news/ekloges-septembris-2015/i-proti-ektimisi-edron-me-basi-exit-poll |language=el |work=tvxs |date=20 September 2015}}</ref>
+| 20 Sep 2015 {{small|(19:00)}}
+| 8,000
+| {{Party shading/Syriza}}| '''30.0–<br/>34.0'''<br/>{{font|size=75%|font=Verdana|text=127/137}}
+| 28.5–<br/>32.5<br/>{{font|size=75%|font=Verdana|text=73/83}}
+| 6.5–<br/>8.0<br/>{{font|size=75%|font=Verdana|text=16/22}}
+| 4.0–<br/>5.5<br/>{{font|size=75%|font=Verdana|text=10/14}}
+| 5.5–<br/>7.0<br/>{{font|size=75%|font=Verdana|text=14/18}}
+| 3.0–<br/>4.0<br/>{{font|size=75%|font=Verdana|text=8/10}}
+| 5.5–<br/>7.0<br/>{{font|size=75%|font=Verdana|text=14/18}}
+| –
+| 3.2–<br/>4.2<br/>{{font|size=75%|font=Verdana|text=9/12}}
+| 2.5–<br/>3.5<br/>{{font|size=75%|font=Verdana|text=8/9}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.5
+|-
+| Kapa Research/To Vima<ref>{{cite web |title=Kapa Research. 17–18 Σεπτεμβρίου 2015 |url=http://www.tovima.gr/files/1/2015/09/18/kapa.pdf |language=el |work=Kapa Research |date=18 September 2015}}</ref>
+| 17–18 Sep 2015
+| 1,201
+| {{Party shading/Syriza}}| '''33.0'''
+| 29.9
+| 6.8
+| 5.4
+| 6.0
+| 3.2
+| 6.3
+| –
+| 3.4
+| 3.3
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 3.1
+|-
+| MRB/Star<ref>{{cite web |title=Θρίλερ δείχνει η δημοσκόπηση της MRB |url=http://www.parapolitika.gr/article/320025/thriler-deihnei-i-dimoskopisi-tis-mrb |archive-url=https://web.archive.org/web/20150921201405/http://www.parapolitika.gr/article/320025/thriler-deihnei-i-dimoskopisi-tis-mrb |url-status=dead |archive-date=21 September 2015 |language=el |work=Star |date=19 September 2015}}</ref>
+| 17–18 Sep 2015
+|?
+| 31.8
+| {{Party shading/ND}}| '''31.9'''
+| 7.1
+| 6.0
+| 5.1
+| 2.8
+| 5.9
+| –
+| 3.6
+| 3.3
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.1
+|-
+| PAMAK/Skai<ref>{{cite web |title=Eκτίμηση πολιτικών τάσεων. 17-18 Σεπτεμβρίου 2015 |url=http://www.iefimerida.gr/sites/default/files/pamak-17-11-2015-9.pdf |language=el |work=Star |date=18 September 2015}}</ref>
+| 17–18 Sep 2015
+| 1,083
+| {{Party shading/Syriza}}| '''34.0'''
+| 31.0
+| 7.0
+| 5.0
+| 5.5
+| 2.0
+| 5.5
+| –
+| 3.5
+| 3.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 3.0
+|-
+| Palmos Analysis/tvxs<ref>{{cite web |title=Palmos Αnalysis: Μπροστά η ΝΔ με 1,8% στην πρόθεση ψήφου - Νίκη ΣΥΡΙΖΑ με 1% στην τελική εκτίμηση |url=https://tvxs.gr/news/ekloges-septembris-2015/palmos-analysis-gia-tvxs-mprosta-i-nd-me-18-stin-prothesi-psifoy-niki-s |language=el |work=Star |date=18 September 2015}}</ref>
+| 17–18 Sep 2015
+|?
+| {{Party shading/Syriza}}| '''32.5'''
+| 31.5
+| 7.5
+| 4.5
+| 7.0
+| 2.5
+| 5.5
+| –
+| 3.0
+| 4.0
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.0
+|-
+| MRB/Star<ref>{{cite web |title=Γκάλοπ MRB για το Star: Διαφορά 0,5% υπέρ του ΣΥΡΙΖΑ στην πρόθεση ψήφου |url=https://www.star.gr/Pages/Politiki.aspx?art=292645&artTitle=gkalop_mrb_gia_to_star__diafora_0_5_yper_tou_syriza_stin_prothesi_psifou |archive-url=https://web.archive.org/web/20150919191624/https://www.star.gr/Pages/Politiki.aspx?art=292645&artTitle=gkalop_mrb_gia_to_star__diafora_0_5_yper_tou_syriza_stin_prothesi_psifou |url-status=dead |archive-date=19 September 2015 |language=el |work=Star |date=18 September 2015}}</ref>
+| 17–18 Sep 2015
+|?
+| {{Party shading/Syriza}}| '''31.7'''
+| 30.6
+| 6.6
+| 6.0
+| 5.7
+| 3.2
+| 5.7
+| –
+| 4.0
+| 3.9
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.1
+|-
+| GPO/Mega TV<ref>{{cite web |title=Προβάδισμα ΣΥΡΙΖΑ σε νέα δημοσκόπηση - Οι Έλληνες θα ψηφίσουν οριστικά για τις κλειστές Τράπεζες του Τσίπρα |url=http://www.tokentro.com/index.php/proto-thema/27719-provadisma-syriza-se-nea-dimoskopisi-oi-ellines-tha-psifisoun-oristika-gia-tis-kleistes-trapezes-tou-tsipra |archive-url=https://web.archive.org/web/20150921005822/http://www.tokentro.com/index.php/proto-thema/27719-provadisma-syriza-se-nea-dimoskopisi-oi-ellines-tha-psifisoun-oristika-gia-tis-kleistes-trapezes-tou-tsipra |url-status=dead |archive-date=21 September 2015 |language=el |work=To Kentro |date=18 September 2015}}</ref>
+| 16–18 Sep 2015
+| 1,200
+| {{Party shading/Syriza}}| '''32.4'''
+| 29.5
+| 6.9
+| 5.5
+| 6.5
+| 3.4
+| 6.8
+| –
+| 3.2
+| 4.4
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 2.9
+|-
+| Rass/iefimerida<ref>{{cite web |title=Δημοσκόπηση Rass: Με 0,7% προηγείται ο ΣΥΡΙΖΑ δύο 24ωρα πριν την κάλπη |url=http://www.iefimerida.gr/news/226716/dimoskopisi-rass-me-07-proigeitai-o-syriza-dyo-24ora-prin-tin-kalpi |language=el |work=iefimerida |date=18 September 2015}}</ref>
+| 16–18 Sep 2015
+| 1,002
+| {{Party shading/Syriza}}| '''31.7'''
+| 30.9
+| 7.5
+| 4.6
+| 6.1
+| 2.8
+| 6.7
+| –
+| 3.4
+| 3.4
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.8
+|-
+| Marc/Alpha TV<ref>{{cite web |title=Προβάδισμα 1,1% του ΣΥΡΙΖΑ έναντι της ΝΔ δείχνει δημοσκόπηση της MARC για τον ALPHA |url=http://www.alphatv.gr/news/society/provadisma-11-toy-syriza-enanti-tis-nd-deihnei-dimoskopisi-tis-marc-gia-ton-alpha |archive-url=https://web.archive.org/web/20150920025921/http://www.alphatv.gr/news/society/provadisma-11-toy-syriza-enanti-tis-nd-deihnei-dimoskopisi-tis-marc-gia-ton-alpha |url-status=dead |archive-date=20 September 2015 |language=el |work=Alpha TV |date=18 September 2015}}</ref>
+| 15–18 Sep 2015
+| 1,754
+| {{Party shading/Syriza}}| '''31.7'''<br/>{{font|size=75%|font=Verdana|text=135}}
+| 30.4<br/>{{font|size=75%|font=Verdana|text=81}}
+| 6.9<br/>{{font|size=75%|font=Verdana|text=18}}
+| 5.9<br/>{{font|size=75%|font=Verdana|text=16}}
+| 5.8<br/>{{font|size=75%|font=Verdana|text=15}}
+| 2.9<br/>{{font|size=75%|font=Verdana|text=0}}
+| 5.8<br/>{{font|size=75%|font=Verdana|text=15}}
+| –
+| 4.0<br/>{{font|size=75%|font=Verdana|text=11}}
+| 3.3<br/>{{font|size=75%|font=Verdana|text=9}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.3
+|-
+| ProRata/EfSyn<ref>{{cite web |title=Μπροστά ο ΣΥΡΙΖΑ, κλείνει η ψαλίδα |url=http://www.efsyn.gr/arthro/mprosta-o-syriza-kleinei-i-psalida |language=el |work=EfSyn |date=18 September 2015 |access-date=18 September 2015 |archive-date=25 September 2015 |archive-url=https://web.archive.org/web/20150925074008/http://www.efsyn.gr/arthro/mprosta-o-syriza-kleinei-i-psalida |url-status=dead }}</ref>
+| 17 Sep 2015
+| 1,003
+| {{Party shading/Syriza}}| '''32.0'''
+| 28.5
+| 8.0
+| 6.0
+| 6.5
+| 3.0
+| 6.0
+| –
+| 4.0
+| 3.0
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 3.5
+|-
+| Metron Analysis/ANT1<ref>{{cite web |title=Γκάλοπ Metron Analysis για τον ΑΝΤ1: Οριακή πρωτιά του ΣΥΡΙΖΑ |url=http://www.antenna.gr/news/General/article/423037/gkalop-metron-analysis-gia-ton-ant1-oriaki-protia-toy-syriza |language=el |work=ANT1 |date=18 September 2015}}</ref>
+| 16–17 Sep 2015
+| 1,204
+| {{Party shading/Syriza}}| '''31.7'''<br/>{{font|size=75%|font=Verdana|text=132}}
+| 31.2<br/>{{font|size=75%|font=Verdana|text=80}}
+| 7.1<br/>{{font|size=75%|font=Verdana|text=18}}
+| 5.8<br/>{{font|size=75%|font=Verdana|text=15}}
+| 6.0<br/>{{font|size=75%|font=Verdana|text=15}}
+| 3.0<br/>{{font|size=75%|font=Verdana|text=8}}
+| 6.0<br/>{{font|size=75%|font=Verdana|text=15}}
+| –
+| 3.1<br/>{{font|size=75%|font=Verdana|text=8}}
+| 3.4<br/>{{font|size=75%|font=Verdana|text=9}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.5
+|-
+| Bridging Europe<ref>{{cite web |title=Nationwide Poll towards snap elections in Greece -- September 18, 2015 |url=http://www.bridgingeurope.net/nationwide-poll-towards-snap-elections-in-greece---september-18-2015.html |archive-url=https://web.archive.org/web/20150924003516/http://www.bridgingeurope.net/nationwide-poll-towards-snap-elections-in-greece---september-18-2015.html |url-status=dead |archive-date=24 September 2015 |work=Bridging Europe |date=18 September 2015}}</ref>
+| 15–17 Sep 2015
+| 1,031
+| {{Party shading/Syriza}}| '''31.7'''
+| 27.8
+| 7.1
+| 4.7
+| 6.7
+| 2.6
+| 5.3
+| –
+| 2.4
+| 5.8
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 3.9
+|-
+| Metrisi/Eleftheros Typos<ref>{{cite web |title=Μπροστά η Ν.Δ. με 1,4 μονάδες 48 ώρες πριν τις κάλπες |url=http://www.e-typos.com/gr/oi-politikes-exelixeis-sto-dromo-pros-tis-kalpes/arthro/149228/brosta-i-nd-me-14-monades-48-ores-prin-tis-kalpes-/ |archive-url=https://web.archive.org/web/20150919234900/http://www.e-typos.com/gr/oi-politikes-exelixeis-sto-dromo-pros-tis-kalpes/arthro/149228/brosta-i-nd-me-14-monades-48-ores-prin-tis-kalpes-/ |url-status=dead |archive-date=19 September 2015 |language=el |work=Eleftheros Typos |date=18 September 2015}}</ref><ref>{{cite web |title=Προβάδισμα ΝΔ σε νέα δημοσκόπηση - Οκτακομματική βουλή και μάχη για την τρίτη θέση |url=http://www.topontiki.gr/article/143096/provadisma-nd-se-nea-dimoskopisi-oktakommatiki-voyli-kai-mahi-gia-tin-triti-thesi |language=el |work=To Pontiki |date=18 September 2015}}</ref>
+| 15–17 Sep 2015
+|?
+| 30.7
+| {{Party shading/ND}}| '''32.3'''
+| 6.3
+| 5.3
+| 6.1
+| 3.1
+| 5.8
+| –
+| 3.5
+| 3.6
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 1.6
+|-
+| Pulse RC/To Pontiki<ref>{{cite web |title=Μεγάλη δημοσκόπηση της Pulse για το pontiki.gr – Το απόλυτο ντέρμπι |url=http://www.topontiki.gr/article/143038/megali-dimoskopisi-tis-pulse-gia-pontikigr-apolyto-ntermpi |language=el |work=To Pontiki |date=17 September 2015}}</ref>
+| 15–17 Sep 2015
+| 1,605
+| {{Party shading/Syriza}}| '''30.5'''
+| {{Party shading/ND}}| '''30.5'''
+| 7.5
+| 6.0
+| 6.0
+| 2.5
+| 7.5
+| –
+| 3.0
+| 3.5
+| style="background:gray; color:white;"| Tie
+|-
+| Interview/Vergina TV<ref>{{cite web |title=Νέα "ανατροπή" σε δημοσκόπηση – Δείτε τα ποσοστά των κομμάτων |url=http://www.i247.gr/%CE%B5%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1/%CE%BD%CE%AD%CE%B1-%CE%B1%CE%BD%CE%B1%CF%84%CF%81%CE%BF%CF%80%CE%AE-%CF%83%CE%B5-%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CF%8C%CF%80%CE%B7%CF%83%CE%B7-%CE%B4%CE%B5%CE%AF%CF%84%CE%B5-%CF%84%CE%B1/ |archive-url=https://web.archive.org/web/20150925102523/http://www.i247.gr/%CE%B5%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1/%CE%BD%CE%AD%CE%B1-%CE%B1%CE%BD%CE%B1%CF%84%CF%81%CE%BF%CF%80%CE%AE-%CF%83%CE%B5-%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CF%8C%CF%80%CE%B7%CF%83%CE%B7-%CE%B4%CE%B5%CE%AF%CF%84%CE%B5-%CF%84%CE%B1/ |url-status=dead |archive-date=25 September 2015 |language=el |work=i247 |date=17 September 2015}}</ref>
+| 15–17 Sep 2015
+| 1,000
+| 30.5
+| {{Party shading/ND}}| '''33.0'''
+| 5.5
+| 5.0
+| 6.5
+| 2.5
+| 6.5
+| –
+| 4.5
+| 2.5
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 2.5
+|-
+| Alco/NewsIT<ref>{{cite web |title=NEWSIT 15-17/9/2015 |url=http://alcopolls.gr/portfolio/newsit-15-1792015 |language=el |work=Alco |date=17 September 2015}}</ref>
+| 15–17 Sep 2015
+| 1,000
+| {{Party shading/Syriza}}| '''30.7'''
+| 30.3
+| 7.5
+| 5.2
+| 7.0
+| 3.0
+| 5.7
+| –
+| 4.5
+| 3.7
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.4
+|-
+| AUTH<ref>{{cite web |title=Τι δείχνει η δημοσκόπηση των μεταπτυχιακών του ΑΠΘ |url=http://www.newsfish.gr/ekloges2015-round2/52054/ti-deixnei-i-dimoskopisi-ton-metaptyxiakon-tou-apth |language=el |work=newsfish.gr |date=18 September 2015}}</ref><ref>{{cite web |title=Δημοσκόπηση μεταπτυχιακών ΑΠΘ: Πρωτιά ΣΥΡΙΖΑ με 1,5%, άνω του 5% η Λαϊκή Ενότητα, εκτός οι ΑΝΕΛ |url=http://anemosantistasis.blogspot.com/2015/09/15-5.html |language=el |work=Anemos Antistasis |date=19 September 2015}}</ref>
+| 14–17 Sep 2015
+|?
+| {{Party shading/Syriza}}| '''31.1'''
+| 29.6
+| 7.8
+| 4.9
+| 5.8
+| 2.3
+| 6.1
+| –
+| 3.0
+| 5.4
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.5
+|-
+| Public Issue<ref>{{cite web |title=Πολιτικό Βαρόμετρο 148, Βουλευτικές Εκλογές Σεπτέμβριος 2015, 3ο κύμα |url=https://www.publicissue.gr/11892/varometro-sep-2015-3/ |language=el |work=Public Issue |date=18 September 2015}}</ref><ref>{{cite web |title=Πολιτικό Βαρόμετρο 148. Βουλευτικές Εκλογές Σεπτέμβριος 2015. 3ο κύμα: 14-17/9/2015 |url=http://www.publicissue.gr/wp-content/uploads/2015/09/var-148-sep-2015_3.pdf |language=el |work=Public Issue |date=18 September 2015}}</ref>
+| 14–17 Sep 2015
+| 1,009
+| {{Party shading/Syriza}}| '''33.0'''<br/>{{font|size=75%|font=Verdana|text=139}}
+| 30.0<br/>{{font|size=75%|font=Verdana|text=81}}
+| 7.0<br/>{{font|size=75%|font=Verdana|text=19}}
+| 4.5<br/>{{font|size=75%|font=Verdana|text=12}}
+| 6.5<br/>{{font|size=75%|font=Verdana|text=18}}
+| 2.5<br/>{{font|size=75%|font=Verdana|text=0}}
+| 8.0<br/>{{font|size=75%|font=Verdana|text=22}}
+| –
+| 2.5<br/>{{font|size=75%|font=Verdana|text=0}}
+| 3.5<br/>{{font|size=75%|font=Verdana|text=9}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 3.0
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Οριακό προβάδισμα της ΝΔ σε δημοσκόπηση της Metron για τα ΠΑΡΑΠΟΛΙΤΙΚΑ |url=http://www.parapolitika.gr/article/319751/oriako-provadisma-tis-nd-se-dimoskopisi-tis-metron-gia-ta-parapolitika |archive-url=https://web.archive.org/web/20160304212750/http://www.parapolitika.gr/article/319751/oriako-provadisma-tis-nd-se-dimoskopisi-tis-metron-gia-ta-parapolitika |url-status=dead |archive-date=4 March 2016 |language=el |work=Parapolitika |date=17 September 2015}}</ref>
+| 15–16 Sep 2015
+|?
+| 31.6<br/>{{font|size=75%|font=Verdana|text=84}}
+| {{Party shading/ND}}| '''31.9'''<br/>{{font|size=75%|font=Verdana|text=134}}
+| 6.7<br/>{{font|size=75%|font=Verdana|text=18}}
+| 5.9<br/>{{font|size=75%|font=Verdana|text=16}}
+| 6.2<br/>{{font|size=75%|font=Verdana|text=16}}
+| 2.7<br/>{{font|size=75%|font=Verdana|text=0}}
+| 5.2<br/>{{font|size=75%|font=Verdana|text=14}}
+| –
+| 3.6<br/>{{font|size=75%|font=Verdana|text=9}}
+| 3.4<br/>{{font|size=75%|font=Verdana|text=9}}
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.3
+|-
+| E-Voice/dikaiologitika.gr<ref>{{cite web |title=Εκλογές 2015 Δημοσκόπηση E-VOICE Προβάδισμα ΣΥΡΙΖΑ που πάνε οι ψηφοφόροι του ΟΧΙ |url=https://www.dikaiologitika.gr/eidhseis/ekloges-septemvrioy-2015/75789/dimoskopisi-e-voice-safes-provadisma-syriza-ti-tha-psifisoun-osoi-eipan-oxi-sto-dimopsifisma |archive-url=https://web.archive.org/web/20150919192340/https://www.dikaiologitika.gr/eidhseis/ekloges-septemvrioy-2015/75789/dimoskopisi-e-voice-safes-provadisma-syriza-ti-tha-psifisoun-osoi-eipan-oxi-sto-dimopsifisma |url-status=dead |archive-date=19 September 2015 |language=el |work=dikaiologitika.gr |date=18 September 2015}}</ref>
+| 15–16 Sep 2015
+| 1,007
+| {{Party shading/Syriza}}| '''32.6'''
+| 28.5
+| 8.1
+| 5.7
+| 5.6
+| 3.5
+| 5.6
+| –
+| 2.9
+| 4.7
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 4.1
+|-
+| Kapa Research/To Vima<ref>{{cite web |title=Kapa Research. 15–16 Σεπτεμβρίου 2015 |url=http://www.tovima.gr/files/1/2015/09/16/kr.pdf |language=el |work=Kapa Research |date=16 September 2015}}</ref>
+| 15–16 Sep 2015
+| 1,007
+| {{Party shading/Syriza}}| '''31.3'''
+| 30.7
+| 7.2
+| 5.4
+| 5.9
+| 3.2
+| 6.4
+| –
+| 3.5
+| 3.8
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.6
+|-
+| ProRata/EfSyn<ref>{{cite web |title=Δημοσκόπηση ProRata: Στις 4 μονάδες κλείνει η "ψαλίδα" |url=https://www.efsyn.gr/politiki/ekloges/40935_dimoskopisi-prorata-stis-4-monades-kleinei-i-psalida |language=el |work=EfSyn |date=17 September 2015}}</ref>
+| 15 Sep 2015
+| 1,000
+| {{Party shading/Syriza}}| '''33.0'''
+| 28.0
+| 9.0
+| 6.0
+| 6.0
+| 3.0
+| 6.0
+| –
+| 3.5
+| 3.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 5.0
+|-
+| GPO/Ethnikos Kirikas<ref>{{cite web |title=Νέα έρευνα "Εθνικού Κήρυκα" στην Ελλάδα για εκλογές και Ομογένεια |url=http://www.ekirikas.com/%CE%B7-%CE%BD%CE%AD%CE%B1-%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CF%8C%CF%80%CE%B7%CF%83%CE%B7-%CF%84%CE%B7%CF%82-gpo-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF%CE%BD-%CE%B5%CE%B8%CE%BD%CE%B9/ |language=el |work=Ethnikos Kirikas |date=16 September 2015 |access-date=17 September 2015 |archive-date=25 September 2015 |archive-url=https://web.archive.org/web/20150925123227/http://www.ekirikas.com/%CE%B7-%CE%BD%CE%AD%CE%B1-%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CF%8C%CF%80%CE%B7%CF%83%CE%B7-%CF%84%CE%B7%CF%82-gpo-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF%CE%BD-%CE%B5%CE%B8%CE%BD%CE%B9/ |url-status=dead }}</ref>
+| 14–15 Sep 2015
+| 1,060
+| {{Party shading/Syriza}}| '''31.5'''
+| {{Party shading/ND}}| '''31.5'''
+| 6.8
+| 4.8
+| 5.8
+| 3.4
+| 6.8
+| –
+| 3.4
+| 3.6
+| style="background:gray; color:white;"| Tie
+|-
+| PAMAK/Skai<ref>{{cite web |title=Eκτίμηση πολιτικών τάσεων. 14-15 Σεπτεμβρίου 2015 |url=http://www.skai.gr/files/1/aalex7/final_postdebate_14-15sep15.pdf |language=el |work=Skai |date=16 September 2015 |access-date=17 September 2015 |archive-date=25 September 2015 |archive-url=https://web.archive.org/web/20150925181716/http://www.skai.gr/files/1/aalex7/final_postdebate_14-15sep15.pdf |url-status=dead }}</ref>
+| 14–15 Sep 2015
+| 2,214
+| 31.5
+| {{Party shading/ND}}| '''32.0'''
+| 7.0
+| 5.5
+| 6.0
+| 2.5
+| 5.5
+| –
+| 4.0
+| 3.0
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.5
+|-
+| Pulse RC/Action24<ref>{{cite web |title=Γκάλοπ Pulse: Μπροστά η ΝΔ κατά 0,5% από τον ΣΥΡΙΖΑ - Χ.Α. και ΠΑΣΟΚ μαζί στην τρίτη θέση |url=http://www.action24.gr/politics/item/61123-%CE%B3%CE%BA%CE%AC%CE%BB%CE%BF%CF%80-pulse-%CE%BC%CF%80%CF%81%CE%BF%CF%83%CF%84%CE%AC-%CE%B7-%CE%BD%CE%B4-%CE%BA%CE%B1%CF%84%CE%AC-0,5-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF%CE%BD-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CF%87-%CE%B1-%CE%BA%CE%B1%CE%B9-%CF%80%CE%B1%CF%83%CE%BF%CE%BA-%CE%BC%CE%B1%CE%B6%CE%AF-%CF%83%CF%84%CE%B7%CE%BD-%CF%84%CF%81%CE%AF%CF%84%CE%B7-%CE%B8%CE%AD%CF%83%CE%B7 |archive-url=https://web.archive.org/web/20150927092607/http://www.action24.gr/politics/item/61123-%CE%B3%CE%BA%CE%AC%CE%BB%CE%BF%CF%80-pulse-%CE%BC%CF%80%CF%81%CE%BF%CF%83%CF%84%CE%AC-%CE%B7-%CE%BD%CE%B4-%CE%BA%CE%B1%CF%84%CE%AC-0,5-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF%CE%BD-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CF%87-%CE%B1-%CE%BA%CE%B1%CE%B9-%CF%80%CE%B1%CF%83%CE%BF%CE%BA-%CE%BC%CE%B1%CE%B6%CE%AF-%CF%83%CF%84%CE%B7%CE%BD-%CF%84%CF%81%CE%AF%CF%84%CE%B7-%CE%B8%CE%AD%CF%83%CE%B7 |url-status=dead |archive-date=27 September 2015 |language=el |work=Action24 |date=15 September 2015}}</ref>
+| 14–15 Sep 2015
+| 1,258
+| 30.0
+| {{Party shading/ND}}| '''30.5'''
+| 7.5
+| 6.0
+| 6.0
+| 2.5
+| 7.5
+| –
+| 3.0
+| 4.0
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.5
+|-
+| Data RC/pelop.gr<ref>{{cite web |title=Ντέρµπι µέχρι την ώρα της κάλπης |url=http://pelop.gr/files/panellinies2015/dimoskopisi2.pdf |language=el |work=pelop.gr |date=15 September 2015 |access-date=17 September 2015 |archive-date=25 September 2015 |archive-url=https://web.archive.org/web/20150925092350/http://pelop.gr/files/panellinies2015/dimoskopisi2.pdf |url-status=dead }}</ref>
+| 11–14 Sep 2015
+| 1,063
+| 31.7
+| {{Party shading/ND}}| '''32.7'''
+| 6.7
+| 5.6
+| 6.3
+| 3.2
+| 6.9
+| –
+| 3.1
+| 3.2
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 1.0
+|-
+| Metron Analysis/ANT1<ref>{{cite web |title=Γκάλοπ Metron Analysis για τον ΑΝΤ1: "Απόλυτη ισοπαλία" ΣΥΡΙΖΑ-ΝΔ |url=https://www.ant1news.gr/General/article/422497/gkalop-metron-analysis-gia-ton-ant1--apolyti-isopalia-syriza-nd |language=el |work=ANT1 |date=14 September 2015}}</ref>
+| 10–14 Sep 2015
+| 1,403
+| {{Party shading/Syriza}}| '''31.6'''<br/>{{font|size=75%|font=Verdana|text=80/130}}
+| {{Party shading/ND}}| '''31.6'''<br/>{{font|size=75%|font=Verdana|text=80/130}}
+| 7.2<br/>{{font|size=75%|font=Verdana|text=18}}
+| 5.9<br/>{{font|size=75%|font=Verdana|text=15}}
+| 6.2<br/>{{font|size=75%|font=Verdana|text=16}}
+| 3.0<br/>{{font|size=75%|font=Verdana|text=8}}
+| 5.3<br/>{{font|size=75%|font=Verdana|text=13}}
+| –
+| 3.9<br/>{{font|size=75%|font=Verdana|text=10}}
+| 3.8<br/>{{font|size=75%|font=Verdana|text=10}}
+| style="background:gray; color:white;"| Tie
+|-
+| Pulse RC/To Pontiki<ref>{{cite web |title=Ντέρμπι για γερά νεύρα: Απόλυτη ισοπαλία Τσίπρα – Μεϊμαράκη δείχνει η νέα δημοσκόπηση της Pulse RC (Πίνακες) |url=http://www.topontiki.gr/article/142375/ntermpi-gia-gera-neyra-apolyti-isopalia-tsipra-meimaraki-deihnei-i-nea-dimoskopisi |language=el |work=To Pontiki |date=12 September 2015}}</ref>
+| 10–11 Sep 2015
+| 1,204
+| {{Party shading/Syriza}}| '''30.0'''
+| {{Party shading/ND}}| '''30.0'''
+| 7.5
+| 6.0
+| 6.0
+| 2.5
+| 7.0
+| –
+| 4.0
+| 4.5
+| style="background:gray; color:white;"| Tie
+|-
+| Palmos Analysis/tvxs<ref>{{cite web |title=Δημοσκόπηση Palmos Analysis για Tvxs.gr: Μια μονάδα μπροστά ο ΣΥΡΙΖΑ |url=http://tvxs.gr/news/ellada/dimoskopisi-palmos-gia-tvxsgr-mia-monada-mprosta-o-syriza |language=el |work=tvxs |date=12 September 2015}}</ref>
+| 10–11 Sep 2015
+| 1,004
+| {{Party shading/Syriza}}| '''33.5'''<br/>{{font|size=75%|font=Verdana|text=135}}
+| 30.5<br/>{{font|size=75%|font=Verdana|text=77}}
+| 7.0<br/>{{font|size=75%|font=Verdana|text=18}}
+| 5.5<br/>{{font|size=75%|font=Verdana|text=14}}
+| 5.0<br/>{{font|size=75%|font=Verdana|text=13}}
+| 3.5<br/>{{font|size=75%|font=Verdana|text=9}}
+| 6.0<br/>{{font|size=75%|font=Verdana|text=15}}
+| –
+| 4.5<br/>{{font|size=75%|font=Verdana|text=11}}
+| 3.0<br/>{{font|size=75%|font=Verdana|text=8}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 3.0
+|-
+| GPO/Mega TV<ref>{{cite web |title=Δημοσκόπηση GPO: Οριακό προβάδισμα ΣΥΡΙΖΑ |url=http://www.megatv.com/megagegonota/article.asp?catid=27371&subid=2&pubid=35125815 |language=el |work=Mega TV |date=11 September 2015}}</ref>
+| 10–11 Sep 2015
+| 1,200
+| {{Party shading/Syriza}}| '''30.4'''
+| 30.1
+| 7.6
+| 5.1
+| 6.7
+| 3.5
+| 7.0
+| –
+| 3.9
+| 4.2
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.3
+|-
+| Bridging Europe<ref>{{cite web |title=Nationwide Poll towards snap elections in Greece -- September 12, 2015 |url=https://www.bridgingeurope.net/nationwide-poll-towards-snap-elections-in-greece---september-12-2015.html |archive-url=https://web.archive.org/web/20150916030213/https://www.bridgingeurope.net/nationwide-poll-towards-snap-elections-in-greece---september-12-2015.html |url-status=dead |archive-date=16 September 2015 |work=Bridging Europe |date=12 September 2015}}</ref>
+| 9–11 Sep 2015
+| 1,028
+| {{Party shading/Syriza}}| '''32.8'''
+| 24.6
+| 7.8
+| 5.9
+| 6.6
+| 2.6
+| 3.8
+| –
+| 2.8
+| 7.8
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 8.2
+|-
+| PAMAK/Skai<ref>{{cite web |title=Eκτίμηση πολιτικών τάσεων. 9-11 Σεπτεμβρίου 2015 |url=http://www.skai.gr/files/1/maira/SkaiTaseis_9-11Sep15.pdf |language=el |work=Skai |date=11 September 2015 |access-date=12 September 2015 |archive-date=25 September 2015 |archive-url=https://web.archive.org/web/20150925181712/http://www.skai.gr/files/1/maira/SkaiTaseis_9-11Sep15.pdf |url-status=dead }}</ref>
+| 9–11 Sep 2015
+| 2,001
+| {{Party shading/Syriza}}| '''31.0'''
+| 30.0
+| 7.5
+| 5.5
+| 6.5
+| 2.0
+| 6.0
+| –
+| 5.0
+| 3.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.0
+|-
+| Kapa Research/To Vima<ref>{{cite web |title=Δημοσκόπηση: Στην τελική ευθεία με όλα τα ενδεχόμενα ανοιχτά |url=https://www.tovima.gr/2015/09/12/politics/dimoskopisi-stin-teliki-eytheia-me-ola-ta-endexomena-anoixta/ |language=el |work=To Vima |date=12 September 2015}}</ref>
+| 9–10 Sep 2015
+| 1,008
+| {{Party shading/Syriza}}| '''29.7'''
+| 29.2
+| 7.8
+| 5.6
+| 6.6
+| 3.5
+| 6.8
+| –
+| 4.0
+| 4.7
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.5
+|-
+| Alco/Proto Thema<ref>{{cite web |title=ΠΡΩΤΟ ΘΕΜΑ 8-10/9/2015 |url=http://alcopolls.gr/portfolio/%CF%80%CF%81%CF%89%CF%84%CE%BF-%CE%B8%CE%B5%CE%BC%CE%B1-8-1092015 |language=el |work=Alco |date=12 September 2015}}</ref><ref>{{cite web |title=Δημοσκόπηση Alco για το "ΘΕΜΑ": Ρουλέτα η κάλπη |url=https://www.protothema.gr/politics/article/508389/rouleta-i-kalpi/ |language=el |work=Proto Thema |date=12 September 2015}}</ref>
+| 8–10 Sep 2015
+| 1,000
+| {{Party shading/Syriza}}| '''30.6'''<br/>{{font|size=75%|font=Verdana|text=128/130}}
+| 29.7<br/>{{font|size=75%|font=Verdana|text=75/78}}
+| 7.8<br/>{{font|size=75%|font=Verdana|text=20}}
+| 4.8<br/>{{font|size=75%|font=Verdana|text=12/13}}
+| 7.4<br/>{{font|size=75%|font=Verdana|text=19/20}}
+| 3.1<br/>{{font|size=75%|font=Verdana|text=0/8}}
+| 6.2<br/>{{font|size=75%|font=Verdana|text=16}}
+| –
+| 4.7<br/>{{font|size=75%|font=Verdana|text=12}}
+| 4.0<br/>{{font|size=75%|font=Verdana|text=10/11}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.9
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Εκλογικό θρίλερ δείχνει η δημοσκόπηση της Metron Analysis για τα ΠΑΡΑΠΟΛΙΤΙΚΑ |url=http://www.parapolitika.gr/article/318733/eklogiko-thriler-deihnei-i-dimoskopisi-tis-metron-analysis-gia-ta-parapolitika |archive-url=https://web.archive.org/web/20150912195231/http://www.parapolitika.gr/article/318733/eklogiko-thriler-deihnei-i-dimoskopisi-tis-metron-analysis-gia-ta-parapolitika |url-status=dead |archive-date=12 September 2015 |language=el |work=Parapolitika |date=11 September 2015}}</ref>
+| 8–10 Sep 2015
+| 1,206
+| {{Party shading/Syriza}}| '''31.7'''<br/>{{font|size=75%|font=Verdana|text=131}}
+| 31.3<br/>{{font|size=75%|font=Verdana|text=80}}
+| 6.2<br/>{{font|size=75%|font=Verdana|text=16}}
+| 5.5<br/>{{font|size=75%|font=Verdana|text=14}}
+| 5.9<br/>{{font|size=75%|font=Verdana|text=15}}
+| 3.0<br/>{{font|size=75%|font=Verdana|text=8}}
+| 5.2<br/>{{font|size=75%|font=Verdana|text=13}}
+| –
+| 5.9<br/>{{font|size=75%|font=Verdana|text=15}}
+| 3.3<br/>{{font|size=75%|font=Verdana|text=8}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.4
+|-
+| Public Issue<ref>{{cite web |title=Πολιτικό Βαρόμετρο 147, Βουλευτικές Εκλογές Σεπτέμβριος 2015, 2ο κύμα |url=https://www.publicissue.gr/11820/varometro-sep-2015-2/ |language=el |work=Public Issue |date=13 September 2015}}</ref><ref>{{cite web |title=Πολιτικό Βαρόμετρο 147. Βουλευτικές Εκλογές Σεπτέμβριος 2015. 2ο κύμα: 5-10/9/2015 |url=http://www.publicissue.gr/wp-content/uploads/2015/09/var-147-sep-2015_2.pdf |language=el |work=Public Issue |date=13 September 2015}}</ref>
+| 5–10 Sep 2015
+| 1,009
+| {{Party shading/Syriza}}| '''31.0'''
+| {{Party shading/ND}}| '''31.0'''
+| 7.0
+| 4.5
+| 6.5
+| 2.0
+| 8.0
+| –
+| 3.0
+| 4.0
+| style="background:gray; color:white;"| Tie
+|-
+| ProRata/EfSyn<ref>{{cite web |title=ProRata: ΣΥΡΙΖΑ 28,5 – ΝΔ 23,5 – ΧΑ 6,5 – Ποτάμι 4 – ΚΚΕ 4,5 – ΑΝΕΛ 2,5 – ΠΑΣΟΚ 4,5 – ΕΝΚΕ 3,5 – ΛΑΕ 2,5 |url=http://www.dimoskopiseis.gr/el/2015/09/11/prorata-%cf%83%cf%85%cf%81%ce%b9%ce%b6%ce%b1-285-%ce%bd%ce%b4-235-%cf%87%ce%b1-65-%cf%80%ce%bf%cf%84%ce%ac%ce%bc%ce%b9-4-%ce%ba%ce%ba%ce%b5-45-%ce%b1%ce%bd%ce%b5%ce%bb-25-%cf%80/ |language=el |work=dimoskopiseis.gr |date=11 September 2015}}</ref><ref>{{cite web |title=Δημοσκόπηση ProRata για την Εφημερίδα των Συντακτών (11-9-2015) |url=https://www.eklogika.gr/gallops/prorata-efsyn-11-9-2015 |language=el |work=Eklogika |date=11 September 2015}}</ref>
+| 7–9 Sep 2015
+| 1,300
+| {{Party shading/Syriza}}| '''34.5'''
+| 28.5
+| 8.0
+| 5.0
+| 5.5
+| 3.0
+| 5.5
+| –
+| 4.0
+| 3.0
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 6.0
+|-
+| ProRata/HellasNet<ref>{{cite web |title=Δημοσκόπηση ProRata: Με 4,5 μονάδες προηγείται ο ΣΥΡΙΖΑ στην πρόθεση ψήφου |url=https://www.koutipandoras.gr/article/150221/dimoskopisi-prorata-me-45-monades-proigeitai-o-syriza-stin-prothesi-psifoy |archive-url=https://web.archive.org/web/20150912001427/https://www.koutipandoras.gr/article/150221/dimoskopisi-prorata-me-45-monades-proigeitai-o-syriza-stin-prothesi-psifoy |url-status=dead |archive-date=12 September 2015 |language=el |work=koutipandoras.gr |date=10 September 2015}}</ref>
+| 5–9 Sep 2015
+| 1,300
+| {{Party shading/Syriza}}| '''34.0'''
+| 28.5
+| 8.0
+| 5.0
+| 5.5
+| 3.0
+| 5.5
+| –
+| 4.0
+| 3.0
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 5.5
+|-
+| Pulse RC/Action24<ref>{{cite web |title=Τριπλό θρίλερ δείχνει γκάλοπ Της Pulse για το Action24 –Στο 0,5% η διαφορά ΣΥΡΙΖΑ-ΝΔ –Σκληρή μάχη για την τρίτη θέση και την είσοδο στη Βουλή – Ο Μεϊμαράκης δημοφιλέστερος από τον Τσίπρα |url=https://action24.gr/politics/item/61064-%CF%84%CF%81%CE%B9%CF%80%CE%BB%CF%8C-%CE%B8%CF%81%CE%AF%CE%BB%CE%B5%CF%81-%CE%B4%CE%B5%CE%AF%CF%87%CE%BD%CE%B5%CE%B9-%CE%B3%CE%BA%CE%AC%CE%BB%CE%BF%CF%80-%CF%84%CE%B7%CF%82-pulse-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF-action24-%E2%80%93%CF%83%CF%84%CE%BF-0,5-%CE%B7-%CE%B4%CE%B9%CE%B1%CF%86%CE%BF%CF%81%CE%AC-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CE%BD%CE%B4-%E2%80%93%CF%83%CE%BA%CE%BB%CE%B7%CF%81%CE%AE-%CE%BC%CE%AC%CF%87%CE%B7-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B7%CE%BD-%CF%84%CF%81%CE%AF%CF%84%CE%B7-%CE%B8%CE%AD%CF%83%CE%B7-%CE%BA%CE%B1%CE%B9-%CF%84%CE%B7%CE%BD-%CE%B5%CE%AF%CF%83%CE%BF%CE%B4%CE%BF-%CF%83%CF%84%CE%B7-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE-%E2%80%93-%CE%BF-%CE%BC%CE%B5%CF%8A%CE%BC%CE%B1%CF%81%CE%AC%CE%BA%CE%B7%CF%82-%CE%B4%CE%B7%CE%BC%CE%BF%CF%86%CE%B9%CE%BB%CE%AD%CF%83%CF%84%CE%B5%CF%81%CE%BF%CF%82-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF%CE%BD-%CF%84%CF%83%CE%AF%CF%80%CF%81%CE%B1 |archive-url=https://web.archive.org/web/20150926231849/https://action24.gr/politics/item/61064-%CF%84%CF%81%CE%B9%CF%80%CE%BB%CF%8C-%CE%B8%CF%81%CE%AF%CE%BB%CE%B5%CF%81-%CE%B4%CE%B5%CE%AF%CF%87%CE%BD%CE%B5%CE%B9-%CE%B3%CE%BA%CE%AC%CE%BB%CE%BF%CF%80-%CF%84%CE%B7%CF%82-pulse-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF-action24-%E2%80%93%CF%83%CF%84%CE%BF-0,5-%CE%B7-%CE%B4%CE%B9%CE%B1%CF%86%CE%BF%CF%81%CE%AC-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CE%BD%CE%B4-%E2%80%93%CF%83%CE%BA%CE%BB%CE%B7%CF%81%CE%AE-%CE%BC%CE%AC%CF%87%CE%B7-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B7%CE%BD-%CF%84%CF%81%CE%AF%CF%84%CE%B7-%CE%B8%CE%AD%CF%83%CE%B7-%CE%BA%CE%B1%CE%B9-%CF%84%CE%B7%CE%BD-%CE%B5%CE%AF%CF%83%CE%BF%CE%B4%CE%BF-%CF%83%CF%84%CE%B7-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE-%E2%80%93-%CE%BF-%CE%BC%CE%B5%CF%8A%CE%BC%CE%B1%CF%81%CE%AC%CE%BA%CE%B7%CF%82-%CE%B4%CE%B7%CE%BC%CE%BF%CF%86%CE%B9%CE%BB%CE%AD%CF%83%CF%84%CE%B5%CF%81%CE%BF%CF%82-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF%CE%BD-%CF%84%CF%83%CE%AF%CF%80%CF%81%CE%B1 |url-status=dead |archive-date=26 September 2015 |language=el |work=Action24 |date=8 September 2015}}</ref>
+| 7–8 Sep 2015
+| 1,319
+| {{Party shading/Syriza}}| '''30.5'''
+| 30.0
+| 7.5
+| 6.0
+| 6.5
+| 2.0
+| 7.0
+| –
+| 4.0
+| 4.0
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.5
+|-
+| GPO/Ethnikos Kirikas<ref>{{cite web |title=Δημοσκόπηση του "Εθνικού Κήρυκα" στην Ελλάδα από την εταιρεία "GPO" |url=https://www.ekirikas.com/%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CE%BF%CF%80%CE%B7%CF%83%CE%B7-%CF%84%CE%BF%CF%85-%CE%B5%CE%B8%CE%BD%CE%B9%CE%BA%CE%BF%CF%85-%CE%BA%CE%B7%CF%81%CF%85%CE%BA%CE%B1/ |language=el |work=Ethnikos Kirikas |date=6 September 2015}}</ref>
+| 3–4 Sep 2015
+| 1,071
+| 30.0
+| {{Party shading/ND}}| '''30.5'''
+| 7.4
+| 5.4
+| 5.7
+| 3.6
+| 6.8
+| –
+| 4.5
+| 4.8
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.5
+|-
+| MRB/Star<ref>{{cite web |title=Έρευνα Καταγραφής Πολιτικών Εξελίξεων Εν όψει των Βουλευτικών Εκλογών του Σεπτεμβρίου 2015. Συλλογή στοιχείων: 3 - 4 Σεπτεμβρίου 2015 |url=http://www.mrb.gr/Mrb/media/STAR-3-4-09-2015.pdf |archive-url=https://web.archive.org/web/20170503075748/http://www.mrb.gr/Mrb/media/STAR-3-4-09-2015.pdf |url-status=dead |archive-date=3 May 2017 |language=el |work=MRB |date=6 September 2015}}</ref>
+| 3–4 Sep 2015
+| 1,003
+| {{Party shading/Syriza}}| '''29.6'''
+| {{Party shading/ND}}| '''29.6'''
+| 7.1
+| 5.4
+| 5.9
+| 2.7
+| 6.1
+| –
+| 4.6
+| 4.3
+| style="background:gray; color:white;"| Tie
+|-
+| Pulse RC/bankingnews.gr<ref>{{cite web |title=Δημοσκόπηση Pulse στο bankingnews – Στο 27% ο ΣΥΡΙΖΑ με την ΝΔ στο 26,5% - Οι πολίτες θέλουν συγκυβέρνηση |url=http://www.bankingnews.gr/%CF%84%CF%81%CE%B1%CF%80%CE%B5%CE%B6%CE%B9%CE%BA%CE%AC-%CE%BD%CE%AD%CE%B1/item/212825-%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CF%8C%CF%80%CE%B7%CF%83%CE%B7-pulse-%CF%83%CF%84%CE%BF-bankingnews-%E2%80%93-%CF%83%CF%84%CE%BF-27-%CE%BF-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CE%BC%CE%B5-%CF%84%CE%B7%CE%BD-%CE%BD%CE%B4-%CF%83%CF%84%CE%BF-26,5-%CE%BF%CE%B9-%CF%80%CE%BF%CE%BB%CE%AF%CF%84%CE%B5%CF%82-%CE%B8%CE%AD%CE%BB%CE%BF%CF%85%CE%BD-%CF%83%CF%85%CE%B3%CE%BA%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7/212825-%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CF%8C%CF%80%CE%B7%CF%83%CE%B7-pulse-%CF%83%CF%84%CE%BF-bankingnews-%E2%80%93-%CF%83%CF%84%CE%BF-27-%CE%BF-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CE%BC%CE%B5-%CF%84%CE%B7%CE%BD-%CE%BD%CE%B4-%CF%83%CF%84%CE%BF-26,5-%CE%BF%CE%B9-%CF%80%CE%BF%CE%BB%CE%AF%CF%84%CE%B5%CF%82-%CE%B8%CE%AD%CE%BB%CE%BF%CF%85%CE%BD-%CF%83%CF%85%CE%B3%CE%BA%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7.html |language=el |work=bankingnews.gr |date=6 September 2015}}</ref>
+| 2–4 Sep 2015
+| 1,108
+| {{Party shading/Syriza}}| '''30.0'''
+| 29.5
+| 7.0
+| 6.0
+| 6.0
+| 3.0
+| 6.5
+| –
+| 4.5
+| 4.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.5
+|-
+| Public Issue<ref>{{cite web |title=70% δίνουν εντολή για συνεργασίες |url=http://www.politicometro.gr/timeline/polls/publicissue/20150905publicissue/ |archive-url=https://web.archive.org/web/20151002064433/http://www.politicometro.gr/timeline/polls/publicissue/20150905publicissue/ |url-status=dead |archive-date=2 October 2015 |language=el |work=Public Issue |date=5 September 2015}}</ref>
+| 1–4 Sep 2015
+| 1,002
+| 28.5<br/>{{font|size=75%|font=Verdana|text=75}}
+| {{Party shading/ND}}| '''30.0'''<br/>{{font|size=75%|font=Verdana|text=129}}
+| 7.0<br/>{{font|size=75%|font=Verdana|text=18}}
+| 5.5<br/>{{font|size=75%|font=Verdana|text=15}}
+| 7.5<br/>{{font|size=75%|font=Verdana|text=20}}
+| 2.0<br/>{{font|size=75%|font=Verdana|text=0}}
+| 8.0<br/>{{font|size=75%|font=Verdana|text=21}}
+| –
+| 3.5<br/>{{font|size=75%|font=Verdana|text=9}}
+| 5.0<br/>{{font|size=75%|font=Verdana|text=13}}
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 1.5
+|-
+| Marc/Ethnos<ref>{{cite web |title=70% δίνουν εντολή για συνεργασίες |url=https://www.ethnos.gr/article.asp?catid=22767&subid=2&pubid=64245084 |archive-url=https://web.archive.org/web/20150908003753/https://www.ethnos.gr/article.asp?catid=22767&subid=2&pubid=64245084 |url-status=dead |archive-date=8 September 2015 |language=el |work=Ethnos |date=6 September 2015}}</ref>
+| 1–4 Sep 2015
+| 1,032
+| {{Party shading/Syriza}}| '''30.4'''
+| 29.9
+| 7.4
+| 6.3
+| 6.0
+| 3.5
+| 5.4
+| –
+| 4.5
+| 4.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.5
+|-
+| Kapa Research/To Vima<ref>{{cite web |title=Ντέρμπι στις κάλπες δείχνει και νέα δημοσκόπηση - Μικρό προβάδισμα για ΣΥΡΙΖΑ |url=http://www.thestival.gr/policy/item/192210-ntermpi-stis-kalpes-deixnei-kai-nea-dimoskopisi-mikro-probadisma-gia-syriza |language=el |work=thestival.gr |date=5 September 2015}}</ref>
+| 2–3 Sep 2015
+|?
+| {{Party shading/Syriza}}| '''30.0'''
+| 29.3
+| 7.4
+| 5.8
+| 6.0
+| 3.4
+| 6.6
+| –
+| 4.0
+| 5.3
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.7
+|-
+| PAMAK/Skai<ref>{{cite web |title=Eκτίμηση πολιτικών τάσεων. 1-3 Σεπτεμβρίου 2015 |url=http://www.skai.gr/files/1/maira/pamak_1-3_septemvriou.pdf |language=el |work=Skai |date=6 September 2015 |access-date=4 September 2015 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304053716/http://www.skai.gr/files/1/maira/pamak_1-3_septemvriou.pdf |url-status=dead }}</ref>
+| 1–3 Sep 2015
+| 1,041
+| {{Party shading/Syriza}}| '''30.0'''
+| {{Party shading/ND}}| '''30.0'''
+| 7.5
+| 6.0
+| 6.5
+| 1.5
+| 5.0
+| –
+| 5.0
+| 4.5
+| style="background:gray; color:white;"| Tie
+|-
+| Bridging Europe<ref>{{cite web |title=Nationwide Poll towards snap elections in Greece -- September 4, 2015 |url=http://www.bridgingeurope.net/nationwide-poll-towards-snap-elections-in-greece---september-4-2015.html |archive-url=https://web.archive.org/web/20150906134343/http://www.bridgingeurope.net/nationwide-poll-towards-snap-elections-in-greece---september-4-2015.html |url-status=dead |archive-date=6 September 2015 |work=Bridging Europe |date=4 September 2015}}</ref>
+| 1–3 Sep 2015
+| 1,023
+| {{Party shading/Syriza}}| '''32.6'''
+| 24.0
+| 7.4
+| 7.1
+| 6.8
+| 2.4
+| 3.8
+| –
+| 2.9
+| 7.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 8.6
+|-
+| Pulse RC/To Pontiki<ref>{{cite web |title=Δημοσκόπηση της Pulse RC για το pontiki.gr - Είμαστε μόνο στην αρχή... |url=http://www.topontiki.gr/article/141361/dimoskopisi-tis-pulse-rc-gia-pontikigr-eimaste-mono-stin-arhi |language=el |work=To Pontiki |date=3 September 2015}}</ref>
+| 1–2 Sep 2015
+| 1,105
+| {{Party shading/Syriza}}| '''30.0'''
+| 29.5
+| 7.5
+| 6.0
+| 6.0
+| 3.0
+| 6.5
+| –
+| 4.0
+| 5.0
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.5
+|-
+| AUTH<ref>{{cite web |title=Προβάδισμα στη ΝΔ δίνει δημοσκόπηση του ΑΠΘ |url=https://www.protothema.gr/politics/article/508043/provadisma-sti-nd-dinei-dimoskopisi-tou-apth/ |language=el |work=Proto Thema |date=11 September 2015}}</ref>
+| 31 Aug–2 Sep 2015
+|?
+| 27.1
+| {{Party shading/ND}}| '''28.2'''
+| 9.6
+| 5.3
+| 5.5
+| 2.1
+| 4.2
+| –
+| 4.8
+| 8.6
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 1.1
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Προβάδισμα 0,8% της Νέας Δημοκρατίας σε δημοσκόπηση της Metron για τα ΠΑΡΑΠΟΛΙΤΙΚΑ |url=http://www.parapolitika.gr/article/317467/provadisma-08-tis-neas-dimokratias-se-dimoskopisi-tis-metron-gia-ta-parapolitika |archive-url=https://web.archive.org/web/20150905231245/http://www.parapolitika.gr/article/317467/provadisma-08-tis-neas-dimokratias-se-dimoskopisi-tis-metron-gia-ta-parapolitika |url-status=dead |archive-date=5 September 2015 |language=el |work=Parapolitika |date=4 September 2015}}</ref>
+| 31 Aug–2 Sep 2015
+| 1,207
+| 29.6<br/>{{font|size=75%|font=Verdana|text=79}}
+| {{Party shading/ND}}| '''30.4'''<br/>{{font|size=75%|font=Verdana|text=131}}
+| 6.5<br/>{{font|size=75%|font=Verdana|text=17}}
+| 6.0<br/>{{font|size=75%|font=Verdana|text=16}}
+| 6.5<br/>{{font|size=75%|font=Verdana|text=17}}
+| 2.6<br/>{{font|size=75%|font=Verdana|text=0}}
+| 5.0<br/>{{font|size=75%|font=Verdana|text=14}}
+| –
+| 5.1<br/>{{font|size=75%|font=Verdana|text=14}}
+| 4.3<br/>{{font|size=75%|font=Verdana|text=12}}
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.8
+|-
+| GPO/Mega TV<ref>{{cite web |title=Οριακό προβάδισμα της ΝΔ σε δημοσκόπηση για το Mega |url=https://tvxs.gr/news/ekloges-septembris-2015/oriako-probadisma-tis-nd-se-dimoskopisi-gia-mega |language=el |work=tvxs |date=3 September 2015}}</ref>
+| 31 Aug–2 Sep 2015
+|?
+| 30.5
+| {{Party shading/ND}}| '''30.9'''
+| 6.7
+| 5.6
+| 6.2
+| 3.7
+| 6.5
+| –
+| 3.9
+| 4.9
+| style="background:{{party color|New Democracy (Greece)}}; color:white;"| 0.4
+|-
+| Alco/NewsIT<ref>{{cite web |title=NEWSIT 31/8-2/9 |url=http://alcopolls.gr/portfolio/newsit-318-29 |language=el |work=Alco |date=2 September 2015}}</ref>
+| 31 Aug–2 Sep 2015
+| 1,000
+| {{Party shading/Syriza}}| '''29.2'''
+| 28.7
+| 7.8
+| 5.5
+| 6.9
+| 2.6
+| 5.3
+| –
+| 4.6
+| 4.9
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 0.5
+|-
+| Pulse RC/Action24<ref>{{cite web |title=Δημοσκόπηση Pulse: Το απόλυτο ντέρμπι μεταξύ ΣΥΡΙΖΑ-ΝΔ |url=https://www.iefimerida.gr/news/223994/dimoskopisi-pulse-apolyto-ntermpi-metaxy-syriza-nd |language=el |work=iefimerida |date=1 September 2015}}</ref><ref>{{cite web |title=Pulse RC. 31 Αυγούστου - 1 Σεπτεμβρίου 2015 (A) |url=https://www.iefimerida.gr/sites/default/files/archive-files/82131parta.pdf |language=el |work=Pulse RC |date=1 September 2015}}</ref><ref>{{cite web |title=Pulse RC. 31 Αυγούστου - 1 Σεπτεμβρίου 2015 (B) |url=https://www.iefimerida.gr/sites/default/files/archive-files/82131partb.pdf |language=el |work=Pulse RC |date=1 September 2015}}</ref>
+| 31 Aug–1 Sep 2015
+| 1,108
+| {{Party shading/Syriza}}| '''30.5'''
+| 29.5
+| 7.5
+| 6.0
+| 6.0
+| 3.0
+| 6.0
+| 1.0
+| 3.5
+| 5.0
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.0
+|-
+| Alco/Proto Thema<ref>{{cite web |title=ΠΡΩΤΟ ΘΕΜΑ 25-28/8 2015 |url=http://alcopolls.gr/portfolio/%CF%80%CF%81%CF%89%CF%84%CE%BF-%CE%B8%CE%B5%CE%BC%CE%B1-25-288-2015 |language=el |work=Alco |date=29 August 2015}}</ref>
+| 25–28 Aug 2015
+| 1,000
+| {{Party shading/Syriza}}| '''29.3'''
+| 27.4
+| 8.1
+| 6.6
+| 6.1
+| 3.1
+| 5.3
+| 1.6
+| 3.9
+| 5.2
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.9
+|-
+| Marc/Alpha TV<ref name="MarcAug15">{{cite web |title=ΔΗΜΟΣΚΟΠΗΣΗ MARC για τον Alpha (28-08-2015) |url=http://www.eklogika.gr/uploads/files/Dimoskopiseis/marc-alpha-28-08-2015.pdf |language=el |work=Marc |date=28 August 2015 |access-date=3 September 2015 |archive-date=24 September 2015 |archive-url=https://web.archive.org/web/20150924010556/http://www.eklogika.gr/uploads/files/Dimoskopiseis/marc-alpha-28-08-2015.pdf |url-status=dead }}</ref>
+| 25–28 Aug 2015
+|?
+| {{Party shading/Syriza}}| '''31.2'''
+| 28.6
+| 6.8
+| 7.1
+| 5.2
+| 3.7
+| 5.4
+| –
+| 4.7
+| 4.7
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 2.6
+|-
+| E-Voice/HellasNet<ref>{{cite web |title=Προβάδισμα 4.2% για τον ΣΥΡΙΖΑ σε νέα δημοσκόπηση (Πίνακας) |url=http://www.kontranews.gr/politiki/item/112399-provadisma-syriza-dimoskopisi |language=el |work=Kontra News |date=28 August 2015 |access-date=28 August 2015 |archive-date=25 September 2015 |archive-url=https://web.archive.org/web/20150925094707/http://www.kontranews.gr/politiki/item/112399-provadisma-syriza-dimoskopisi |url-status=dead }}</ref>
+| 26–27 Aug 2015
+|?
+| {{Party shading/Syriza}}| '''32.0'''
+| 26.9
+| 7.1
+| 5.4
+| 4.8
+| 4.2
+| 4.0
+| –
+| 3.5
+| 4.8
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 5.1
+|-
+| PAMAK/Skai<ref>{{cite web |title=Eκτίμηση πολιτικών τάσεων. 25-27 Αυγούστου 2015 |url=https://www.iefimerida.gr/sites/default/files/archive-files/pamak_proeklogikh_aug_2015.pdf |language=el |work=Skai |date=28 August 2015}}</ref>
+| 25–27 Aug 2015
+| 1,100
+| {{Party shading/Syriza}}| '''29.0'''
+| 25.5
+| 6.5
+| 7.0
+| 7.0
+| 2.5
+| 5.5
+| –
+| 5.5
+| 6.0
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 3.5
+|-
+| MRB/Agora<ref>{{cite web |title=Έρευνα Καταγραφής Πολιτικών Εξελίξεων Εν όψει των Βουλευτικών Εκλογών του Σεπτεμβρίου. Συλλογή στοιχείων: 25 - 27 Αυγούστου 2015 |url=http://www.mrb.gr/Mrb/media/AGORA-25-27-08-2015.pdf |archive-url=https://web.archive.org/web/20170503112148/http://www.mrb.gr/Mrb/media/AGORA-25-27-08-2015.pdf |url-status=dead |archive-date=3 May 2017 |language=el |work=MRB |date=28 August 2015}}</ref>
+| 25–27 Aug 2015
+| 1,008
+| {{Party shading/Syriza}}| '''29.6'''
+| 27.4
+| 7.5
+| 6.7
+| 5.7
+| 2.8
+| 4.7
+| –
+| 5.7
+| 5.1
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 2.2
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Δημοσκόπηση – Εκλογές 2015: Ντέρμπι ΣΥΡΙΖΑ – Νέας Δημοκρατίας – Εκτός Βουλής οι ΑΝΕΛ, μέσα Λαφαζάνης, Λεβέντης |url=https://www.newsit.gr/politikh/dimoskopisi-ekloges-2015-ntermpi-syriza-neas-dimokratias-ektos-voylis-oi-anel-mesa-lafazanis-leventis/1388914/ |language=el |work=NewsIT |date=28 August 2015}}</ref>
+| 24–27 Aug 2015
+|?
+| {{Party shading/Syriza}}| '''29.0'''<br/>{{font|size=75%|font=Verdana|text=129}}
+| 27.8<br/>{{font|size=75%|font=Verdana|text=75}}
+| 8.3<br/>{{font|size=75%|font=Verdana|text=23}}
+| 6.7<br/>{{font|size=75%|font=Verdana|text=18}}
+| 5.9<br/>{{font|size=75%|font=Verdana|text=16}}
+| 2.3<br/>{{font|size=75%|font=Verdana|text=0}}
+| 5.4<br/>{{font|size=75%|font=Verdana|text=15}}
+| –
+| 4.9<br/>{{font|size=75%|font=Verdana|text=13}}
+| 4.1<br/>{{font|size=75%|font=Verdana|text=11}}
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 1.2
+|-
+| Kapa Research/To Vima<ref>{{cite web |title=Δημοσκόπηση Κάπα Research: Ανοιχτή αναμέτρηση |url=https://www.tovima.gr/2015/08/29/politics/dimoskopisi-kapa-research-anoixti-anametrisi/ |language=el |work=To Vima |date=29 August 2015}}</ref>
+| 25–26 Aug 2015
+| 1,005
+| {{Party shading/Syriza}}| '''31.5'''
+| 27.9
+| 7.8
+| 6.3
+| 5.8
+| 3.5
+| 4.6
+| –
+| 3.8
+| 5.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 3.6
+|-
+| ProRata/EfSyn<ref name="ProRataAug15">{{cite web |title=Αιφνιδιασμένο και σε στάση αναμονής το εκλογικό σώμα |url=http://www.efsyn.gr/arthro/aifnidiasmeno-kai-se-stasi-anamonis-eklogiko-soma |language=el |work=EfSyn |date=28 August 2015 |access-date=28 August 2015 |archive-date=23 September 2015 |archive-url=https://web.archive.org/web/20150923234231/http://www.efsyn.gr/arthro/aifnidiasmeno-kai-se-stasi-anamonis-eklogiko-soma |url-status=dead }}</ref>
+| 25–26 Aug 2015
+| 1,000
+| {{Party shading/Syriza}}| '''31.0'''
+| 26.0
+| 8.5
+| 5.5
+| 6.5
+| 2.5
+| 6.0
+| –
+| 4.0
+| 4.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 5.0
+|-
+| Rass/To Paron<ref>{{cite web |title=Πανελλαδική έρευνα γνώμης. Αύγουστος 2015 |url=http://www.rass.gr/surveys/s15_27_paron_sedea.pdf |language=el |work=Rass |date=30 August 2015 |access-date=12 September 2015 |archive-date=25 September 2015 |archive-url=https://web.archive.org/web/20150925110307/http://www.rass.gr/surveys/s15_27_paron_sedea.pdf |url-status=dead }}</ref>
+| 24–26 Aug 2015
+| 1,003
+| {{Party shading/Syriza}}| '''29.5'''
+| 26.8
+| 7.0
+| 7.2
+| 6.8
+| 2.8
+| 3.8
+| –
+| 5.2
+| 6.4
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 2.7
+|-
+| Bridging Europe<ref>{{cite web |title=Nationwide Poll towards snap elections in Greece -- August 2015 |url=http://www.bridgingeurope.net/nationwide-poll-towards-snap-elections-in-greece---august-2015.html |archive-url=https://web.archive.org/web/20150831003844/http://www.bridgingeurope.net/nationwide-poll-towards-snap-elections-in-greece---august-2015.html |url-status=dead |archive-date=31 August 2015 |work=Bridging Europe |date=28 August 2015}}</ref>
+| 24–26 Aug 2015
+| 1,015
+| {{Party shading/Syriza}}| '''33.4'''
+| 22.8
+| 7.4
+| 7.7
+| 7.2
+| 3.0
+| 3.6
+| –
+| 3.2
+| 7.6
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 10.6
+|-
+| Interview/Vergina TV<ref>{{cite web |title=Πανελλαδική δημοσκόπηση της εταιρείας INTERVIEW για λογαριασμό της Βεργίνα Τηλεόραση |url=https://www.eklogika.gr/uploads/files/Dimoskopiseis/dimoskopisi_interview_vergina_24-8-2015.pdf |language=el |work=Interview |date=25 August 2015}}</ref>
+| 24–25 Aug 2015
+|?
+| {{Party shading/Syriza}}| '''29.0'''
+| 26.5
+| 7.0
+| 6.5
+| 5.5
+| 4.0
+| 5.5
+| –
+| 5.0
+| 5.5
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 2.5
+|-
+| Bridging Europe<ref>{{cite web |title=NATIONWIDE POLL ON POLITICAL DEVELOPMENTS IN GREECE. July 26, 2015 |url=https://www.bridgingeurope.net/uploads/8/1/7/1/8171506/be_nationwide_poll_july2015.pdf |archive-url=https://web.archive.org/web/20150824005820/https://www.bridgingeurope.net/uploads/8/1/7/1/8171506/be_nationwide_poll_july2015.pdf |url-status=dead |archive-date=24 August 2015 |work=Bridging Europe |date=26 July 2015}}</ref>
+| 22–24 Jul 2015
+| 1,010
+| {{Party shading/Syriza}}| '''41.2'''
+| 23.1
+| 7.3
+| 7.9
+| 6.5
+| 5.1
+| 3.7
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 18.1
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Δημοσκόπηση "καμπανάκι" για την κυβέρνηση |url=http://www.parapolitika.gr/article/309953/dimoskopisi-kampanaki-gia-tin-kyvernisi |archive-url=https://web.archive.org/web/20150725024536/http://www.parapolitika.gr/article/309953/dimoskopisi-kampanaki-gia-tin-kyvernisi |url-status=dead |archive-date=25 July 2015 |language=el |work=Parapolitika |date=24 July 2015}}</ref>
+| 20–21 Jul 2015
+|?
+| {{Party shading/Syriza}}| '''41.2'''
+| 21.9
+| 6.6
+| 7.5
+| 5.1
+| 3.4
+| 4.4
+| 1.6
+| 4.0
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 19.3
+|-
+| Palmos Analysis/EfSyn<ref>{{cite web |title=Δημοσκόπηση της PALMOS ANALYSIS για την "Εφημερίδα των Συντακτών" 18-7-2015 |url=http://www.eklogika.gr/uploads/files/Dimoskopiseis/palmos-analysis-efym-synt-18-7.pdf |language=el |work=EfSyn |date=18 July 2015 |access-date=24 July 2015 |archive-date=24 September 2015 |archive-url=https://web.archive.org/web/20150924010623/http://www.eklogika.gr/uploads/files/Dimoskopiseis/palmos-analysis-efym-synt-18-7.pdf |url-status=dead }}</ref>
+| 15–17 Jul 2015
+| 1,004
+| {{Party shading/Syriza}}| '''42.5'''<br/>{{font|size=75%|font=Verdana|text=164}}
+| 21.5<br/>{{font|size=75%|font=Verdana|text=58}}
+| 6.5<br/>{{font|size=75%|font=Verdana|text=17}}
+| 8.0<br/>{{font|size=75%|font=Verdana|text=22}}
+| 5.5<br/>{{font|size=75%|font=Verdana|text=16}}
+| 3.0<br/>{{font|size=75%|font=Verdana|text=8}}
+| 6.0<br/>{{font|size=75%|font=Verdana|text=17}}
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 21.0
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Δημοσκόπηση Metron Analysis για τα ΠΑΡΑΠΟΛΙΤΙΚΑ: 85% ζητάει την παραμονή της χώρας στο ευρώ |url=http://www.parapolitika.gr/article/307346/dimoskopisi-metron-analysis-gia-ta-parapolitika-85-zitaei-tin-paramoni-tis-horas-sto |archive-url=https://web.archive.org/web/20150711223523/http://www.parapolitika.gr/article/307346/dimoskopisi-metron-analysis-gia-ta-parapolitika-85-zitaei-tin-paramoni-tis-horas-sto |url-status=dead |archive-date=11 July 2015 |language=el |work=Parapolitika |date=10 July 2015}}</ref>
+| 8–9 Jul 2015
+|?
+| {{Party shading/Syriza}}| '''45.6'''
+| 22.6
+| 5.1
+| 6.3
+| 4.5
+| 3.2
+| 5.0
+| 1.3
+| 4.1
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 23.0
+|-
+| Marc<ref name="MarcAug15"/>
+| 3 Jul 2015
+|?
+| {{Party shading/Syriza}}| '''40.5'''
+| 24.9
+| 5.0
+| 6.2
+| 5.2
+| 3.7
+| 5.6
+| –
+| 3.0
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 15.6
+|-
+| ProRata<ref name="ProRataAug15"/>
+| 2 Jul 2015
+|?
+| {{Party shading/Syriza}}| '''42.0'''
+| 24.0
+| 8.0
+| 6.5
+| 6.5
+| 2.5
+| 3.0
+| –
+| 2.5
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 18.0
+|-
+| Alco/Proto Thema<ref>{{cite web |title=Γκάλοπ ALCO: 57% να υπογράψουν κι ας είναι και μνημόνιο! |url=http://www.protothema.gr/politics/article/488501/57-na-upograpsoun-ki-as-einai-kai-mnimonio/ |language=el |work=Proto Thema |date=28 June 2015}}</ref>
+| 24–26 Jun 2015
+| 1,000
+| {{Party shading/Syriza}}| '''38.6'''
+| 25.5
+| 6.3
+| 6.3
+| 6.1
+| 3.9
+| 4.6
+| 1.8
+| 2.3
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 13.1
+|-
+| Public Issue<ref>{{cite web |title=Πολιτικό Βαρόμετρο 145, Ιούνιος 2015 |url=https://www.publicissue.gr/11580/varometro-june-2015/ |language=el |work=Public Issue |date=21 June 2015}}</ref><ref>{{cite web |title=Πολιτικό Βαρόμετρο 145. Ιούνιος 2015 |url=http://www.publicissue.gr/wp-content/uploads/2015/06/var-145-jun-2015.pdf |language=el |work=Public Issue |date=21 June 2015}}</ref>
+| 11–17 Jun 2015
+| 1,006
+| {{Party shading/Syriza}}| '''47.5'''
+| 19.5
+| 6.5
+| 6.5
+| 5.5
+| 4.0
+| 4.5
+| –
+| 2.0
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 28.0
+|-
+| ProRata/Sto Kokkino<ref>{{cite web |title=Pro Rata: Ισχυρό προβάδισμα 20 μονάδων για τον ΣΥΡΙΖΑ |url=https://tvxs.gr/news/ellada/pro-rata-isxyro-probadisma-20-monadon-gia-ton-syriza |language=el |work=tvxs |date=18 June 2015}}</ref>
+| 15–16 Jun 2015
+| 1,006
+| {{Party shading/Syriza}}| '''43.0'''
+| 17.5
+| 7.5
+| 7.5
+| 5.0
+| 4.0
+| 4.0
+| 1.5
+| 4.0
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 25.5
+|-
+| GPO/Mega TV<ref>{{cite web |title=Η δημοσκόπηση της GPO για το Mega |url=http://left.gr/news/i-dimoskopisi-tis-gpo-gia-mega |language=el |work=Left.gr |date=16 June 2015}}</ref>
+| 15 Jun 2015
+|?
+| {{Party shading/Syriza}}| '''39.7'''
+| 26.0
+| 6.2
+| 6.8
+| 6.1
+| 4.2
+| 3.6
+| –
+| 3.1
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 13.7
+|-
+| Metrisi/Proto Thema<ref>{{cite web |title=Δημοσκόπηση Metrisi για την εφημερίδα "Πρώτο Θέμα" (12/06/2015) |url=https://www.eklogika.gr/uploads/files/Dimoskopiseis/metrisi-prwtothema-12-6-2015.pdf |language=el |work=Metrisi |date=12 June 2015}}</ref>
+| 10–12 Jun 2015
+|?
+| {{Party shading/Syriza}}| '''37.6'''
+| 28.2
+| 5.8
+| 7.1
+| 6.2
+| 5.9
+| 3.6
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 9.4
+|-
+| Marc/Alpha TV<ref>{{cite web |title=Δημοσκόπηση Marc για τον Alpha (11/06/2015) |url=https://www.eklogika.gr/uploads/files/Dimoskopiseis/dimoskop-marc-alhpa-11-6-2015.pdf |language=el |work=Marc |date=11 June 2015}}</ref>
+| 7–10 Jun 2015
+| 1,001
+| {{Party shading/Syriza}}| '''41.2'''
+| 23.6
+| 6.0
+| 7.6
+| 6.3
+| 4.5
+| 3.9
+| 1.3
+| 2.2
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 17.6
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Έρευνα εκτίμησης πολιτικών τάσεων. 3-6 Ιουνίου 2015 |url=http://www.parapolitika.gr/article/177168/diatirei-provadisma-asfaleias-o-syriza |archive-url=https://web.archive.org/web/20150621064150/http://www.parapolitika.gr/article/177168/diatirei-provadisma-asfaleias-o-syriza |url-status=dead |archive-date=21 June 2015 |language=el |work=Parapolitika |date=7 June 2015}}</ref>
+| 6 Jun 2015
+|?
+| {{Party shading/Syriza}}| '''45.0'''
+| 21.4
+| 5.3
+| 7.4
+| 5.2
+| 3.8
+| 3.5
+| 2.1
+| 1.3
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 23.6
+|-
+| PAMAK/Skai<ref>{{cite web |title=Έρευνα εκτίμησης πολιτικών τάσεων. 3-6 Ιουνίου 2015 |url=http://www.skai.gr/files/1/panoulisthegreat/reportfinal_3-6jun15.pdf |archive-url=https://web.archive.org/web/20151001022101/http://www.skai.gr/files/1/panoulisthegreat/reportfinal_3-6jun15.pdf |url-status=dead |archive-date=1 October 2015 |language=el |work=Skai |date=6 June 2015}}</ref>
+| 3–6 Jun 2015
+| 1,058
+| {{Party shading/Syriza}}| '''43.0'''
+| 20.5
+| 7.0
+| 7.0
+| 6.0
+| 3.5
+| 4.5
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 22.5
+|-
+| Alco/NewsIT<ref>{{cite web |title=NEWSIT ΙΟΥΝΙΟΣ 2015 |url=http://alcopolls.gr/portfolio/newsit-%CE%B9%CE%BF%CF%85%CE%BD%CE%B9%CE%BF%CF%83-2015 |language=el |work=Alco |date=5 June 2015}}</ref>
+| 3–4 Jun 2015
+| 1,000
+| {{Party shading/Syriza}}| '''39.2'''
+| 25.6
+| 6.0
+| 6.6
+| 5.6
+| 4.0
+| 4.3
+| 1.2
+| 2.0
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 13.6
+|-
+| Metrisi/Proto Thema<ref>{{cite web |title=Δημοσκόπηση-σοκ του "Πρώτου Θέματος" δείχνει τον ΣΥΡΙΖΑ να προηγείται με 9,1% (από 20%) |url=https://kourdistoportocali.com/post/44117/gallopsoksiriza |archive-url=https://web.archive.org/web/20150530005908/https://kourdistoportocali.com/post/44117/gallopsoksiriza |url-status=dead |archive-date=30 May 2015 |language=el |work=kourdistoportocali |date=29 May 2015}}</ref>
+| 28–29 May 2015
+|?
+| {{Party shading/Syriza}}| '''37.8'''
+| 27.4
+| 5.8
+| 7.2
+| 6.0
+| 6.0
+| 3.5
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 10.4
+|-
+| Metrisi/Proto Thema<ref>{{cite web |title=Δημοσκόπηση: "Άλλο ένα Μνημόνιο" η συμφωνία που θα φέρει ο ΣΥΡΙΖΑ |url=https://www.protothema.gr/politics/article/478338/dimoskopisi-allo-ena-mnimonio-i-sumfonia-pou-tha-ferei-o-suriza/ |language=el |work=Proto Thema |date=22 May 2015}}</ref>
+| 20–22 May 2015
+| 1,108
+| {{Party shading/Syriza}}| '''38.0'''
+| 27.2
+| 5.8
+| 7.1
+| 5.9
+| 6.0
+| 3.5
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 10.8
+|-
+| Public Issue<ref>{{cite web |title=Πολιτικό Βαρόμετρο 144, Μάιος 2015 |url=https://www.publicissue.gr/11479/varometro-may-2015/ |language=el |work=Public Issue |date=25 May 2015}}</ref><ref>{{cite web |title=Πολιτικό Βαρόμετρο 144. Μάιος 2015 |url=http://www.publicissue.gr/wp-content/uploads/2015/05/var-144-may-2015.pdf |language=el |work=Public Issue |date=25 May 2015}}</ref>
+| 13–19 May 2015
+| 1,013
+| {{Party shading/Syriza}}| '''48.5'''
+| 21.0
+| 6.0
+| 5.5
+| 6.0
+| 3.5
+| 4.0
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 27.5
+|-
+| PAMAK/Skai<ref>{{cite web |title=Έρευνα εκτίμησης πολιτικών τάσεων. 13-15 Μαΐου 2015 |url=http://www.skai.gr/files/1/aalex7/maios1852015.pdf |language=el |work=Skai |date=18 May 2015}}</ref>
+| 13–15 May 2015
+| 1,023
+| {{Party shading/Syriza}}| '''45.0'''
+| 19.0
+| 7.5
+| 7.5
+| 5.0
+| 3.5
+| 3.5
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 26.0
+|-
+| Rass/To Paron<ref>{{cite web |title=Πανελλαδική έρευνα γνώμης. Μάιος 2015 |url=http://www.rass.gr/surveys/s15_19_paron_sedea.pdf |language=el |work=Rass |date=9 May 2015 |access-date=27 May 2015 |archive-date=24 September 2015 |archive-url=https://web.archive.org/web/20150924084750/http://www.rass.gr/surveys/s15_19_paron_sedea.pdf |url-status=dead }}</ref>
+| 5–7 May 2015
+| 1,002
+| {{Party shading/Syriza}}| '''43.7'''
+| 23.3
+| 5.0
+| 7.2
+| 5.8
+| 5.1
+| 4.0
+| –
+| 1.8
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 20.4
+|-
+| MRB/Real News<ref>{{cite web |title=Εντιμο συμβιβασμό ζητά το 71,9% των πολιτών |url=http://www.eklogika.gr/uploads/files/Dimoskopiseis/mrb-real_news_11-5-2015.pdf |language=el |work=Real News |date=10 May 2015 |access-date=27 May 2015 |archive-date=24 September 2015 |archive-url=https://web.archive.org/web/20150924010615/http://www.eklogika.gr/uploads/files/Dimoskopiseis/mrb-real_news_11-5-2015.pdf |url-status=dead }}</ref>
+| 5–7 May 2015
+| 1,006
+| {{Party shading/Syriza}}| '''41.8'''
+| 24.2
+| 5.9
+| 6.7
+| 6.4
+| 4.7
+| 3.5
+| 1.2
+| 2.5
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 17.6
+|-
+| Marc/EfSyn<ref>{{cite web |title=Δημοσκόπηση Marc: Προβάδισμα 15,2 μονάδων για τον ΣΥΡΙΖΑ |url=https://tvxs.gr/news/ellada/dimoskopisi-marc-probadisma-152-monadon-gia-ton-syriza |language=el |work=tvxs |date=9 May 2015}}</ref><ref>{{cite web |title=Δημοσκόπηση της Marc για την Εφημερίδα των Συντακτών (9-05-2015) |url=https://www.eklogika.gr/gr/gallops/marc-efimerida-syntaktwn_10-05-2015 |language=el |work=Eklogika |date=9 May 2015}}</ref>
+| 5–7 May 2015
+| 1,001
+| {{Party shading/Syriza}}| '''41.6'''
+| 24.1
+| 6.2
+| 7.7
+| 5.7
+| 4.7
+| 3.6
+| 1.5
+| 1.7
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 17.5
+|-
+| Palmos Analysis/SBC TV<ref>{{cite web |title=Πανελλαδική Πολιτική Έρευνα για το SBCTV |url=http://palmosanalysis.com/panelladiki-ereyna-gia-sbctv/ |language=el |work=Palmos Analysis |date=7 May 2015 |access-date=9 May 2015 |archive-date=25 September 2015 |archive-url=https://web.archive.org/web/20150925125901/http://palmosanalysis.com/panelladiki-ereyna-gia-sbctv/ |url-status=dead }}</ref>
+| 5–6 May 2015
+| 1,036
+| {{Party shading/Syriza}}| '''44.5'''<br/>{{font|size=75%|font=Verdana|text=170}}
+| 20.5<br/>{{font|size=75%|font=Verdana|text=55}}
+| 6.5<br/>{{font|size=75%|font=Verdana|text=18}}
+| 8.5<br/>{{font|size=75%|font=Verdana|text=23}}
+| 5.0<br/>{{font|size=75%|font=Verdana|text=14}}
+| 4.0<br/>{{font|size=75%|font=Verdana|text=11}}
+| 3.5<br/>{{font|size=75%|font=Verdana|text=9}}
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 24.0
+|-
+| ProRata/Sto Kokkino<ref>{{cite web |title=3Ο ΒΑΡΟΜΕΤΡΟ ΑΞΙΟΛΟΓΗΣΗΣ ΤΟΥ ΕΡΓΟΥ ΤΗΣ ΚΥΒΕΡΝΗΣΗΣ ΓΙΑ ΤΟ ΡΣ "ΣΤΟ ΚΟΚΚΙΝΟ" |url=https://prorata.gr/Portals/0/pdf/politikes/ProRata_06052015.pdf |archive-url=https://web.archive.org/web/20150924082436/https://prorata.gr/Portals/0/pdf/politikes/ProRata_06052015.pdf |url-status=dead |archive-date=24 September 2015 |language=el |work=ProRata |date=9 May 2015}}</ref>
+| 4–6 May 2015
+| 1,000
+| {{Party shading/Syriza}}| '''47.5'''
+| 18.5
+| 6.0
+| 6.5
+| 6.0
+| 3.5
+| 3.5
+| 1.5
+| 2.0
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 29.0
+|-
+| Metrisi/Proto Thema<ref>{{cite web |title=Νέα δημοσκόπηση: Κάτω από τις δέκα μονάδες η διαφορά του ΣΥΡΙΖΑ από τη ΝΔ |url=http://www.protothema.gr/politics/article/472207/dimoskopisi-metrisi-30-apriliou/ |language=el |work=Proto Thema |date=1 May 2015}}</ref>
+| 28–30 Apr 2015
+|?
+| {{Party shading/Syriza}}| '''39.1'''
+| 27.8
+| 5.6
+| 6.5
+| 5.8
+| 5.8
+| 3.9
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 11.3
+|-
+| GPO/Mega TV<ref>{{cite web |title=ΔΗΜΟΣΚΟΠΗΣΗ GPO για το MEGA. 29/04/2015 |url=http://www.eklogika.gr/uploads/files/Dimoskopiseis/dimoskopisi-gpo-mega-29_4_2015.pdf |language=el |work=Mega TV |date=29 April 2015 |access-date=2 May 2015 |archive-date=24 September 2015 |archive-url=https://web.archive.org/web/20150924010535/http://www.eklogika.gr/uploads/files/Dimoskopiseis/dimoskopisi-gpo-mega-29_4_2015.pdf |url-status=dead }}</ref>
+| 29 Apr 2015
+|?
+| {{Party shading/Syriza}}| '''40.6'''
+| 24.4
+| 6.1
+| 7.2
+| 6.1
+| 5.6
+| 4.4
+| –
+| 2.0
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 16.2
+|-
+| Marc/Alpha TV<ref>{{cite web |title=ΔΗΜΟΣΚΟΠΗΣΗ MARC για το κανάλι ALPHA. 30/04/2015 |url=https://www.eklogika.gr/uploads/files/Dimoskopiseis/dimoskopisi-marc-alpha-30-4-2-15.pdf |language=el |work=Marc |date=30 April 2015}}</ref>
+| 25–28 Apr 2015
+| 1,001
+| {{Party shading/Syriza}}| '''41.3'''
+| 24.1
+| 6.1
+| 6.7
+| 5.9
+| 4.9
+| 3.2
+| 1.6
+| 1.7
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 17.2
+|-
+| Alco/Proto Thema<ref>{{cite web |title=ΠΡΩΤΟ ΘΕΜΑ ΑΠΡ 2015 |url=http://alcopolls.gr/portfolio/%CF%80%CF%81%CF%89%CF%84%CE%BF-%CE%B8%CE%B5%CE%BC%CE%B1-%CE%B1%CF%80%CF%81-2015 |language=el |work=Alco |date=24 April 2015}}</ref>
+| 20–23 Apr 2015
+| 1,000
+| {{Party shading/Syriza}}| '''42.7'''
+| 26.0
+| 6.0
+| 6.1
+| 6.1
+| 4.3
+| 3.9
+| –
+| 1.8
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 16.7
+|-
+| Kapa Research/To Vima<ref>{{cite web |title=Δημοσκόπηση Καπα Research για το Βήμα (24/04/2015) |url=http://www.eklogika.gr/uploads/files/Dimoskopiseis/KapaVima_April15_GR.pdf |language=el |work=Kapa Research |date=24 April 2015 |access-date=2 May 2015 |archive-date=23 September 2015 |archive-url=https://web.archive.org/web/20150923235121/http://www.eklogika.gr/uploads/files/Dimoskopiseis/KapaVima_April15_GR.pdf |url-status=dead }}</ref>
+| 21–22 Apr 2015
+| 1,007
+| {{Party shading/Syriza}}| '''41.0'''
+| 24.1
+| 6.3
+| 8.1
+| 5.6
+| 5.1
+| 4.3
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 16.9
+|-
+| Metrisi/Proto Thema<ref>{{cite web |title=Νέα δημοσκόπηση: Μειώνεται το προβάδισμα ΣΥΡΙΖΑ |url=http://www.protothema.gr/politics/article/468636/dimoskopisi-/ |language=el |work=Proto Thema |date=17 April 2015}}</ref>
+| 14–16 Apr 2015
+|?
+| {{Party shading/Syriza}}| '''39.4'''
+| 27.5
+| 5.9
+| 6.3
+| 5.9
+| 5.6
+| 3.5
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 11.9
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Προβάδισμα 24,7% του ΣΥΡΙΖΑ σε δημοσκόπηση της Metron για τα ΠΑΡΑΠΟΛΙΤΙΚΑ |url=http://www.parapolitika.gr/parapolitikablog/%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B1/%CF%80%CF%81%CE%BF%CE%B2%CE%B1%CE%B4%CE%B9%CF%83%CE%BC%CE%B1-24-7-%CE%BC%CE%BF%CE%BD%CE%B1%CE%B4%CF%89%CE%BD-%CF%84%CE%BF%CF%85-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CF%83%CE%B5-%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CE%BF%CF%80%CE%B7%CF%83%CE%B7-%CF%84%CE%B7%CF%82-metron-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B1-%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B1 |archive-url=https://web.archive.org/web/20150412002212/http://www.parapolitika.gr/parapolitikablog/%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B1/%CF%80%CF%81%CE%BF%CE%B2%CE%B1%CE%B4%CE%B9%CF%83%CE%BC%CE%B1-24-7-%CE%BC%CE%BF%CE%BD%CE%B1%CE%B4%CF%89%CE%BD-%CF%84%CE%BF%CF%85-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CF%83%CE%B5-%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CE%BF%CF%80%CE%B7%CF%83%CE%B7-%CF%84%CE%B7%CF%82-metron-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B1-%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B1 |url-status=dead |archive-date=12 April 2015 |language=el |work=Parapolitika |date=10 April 2015}}</ref><ref>{{cite web |title=Δημοσκόπηση της Metron Analysis για τα "Παραπολιτικά" (10-4-2015) |url=https://www.eklogika.gr/gr/gallops/metron-analysis_parapolitika_10-4-2015 |language=el |work=Eklogika |date=10 April 2015}}</ref>
+| 2–4 Apr 2015
+|?
+| {{Party shading/Syriza}}| '''45.6'''
+| 20.9
+| 5.5
+| 7.5
+| 5.0
+| 3.8
+| 4.3
+| 1.7
+| 2.2
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 24.7
+|-
+| Metrisi/Proto Thema<ref>{{cite web |title=Νέα δημοσκόπηση: Στις 11,6 μονάδες η διαφορά ΣΥΡΙΖΑ - ΝΔ |url=http://www.protothema.gr/politics/article/465170/dimoskopisi-gia-to-proto-thema-stis-116-monades-i-diafora-suriza-nd/ |language=el |work=Proto Thema |date=3 April 2015}}</ref>
+| 31 Mar–2 Apr 2015
+|?
+| {{Party shading/Syriza}}| '''40.3'''
+| 27.0
+| 6.2
+| 6.2
+| 5.8
+| 5.5
+| 3.3
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 13.3
+|-
+| Metrisi/iefimerida<ref>{{cite web |title=Δημοσκόπηση: Απαισιόδοξοι οι Ελληνες για το μέλλον της χώρας [εικόνες] |url=http://www.iefimerida.gr/news/197428/dimoskopisi-apaisiodoxoi-oi-ellines-gia-mellon-tis-horas-eikones |language=el |work=iefimerida |date=20 March 2015}}</ref>
+| 17–20 Mar 2015
+| 1,008
+| {{Party shading/Syriza}}| '''40.9'''
+| 26.8
+| 6.7
+| 5.9
+| 5.9
+| 4.8
+| 3.1
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 14.1
+|-
+| Palmos Analysis/SBC TV<ref>{{cite web |title=Πανελλαδική Πολιτική Έρευνα για το SBCTV |url=http://palmosanalysis.com/%CF%80%CE%B1%CE%BD%CE%B5%CE%BB%CE%BB%CE%B1%CE%B4%CE%B9%CE%BA%CE%AE-%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%AE-%CE%AD%CF%81%CE%B5%CF%85%CE%BD%CE%B1-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF-sbctv/ |language=el |work=Palmos Analysis |date=23 March 2015}}</ref>
+| 17–19 Mar 2015
+| 1,006
+| {{Party shading/Syriza}}| '''51.5'''<br/>{{font|size=75%|font=Verdana|text=192}}
+| 20.5<br/>{{font|size=75%|font=Verdana|text=56}}
+| 4.5<br/>{{font|size=75%|font=Verdana|text=12}}
+| 5.0<br/>{{font|size=75%|font=Verdana|text=14}}
+| 5.5<br/>{{font|size=75%|font=Verdana|text=15}}
+| 4.0<br/>{{font|size=75%|font=Verdana|text=11}}
+| 2.5<br/>{{font|size=75%|font=Verdana|text=0}}
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 31.0
+|-
+| Marc/Alpha TV<ref>{{cite web |title=Έρευνα της Marc για τον Alpha (18 Μαρτίου 2015) |url=http://www.eklogika.gr/uploads/files/Dimoskopiseis/Marc-Alpha_18-3-15.pdf |language=el |work=Marc |date=18 March 2015 |access-date=20 March 2015 |archive-date=23 September 2015 |archive-url=https://web.archive.org/web/20150923235212/http://www.eklogika.gr/uploads/files/Dimoskopiseis/Marc-Alpha_18-3-15.pdf |url-status=dead }}</ref>
+| 18 Mar 2015
+|?
+| {{Party shading/Syriza}}| '''44.8'''
+| 23.4
+| 5.4
+| 4.8
+| 5.5
+| 5.0
+| 2.8
+| 2.0
+| 1.6
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 21.4
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Δημοσκόπηση της Metron Analysis για τα Παραπολιτικά |url=http://www.eklogika.gr/uploads/files/Dimoskopiseis/MetronAnalysis-Parapolitika_21-3-15.pdf |language=el |work=Parapolitika |date=21 March 2015 |access-date=3 April 2015 |archive-date=23 September 2015 |archive-url=https://web.archive.org/web/20150923235248/http://www.eklogika.gr/uploads/files/Dimoskopiseis/MetronAnalysis-Parapolitika_21-3-15.pdf |url-status=dead }}</ref><ref>{{cite web |title=Προβάδισμα ΣΥΡΙΖΑ με μεγάλη διαφορά δείχνει και η δημοσκόπηση της Metron Analysis (ενημέρωση) |url=https://left.gr/news/provadisma-syriza-me-megali-diafora-deihnei-kai-i-dimoskopisi-tis-metron-analysis |language=el |work=Left.gr |date=21 March 2015}}</ref>
+| 16–18 Mar 2015
+|?
+| {{Party shading/Syriza}}| '''47.8'''
+| 21.1
+| 6.1
+| 5.6
+| 4.5
+| 4.4
+| 3.4
+| 2.2
+| 2.1
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 26.7
+|-
+| Interview/Vergina TV<ref>{{cite web |title=INTERVIEW – Δημοσκοπήσεις. 16/3/ έως 17/3/2015 |url=http://interview.com.gr/wp-content/uploads/2015/03/%CE%A0%CE%B1%CF%81%CE%BF%CF%85%CF%83%CE%AF%CE%B1%CF%83%CE%B7_%CE%92%CE%95%CE%A1%CE%93%CE%99%CE%9D%CE%91_1_2015.pdf |language=el |work=Interview |date=18 March 2015}}</ref>
+| 16–17 Mar 2015
+| 1,000
+| {{Party shading/Syriza}}| '''46.4'''
+| 19.8
+| 6.7
+| 4.9
+| 6.0
+| 5.6
+| 3.7
+| –
+| –
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 26.6
+|-
+| MRB/Star<ref>{{cite web |title=Έρευνα της MRB για τo STAR (3 Μαρτίου 2015) |url=http://www.eklogika.gr/uploads/files/Dimoskopiseis/MRB-Star_3-3-15.pdf |language=el |work=MRB |date=3 March 2015}}</ref>
+| 27 Feb–2 Mar 2015
+| 1,009
+| {{Party shading/Syriza}}| '''46.2'''
+| 21.5
+| 5.7
+| 6.0
+| 5.9
+| 6.0
+| 3.2
+| –
+| 2.1
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 24.7
+|-
+| Metron Analysis/Parapolitika<ref>{{cite web |title=Δημοσκόπηση Metron για τα ΠΑΡΑΠΟΛΙΤΙΚΑ: Στις 26,9 μονάδες η διαφορά ΣΥΡΙΖΑ-ΝΔ |url=https://www.parapolitika.gr/parapolitikablog/%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B1/%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CE%BF%CF%80%CE%B7%CF%83%CE%B7-metron-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B1-%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B1-%CF%83%CF%84%CE%B9%CF%82-26-9-%CE%BC%CE%BF%CE%BD%CE%B1%CE%B4%CE%B5%CF%82-%CE%B7-%CE%B4%CE%B9%CE%B1%CF%86%CE%BF%CF%81%CE%B1-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CE%BD%CE%B4 |archive-url=https://web.archive.org/web/20150228080246/https://www.parapolitika.gr/parapolitikablog/%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B1/%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%BA%CE%BF%CF%80%CE%B7%CF%83%CE%B7-metron-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B1-%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B1-%CF%83%CF%84%CE%B9%CF%82-26-9-%CE%BC%CE%BF%CE%BD%CE%B1%CE%B4%CE%B5%CF%82-%CE%B7-%CE%B4%CE%B9%CE%B1%CF%86%CE%BF%CF%81%CE%B1-%CF%83%CF%85%CF%81%CE%B9%CE%B6%CE%B1-%CE%BD%CE%B4 |url-status=dead |archive-date=28 February 2015 |language=el |work=Parapolitika |date=27 February 2015}}</ref>
+| 24–25 Feb 2015
+|?
+| {{Party shading/Syriza}}| '''47.6'''
+| 20.7
+| 5.9
+| 6.4
+| 4.7
+| 4.3
+| 3.4
+| 1.6
+| 2.8
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 26.9
+|-
+| Marc/Alpha TV<ref>{{cite web |title=ΠΑΝΕΛΛΑΔΙΚΗ ΠΟΛΙΤΙΚΗ ΕΡΕΥΝΑ. Αποτελέσματα. Φεβρουάριος 2015 |url=https://www.eklogika.gr/uploads/files/Dimoskopiseis/marc-alpha_feb15.pdf |language=el |work=Marc |date=13 February 2015}}</ref>
+| 12–13 Feb 2015
+| 1,005
+| {{Party shading/Syriza}}| '''49.4'''
+| 20.0
+| 5.1
+| 5.0
+| 5.2
+| 5.1
+| 3.0
+| 2.2
+| 2.0
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 29.4
+|-
+| colspan="14" style="background:#A0A0A0"|
+|- style="background:#EFEFEF;"
+| '''[[January 2015 Greek parliamentary election|January 2015 parliamentary election]]'''
+| 25 Jan 2015
+| {{N/A}}
+| {{Party shading/Syriza}}| '''36.3'''<br/>{{font|size=75%|font=Verdana|text=149}}
+| 27.8<br/>{{font|size=75%|font=Verdana|text=76}}
+| 6.3<br/>{{font|size=75%|font=Verdana|text=17}}
+| 6.1<br/>{{font|size=75%|font=Verdana|text=17}}
+| 5.5<br/>{{font|size=75%|font=Verdana|text=15}}
+| 4.8<br/>{{font|size=75%|font=Verdana|text=13}}
+| 4.7<br/>{{font|size=75%|font=Verdana|text=13}}
+| 2.5<br/>{{font|size=75%|font=Verdana|text=0}}
+| 1.8<br/>{{font|size=75%|font=Verdana|text=0}}
+| –
+| style="background:{{party color|Coalition of the Radical Left}}; color:white;"| 8.5
+|-
+| colspan="14" style="background:#A0A0A0"|
+|}
+
+===Candidates' debates===
+{| class="wikitable" style="font-size:98%; text-align:center;"
+|-
+! colspan="23"| September 2015 Greek parliamentary election debates
+|-
+! rowspan="3"| Date
+! rowspan="3"| Organisers
+! rowspan="3"| Moderator(s)   
+! colspan="19"| {{small|&nbsp;&nbsp;}} {{Colors|black|#D0FFD0|&nbsp;P&nbsp;}} {{small|Present &nbsp;}} {{Colors|black|#ffffdd|&nbsp;A&nbsp;}} {{small|Absent invitee}} {{Colors|black|#FFD0D0|&nbsp;N&nbsp;}} {{small|Non-invitee&nbsp;}}
+|-
+! scope="col" style="width:5em;"| [[Coalition of the Radical Left|SYRIZA]]<br/>{{small|Tsipras}}
+! scope="col" style="width:5em;"| [[New Democracy (Greece)|ND]]<br/>{{small|Meimarakis}}
+! scope="col" style="width:5em;"| [[Popular Unity (Greece)|LAE]]<br/>{{small|Lafazanis}}
+! scope="col" style="width:5em;"| [[Golden Dawn (Greece)|XA]]<br/>{{small|Michaloliakos}}
+! scope="col" style="width:5em;"| [[The River (Greece)|River]]<br/>{{small|Theodorakis}}
+! scope="col" style="width:5em;"| [[Communist Party of Greece|KKE]]<br/>{{small|Koutsoumpas}}
+! scope="col" style="width:5em;"| [[Independent Greeks|ANEL]]<br/>{{small|Kammenos}}
+! scope="col" style="width:5em;"| [[Democratic Alignment (2015)|DISY]]<br/>{{small|Gennimata}}
+! rowspan="2"|  Refs
+|-
+! style="color:inherit;background:{{party color|Coalition of the Radical Left}};"|
+! style="color:inherit;background:{{party color|New Democracy (Greece)}};"|
+! style="color:inherit;background:{{party color|Popular Unity (Greece)}};"|
+! style="color:inherit;background:{{party color|Golden Dawn (Greece)}};"|
+! style="color:inherit;background:{{party color|The River (Greece)}};"|
+! style="color:inherit;background:{{party color|Communist Party of Greece}};"|
+! style="color:inherit;background:{{party color|Independent Greeks}};"|
+! style="color:inherit;background:{{party color|Democratic Alignment (2015)}};"|
+|-
+| style="white-space:nowrap; text-align:left;"| 9 Sep
+| style="white-space:nowrap; text-align:left;"| [[Hellenic Broadcasting Corporation|ERT1]]
+| style="white-space:nowrap; text-align:left;"| {{Interlanguage link|Panos Charitos|el|Πάνος Χαρίτος}}
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#FFD0D0;"|'''N'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| <ref>{{cite news |date=9 September 2015 |url=https://www.newsbomb.gr/politikh/story/622743/ekloges-2015-deite-live-to-debate-ton-politikon-arxigon|title=Εκλογές 2015: To debate των πολιτικών αρχηγών |language=el |work=Newsbomb}}</ref>
+|-
+| style="white-space:nowrap; text-align:left;"| 14 Sep
+| style="white-space:nowrap; text-align:left;"| [[Hellenic Broadcasting Corporation|ERT1]]
+| style="white-space:nowrap; text-align:left;"| {{Interlanguage link|Panos Charitos|el|Πάνος Χαρίτος}}
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#D0FFD0;"|'''P'''
+| style="background:#FFD0D0;"|'''N'''
+| style="background:#FFD0D0;"|'''N'''
+| style="background:#FFD0D0;"|'''N'''
+| style="background:#FFD0D0;"|'''N'''
+| style="background:#FFD0D0;"|'''N'''
+| style="background:#FFD0D0;"|'''N'''
+| <ref>{{cite news |date=14 September 2015 |url=https://www.newsbomb.gr/politikh/story/624340/ntimpeit-sfodri-sygkroysi-tsipra-meimaraki-gia-diaploki-kai-anergia |title=Ντιμπέιτ: Σφοδρή σύγκρουση Τσίπρα - Μεϊμαράκη για διαπλοκή και ανεργία |language=el |work=Newsbomb}}</ref>
+|}
+
+==Results==
+[[File:September 2015 Greek legislative election - Detailed Results.svg|thumb|Results, showing the seats won by each party in each electoral district.]]
+[[File:September 2015 Greek legislative election - Municipal Units Results.png|thumb|Results, showing the winning party in each municipal unit.
+{{legend|{{party color|Syriza}}|[[SYRIZA]] (625)}}
+{{legend|{{party color|New Democracy (Greece)}}|[[New Democracy (Greece)|ND]] (392)}}
+{{legend|{{party color|Communist Party of Greece}}|[[Communist Party of Greece|KKE]] (4)}}
+{{legend|{{party color|To Potami}}|[[The River (Greece)|Potami]] (3)}}]]
+
+{{Election results
+|image=[[File:Parliament of Greece September 2015.svg]]
+|party1=[[Syriza]]|votes1=1926526|sw1=–0.88|seats1=145|sc1=–4
+|party2=[[New Democracy (Greece)|New Democracy]]|votes2=1526400|sw2=+0.28|seats2=75|sc2=–1
+|party3=[[Golden Dawn (Greece)|Golden Dawn]]|votes3=379722|sw3=+0.71|seats3=18|sc3=+1
+|party4=[[Democratic Alignment (2015)|Democratic Alignment]]|votes4=341732|sw4=+1.13|seats4=17|sc4=+4
+|party5=[[Communist Party of Greece]]|votes5=301684|sw5=+0.08|seats5=15|sc5=0
+|party6=[[The River (Greece)|The River]]|votes6=222349|sw6=–1.96|seats6=11|sc6=–6
+|party7=[[Independent Greeks]]|votes7=200532|sw7=–1.06|seats7=10|sc7=–3
+|party8=[[Union of Centrists]]|votes8=186644|sw8=+1.65|seats8=9|sc8=+9
+|party9=[[Popular Unity (Greece)|Popular Unity]]|votes9=155320|sw9=New|seats9=0|sc9=New
+|party10=[[Antarsya]]–[[Workers Revolutionary Party (Greece)|Workers Revolutionary Party]]|votes10=46183|sw10=+0.17|seats10=0|sc10=0
+|party11=[[United Popular Front]]|votes11=41626|sw11=New|seats11=0|sc11=New
+|party12=[[Society – Political Party of the Successors of Kapodistrias|Society]]|votes12=35594|sw12=New|seats12=0|sc12=New
+|party13=[[Recreate Greece]]|votes13=28909|sw13=New|seats13=0|sc13=New
+|party14=[[Democrats (Greece, 2009)|Democrats]]–Society of Values–[[Pirate Party of Greece|Pirate Party]]|votes14=15282|sw14=New|seats14=0|sc14=New
+|party15=Marxist–Leninist Communist Parties ([[Communist Party of Greece (Marxist–Leninist)|KKE (m–l)]]/[[Marxist–Leninist Communist Party of Greece|M–L KKE]])|votes15=8873|sw15=+0.03|seats15=0|sc15=0
+|party16=Patriotic Union–Greek Popular Gathering|votes16=6070|sw16=New|seats16=0|sc16=New|color16=#FFD700
+|party17=[[Ecologists of Greece|Greek People's Democratic Liberation]]|votes17=4421|sw17=±0.00|seats17=0|sc17=0
+|party18=[[Organisation of Internationalist Communists of Greece|Organisation of Internationalist Communists]]|votes18=2433|sw18=+0.01|seats18=0|sc18=0
+|party19=[[Organization for the Reconstruction of the Communist Party of Greece|Organisation for the Reconstruction of the KKE]]|votes19=2230|sw19=New|seats19=0|sc19=New
+|party20=Independents|votes20=846|sw20=±0.00|seats20=0|sc20=0
+|total_sc=0
+|invalid=134554
+|electorate=9913609
+|source=[http://ekloges-prev.singularlogic.eu/v2015b/v/public/index.html?lang=en#%7B%22cls%22:%22level%22,%22params%22:%7B%22level%22:%22epik%22,%22id%22:1%7D%7D Ministry of Interior]
+}}
+
+===By region===
+{| class="wikitable sortable" style=text-align:right
+!! rowspan="2"|Constituency!!colspan="2"|SYRIZA!! colspan="2"|ND!! colspan="2"|XA!! colspan="2"|DISY{{efn|Compared to PASOK and DIMAR}}!! colspan="2"|KKE!! colspan="2"|River!! colspan="2"|ANEL!! colspan="2"|EK!! colspan="2"|LAE
+|-
+!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±
+|-
+| align="left"| Achaea || style="background:{{party color|Syriza}}; color:white;"| '''41.47'''||{{decrease}} 1.60 || 22.37||{{increase}} 1.78 || 5.55||{{increase}} 0.73 || 7.63||{{increase}} 3.23 || 5.82||{{increase}} 0.31 || 3.37||{{decrease}} 1.96 || 4.42||{{decrease}} 1.43|| 2.64||{{increase}} 1.39 || 3.48||''New''
+|-
+| align="left"| Aetolia-Akarnania || style="background:{{party color|Syriza}}; color:white;"| '''35.12'''||{{decrease}} 1.40 || 30.71||{{increase}} 1.50 || 7.00||{{increase}} 0.58 || 8.49||{{increase}} 2.08 || 6.05||{{increase}} 0.39 || 2.52||{{decrease}} 1.61 || 2.63||{{decrease}} 0.68|| 1.95||{{increase}} 1.12 || 2.51||''New''
+|-
+| align="left"| Argolis || 29.51||{{decrease}} 2.78 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''33.72'''||{{decrease}} 0.04 || 8.55||{{increase}} 1.23 || 9.59||{{increase}} 2.59 || 4.24||{{increase}} 0.65 || 3.37||{{decrease}} 1.65 || 2.51||{{decrease}} 0.40|| 2.40||{{increase}} 1.34 || 2.88||''New''
+|-
+| align="left"| Arkadia || 30.67||{{increase}} 0.54 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''33.81'''||{{decrease}} 2.32 || 6.75||{{increase}} 0.92 || 9.91||{{increase}} 1.34 || 4.90||{{increase}} 0.55 || 3.12||{{decrease}} 1.83 || 2.76||{{increase}} 0.11|| 2.48||{{increase}} 1.40 || 2.59||''New''
+|-
+| align="left"| Arta || style="background:{{party color|Syriza}}; color:white;"| '''40.76'''||{{decrease}} 3.38 || 30.77||{{increase}} 0.73 || 4.21||{{increase}} 0.45 || 7.08||{{increase}} 1.56 || 5.72||{{increase}} 0.61 || 2.20||{{decrease}} 1.17 || 2.31||{{decrease}} 0.18|| 1.89||{{increase}} 1.16 || 2.62||''New''
+|-
+| align="left"| Athens A || style="background:{{party color|Syriza}}; color:white;"| '''31.55'''||{{decrease}} 2.06 || 31.12||{{increase}} 1.05 || 6.91||{{decrease}} 0.14 || 4.68||{{increase}} 0.62 || 5.83||{{decrease}} 0.21 || 5.73||{{decrease}} 1.50 || 3.37||{{decrease}} 1.03|| 3.39||{{increase}} 1.71 || 3.57||''New''
+|-
+| align="left"| Athens B || style="background:{{party color|Syriza}}; color:white;"| '''35.21'''||{{decrease}} 1.88 || 27.38||{{increase}} 1.72 || 5.64||{{decrease}} 0.09 || 4.64||{{increase}} 0.67 || 6.80||{{decrease}} 0.13 || 5.59||{{decrease}} 2.08 || 3.87||{{decrease}} 1.03|| 3.61||{{increase}} 1.83 || 3.13||''New''
+|-
+| align="left"| Attica || style="background:{{party color|Syriza}}; color:white;"| '''36.47'''||{{decrease}} 0.62 || 27.11||{{increase}} 1.20 || 8.68||{{increase}} 0.24 || 4.08||{{increase}} 0.64 || 5.16||{{decrease}} 0.20 || 4.36||{{decrease}} 1.76 || 4.29||{{decrease}} 1.64|| 3.14||{{increase}} 1.74 || 2.86||''New''
+|-
+| align="left"| Boeotia || style="background:{{party color|Syriza}}; color:white;"| '''37.69'''||{{decrease}} 3.86 || 23.30||{{increase}} 0.61 || 7.70||{{increase}} 1.05 || 6.66||{{increase}} 2.01 || 7.00||{{increase}} 0.04 || 3.47||{{decrease}} 1.10 || 3.76||{{decrease}} 1.07|| 2.35||{{increase}} 1.29 || 4.44||''New''
+|-
+| align="left"| Cephalonia || style="background:{{party color|Syriza}}; color:white;"| '''33.95'''||{{decrease}} 4.30 || 27.55||{{decrease}} 1.37 || 7.38||{{increase}} 1.33|| 5.75||{{increase}} 0.81 || 10.12||{{increase}} 0.78 || 3.49||{{decrease}} 0.40 || 2.31||{{decrease}} 1.36|| 2.59||{{increase}} 1.59 || 3.36||''New''
+|-
+| align="left"| Chalkidiki || 32.90||{{decrease}} 0.61 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''33.29'''||{{increase}} 0.29 || 7.22||{{increase}} 0.98 || 7.06||{{decrease}} 0.51 || 3.29||{{increase}} 0.06 || 3.06||{{decrease}} 1.48 || 3.60||{{decrease}} 1.61|| 4.15||{{increase}} 1.52 || 2.46||''New''
+|-
+| align="left"| Chania || style="background:{{party color|Syriza}}; color:white;"| '''41.67'''||{{decrease}} 1.40 || 19.40||{{decrease}} 0.41 || 6.12||{{increase}} 1.83|| 6.57||{{increase}} 3.09 || 5.45||{{increase}} 0.65 || 6.27||{{decrease}} 5.89 || 3.67||{{decrease}} 2.08|| 2.45||{{increase}} 1.26 || 3.99||''New''
+|-
+| align="left"| Chios || 27.91||{{increase}} 0.80 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''32.58'''||{{decrease}} 6.31 || 5.82||{{increase}} 1.13 || 13.11||{{increase}} 5.47 || 5.03||{{decrease}} 0.50 || 3.66||{{decrease}} 2.66 || 3.11||{{increase}} 0.68|| 3.21||{{increase}} 1.97 || 2.69||''New''
+|-
+| align="left"| Corfu || style="background:{{party color|Syriza}}; color:white;"| '''40.59'''||{{decrease}} 4.32 || 22.19||{{increase}} 0.30 || 7.55||{{increase}} 1.85|| 5.69||{{increase}} 1.39 || 7.06||{{increase}} 0.13 || 2.99||{{decrease}} 1.84 || 3.17||{{decrease}} 2.39|| 2.75||{{increase}} 1.56 || 5.03||''New''
+|-
+| align="left"| Corinthia || style="background:{{party color|Syriza}}; color:white;"| '''35.04'''||{{decrease}} 1.73 || 29.65||{{decrease}} 0.18 || 8.66||{{increase}} 1.37|| 6.96||{{increase}} 1.86 || 3.09||{{increase}} 0.14 || 3.28||{{decrease}} 2.24 || 3.35||{{decrease}} 0.78|| 3.19||{{increase}} 1.51 || 3.02||''New''
+|- 
+| align="left"| Cyclades || style="background:{{party color|Syriza}}; color:white;"| '''33.68'''||{{decrease}} 1.44 || 31.28||{{decrease}} 0.31 || 6.19||{{increase}} 1.12|| 6.84||{{increase}} 1.35 || 4.44||{{increase}} 0.29 || 3.99||{{decrease}} 2.77 || 3.39||{{decrease}} 1.60|| 3.47||{{increase}} 1.93 || 3.10||''New''
+|-
+| align="left"| Dodecanese || style="background:{{party color|Syriza}}; color:white;"| '''34.54'''||{{increase}} 1.28 || 28.13||{{decrease}} 4.46 || 8.05||{{increase}} 2.52|| 9.49||{{increase}} 1.00 || 3.40||{{increase}} 0.06 || 3.03||{{decrease}} 1.83 || 4.48||{{decrease}} 0.84|| 3.00||{{increase}} 1.59 || 2.65||''New''
+|-
+| align="left"| Drama || 29.72||{{increase}} 3.03 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''31.87'''||{{decrease}} 2.64 || 7.09||{{increase}} 1.10 || 8.55||{{increase}} 0.62 || 3.10||{{increase}} 0.06 || 5.79||{{decrease}} 2.55 || 3.68||{{decrease}} 1.37|| 4.34||{{increase}} 1.91 || 2.38||''New''
+|-
+| align="left"| Elis || style="background:{{party color|Syriza}}; color:white;"| '''37.31'''||{{decrease}} 0.58 || 26.92||{{increase}} 0.02 || 7.59||{{increase}} 1.55|| 10.75||{{increase}} 2.13 || 4.62||{{increase}} 0.45 || 2.19||{{decrease}} 1.61 || 3.23||{{decrease}} 0.52|| 1.97||{{increase}} 1.25 || 2.95||''New''
+|-
+| align="left"| Euboea || style="background:{{party color|Syriza}}; color:white;"| '''39.94'''||{{decrease}} 0.57 || 23.97||{{increase}} 0.27 || 7.93||{{increase}} 0.97|| 6.53||{{increase}} 0.96 || 5.39||{{increase}} 0.41 || 3.24||{{decrease}} 2.03 || 3.96||{{decrease}} 1.17|| 2.95||{{increase}} 1.74 || 2.88||''New''
+|-
+| align="left"| Evros || 31.87||{{increase}} 5.18 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''33.70'''||{{decrease}} 3.38 || 8.71||{{increase}} 1.21 || 6.83||{{decrease}} 0.14 || 2.96||{{decrease}} 0.30 || 3.03||{{decrease}} 2.33 || 4.98||{{decrease}} 0.34|| 3.23||{{increase}} 1.50 || 1.58||''New''
+|-
+| align="left"| Evrytania || 33.47||{{decrease}} 3.66 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''34.33'''||{{increase}} 1.63 || 4.70||{{increase}} 0.32 || 9.60||{{increase}} 4.76 || 2.94||{{increase}} 0.04 || 4.48||{{decrease}} 2.51 || 2.28||{{decrease}} 0.94|| 2.23||{{increase}} 1.22 || 2.17||''New''
+|-
+| align="left"| Florina || style="background:{{party color|Syriza}}; color:white;"| '''37.84'''||{{increase}} 1.55 || 30.28||{{decrease}} 4.74 || 6.74||{{increase}} 1.73|| 6.11||{{increase}} 0.81|| 4.31||{{increase}} 0.55 || 2.55||{{decrease}} 1.01 || 3.50||{{decrease}} 0.44|| 2.80||{{increase}} 1.42 || 2.69||''New''
+|-
+| align="left"| Grevena || style="background:{{party color|Syriza}}; color:white;"| '''34.51'''||{{increase}} 3.03 || 32.15||{{decrease}} 1.01|| 5.61||{{decrease}} 0.22|| 9.36||{{increase}} 0.85 || 6.24||{{decrease}} 0.49 || 2.83||{{decrease}} 0.98 || 2.87||{{increase}} 0.25|| 2.73||{{increase}} 1.52 || 1.41||''New''
+|-
+| align="left"| Heraklion || style="background:{{party color|Syriza}}; color:white;"| '''45.21'''||{{decrease}} 2.64 || 20.33||{{increase}} 1.80|| 3.94||{{increase}} 1.13|| 9.72||{{increase}} 3.36 || 4.24||{{increase}} 0.35 || 4.00||{{decrease}} 3.87 || 3.46||{{decrease}} 0.91|| 2.20||{{increase}} 1.20 || 2.69||''New''
+|-
+| align="left"| Imathia || style="background:{{party color|Syriza}}; color:white;"| '''34.28'''||{{increase}} 0.34 || 27.56||{{decrease}} 1.31|| 9.26||{{increase}} 1.78|| 6.83||{{increase}} 1.20 || 5.14||{{increase}} 0.22 || 2.90||{{decrease}} 2.11 || 3.57||{{decrease}} 1.81|| 3.96||{{increase}} 1.44 || 3.15||''New''
+|-
+| align="left"| Ioannina || style="background:{{party color|Syriza}}; color:white;"| '''39.52'''||{{decrease}} 0.05 || 28.33||{{increase}} 0.10|| 4.75||{{increase}} 0.41|| 7.36||{{increase}} 1.26 || 5.50||{{decrease}} 0.04 || 3.55||{{decrease}} 1.94 || 2.52||{{decrease}} 0.64|| 2.53||{{increase}} 1.33 || 2.29||''New''
+|-
+| align="left"| Karditsa || style="background:{{party color|Syriza}}; color:white;"| '''35.74'''||{{decrease}} 3.17 || 30.85||{{increase}} 0.83|| 7.34||{{increase}} 0.92|| 7.16||{{increase}} 1.71 || 6.48||{{increase}} 0.47 || 2.45||{{decrease}} 1.15 || 2.90||{{decrease}} 0.44|| 2.36||{{increase}} 1.53 || 1.94||''New''
+|-
+| align="left"| Kastoria || 28.96||{{increase}} 1.88 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.94'''||{{decrease}} 1.84 || 8.56||{{increase}} 0.89 || 6.04||{{increase}} 0.94 || 3.07||{{decrease}} 0.56 || 3.49||{{decrease}} 1.75 || 3.74||{{decrease}} 0.34|| 4.21||{{increase}} 2.21 || 2.27||''New''
+|-
+| align="left"| Kavala || style="background:{{party color|Syriza}}; color:white;"| '''32.40'''||{{increase}} 1.13 || 31.05||{{decrease}} 0.16|| 7.80||{{increase}} 0.69|| 6.95||{{increase}} 0.34 || 4.36||{{increase}} 0.09 || 3.13||{{decrease}} 2.41 || 4.17||{{decrease}} 1.70|| 4.31||{{increase}} 1.74 || 2.75||''New''
+|-
+| align="left"| Kilkis || 30.89||{{increase}} 1.40 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''32.41'''||{{decrease}} 0.60 || 9.47||{{increase}} 0.87 || 7.06||{{decrease}} 0.21 || 5.98||{{increase}} 0.04 || 2.20||{{decrease}} 1.49 || 3.09||{{decrease}} 1.05|| 4.20||{{increase}} 1.54 || 1.92||''New''
+|-
+| align="left"| Kozani || style="background:{{party color|Syriza}}; color:white;"| '''33.86'''||{{increase}} 0.75 || 27.89||{{decrease}} 0.24|| 6.20||{{increase}} 0.91|| 7.78||{{increase}} 0.95 || 5.43||{{increase}} 0.19 || 3.32||{{decrease}} 2.43 || 5.22||{{decrease}} 1.51|| 3.58||{{increase}} 1.50 || 2.79||''New''
+|-
+| align="left"| Laconia || 23.07||{{decrease}} 3.44 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.54'''||{{increase}} 1.75 || 11.44||{{increase}} 0.97 || 12.41||{{increase}} 1.11 || 4.10||{{increase}} 0.14 || 2.47||{{decrease}} 1.19 || 2.34||{{decrease}} 0.40|| 1.95||{{increase}} 1.24 || 2.18||''New''
+|-
+| align="left"| Larissa || style="background:{{party color|Syriza}}; color:white;"| '''34.93'''||{{decrease}} 1.21 || 27.99||{{increase}} 0.84|| 7.05||{{increase}} 0.60|| 6.25||{{increase}} 1.36 || 7.25||{{increase}} 0.32 || 3.54||{{decrease}} 2.20 || 3.87||{{decrease}} 0.45|| 3.25||{{increase}} 1.85 || 2.44||''New''
+|-
+| align="left"| Lasithi || style="background:{{party color|Syriza}}; color:white;"| '''39.19'''||{{decrease}} 4.31 || 25.98||{{increase}} 1.14|| 3.95||{{increase}} 1.14|| 11.34||{{increase}} 4.39 || 3.26||{{increase}} 0.35 || 4.66||{{decrease}} 3.37 || 2.39||{{decrease}} 0.76|| 2.12||{{increase}} 1.20 || 3.49||''New''
+|-
+| align="left"| Lefkada || 30.68||{{decrease}} 5.32 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''32.00'''||{{increase}} 3.11 || 5.27||{{increase}} 0.59 || 7.87||{{increase}} 2.42 || 10.48||{{increase}} 0.94 || 2.57||{{decrease}} 1.85 || 2.38||{{decrease}} 1.19|| 2.16||{{increase}} 1.18 || 3.33||''New''
+|-
+| align="left"| Lesbos || style="background:{{party color|Syriza}}; color:white;"| '''29.02'''||{{decrease}} 3.92 || 28.55||{{decrease}} 1.84|| 7.78||{{increase}} 3.12|| 7.69||{{increase}} 2.08 || 10.68||{{decrease}} 0.13 || 3.32||{{decrease}} 0.94 || 4.34||{{decrease}} 0.96|| 2.34||{{increase}} 1.41 || 3.13||''New''
+|-
+| align="left"| Magnesia || style="background:{{party color|Syriza}}; color:white;"| '''36.06'''||{{decrease}} 4.22 || 26.18||{{increase}} 1.21|| 8.46||{{increase}} 1.56|| 4.79||{{increase}} 0.70 || 6.24||{{increase}} 0.61 || 3.28||{{decrease}} 1.15 || 4.16||{{decrease}} 1.11|| 2.99||{{increase}} 1.68 || 3.32||''New''
+|-
+| align="left"| Messenia || 30.50||{{decrease}} 1.26 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.46'''||{{decrease}} 2.50 || 8.10||{{increase}} 0.90 || 5.94||{{increase}} 1.27 || 5.43||{{increase}} 0.49 || 2.89||{{decrease}} 1.16 || 2.39||{{decrease}} 0.29|| 2.73||{{increase}} 1.78 || 3.34||''New''
+|-
+| align="left"| Pella || style="background:{{party color|Syriza}}; color:white;"| '''33.26'''||{{increase}} 1.14 || 31.55||{{decrease}} 2.47|| 9.42||{{increase}} 1.86|| 6.69||{{increase}} 0.53 || 3.65||{{increase}} 0.16 || 2.28||{{decrease}} 2.23 || 2.89||{{decrease}} 0.82|| 4.80||{{increase}} 2.14 || 2.28||''New''
+|-
+| align="left"| Phocis || style="background:{{party color|Syriza}}; color:white;"| '''32.98'''||{{decrease}} 1.79 || 32.16||{{increase}} 0.40|| 7.10||{{increase}} 0.55|| 6.54||{{increase}} 1.14 || 6.24||{{increase}} 0.31 || 3.04||{{decrease}} 1.08 || 3.33||{{decrease}} 0.69|| 2.15||{{increase}} 1.16 || 2.54||''New''
+|-
+| align="left"| Phthiotis || style="background:{{party color|Syriza}}; color:white;"| '''34.62'''||{{decrease}} 1.11 || 31.05||{{increase}} 1.96|| 7.77||{{increase}} 1.53|| 6.73||{{increase}} 2.80 || 4.78||{{increase}} 0.53 || 2.82||{{decrease}} 1.15 || 3.67||{{decrease}} 2.40|| 2.27||{{increase}} 1.33 || 3.09||''New''
+|-
+| align="left"| Pieria || 32.43||{{increase}} 2.42 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''32.68'''||{{decrease}} 1.39 || 7.43||{{decrease}} 0.39 || 6.62||{{increase}} 1.33 || 4.45||{{increase}} 0.20 || 2.75||{{decrease}} 1.22 || 3.84||{{decrease}} 1.72|| 4.27||{{increase}} 1.80 || 2.89||''New''
+|-
+| align="left"| Piraeus A || style="background:{{party color|Syriza}}; color:white;"| '''33.63'''||{{decrease}} 0.77 || 29.45||{{decrease}} 0.15|| 7.82||{{increase}} 0.38|| 4.40||{{increase}} 0.59 || 5.14||{{decrease}} 0.13 || 4.21||{{decrease}} 2.15 || 4.25||{{decrease}} 1.08|| 4.37||{{increase}} 2.53 || 2.96||''New''
+|-
+| align="left"| Piraeus B || style="background:{{party color|Syriza}}; color:white;"| '''42.02'''||{{decrease}} 0.04 || 18.32||{{decrease}} 0.65|| 8.40||{{increase}} 0.60|| 4.02||{{increase}} 0.44 || 7.94||{{decrease}} 0.24 || 3.15||{{decrease}} 2.38 || 4.70||{{decrease}} 0.86|| 3.77||{{increase}} 2.00 || 3.77||''New''
+|-
+| align="left"| Preveza || style="background:{{party color|Syriza}}; color:white;"| '''35.45'''||{{decrease}} 2.49 || 32.45||{{increase}} 0.68|| 5.08||{{increase}} 0.45|| 8.02||{{increase}} 2.26 || 6.76||{{increase}} 0.57 || 3.16||{{decrease}} 1.18 || 2.16||{{decrease}} 0.60|| 1.73||{{increase}} 0.93 || 2.43||''New''
+|-
+| align="left"| Rethymno || style="background:{{party color|Syriza}}; color:white;"| '''38.13'''||{{decrease}} 1.42 || 27.37||{{increase}} 2.64|| 4.04||{{increase}} 0.93|| 10.31||{{increase}} 3.59 || 3.37||{{increase}} 0.16 || 4.89||{{decrease}} 4.57 || 2.60||{{decrease}} 1.98|| 2.19||{{increase}} 1.23 || 2.70||''New''
+|-
+| align="left"| Rhodope || style="background:{{party color|Syriza}}; color:white;"| '''39.35'''||{{decrease}} 9.18 || 22.74||{{increase}} 2.18|| 5.46||{{increase}} 0.57|| 4.56||{{increase}} 0.97 || 2.08||{{increase}} 0.24 || 17.08||{{increase}} 5.38 || 3.31||{{increase}} 0.63|| 2.04||{{increase}} 1.23 || 1.23||''New''
+|-
+| align="left"| Samos || style="background:{{party color|Syriza}}; color:white;"| '''31.01'''||{{decrease}} 5.16 || 22.48||{{decrease}} 2.37|| 7.66||{{increase}} 2.12|| 6.06||{{increase}} 1.36 || 16.14||{{increase}} 1.06 || 2.44||{{decrease}} 1.51 || 5.45||{{increase}} 1.80|| 2.43||{{increase}} 1.29 || 3.05||''New''
+|-
+| align="left"| Serres || 29.08||{{increase}} 2.84 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.21'''||{{decrease}} 2.23 || 7.91||{{increase}} 1.48 || 7.00||{{increase}} 0.39 || 3.64||{{decrease}} 0.14 || 3.37||{{decrease}} 2.34 || 4.95||{{decrease}} 0.55|| 4.13||{{increase}} 1.99 || 1.85||''New''
+|-
+| align="left"| Thesprotia || style="background:{{party color|Syriza}}; color:white;"| '''37.12'''||{{increase}} 1.22 || 31.39||{{decrease}} 6.22|| 4.72||{{increase}} 1.04|| 9.16||{{increase}} 3.25 || 4.44||{{increase}} 0.68 || 3.10||{{decrease}} 1.21 || 2.33||{{decrease}} 0.10|| 2.03||{{increase}} 1.22 || 2.41||''New''
+|-
+| align="left"| Thessaloniki A || style="background:{{party color|Syriza}}; color:white;"| '''35.81'''||{{increase}} 1.69 || 25.29||{{increase}} 0.45|| 7.27||{{increase}} 0.20|| 4.32||{{decrease}} 0.45 || 5.31||{{decrease}} 0.30 || 4.84||{{decrease}} 2.16 || 3.86||{{decrease}} 1.72|| 6.78||{{increase}} 1.66 || 2.69||''New''
+|-
+| align="left"| Thessaloniki B || style="background:{{party color|Syriza}}; color:white;"| '''32.88'''||{{increase}} 1.24 || 29.50||{{increase}} 0.28|| 8.44||{{increase}} 0.53|| 4.74||{{decrease}} 0.09 || 4.81||{{decrease}} 0.23 || 3.86||{{decrease}} 2.14 || 3.88||{{decrease}} 2.01|| 6.01||{{increase}} 1.96 || 2.33||''New''
+|-
+| align="left"| Trikala || style="background:{{party color|Syriza}}; color:white;"| '''35.80'''||{{decrease}} 0.36 || 30.81||{{decrease}} 1.79|| 5.65||{{increase}} 1.01|| 7.34||{{increase}} 2.58 || 7.11||{{increase}} 0.34 || 3.06||{{decrease}} 1.00 || 2.85||{{decrease}} 0.19|| 2.73||{{increase}} 1.64 || 1.84||''New''
+|-
+| align="left"| Xanthi || style="background:{{party color|Syriza}}; color:white;"| '''49.61'''||{{increase}} 4.18 || 23.83||{{increase}} 0.27|| 5.59||{{increase}} 0.80|| 4.10||{{decrease}} 2.71 || 2.64||{{increase}} 0.25 || 2.73||{{decrease}} 1.78 || 3.91||{{decrease}} 0.15|| 2.98||{{increase}} 1.67 || 1.45||''New''
+|-
+| align="left"| Zakynthos || style="background:{{party color|Syriza}}; color:white;"| '''36.16'''||{{decrease}} 6.83 || 27.51||{{increase}} 3.51|| 6.73||{{increase}} 1.94|| 6.46||{{increase}} 2.05 || 10.20||{{increase}} 1.53 || 2.74||{{decrease}} 4.78 || 1.86||{{decrease}} 0.87|| 1.82||{{increase}} 1.21 || 3.96||''New''
+|}
+
+==Aftermath==
+The governing party [[SYRIZA]] won the largest number of seats but fell short of an outright majority. However, the party resurrected its coalition with the right-wing [[Independent Greeks]], a minor party with which it had already formed a government after the [[January 2015 Greek parliamentary election|January 2015 election]]. Centre-right [[New Democracy (Greece)|New Democracy]] took the second-largest vote share, while far-right [[Golden Dawn (political party)|Golden Dawn]] was a fairly distant third. [[Popular Unity (Greece)|Popular Unity]], the party formed by 26 MPs who had defected from SYRIZA in protest at the bailout, failed to reach the 3% threshold, and thus did not get any seats.
+
+SYRIZA leader [[Alexis Tsipras]] hailed the result as a "victory of the people". He returned to the premiership after resigning earlier in the summer in order to force the new election. He told supporters in [[Athens]] that Greece would "continue the struggle we began seven months ago" when SYRIZA was first elected to government. New Democracy leader [[Vangelis Meimarakis]] swiftly conceded after the election results began coming in, calling upon Tsipras "to create the government which is needed".<ref name="victory">{{cite news|url=https://www.bbc.com/news/world-europe-34307795|title=Greece election: Alexis Tsipras hails 'victory of the people'|agency=BBC News|date=20 September 2015|access-date=20 September 2015}}</ref> Tsipras' former finance minister [[Yanis Varoufakis]] criticised the election result as "the 'legalisation' of the capitulation", referring to the [[Greek government-debt crisis#2015|bailout deal]] negotiated between Athens and European creditors during the summer.<ref name="return">{{cite news|url=http://www.abc.net.au/news/2015-09-21/greek-voters-return-tsipras-to-power-with-strong-win/6790534|agency=[[Australian Broadcasting Corporation|ABC Online]]|title=Greek election: Voters return Syriza's Alexis Tsipras to power with strong win over conservative challengers|date=21 September 2015|access-date=20 September 2015}}</ref>
+
+The margin of SYRIZA's "decisive" victory was a surprise, with many pundits and analysts predicting a closer race with New Democracy.<ref name="victory"/><ref name="return"/> Voter turnout was 7 [[Percentage point|pp]] lower than it had been in January.<ref name="return"/>
+
+==Notes==
+{{notelist
+| refs =
+{{efn
+| name = DISY
+| Democratic Alignment results are compared to the combined totals for [[PASOK]] and [[Democratic Left (Greece)|DIMAR]] in the [[January 2015 Greek parliamentary election|January 2015 election]].
+}}
+
+}}
+
+==References==
+{{reflist}}
+
+{{Greek elections}}
+
+[[Category:2015 elections in Europe|Greece 2]]
+[[Category:2015 elections in Greece|Prliamentary 2]]
+[[Category:Parliamentary elections in Greece|2015 09]]
+[[Category:2015 in Greek politics]]
+[[Category:2015 Greek parliamentary election| 2]]
+[[Category:September 2015 in Greece|Parliamentary]]

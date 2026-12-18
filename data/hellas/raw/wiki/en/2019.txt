@@ -1,0 +1,281 @@
+{{Short description|none}}
+{{Use dmy dates|date=May 2019}}
+{{Infobox election
+| country = Greece
+| type = parliamentary
+| previous_election = September 2015 Greek parliamentary election
+| previous_year = {{nowrap|Sept 2015}}
+| next_election = May 2023 Greek parliamentary election
+| next_year = {{nowrap|May 2023}}
+| seats_for_election = All 300 seats in the [[Hellenic Parliament]]
+| majority_seats = 151
+| opinion_polls = Opinion polling for the 2019 Greek parliamentary election
+| registered = 9,962,261
+| turnout = 57.78% ({{increase}} 1.62 [[Percentage point|pp]])
+| election_date = 7 July 2019
+| image_size = 130x130px
+| image1 = {{CSS image crop|Image =EPP Zagreb Congress in Croatia, 20-21 November 2019 (49099472986) (cropped3).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader1 = [[Kyriakos Mitsotakis]]
+| party1 = New Democracy (Greece)
+| last_election1 = 28.09%, 75 seats
+| seats1 = '''158'''
+| seat_change1 = {{increase}} 83
+| popular_vote1 = '''2,251,618'''
+| percentage1 = '''39.85%'''
+| swing1 = {{increase}} 11.76 [[Percentage point|pp]]
+| image2 = {{CSS image crop|Image =Alexis Tsipras, prime minister of Greece (cropped).jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader2 = [[Alexis Tsipras]]
+| party2 = Syriza
+| last_election2 = 35.46%, 145 seats
+| seats2 = 86
+| seat_change2 = {{decrease}} 59
+| popular_vote2 = 1,781,057
+| percentage2 = 31.53%
+| swing2 = {{decrease}} 3.93 [[Percentage point|pp]]
+| image3 = {{CSS image crop|Image =Fofi Gennimata 2018 (cropped).jpg
+|bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader3 = [[Fofi Gennimata]]
+| party3 = [[PASOK – Movement for Change|KINAL]]
+| last_election3 = 6.28%, 17 seats
+| seats3 = 22
+| seat_change3 = {{increase}} 5
+| popular_vote3 = 457,623
+| percentage3 = 8.10%
+| swing3 = {{increase}} 1.72 [[Percentage point|pp]]
+| image4 = {{CSS image crop|Image =Dimitris Koutsoumpas May 2016.jpg  |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader4 = [[Dimitris Koutsoumpas]]
+| party4 = Communist Party of Greece
+| last_election4 = 5.55%, 15 seats
+| seats4 = 15
+| seat_change4 = {{steady}}
+| popular_vote4 = 299,621
+| percentage4 = 5.30%
+| swing4 = {{decrease}} 0.25 [[Percentage point|pp]]
+| image5 = {{CSS image crop|Image= Member of the European Parliament Kyriakos Iosif Velopoulos.jpg |bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader5 = [[Kyriakos Velopoulos]]
+| party5 = Greek Solution
+| last_election5 = –
+| seats5 = 10
+| seat_change5 = ''New''
+| popular_vote5 = 209,290
+| percentage5 = 3.70%
+| swing5 = ''New''
+| image6 = {{CSS image crop|Image =Yanis Varoufakis by Olaf Kosinsky-0658.jpg|bSize = 97|cWidth = 97|cHeight = 130|oTop = 0|oLeft = 0}}
+| leader6 = [[Yanis Varoufakis]]
+| party6 = MeRA25
+| last_election6 = –
+| seats6 = 9
+| seat_change6 = ''New''
+| popular_vote6 = 194,576
+| percentage6 = 3.44%
+| swing6 = ''New''
+
+| map_image = 2019 Greek Legislative Election Map.svg
+| map_caption = Results by constituency
+| map_size = 350px
+
+| title = [[Prime Minister of Greece|Prime Minister]]
+| posttitle = Prime Minister after election
+| before_election = [[Alexis Tsipras]]
+| before_party = Syriza
+| after_election = [[Kyriakos Mitsotakis]]
+| after_party = New Democracy (Greece)
+}}
+
+Parliamentary elections were held in [[Greece]] on 7 July 2019.<ref>{{Cite web|url=https://www.bbc.com/news/world-48902766|title=Greek elections: New Democracy on course for majority|access-date=7 July 2019|date=7 July 2019|work=[[BBC News]]|archive-date=11 July 2019|archive-url=https://web.archive.org/web/20190711134534/https://www.bbc.com/news/world-48902766|url-status=dead}}</ref><ref>{{Cite journal|last=Mylonas|first=Harris|date=2020|title=Greece: Political Developments and Data in 2019|url=https://ejpr.onlinelibrary.wiley.com/doi/abs/10.1111/2047-8852.12299|journal=European Journal of Political Research Political Data Yearbook|volume=59 |pages=161–174 |language=en|doi=10.1111/2047-8852.12299|issn=2047-8852|url-access=subscription}}</ref> The elections were called by Prime Minister [[Alexis Tsipras]] on 26 May 2019 after the ruling [[Syriza]] party lost the [[2019 European Parliament election in Greece|European]] and  [[2019 Greek local elections|local elections]].<ref>{{Cite web|url=http://www.ekathimerini.com/240921/article/ekathimerini/news/after-defeat-greek-pm-calls-for-snap-elections|title=After defeat, Greek PM calls for snap elections |website=Kathimerini |language=en|access-date=27 May 2019}}</ref> They were the first national elections since the [[voting age]] was lowered to 17, and the [[list of parliamentary constituencies of Greece|number of parliamentary constituencies]] was increased from 56 to 59. [[Athens B]], the largest constituency before the 2018 reforms, with 44 seats, was broken up into smaller constituencies, the largest of which had 18 seats.
+
+The result was a [[landslide victory]] for the [[Centre-right politics|centre-right]] [[liberal conservative]] [[New Democracy (Greece)|New Democracy]] party led by [[Kyriakos Mitsotakis]], which received nearly 40% of the vote and won 158 seats, an outright majority. This was Greece's first single-party majority government since 2009.
+
+==Electoral system==
+[[File:Electoral law of Greece visualised.svg|thumb|left|A visual representation of the seat allocation system used in Greece]]
+{{see also|Elections in Greece|List of parliamentary constituencies of Greece|Apportionment in the Hellenic Parliament}}
+
+[[Compulsory voting]] was in force for the elections, with voter registration being automatic.<ref>{{cite web |url=http://www.hellenicparliament.gr/UserFiles/f3c70a23-7696-49db-9148-f24dce6a27c8/001-156%20aggliko.pdf |title=Constitution of Greece |quote=Article 51, Clause 5:  The exercise of the right to vote is compulsory. |work=[[Hellenic Parliament]] |access-date=5 November 2011}}</ref> However, none of the legally existing penalties or sanctions have ever been enforced.<ref>{{cite web |url=http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |script-title=el:Υποχρεωτική η ψήφος αλλά "παγωμένες" οι κυρώσεις |trans-title=Voting is mandatory, but penalties "frozen" |language=el |work=[[Eleftherotypia]] |access-date=7 November 2011 |url-status=dead |archive-url=https://archive.today/20130217164234/http://archive.enet.gr/online/online_text/c=112,dt=12.06.2004,id=20721500 |archive-date=17 February 2013 }}</ref>
+
+A number of changes to the electoral system were introduced following the [[September 2015 Greek parliamentary election|September 2015 elections]]. The [[voting age]] was reduced from 18 to 17 in July 2016,<ref name="fek 2">{{Citation |url=http://www.et.gr/idocs-nph/search/pdfViewerForm.html?args=5C7QrtC22wFHp_31M9ESQXdtvSoClrL8NXGWS3cU8Kt5MXD0LzQTLWPU9yLzB8V68knBzLCmTXKaO6fpVZ6Lx9hLslJUqeiQT0KQWhles74cYXM24iMng4dV6SZbxmK4oRQd575yNXQ. |title=Εφημερίδα της Κυβερνήσεως τη Ελληνικής Δημοκρατίας |volume=A |issue=133 |date=27 July 2016 |publisher=National Publishing House |location=Athens |language=el |trans-title=[[Government Gazette (Greece)|Government Gazette of the Hellenic Republic]] |access-date=12 February 2019}}</ref> with the same law also abolishing the [[majority bonus system]], which gave a 50-seat bonus to the largest party. Instead, all 300 seats would be awarded proportionally.<ref name="fek 2" /> However, this law did not come into effect for the 2019 elections, as it was not approved with the required [[supermajority]] despite the [[Syriza]]-led government expressing support for its introduction for the 2019 elections.<ref>{{cite web |url=http://www.kathimerini.gr/962901/article/epikairothta/politikh/skoyrleths-makari-h-aplh-analogikh-na-efarmostei-stis-epomenes-ekloges |title=Σκουρλέτης: Μακάρι η απλή αναλογική να εφαρμοστεί στις επόμενες εκλογές |website=www.kathimerini.gr |date=7 May 2018 |language=el |trans-title=Skourletis: I hope the simple proportional representation system will be enforced in the next elections |access-date=12 March 2019}}</ref> As a result, the previous system remained in force, with 250 seats elected in multi-member constituencies using a 3% [[electoral threshold]], plus 50 bonus seats for the largest party.
+ 
+The [[List of parliamentary constituencies of Greece|number of parliamentary constituencies]] was also modified in December 2018, with [[Athens B]] split into [[Athens B1|Athens B1 (North)]], [[Athens B2|Athens B2 (West)]], and [[Athens B3|Athens B3 (South)]], while [[Attica (constituency)|Attica]] was split into [[East Attica (constituency)|East Attica]] and [[West Attica (constituency)|West Attica]].<ref>{{Citation |url=http://www.et.gr/idocs-nph/search/pdfViewerForm.html?args=5C7QrtC22wG3UHk-ZeQumndtvSoClrL8jXotFUXFV2R5MXD0LzQTLWPU9yLzB8V68knBzLCmTXKaO6fpVZ6Lx9hLslJUqeiQuUS6Vuk09v_OOAt2zS2E9tta82Q6QrmQs4_9JRJQmA4. |title=Εφημερίδα της Κυβερνήσεως τη Ελληνικής Δημοκρατίας |volume=A |issue=225 |date=31 December 2018 |publisher=National Publishing House |location=Athens |language=el |trans-title=[[Government Gazette (Greece)|Government Gazette of the Hellenic Republic]] |access-date=12 February 2019}}</ref>
+
+==Opinion polls==
+{{main|Opinion polling for the 2019 Greek parliamentary election}}
+[[File:OpinionPollingGreeceLegislativeElection2019.svg|thumb|center|600px|[[Local regression]] trend line of poll results from 20 September 2015 to 7 July 2019, with each line corresponding to a political party.]]
+
+==Conduct==
+A few minutes before the polls closed, a group of young protesters stormed the 33rd polling station in the district of [[Exarcheia]], Athens, and stole the ballot box. A previously-unknown [[anarchist]] group, Ballot-seeking Arsonists, later claimed responsibility. It claimed to have burned the stolen ballot box. As a result, a repeat election at the same polling station was held a week later, on 14 July.<ref>{{cite news|url=http://www.ekathimerini.com/242329/article/ekathimerini/news/anarchist-group-claims-responsibility-for-stolen-ballot-box|title=Anarchist group claims responsibility for stolen ballot box|work=[[Kathimerini]]|date=8 July 2019|access-date=8 July 2019}}</ref><ref>{{cite news|url=https://greece.greekreporter.com/2019/07/07/anarchists-storm-polling-station-and-burn-ballot-box-in-athens/|title=Anarchists Storm Polling Station and Burn Ballot Box in Athens|work=[[Greek Reporter]]|date= 7 July 2019|access-date=8 July 2019}}</ref> The results did not change the final allocation of seats because of the small volume of votes.
+
+==Results==
+[[File:2019 Greek legislative election - Municipal Units.png|thumb|Results, showing the winning party in each municipal unit.
+{{legend|{{party color|New Democracy (Greece)}}|[[New Democracy (Greece)|ND]] (820)}}
+{{legend|{{party color|Syriza}}|[[SYRIZA]] (197)}}
+{{legend|{{party color|PASOK}}|[[PASOK]] (5)}}
+{{legend|{{party color|Communist Party of Greece}}|[[Communist Party of Greece|KKE]] (2)}}]]
+
+{{Election results
+|image=[[File:Grèce Vouli 2019.svg]]
+|party1=[[New Democracy (Greece)|New Democracy]]|votes1=2251618|seats1=158|sc1=+83
+|party2=[[Syriza]]|votes2=1781057|seats2=86|sc2=–59
+|party3=[[Movement for Change (Greece)|Movement for Change]]|votes3=457623|seats3=22|sc3=+5
+|party4=[[Communist Party of Greece]]|votes4=299621|seats4=15|sc4=0
+|party5=[[Greek Solution]]|votes5=209290|seats5=10|sc5=New
+|party6=[[MeRA25]]|votes6=194576|seats6=9|sc6=New
+|party7=[[Golden Dawn (Greece)|Golden Dawn]]|votes7=165620|seats7=0|sc7=–18
+|party8=[[Course of Freedom]]|votes8=82786|seats8=0|sc8=New
+|party9=[[Union of Centrists]]|votes9=70178|seats9=0|sc9=–9
+|party10=[[Recreate Greece]]|votes10=41631|seats10=0|sc10=0
+|party11=[[United Popular Front]]–[[Agricultural Livestock Party of Greece|Agricultural Livestock Party]]|votes11=28313|seats11=0|sc11=0
+|party12=[[Antarsya]]|votes12=23239|seats12=0|sc12=0
+|party13=[[Popular Unity (Greece)|Popular Unity]]|votes13=15612|seats13=0|sc13=0
+|party14=[[Assembly of Greeks]]|votes14=14079|seats14=0|sc14=New
+|party15=[[Communist Party of Greece (Marxist–Leninist)]]|votes15=7760|seats15=0|sc15=0
+|party16=[[Marxist–Leninist Communist Party of Greece]]|votes16=2706|seats16=0|sc16=0
+|party17=[[Workers Revolutionary Party (Greece)|Workers Revolutionary Party]]|votes17=1719|seats17=0|sc17=0
+|party18=[[Organisation of Internationalist Communists of Greece|Organisation of Internationalist Communists]]|votes18=1576|seats18=0|sc18=0
+|party19=Syn...Fonia Politikon Kommaton|votes19=51|seats19=0|sc19=New|color19=black
+|party20=[[Greek Ecologists]]|votes20=0|seats20=0|sc20=0
+|party21=Independents|votes21=472|seats21=0|sc21=0
+|invalid=77477
+|blank=42640
+|total_sc=0
+|electorate=9984934
+|source=[http://ekloges-prev.singularlogic.eu/2019/v/home/parties/ Ministry of the Interior]
+}}
+
+===By region===
+{| class="wikitable sortable" style=text-align:right
+!! rowspan="2"|Constituency!!colspan="2"|ND!! colspan="2"|SYRIZA!! colspan="2"|KINAL{{efn|Compared to DISY}}!! colspan="2"|KKE!! colspan="2"|EL!! colspan="2"|MERA25!! colspan="2"|XA!! colspan="2"|PE!! colspan="2"|EK
+|-
+!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±!!%!!±
+|-
+| align="left"| Achaea || 32.43||{{increase}} 10.06 ||style="background:{{party color|Syriza}}; color:white;"| '''40.27'''||{{decrease}} 1.20  || 8.91||{{increase}} 1.28 || 5.45||{{decrease}} 0.37 || 3.24||''New'' || 3.14||''New'' || 2.12||{{decrease}} 3.43 || 1.60||''New'' || 1.17||{{decrease}} 1.47
+|-
+| align="left"| Aetolia-Akarnania || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''40.95'''||{{increase}} 10.24 || 33.89||{{decrease}} 1.23 || 10.24||{{increase}} 1.75 || 4.93||{{decrease}} 1.12 || 1.69||''New'' || 2.13||''New'' || 2.74||{{decrease}} 4.26 || 0.89||''New'' || 0.75||{{decrease}} 1.20
+|-
+| align="left"| Argolis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.43'''||{{increase}} 9.71 || 24.99||{{decrease}} 4.52 || 14.84||{{increase}} 5.25 || 3.56||{{decrease}} 0.68 || 3.25||''New'' || 3.12||''New'' || 2.68||{{decrease}} 5.87 || 1.15||''New'' || 0.69||{{decrease}} 1.71
+|-
+| align="left"| Arkadia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.56'''||{{increase}} 8.75 || 30.14||{{decrease}} 0.53 || 10.81||{{increase}} 0.90 || 4.54||{{decrease}} 0.36 || 2.75||''New'' || 2.67||''New'' || 2.58||{{decrease}} 4.17 || 1.07||''New'' || 0.88||{{decrease}} 1.60
+|-
+| align="left"| Arta || 38.99||{{increase}} 8.22|| style="background:{{party color|Syriza}}; color:white;"| '''39.94'''||{{decrease}} 0.82 ||  8.44||{{increase}} 1.36 || 4.83||{{decrease}} 0.89 || 1.43||''New'' || 1.98||''New'' || 1.50||{{decrease}} 2.71 || 0.66||''New'' || 0.56||{{decrease}} 1.33
+|-
+| align="left"| Athens A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.32''' ||{{increase}} 11.20|| 31.29||{{decrease}} 0.26 || 5.16||{{increase}} 0.48|| 6.37||{{increase}} 0.54 || 2.58||''New'' || 3.84||''New'' || 3.09||{{decrease}} 3.82 || 1.51||''New'' || 1.18||{{decrease}} 2.21
+|-
+| align="left"| Athens B1 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.81'''||{{increase}} 13.04 || 28.22||{{decrease}} 2.88 || 5.59||{{increase}} 0.98 || 6.19||{{increase}} 0.50 || 2.54||''New'' || 4.15||''New'' || 2.00||{{decrease}} 2.84 || 1.39||''New'' || 1.31||{{decrease}} 2.15
+|-
+| align="left"| Athens B2 || 29.69||{{increase}} 10.05 || style="background:{{party color|Syriza}}; color:white;"| '''38.60'''||{{decrease}} 2.58 || 6.00||{{increase}} 1.52 || 8.65||{{increase}} 0.14 || 3.51||''New'' || 4.28||''New'' || 3.16||{{decrease}} 3.82 || 1.73||''New'' || 1.54||{{decrease}} 2.00
+|-
+| align="left"| Athens B3 || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.49'''||{{increase}} 12.30 || 32.03||{{decrease}} 3.29 || 5.72||{{increase}} 0.95 || 7.13||{{increase}} 0.37 || 2.99||''New'' || 4.44||''New'' || 2.42||{{decrease}} 3.14 || 1.51||''New'' || 1.47||{{decrease}} 2.32
+|-
+| align="left"| East Attica || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.13'''||{{increase}} 14.11 || 29.60||{{decrease}} 5.42 || 5.03||{{increase}} 1.00 || 4.96||{{increase}} 0.11 || 4.85||''New'' || 3.87||''New'' || 3.16||{{decrease}} 4.64 || 1.61||''New'' || 1.44||{{decrease}} 1.78
+|-
+| align="left"| West Attica || 34.28||{{increase}} 12.88 ||style="background:{{party color|Syriza}}; color:white;"| '''36.24'''||{{decrease}} 4.56 || 5.24||{{increase}} 1.01|| 5.93||{{decrease}} 0.17 || 5.24||''New'' || 3.20||''New'' || 4.62||{{decrease}} 6.70 || 1.58||''New'' || 1.21||{{decrease}} 1.69
+|-
+| align="left"| Boeotia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.25'''||{{increase}} 12.95 ||32.27||{{decrease}} 5.42 || 9.70||{{increase}} 3.04 || 7.01||{{increase}} 0.01 || 3.39||''New'' || 3.41||''New'' || 3.23||{{decrease}} 4.47 || 1.44||''New'' || 0.99||{{decrease}} 1.36
+|-
+| align="left"| Cephalonia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.94'''||{{increase}} 10.39 || 32.45||{{decrease}} 1.50 || 5.82||{{increase}} 0.07 || 9.52||{{decrease}} 0.60 || 2.49||''New'' || 3.45||''New'' || 2.99||{{decrease}} 4.39 || 1.78||''New'' || 0.92||{{decrease}} 1.67
+|-
+| align="left"| Chalkidiki || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.59'''||{{increase}} 9.30 || 24.32||{{decrease}} 8.58 || 10.37||{{increase}} 3.31 || 3.14||{{decrease}} 0.15 || 4.33||''New'' || 3.81||''New'' || 5.26||{{decrease}} 1.96 || 1.91||''New'' || 1.58||{{decrease}} 2.57
+|-
+| align="left"| Chania || 34.05||{{increase}} 14.65 || style="background:{{party color|Syriza}}; color:white;"| '''37.35'''||{{decrease}} 4.32 || 6.54||{{decrease}} 0.03 || 5.02||{{decrease}} 0.43 || 3.13||''New'' || 4.85||''New'' || 2.45||{{decrease}} 3.67 || 2.42||''New'' || 1.10||{{decrease}} 1.35
+|-
+| align="left"| Chios || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''45.65'''||{{increase}} 13.07 || 22.14||{{decrease}} 5.77 || 14.94||{{increase}} 1.83 || 4.78||{{decrease}} 0.25 || 2.43||''New'' || 2.89||''New'' || 2.98||{{decrease}} 2.84 || 1.36||''New'' || 1.27||{{decrease}} 1.94
+|-
+| align="left"| Corfu || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.14'''||{{increase}} 12.95 || 34.41||{{decrease}} 6.18 || 7.50||{{increase}} 1.81 || 6.99||{{decrease}} 0.07 || 2.40||''New'' || 4.84||''New'' || 3.18||{{decrease}} 4.37 || 2.13||''New'' || 0.97||{{decrease}} 1.78
+|-
+| align="left"| Corinthia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.80'''||{{increase}} 12.15 || 30.73||{{decrease}} 4.31 || 8.47 ||{{increase}} 1.51 || 2.80||{{decrease}} 0.29 || 4.11||''New'' || 3.68||''New'' || 3.41||{{decrease}} 5.25 || 1.53||''New'' || 1.07||{{decrease}} 2.12
+|- 
+| align="left"| Cyclades || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.55'''||{{increase}} 12.27 || 28.32||{{decrease}} 5.36 || 8.52||{{increase}} 1.68 || 4.20||{{decrease}} 0.24 || 2.88||''New'' || 4.10||''New'' || 2.78||{{decrease}} 3.41 || 1.85||''New'' || 1.38||{{decrease}} 2.09
+|-
+| align="left"| Dodecanese || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.28'''||{{increase}} 13.15 || 29.73||{{decrease}} 4.81 || 10.37||{{increase}} 0.88 || 3.20||{{decrease}} 0.20 || 3.87||''New'' || 3.01||''New'' || 3.69||{{decrease}} 4.36 || 1.70||''New'' || 1.03||{{decrease}} 1.97
+|-
+| align="left"| Drama || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.90'''||{{increase}} 12.03 || 22.72||{{decrease}} 7.00 || 12.31||{{increase}} 3.76 || 2.78||{{decrease}} 0.32 || 6.70||''New'' || 3.10||''New'' || 2.96||{{decrease}} 4.13 || 1.57||''New'' || 1.37||{{decrease}} 2.98
+|-
+| align="left"| Elis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.03'''||{{increase}} 9.11 || 34.82||{{decrease}} 2.49 || 14.79||{{increase}} 4.04 || 3.62||{{decrease}} 1.00 || 2.88||''New'' || 2.21||''New'' || 2.40||{{decrease}} 5.19 || 1.28||''New'' || 0.61||{{decrease}} 1.36
+|-
+| align="left"| Euboea || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''36.61'''||{{increase}} 12.64 || 34.91||{{decrease}} 5.03 || 8.53||{{increase}} 2.00 || 4.98||{{decrease}} 0.41 || 4.16||''New'' || 3.14||''New'' || 2.64||{{decrease}} 5.29 || 1.96||''New'' || 1.10||{{decrease}} 1.85
+|-
+| align="left"| Evros || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.99'''||{{increase}} 11.29 || 27.55||{{decrease}} 4.32 || 8.17||{{increase}} 1.34 || 2.95||{{decrease}} 0.01 || 5.86||''New'' || 2.39||''New'' || 3.52||{{decrease}} 5.19 || 0.81||''New'' || 1.32||{{decrease}} 1.91
+|-
+| align="left"| Evrytania || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''48.87'''||{{increase}} 14.54 || 29.54||{{decrease}} 3.93 || 9.94||{{increase}} 0.34 || 2.79||{{decrease}} 0.15 || 2.14||''New'' || 1.84||''New'' || 1.61||{{decrease}} 3.09 || 0.85||''New'' || 0.90||{{decrease}} 1.33
+|-
+| align="left"| Florina || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.02'''||{{increase}} 8.74 || 35.51||{{decrease}} 2.33 || 6.24||{{increase}} 0.13 || 3.07||{{decrease}} 1.24 || 7.27||''New'' || 2.78||''New'' || 2.37||{{decrease}} 4.37 || 1.10||''New'' || 1.10||{{decrease}} 1.70
+|-
+| align="left"| Grevena || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.16'''||{{increase}} 11.01 || 29.49||{{decrease}} 5.02 || 9.89||{{increase}} 0.53 || 5.82||{{decrease}} 0.42 || 2.74||''New'' || 2.32||''New'' || 2.87||{{decrease}} 2.74 || 0.84||''New'' || 0.99||{{decrease}} 1.74
+|-
+| align="left"| Imathia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.92'''||{{increase}} 14.36 || 26.98||{{decrease}} 7.30 || 8.24||{{increase}} 1.41 || 4.68||{{decrease}} 0.46 || 5.63||''New'' || 3.06||''New'' || 4.04||{{decrease}} 5.22 || 1.71||''New'' || 1.39||{{decrease}} 2.57
+|-
+| align="left"| Ioannina || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.42'''||{{increase}} 9.09 || 36.30||{{decrease}} 3.22 || 9.53||{{increase}} 2.17 || 4.99||{{decrease}} 0.51 || 2.34||''New'' || 2.79||''New'' || 1.94||{{decrease}} 2.81 || 1.02||''New'' || 0.91||{{decrease}} 1.62
+|-
+| align="left"| Heraklion || 30.15||{{increase}} 9.82 || style="background:{{party color|Syriza}}; color:white;"| '''43.22'''||{{decrease}} 1.99 || 11.38||{{increase}} 1.66 || 3.57||{{decrease}} 0.67 || 2.18||''New'' || 4.03||''New'' || 1.51||{{decrease}} 2.43 || 1.00||''New'' || 0.81||{{decrease}} 1.39
+|-
+| align="left"| Karditsa || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.91'''||{{increase}} 14.06 || 30.45||{{decrease}} 5.29 || 9.42||{{increase}} 2.26 || 5.60||{{increase}} 0.88 || 2.49||''New'' || 1.87||''New'' || 2.29||{{decrease}} 5.05 || 0.75||''New'' || 0.59||{{decrease}} 1.77
+|-
+| align="left"| Kastoria || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''50.23'''||{{increase}} 13.29 || 27.10||{{decrease}} 1.86 || 7.00||{{increase}} 0.96 || 2.53||{{decrease}} 0.54 || 2.73||''New'' || 2.98||''New'' || 2.98||{{decrease}} 5.58 || 1.01||''New'' || 1.10||{{decrease}} 3.11
+|-
+| align="left"| Kavala || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.55'''||{{increase}} 11.50 || 26.20||{{decrease}} 6.20 || 8.48||{{increase}} 1.53 || 4.18||{{decrease}} 0.18 || 5.86||''New'' || 3.13||''New'' || 3.35||{{decrease}} 4.45 || 1.59||''New'' || 1.71||{{decrease}} 2.60
+|-
+| align="left"| Kilkis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.35'''||{{increase}} 9.94 || 23.22||{{decrease}} 7.67 || 11.21||{{increase}} 4.15 || 5.05||{{decrease}} 0.93 || 5.16||''New'' || 2.70||''New'' || 5.24||{{decrease}} 4.23 || 1.40||''New'' || 1.34||{{decrease}} 2.86
+|-
+| align="left"| Kozani || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.39'''||{{increase}} 11.50 || 31.39||{{decrease}} 2.47 || 10.30||{{increase}} 2.52 || 4.64||{{decrease}} 0.79 || 4.01||''New'' || 2.96||''New'' || 2.54||{{decrease}} 3.66 || 1.39||''New'' || 1.43||{{decrease}} 2.15
+|-
+| align="left"| Laconia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''49.91'''||{{increase}} 12.37 || 19.63||{{decrease}} 3.44 || 14.39||{{increase}} 1.98 || 3.57||{{decrease}} 0.53 || 3.19||''New'' || 2.01||''New'' || 3.64||{{decrease}} 7.80 || 1.00||''New'' || 0.61||{{decrease}} 1.34
+|-
+| align="left"| Larissa || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''39.30'''||{{increase}} 11.31 || 31.25||{{decrease}} 3.68 || 8.79||{{increase}} 2.54 || 6.25||{{decrease}} 1.00 || 4.34||''New'' || 2.81||''New'' || 2.82||{{decrease}} 4.23 || 1.19||''New'' || 1.15||{{decrease}} 2.10
+|-
+| align="left"| Lasithi || 34.32||{{increase}} 8.34 || style="background:{{party color|Syriza}}; color:white;"| '''34.57'''||{{decrease}} 4.62 || 15.40||{{increase}} 4.06 || 2.93||{{decrease}} 0.33 || 2.64||''New'' || 3.08||''New'' || 1.52||{{decrease}} 2.43 || 1.32||''New'' || 0.94||{{decrease}} 1.18
+|-
+| align="left"| Lefkada || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.37'''||{{increase}} 12.37 || 28.19||{{decrease}} 2.49 || 9.60||{{increase}} 1.73 || 8.16||{{decrease}} 2.32 || 1.30||''New'' || 2.81||''New'' || 1.83||{{decrease}} 3.44 || 1.04||''New'' || 0.69||{{decrease}} 1.47
+|-
+| align="left"| Lesbos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''38.99'''||{{increase}} 10.44 || 29.01||{{decrease}} 0.01 || 8.57||{{increase}} 0.88 || 10.04||{{decrease}} 0.64 || 2.62||''New'' || 2.25||''New'' || 3.48||{{decrease}} 4.30 || 1.04||''New'' || 1.20||{{decrease}} 1.14
+|-
+| align="left"| Magnesia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''38.76'''||{{increase}} 12.58 || 32.16||{{decrease}} 3.90 || 6.58||{{increase}} 1.79 || 5.33||{{decrease}} 0.91 || 4.34||''New'' || 3.78||''New'' || 3.89||{{decrease}} 4.57 || 1.49||''New'' || 0.97||{{decrease}} 2.02
+|-
+| align="left"| Messenia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.37'''||{{increase}} 8.91 || 30.66||{{increase}} 0.16 || 6.85||{{increase}} 0.91 || 4.69||{{decrease}} 0.74 || 3.35||''New'' || 3.02||''New'' || 2.86||{{decrease}} 5.24 || 1.00||''New'' || 0.80||{{decrease}} 1.93
+|-
+| align="left"| Pella || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''42.29'''||{{increase}} 10.74 || 28.52||{{decrease}} 4.74 || 9.31||{{increase}} 2.62 || 2.59||{{decrease}} 1.06 || 5.60||''New'' || 2.50||''New'' || 3.59||{{decrease}} 5.83 || 1.60||''New'' || 1.54||{{decrease}} 3.26
+|-
+| align="left"| Phocis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.75'''||{{increase}} 12.59 || 29.16||{{decrease}} 3.82 || 7.35||{{increase}} 0.81 || 6.04||{{decrease}} 0.20 || 3.01||''New'' || 3.00||''New'' || 2.62||{{decrease}} 4.48 || 1.23||''New'' || 0.77||{{decrease}} 1.38
+|-
+| align="left"| Phthiotis || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.79'''||{{increase}} 12.74 || 31.64||{{decrease}} 2.98|| 7.59||{{increase}} 0.86 || 4.38||{{decrease}} 0.40 || 3.19||''New'' || 2.58||''New'' || 2.82||{{decrease}} 4.95 || 1.38||''New'' || 0.81||{{decrease}} 1.46
+|-
+| align="left"| Pieria || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''47.45'''||{{increase}} 14.77 || 23.33||{{decrease}} 9.10 || 8.52||{{increase}} 1.90 || 3.98||{{decrease}} 0.47 || 5.73||''New'' || 2.78||''New'' || 3.21||{{decrease}} 4.22 || 1.50||''New'' || 1.37||{{decrease}} 2.90
+|-
+| align="left"| Piraeus A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.73'''||{{increase}} 14.28 || 29.72||{{decrease}} 3.91 || 4.94||{{increase}} 0.54 || 5.51||{{increase}} 0.37 || 3.39||''New'' || 3.88||''New'' || 3.18||{{decrease}} 4.64 || 1.70||''New'' || 1.60||{{decrease}} 2.77
+|-
+| align="left"| Piraeus B || 30.19||{{increase}} 11.87 || style="background:{{party color|Syriza}}; color:white;"| '''38.22'''||{{decrease}} 3.80 || 5.09||{{increase}} 1.07 || 8.02||{{increase}} 0.08 || 4.20||''New'' || 4.40||''New'' || 3.69||{{decrease}} 4.71 || 2.06||''New'' || 1.57||{{decrease}} 2.20
+|-
+| align="left"| Preveza || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.47'''||{{increase}} 11.02 || 34.38||{{decrease}} 1.07 || 8.25||{{increase}} 0.23 || 5.49||{{decrease}} 1.27 || 1.39||''New'' || 2.07||''New'' || 1.65||{{decrease}} 3.43 || 0.78||''New'' || 0.63||{{decrease}} 1.10
+|-
+| align="left"| Rethymno || 36.55||{{increase}} 9.18 || style="background:{{party color|Syriza}}; color:white;"| '''36.99'''||{{decrease}} 1.14 || 9.82||{{decrease}} 0.49 || 3.33||{{decrease}} 0.04 || 2.30||''New'' || 3.45||''New'' || 1.72||{{decrease}} 2.32 || 2.25||''New'' || 0.82||{{decrease}} 1.37
+|-
+| align="left"| Rhodope || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''37.84'''||{{increase}} 15.10 || 27.17||{{decrease}} 12.18 || 21.94||{{increase}} 17.38 || 4.25||{{increase}} 2.17 || 2.57||''New'' || 1.38||''New'' || 2.17||{{decrease}} 3.29 || 0.54||''New'' || 0.56||{{decrease}} 1.48
+|-
+| align="left"| Samos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''34.13'''||{{increase}} 11.65 || 29.08||{{decrease}} 1.93 || 6.85||{{increase}} 0.79 || 14.47||{{decrease}} 1.67 || 3.30||''New'' || 2.81||''New'' || 3.55||{{decrease}} 4.11 || 1.93||''New'' || 0.88||{{decrease}} 1.55
+|-
+| align="left"| Serres || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''48.04'''||{{increase}} 12.83 || 23.25||{{decrease}} 5.83 || 8.68||{{increase}} 1.68 || 3.41||{{decrease}} 0.23 || 6.11||''New'' || 3.13||''New'' || 2.94||{{decrease}} 4.97 || 1.09||''New'' || 1.22||{{decrease}} 2.91
+|-
+| align="left"| Thesprotia || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.14'''||{{increase}} 9.75 || 31.54||{{decrease}} 5.58 || 13.28||{{increase}} 4.12 || 3.73||{{decrease}} 0.71 || 1.81||''New'' || 2.50||''New'' || 1.61||{{decrease}} 3.11 || 0.79||''New'' || 0.53||{{decrease}} 1.50
+|-
+| align="left"| Thessaloniki A || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''35.52'''||{{increase}} 10.23 || 31.31||{{decrease}} 4.50 || 6.05||{{increase}} 1.73 || 5.30||{{decrease}} 0.01 || 5.39||''New'' || 4.76||''New'' || 3.92||{{decrease}} 3.35 || 2.19||''New'' || 2.29||{{decrease}} 4.49
+|-
+| align="left"| Thessaloniki B || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''43.02'''||{{increase}} 13.52 || 25.14||{{decrease}} 7.74 || 6.65||{{increase}} 1.91 || 4.61||{{decrease}} 0.20 || 5.65||''New'' || 4.06||''New'' || 4.20||{{decrease}} 4.24 || 1.72||''New'' || 2.00||{{decrease}} 4.01
+|-
+| align="left"| Trikala || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''44.40'''||{{increase}} 13.59 || 29.54||{{decrease}} 6.26 || 9.71||{{increase}} 2.37 || 6.07||{{decrease}} 1.04 || 2.85||''New'' || 2.05||''New'' || 1.82||{{decrease}} 3.83 || 0.84||''New'' || 0.78||{{decrease}} 1.95
+|-
+| align="left"| Xanthi || 36.78||{{increase}} 12.95 || style="background:{{party color|Syriza}}; color:white;"| '''39.60'''||{{decrease}} 10.01 || 8.78||{{increase}} 4.68 || 2.19||{{decrease}} 0.45 || 3.44||''New'' || 2.35||''New'' || 2.62||{{decrease}} 2.97 || 1.08||''New'' || 0.78||{{decrease}} 2.20
+|-
+| align="left"| Zakynthos || style="background:{{party color|New Democracy (Greece)}}; color:white;"| '''41.91'''||{{increase}} 14.40 || 31.44||{{decrease}} 4.72 || 5.37||{{decrease}} 1.09 || 9.04||{{decrease}} 1.16 || 2.21||''New'' || 3.32||''New'' || 2.36||{{decrease}} 4.37 || 1.22||''New'' || 0.67||{{decrease}} 1.15
+|}
+
+==See also==
+* [[List of members of the Hellenic Parliament, 2019]]
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+{{Greek elections}}
+
+[[Category:2019 elections in Europe|Greece]]
+[[Category:2019 elections in Greece|Parliamentary]]
+[[Category:July 2019 in Greece|Parliamentary]]
+[[Category:Parliamentary elections in Greece]]
