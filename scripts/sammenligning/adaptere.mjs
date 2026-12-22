@@ -379,6 +379,43 @@ export const ADAPTERE = {
       valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
     };
   },
+  152: () => {
+    const D = load("land/chile/data/chile.json");
+    return {
+      system: { type: "PRD", seter: 155, kretser: 28, metode: "d'Hondt", sperregrense: null, utjevning: "ingen", effektivTerskel: taagepera(155, 28), tekst: "155 seter i 28 kretser med tre til åtte seter, fordelt med d'Hondt mellom listene og så mellom partiene på hver liste. Ingen sperregrense. Til 2013 valgte 60 kretser to deputerte hver, og en liste måtte ha dobbelt så mange stemmer som nummer to for å få begge." },
+      perioder: [
+        { fra: 1989, til: 2013, type: "PRD", tekst: "60 kretser med to seter (binominalsystemet)" },
+        { fra: 2017, til: null, type: "PRD", tekst: "d'Hondt i 28 kretser med tre til åtte seter" },
+      ],
+      // Partiene stiller på felles lister, så gruppene er pakter og ikke enkeltpartier.
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
+  "076": () => {
+    const D = load("land/brasil/data/brasil.json");
+    return {
+      system: { type: "PRD", seter: 513, kretser: 27, metode: "Kvote og største gjennomsnitt (d'Hondt)", sperregrense: null, utjevning: "ingen", effektivTerskel: taagepera(513, 27), tekst: "513 seter i 27 delstater med åtte til 70 seter. Listene er åpne, og kandidatene med flest personstemmer får listens seter. I restfordelingen må listen ha 80 % av kvoten og kandidaten 20 %." },
+      perioder: [
+        { fra: 1998, til: 2018, type: "PRD", tekst: "Åpne lister i delstatene, koalisjoner tillatt" },
+        { fra: 2022, til: null, type: "PRD", tekst: "Åpne lister i delstatene, koalisjoner forbudt" },
+      ],
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
+  170: () => {
+    const D = load("land/colombia/data/colombia.json");
+    return {
+      system: { type: "PRD", seter: 162, kretser: 34, metode: "d'Hondt", sperregrense: null, utjevning: "ingen", effektivTerskel: taagepera(162, 34), tekst: "162 territoriale seter i 32 departementer, Bogotá og utlandet. Hvert parti har én liste, som må ha minst halvparten av kvotienten i kretsen (30 % i kretser med to seter). Særskilte seter for blant andre urfolk, afrocolombianere og konfliktområdene er ikke med." },
+      perioder: [
+        { fra: 2002, til: 2002, type: "PRD", tekst: "Kvote og største rest, ubegrenset antall lister per parti" },
+        { fra: 2006, til: null, type: "PRD", tekst: "Én liste per parti, d'Hondt og sperregrense i kretsen" },
+      ],
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
 };
 
 export { periode };

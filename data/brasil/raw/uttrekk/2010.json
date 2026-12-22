@@ -1,0 +1,9498 @@
+{
+"kammer": {
+"AC": {
+"blanke": 9718,
+"el": 470545,
+"gyldige": 313510,
+"partier": {
+"10": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 269,
+"nom": 2530,
+"pers": [],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 1580,
+"nom": 32623,
+"pers": [
+32623
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 1368,
+"nom": 2405,
+"pers": [],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 9662,
+"nom": 74571,
+"pers": [
+25158,
+17932,
+13826,
+11018,
+6481
+],
+"s": 2,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 278,
+"nom": 2329,
+"pers": [],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "10000000009",
+"komp": "DEM / PMDB / PMN / PPS / PSC / PSDB / PSL / PT do B",
+"leg": 2300,
+"nom": 40921,
+"pers": [
+36301,
+4620
+],
+"s": 1,
+"sg": "PMDB"
+},
+"17": {
+"fed": "",
+"ko": "10000000009",
+"komp": "DEM / PMDB / PMN / PPS / PSC / PSDB / PSL / PT do B",
+"leg": 165,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 146,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "10000000009",
+"komp": "DEM / PMDB / PMN / PPS / PSC / PSDB / PSL / PT do B",
+"leg": 281,
+"nom": 16868,
+"pers": [
+15849
+],
+"s": 1,
+"sg": "PSC"
+},
+"22": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 266,
+"nom": 2198,
+"pers": [],
+"s": 0,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "10000000009",
+"komp": "DEM / PMDB / PMN / PPS / PSC / PSDB / PSL / PT do B",
+"leg": 305,
+"nom": 4235,
+"pers": [
+3378
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "10000000009",
+"komp": "DEM / PMDB / PMN / PPS / PSC / PSDB / PSL / PT do B",
+"leg": 340,
+"nom": 1081,
+"pers": [],
+"s": 0,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 387,
+"nom": 707,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "10000000017",
+"komp": "PRTB / PSOL",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 283,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "10000000009",
+"komp": "DEM / PMDB / PMN / PPS / PSC / PSDB / PSL / PT do B",
+"leg": 5317,
+"nom": 10745,
+"pers": [
+10513
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 191,
+"nom": 526,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 672,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 971,
+"nom": 22453,
+"pers": [
+20306
+],
+"s": 1,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 400,
+"nom": 4337,
+"pers": [
+2944
+],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "10000000009",
+"komp": "DEM / PMDB / PMN / PPS / PSC / PSDB / PSL / PT do B",
+"leg": 5485,
+"nom": 61746,
+"pers": [
+52183,
+3377
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "10000000017",
+"komp": "PRTB / PSOL",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "10000000011",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PRP / PSB / PSDC / PT / PTB / PTC / PTN / PV",
+"leg": 1860,
+"nom": 33235,
+"pers": [
+33235
+],
+"s": 1,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "10000000009",
+"komp": "DEM / PMDB / PMN / PPS / PSC / PSDB / PSL / PT do B",
+"leg": 90,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 7726,
+"vagas": 8,
+"vo": 363570
+},
+"AL": {
+"blanke": 105310,
+"el": 2033483,
+"gyldige": 1287807,
+"partier": {
+"10": {
+"fed": "",
+"ko": "20000000003",
+"komp": "PHS / PMN / PRB / PSL / PTB / PTC",
+"leg": 711,
+"nom": 11802,
+"pers": [
+8761
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "20000000010",
+"komp": "DEM / PP / PPS / PSB / PSC / PSDB",
+"leg": 17278,
+"nom": 84788,
+"pers": [
+84676
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "20000000009",
+"komp": "PC do B / PDT / PMDB / PR / PRP / PSDC / PT / PT do B",
+"leg": 11031,
+"nom": 6366,
+"pers": [],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "20000000009",
+"komp": "PC do B / PDT / PMDB / PR / PRP / PSDC / PT / PT do B",
+"leg": 11702,
+"nom": 73657,
+"pers": [
+36621,
+24180,
+12033
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "20000000003",
+"komp": "PHS / PMN / PRB / PSL / PTB / PTC",
+"leg": 10898,
+"nom": 281209,
+"pers": [
+124504,
+111104,
+39864
+],
+"s": 2,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "20000000009",
+"komp": "PC do B / PDT / PMDB / PR / PRP / PSDC / PT / PT do B",
+"leg": 24005,
+"nom": 230865,
+"pers": [
+140180,
+77832,
+10950
+],
+"s": 2,
+"sg": "PMDB"
+},
+"17": {
+"fed": "",
+"ko": "20000000003",
+"komp": "PHS / PMN / PRB / PSL / PTB / PTC",
+"leg": 884,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "20000000013",
+"komp": "PRTB / PTN / PV",
+"leg": 1205,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "20000000010",
+"komp": "DEM / PP / PPS / PSB / PSC / PSDB",
+"leg": 478,
+"nom": 20578,
+"pers": [
+20578
+],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "20000000021",
+"komp": "PCB",
+"leg": 749,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "20000000009",
+"komp": "PC do B / PDT / PMDB / PR / PRP / PSDC / PT / PT do B",
+"leg": 1670,
+"nom": 56065,
+"pers": [
+54937
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "20000000010",
+"komp": "DEM / PP / PPS / PSB / PSC / PSDB",
+"leg": 3475,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "20000000010",
+"komp": "DEM / PP / PPS / PSB / PSC / PSDB",
+"leg": 1688,
+"nom": 17965,
+"pers": [
+7955
+],
+"s": 0,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "20000000009",
+"komp": "PC do B / PDT / PMDB / PR / PRP / PSDC / PT / PT do B",
+"leg": 134,
+"nom": 774,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "20000000013",
+"komp": "PRTB / PTN / PV",
+"leg": 2246,
+"nom": 2219,
+"pers": [
+2219
+],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "20000000003",
+"komp": "PHS / PMN / PRB / PSL / PTB / PTC",
+"leg": 517,
+"nom": 3433,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "20000000003",
+"komp": "PHS / PMN / PRB / PSL / PTB / PTC",
+"leg": 1372,
+"nom": 54356,
+"pers": [
+51864
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "20000000003",
+"komp": "PHS / PMN / PRB / PSL / PTB / PTC",
+"leg": 409,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "20000000010",
+"komp": "DEM / PP / PPS / PSB / PSC / PSDB",
+"leg": 1924,
+"nom": 96394,
+"pers": [
+92268
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "20000000013",
+"komp": "PRTB / PTN / PV",
+"leg": 1600,
+"nom": 955,
+"pers": [
+955
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "20000000009",
+"komp": "PC do B / PDT / PMDB / PR / PRP / PSDC / PT / PT do B",
+"leg": 2615,
+"nom": 151,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "20000000010",
+"komp": "DEM / PP / PPS / PSB / PSC / PSDB",
+"leg": 20024,
+"nom": 243738,
+"pers": [
+118363,
+67372,
+51269
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "20000000001",
+"komp": "PSOL",
+"leg": 6821,
+"nom": 7995,
+"pers": [
+1712,
+1379,
+1030
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "20000000009",
+"komp": "PC do B / PDT / PMDB / PR / PRP / PSDC / PT / PT do B",
+"leg": 1769,
+"nom": 4476,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "20000000009",
+"komp": "PC do B / PDT / PMDB / PR / PRP / PSDC / PT / PT do B",
+"leg": 2337,
+"nom": 90021,
+"pers": [
+90021
+],
+"s": 1,
+"sg": "PT do B"
+}
+},
+"ugyldige": 63185,
+"vagas": 9,
+"vo": 1583844
+},
+"AM": {
+"blanke": 49665,
+"el": 2028122,
+"gyldige": 1439562,
+"partier": {
+"10": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 503,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 4703,
+"nom": 259058,
+"pers": [
+146665,
+112393
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "40000000006",
+"komp": "PDT / PR / PSB / PSDC / PSL / PT / PT do B",
+"leg": 4782,
+"nom": 1819,
+"pers": [],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "40000000006",
+"komp": "PDT / PR / PSB / PSDC / PSL / PT / PT do B",
+"leg": 8223,
+"nom": 168599,
+"pers": [
+166387
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 2445,
+"nom": 93112,
+"pers": [
+93112
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 20934,
+"nom": 183007,
+"pers": [
+131429,
+49566
+],
+"s": 1,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "40000000007",
+"komp": "PSTU",
+"leg": 497,
+"nom": 877,
+"pers": [
+877
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "40000000006",
+"komp": "PDT / PR / PSB / PSDC / PSL / PT / PT do B",
+"leg": 602,
+"nom": 12881,
+"pers": [
+12622
+],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 1509,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 2966,
+"nom": 151994,
+"pers": [
+127134,
+24860
+],
+"s": 1,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "40000000010",
+"komp": "PCB",
+"leg": 1073,
+"nom": 240,
+"pers": [
+240
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "40000000006",
+"komp": "PDT / PR / PSB / PSDC / PSL / PT / PT do B",
+"leg": 5037,
+"nom": 133763,
+"pers": [
+85535,
+48211
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "40000000016",
+"komp": "PPS / PSDB / PV",
+"leg": 1843,
+"nom": 1915,
+"pers": [
+1915
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 3071,
+"nom": 180524,
+"pers": [
+100199,
+79499
+],
+"s": 1,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "40000000006",
+"komp": "PDT / PR / PSB / PSDC / PSL / PT / PT do B",
+"leg": 199,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 1075,
+"nom": 554,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "40000000021",
+"komp": "PHS",
+"leg": 571,
+"nom": 2468,
+"pers": [
+2429,
+39
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 7014,
+"nom": 82534,
+"pers": [
+81174
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 383,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "40000000006",
+"komp": "PDT / PR / PSB / PSDC / PSL / PT / PT do B",
+"leg": 1178,
+"nom": 70166,
+"pers": [
+69798
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "40000000016",
+"komp": "PPS / PSDB / PV",
+"leg": 1783,
+"nom": 4766,
+"pers": [
+1519
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 2473,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "40000000016",
+"komp": "PPS / PSDB / PV",
+"leg": 9248,
+"nom": 7499,
+"pers": [
+4601
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "40000000014",
+"komp": "PSOL",
+"leg": 788,
+"nom": 1598,
+"pers": [
+1514,
+84
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "40000000011",
+"komp": "DEM / PC do B / PMDB / PMN / PP / PRB / PRP / PRTB / PSC / PTB / PTC / PTN",
+"leg": 7665,
+"nom": 80545,
+"pers": [
+80545
+],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "40000000006",
+"komp": "PDT / PR / PSB / PSDC / PSL / PT / PT do B",
+"leg": 61,
+"nom": 1643,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 42094,
+"vagas": 8,
+"vo": 1621948
+},
+"AP": {
+"blanke": 6815,
+"el": 420331,
+"gyldige": 324316,
+"partier": {
+"10": {
+"fed": "",
+"ko": "30000000009",
+"komp": "DEM / PC do B / PDT / PHS / PP / PR / PRB",
+"leg": 348,
+"nom": 6041,
+"pers": [],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "30000000009",
+"komp": "DEM / PC do B / PDT / PHS / PP / PR / PRB",
+"leg": 621,
+"nom": 14613,
+"pers": [
+7342
+],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "30000000009",
+"komp": "DEM / PC do B / PDT / PHS / PP / PR / PRB",
+"leg": 3183,
+"nom": 39705,
+"pers": [
+12739,
+11244,
+9184
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "30000000003",
+"komp": "PSB / PT",
+"leg": 1447,
+"nom": 58850,
+"pers": [
+20203,
+19061,
+14576,
+5010
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "30000000023",
+"komp": "PCB / PMN / PRP / PRTB / PSDC / PTB / PTC",
+"leg": 777,
+"nom": 13848,
+"pers": [
+4304
+],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "30000000013",
+"komp": "PMDB / PPS / PSC / PSDB / PTN / PV",
+"leg": 2650,
+"nom": 29877,
+"pers": [
+14193,
+10506
+],
+"s": 1,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "30000000002",
+"komp": "PSTU",
+"leg": 198,
+"nom": 421,
+"pers": [
+421
+],
+"s": 0,
+"sg": "PSTU"
+},
+"19": {
+"fed": "",
+"ko": "30000000013",
+"komp": "PMDB / PPS / PSC / PSDB / PTN / PV",
+"leg": 59,
+"nom": 309,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "30000000013",
+"komp": "PMDB / PPS / PSC / PSDB / PTN / PV",
+"leg": 307,
+"nom": 6880,
+"pers": [],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "30000000023",
+"komp": "PCB / PMN / PRP / PRTB / PSDC / PTB / PTC",
+"leg": 217,
+"nom": 7377,
+"pers": [
+7377
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "30000000009",
+"komp": "DEM / PC do B / PDT / PHS / PP / PR / PRB",
+"leg": 356,
+"nom": 9437,
+"pers": [
+6316
+],
+"s": 0,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "30000000013",
+"komp": "PMDB / PPS / PSC / PSDB / PTN / PV",
+"leg": 329,
+"nom": 5339,
+"pers": [],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "30000000009",
+"komp": "DEM / PC do B / PDT / PHS / PP / PR / PRB",
+"leg": 559,
+"nom": 19534,
+"pers": [
+14655
+],
+"s": 1,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "30000000023",
+"komp": "PCB / PMN / PRP / PRTB / PSDC / PTB / PTC",
+"leg": 82,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "30000000023",
+"komp": "PCB / PMN / PRP / PRTB / PSDC / PTB / PTC",
+"leg": 517,
+"nom": 21718,
+"pers": [
+21479
+],
+"s": 1,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "30000000009",
+"komp": "DEM / PC do B / PDT / PHS / PP / PR / PRB",
+"leg": 102,
+"nom": 506,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "30000000023",
+"komp": "PCB / PMN / PRP / PRTB / PSDC / PTB / PTC",
+"leg": 137,
+"nom": 4168,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "30000000023",
+"komp": "PCB / PMN / PRP / PRTB / PSDC / PTB / PTC",
+"leg": 113,
+"nom": 6383,
+"pers": [
+5132
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "30000000003",
+"komp": "PSB / PT",
+"leg": 2489,
+"nom": 34251,
+"pers": [
+28147
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "30000000013",
+"komp": "PMDB / PPS / PSC / PSDB / PTN / PV",
+"leg": 398,
+"nom": 7786,
+"pers": [
+7653
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "30000000023",
+"komp": "PCB / PMN / PRP / PRTB / PSDC / PTB / PTC",
+"leg": 176,
+"nom": 328,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "30000000013",
+"komp": "PMDB / PPS / PSC / PSDB / PTN / PV",
+"leg": 1742,
+"nom": 21440,
+"pers": [
+10945,
+5997
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "30000000041",
+"komp": "PSOL",
+"leg": 2210,
+"nom": 1531,
+"pers": [
+1531
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "30000000009",
+"komp": "DEM / PC do B / PDT / PHS / PP / PR / PRB",
+"leg": 276,
+"nom": 13974,
+"pers": [
+13974
+],
+"s": 1,
+"sg": "PC do B"
+}
+},
+"ugyldige": 7368,
+"vagas": 8,
+"vo": 357792
+},
+"BA": {
+"blanke": 461490,
+"el": 9544368,
+"gyldige": 5991533,
+"partier": {
+"10": {
+"fed": "",
+"ko": "50000000052",
+"komp": "PC do B / PDT / PHS / PP / PRB / PSB / PT",
+"leg": 8991,
+"nom": 243353,
+"pers": [
+157917,
+60338
+],
+"s": 1,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "50000000052",
+"komp": "PC do B / PDT / PHS / PP / PRB / PSB / PT",
+"leg": 26874,
+"nom": 582690,
+"pers": [
+203604,
+169209,
+68025,
+64126,
+55350
+],
+"s": 4,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "50000000052",
+"komp": "PC do B / PDT / PHS / PP / PRB / PSB / PT",
+"leg": 41378,
+"nom": 388185,
+"pers": [
+148885,
+81811,
+69564,
+68216
+],
+"s": 4,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "50000000052",
+"komp": "PC do B / PDT / PHS / PP / PRB / PSB / PT",
+"leg": 228311,
+"nom": 1449596,
+"pers": [
+212157,
+202798,
+143795,
+132999,
+109109,
+87930,
+75977,
+69619,
+63729,
+63686,
+60193,
+55552,
+55428,
+27273,
+26947
+],
+"s": 10,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "50000000044",
+"komp": "PMDB / PR / PRTB / PSC / PTB",
+"leg": 20049,
+"nom": 170315,
+"pers": [
+70209,
+54436,
+43966
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "50000000044",
+"komp": "PMDB / PR / PRTB / PSC / PTB",
+"leg": 31094,
+"nom": 602073,
+"pers": [
+221616,
+74134,
+68556,
+61760
+],
+"s": 2,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "50000000038",
+"komp": "PSTU",
+"leg": 3646,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "50000000049",
+"komp": "PSL",
+"leg": 4298,
+"nom": 3755,
+"pers": [
+1771,
+1741,
+243
+],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "50000000047",
+"komp": "PMN / PPS / PRP / PSDC / PT do B / PTC / PTN",
+"leg": 5442,
+"nom": 4094,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "50000000044",
+"komp": "PMDB / PR / PRTB / PSC / PTB",
+"leg": 8622,
+"nom": 169476,
+"pers": [
+71889,
+69765
+],
+"s": 2,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "50000000022",
+"komp": "PCB",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "50000000044",
+"komp": "PMDB / PR / PRTB / PSC / PTB",
+"leg": 45574,
+"nom": 281986,
+"pers": [
+77335,
+75327,
+73935,
+43127
+],
+"s": 3,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "50000000047",
+"komp": "PMN / PPS / PRP / PSDC / PT do B / PTC / PTN",
+"leg": 6693,
+"nom": 54964,
+"pers": [
+32173
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "50000000002",
+"komp": "DEM",
+"leg": 70294,
+"nom": 898259,
+"pers": [
+328450,
+79204,
+72098,
+70483,
+65985,
+53620,
+53351,
+50687,
+44816,
+42428,
+18598
+],
+"s": 6,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "50000000047",
+"komp": "PMN / PPS / PRP / PSDC / PT do B / PTC / PTN",
+"leg": 871,
+"nom": 9364,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "50000000044",
+"komp": "PMDB / PR / PRTB / PSC / PTB",
+"leg": 2275,
+"nom": 1109,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "50000000052",
+"komp": "PC do B / PDT / PHS / PP / PRB / PSB / PT",
+"leg": 6210,
+"nom": 40999,
+"pers": [
+40999
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "50000000047",
+"komp": "PMN / PPS / PRP / PSDC / PT do B / PTC / PTN",
+"leg": 5462,
+"nom": 44516,
+"pers": [
+40187
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "50000000047",
+"komp": "PMN / PPS / PRP / PSDC / PT do B / PTC / PTN",
+"leg": 3873,
+"nom": 28160,
+"pers": [
+18436
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "50000000052",
+"komp": "PC do B / PDT / PHS / PP / PRB / PSB / PT",
+"leg": 47353,
+"nom": 115782,
+"pers": [
+50230,
+43507
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "50000000023",
+"komp": "PV",
+"leg": 34955,
+"nom": 107432,
+"pers": [
+38710,
+19394,
+9307
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "50000000047",
+"komp": "PMN / PPS / PRP / PSDC / PT do B / PTC / PTN",
+"leg": 8960,
+"nom": 66688,
+"pers": [
+41585
+],
+"s": 1,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "50000000021",
+"komp": "PSDB",
+"leg": 57383,
+"nom": 356554,
+"pers": [
+112630,
+110268,
+80180,
+13369,
+11097
+],
+"s": 2,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "50000000040",
+"komp": "PSOL",
+"leg": 6476,
+"nom": 11146,
+"pers": [
+2275,
+1697,
+1161
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "50000000052",
+"komp": "PC do B / PDT / PHS / PP / PRB / PSB / PT",
+"leg": 14744,
+"nom": 341345,
+"pers": [
+135817,
+103940,
+101588
+],
+"s": 3,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "50000000047",
+"komp": "PMN / PPS / PRP / PSDC / PT do B / PTC / PTN",
+"leg": 2650,
+"nom": 19692,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 341234,
+"vagas": 39,
+"vo": 7486735
+},
+"CE": {
+"blanke": 287362,
+"el": 5878066,
+"gyldige": 3859741,
+"partier": {
+"10": {
+"fed": "",
+"ko": "60000000007",
+"komp": "PC do B / PDT / PMDB / PRB / PSB / PSC / PT",
+"leg": 5065,
+"nom": 117259,
+"pers": [
+73590,
+42989
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "60000000011",
+"komp": "PHS / PMN / PP / PRTB / PSL / PT do B / PTB / PTN",
+"leg": 10971,
+"nom": 177088,
+"pers": [
+92220,
+82028
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "60000000007",
+"komp": "PC do B / PDT / PMDB / PRB / PSB / PSC / PT",
+"leg": 25022,
+"nom": 120200,
+"pers": [
+115647
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "60000000007",
+"komp": "PC do B / PDT / PMDB / PRB / PSB / PSC / PT",
+"leg": 83882,
+"nom": 603373,
+"pers": [
+210366,
+133152,
+103611,
+97266,
+58156
+],
+"s": 4,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "60000000011",
+"komp": "PHS / PMN / PP / PRTB / PSL / PT do B / PTB / PTN",
+"leg": 8502,
+"nom": 106447,
+"pers": [
+106121
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "60000000007",
+"komp": "PC do B / PDT / PMDB / PRB / PSB / PSC / PT",
+"leg": 56226,
+"nom": 910094,
+"pers": [
+176286,
+162037,
+116310,
+109710,
+100009,
+82804,
+80606,
+66144,
+14014
+],
+"s": 5,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "60000000025",
+"komp": "PSTU",
+"leg": 1789,
+"nom": 4020,
+"pers": [
+4020
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "60000000011",
+"komp": "PHS / PMN / PP / PRTB / PSL / PT do B / PTB / PTN",
+"leg": 2923,
+"nom": 14798,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "60000000011",
+"komp": "PHS / PMN / PP / PRTB / PSL / PT do B / PTB / PTN",
+"leg": 2021,
+"nom": 15263,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "60000000007",
+"komp": "PC do B / PDT / PMDB / PRB / PSB / PSC / PT",
+"leg": 1480,
+"nom": 30254,
+"pers": [
+30254
+],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "60000000024",
+"komp": "PCB",
+"leg": 1973,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "60000000001",
+"komp": "PPS / PR",
+"leg": 12270,
+"nom": 391561,
+"pers": [
+98209,
+97352,
+81074,
+77438,
+30875
+],
+"s": 2,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "60000000001",
+"komp": "PPS / PR",
+"leg": 7281,
+"nom": 1750,
+"pers": [],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "60000000014",
+"komp": "DEM / PSDB",
+"leg": 4146,
+"nom": 29865,
+"pers": [
+14648
+],
+"s": 0,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "60000000012",
+"komp": "PRP / PSDC",
+"leg": 1947,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "60000000011",
+"komp": "PHS / PMN / PP / PRTB / PSL / PT do B / PTB / PTN",
+"leg": 1768,
+"nom": 6980,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "60000000011",
+"komp": "PHS / PMN / PP / PRTB / PSL / PT do B / PTB / PTN",
+"leg": 3076,
+"nom": 120489,
+"pers": [
+69585,
+49710
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "60000000011",
+"komp": "PHS / PMN / PP / PRTB / PSL / PT do B / PTB / PTN",
+"leg": 3630,
+"nom": 3892,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "60000000022",
+"komp": "PTC",
+"leg": 2496,
+"nom": 5113,
+"pers": [
+2306,
+1850,
+957
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "60000000007",
+"komp": "PC do B / PDT / PMDB / PRB / PSB / PSC / PT",
+"leg": 36731,
+"nom": 570031,
+"pers": [
+246591,
+135078,
+91846,
+88562
+],
+"s": 4,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "60000000013",
+"komp": "PV",
+"leg": 15030,
+"nom": 11564,
+"pers": [
+3198,
+1665,
+1639
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "60000000012",
+"komp": "PRP / PSDC",
+"leg": 7332,
+"nom": 2757,
+"pers": [
+2757
+],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "60000000014",
+"komp": "DEM / PSDB",
+"leg": 78752,
+"nom": 271350,
+"pers": [
+86342,
+76915,
+53918,
+41315
+],
+"s": 2,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "60000000015",
+"komp": "PSOL",
+"leg": 4468,
+"nom": 121142,
+"pers": [
+113705,
+4489,
+1957
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "60000000007",
+"komp": "PC do B / PDT / PMDB / PRB / PSB / PSC / PT",
+"leg": 5643,
+"nom": 224451,
+"pers": [
+128718,
+95584
+],
+"s": 2,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "60000000011",
+"komp": "PHS / PMN / PP / PRTB / PSL / PT do B / PTB / PTN",
+"leg": 1298,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 166610,
+"vagas": 22,
+"vo": 4699435
+},
+"DF": {
+"blanke": 87395,
+"el": 1833942,
+"gyldige": 1285106,
+"partier": {
+"10": {
+"fed": "",
+"ko": "70000000014",
+"komp": "PC do B / PMDB / PRB / PRP / PTB",
+"leg": 1744,
+"nom": 31670,
+"pers": [
+30969
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "70000000023",
+"komp": "DEM / PMN / PP / PR / PRTB / PSC / PSDB / PSDC / PT do B",
+"leg": 1190,
+"nom": 2933,
+"pers": [],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "70000000032",
+"komp": "PDT / PPS / PSB / PT",
+"leg": 14704,
+"nom": 267372,
+"pers": [
+266465
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "70000000032",
+"komp": "PDT / PPS / PSB / PT",
+"leg": 15369,
+"nom": 359437,
+"pers": [
+164555,
+86276,
+72651,
+32563
+],
+"s": 3,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "70000000014",
+"komp": "PC do B / PMDB / PRB / PRP / PTB",
+"leg": 1033,
+"nom": 63871,
+"pers": [
+21326
+],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "70000000014",
+"komp": "PC do B / PMDB / PRB / PRP / PTB",
+"leg": 2369,
+"nom": 84711,
+"pers": [
+51491,
+20439
+],
+"s": 1,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "70000000001",
+"komp": "PSTU",
+"leg": 396,
+"nom": 958,
+"pers": [
+589,
+339,
+30
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "70000000006",
+"komp": "PSL / PTN",
+"leg": 752,
+"nom": 1994,
+"pers": [
+888,
+603
+],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "70000000006",
+"komp": "PSL / PTN",
+"leg": 328,
+"nom": 450,
+"pers": [
+450
+],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "70000000023",
+"komp": "DEM / PMN / PP / PR / PRTB / PSC / PSDB / PSDC / PT do B",
+"leg": 6541,
+"nom": 53458,
+"pers": [
+51796
+],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "70000000042",
+"komp": "PCB",
+"leg": 449,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "70000000023",
+"komp": "DEM / PMN / PP / PR / PRTB / PSC / PSDB / PSDC / PT do B",
+"leg": 2563,
+"nom": 165834,
+"pers": [
+97914,
+67920
+],
+"s": 2,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "70000000032",
+"komp": "PDT / PPS / PSB / PT",
+"leg": 1577,
+"nom": 24428,
+"pers": [
+18893,
+5476
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "70000000023",
+"komp": "DEM / PMN / PP / PR / PRTB / PSC / PSDB / PSDC / PT do B",
+"leg": 10599,
+"nom": 52573,
+"pers": [
+45712,
+6861
+],
+"s": 0,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "70000000023",
+"komp": "DEM / PMN / PP / PR / PRTB / PSC / PSDB / PSDC / PT do B",
+"leg": 202,
+"nom": 1202,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "70000000023",
+"komp": "DEM / PMN / PP / PR / PRTB / PSC / PSDB / PSDC / PT do B",
+"leg": 759,
+"nom": 3610,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"29": {
+"fed": "",
+"ko": "70000000004",
+"komp": "PCO",
+"leg": 192,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCO"
+},
+"31": {
+"fed": "",
+"ko": "70000000016",
+"komp": "PHS",
+"leg": 820,
+"nom": 11076,
+"pers": [
+4652,
+2157,
+1002
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "70000000023",
+"komp": "DEM / PMN / PP / PR / PRTB / PSC / PSDB / PSDC / PT do B",
+"leg": 2548,
+"nom": 100796,
+"pers": [
+100051
+],
+"s": 1,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "70000000008",
+"komp": "PTC",
+"leg": 389,
+"nom": 1809,
+"pers": [
+954,
+498,
+213
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "70000000032",
+"komp": "PDT / PPS / PSB / PT",
+"leg": 7236,
+"nom": 3540,
+"pers": [
+3540
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "70000000026",
+"komp": "PV",
+"leg": 25978,
+"nom": 15513,
+"pers": [
+7158,
+2702,
+2323
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "70000000014",
+"komp": "PC do B / PMDB / PRB / PRP / PTB",
+"leg": 965,
+"nom": 925,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "70000000023",
+"komp": "DEM / PMN / PP / PR / PRTB / PSC / PSDB / PSDC / PT do B",
+"leg": 15486,
+"nom": 23181,
+"pers": [
+17871
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "70000000003",
+"komp": "PSOL",
+"leg": 5321,
+"nom": 6970,
+"pers": [
+3763,
+673,
+515
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "70000000014",
+"komp": "PC do B / PMDB / PRB / PRP / PTB",
+"leg": 488,
+"nom": 6795,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "70000000023",
+"komp": "DEM / PMN / PP / PR / PRTB / PSC / PSDB / PSDC / PT do B",
+"leg": 979,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 57287,
+"vagas": 8,
+"vo": 1550765
+},
+"ES": {
+"blanke": 139580,
+"el": 2521991,
+"gyldige": 1755736,
+"partier": {
+"10": {
+"fed": "",
+"ko": "80000000004",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PSC / PV",
+"leg": 1355,
+"nom": 9866,
+"pers": [],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "80000000004",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PSC / PV",
+"leg": 3779,
+"nom": 61318,
+"pers": [
+57866
+],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "80000000004",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PSC / PV",
+"leg": 8188,
+"nom": 313023,
+"pers": [
+141578,
+67262,
+60700
+],
+"s": 3,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "80000000007",
+"komp": "PMDB / PRP / PSB / PT / PT do B / PTC / PTN",
+"leg": 11603,
+"nom": 152525,
+"pers": [
+74534,
+48353
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "80000000014",
+"komp": "DEM / PMN / PPS / PSDB / PTB",
+"leg": 2728,
+"nom": 111077,
+"pers": [
+79509,
+16512
+],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "80000000007",
+"komp": "PMDB / PRP / PSB / PT / PT do B / PTC / PTN",
+"leg": 35954,
+"nom": 273352,
+"pers": [
+105458,
+96454,
+70285
+],
+"s": 2,
+"sg": "PMDB"
+},
+"17": {
+"fed": "",
+"ko": "80000000005",
+"komp": "PRTB / PSL",
+"leg": 519,
+"nom": 709,
+"pers": [
+709
+],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "80000000007",
+"komp": "PMDB / PRP / PSB / PT / PT do B / PTC / PTN",
+"leg": 458,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "80000000004",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PSC / PV",
+"leg": 1656,
+"nom": 97555,
+"pers": [
+69818
+],
+"s": 1,
+"sg": "PSC"
+},
+"22": {
+"fed": "",
+"ko": "80000000004",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PSC / PV",
+"leg": 18934,
+"nom": 117790,
+"pers": [
+53768,
+46057
+],
+"s": 0,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "80000000014",
+"komp": "DEM / PMN / PPS / PSDB / PTB",
+"leg": 1229,
+"nom": 54014,
+"pers": [
+41362
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "80000000014",
+"komp": "DEM / PMN / PPS / PSDB / PTB",
+"leg": 2511,
+"nom": 5894,
+"pers": [],
+"s": 0,
+"sg": "DEM"
+},
+"28": {
+"fed": "",
+"ko": "80000000005",
+"komp": "PRTB / PSL",
+"leg": 119,
+"nom": 747,
+"pers": [
+747
+],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "80000000004",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PSC / PV",
+"leg": 488,
+"nom": 10671,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "80000000014",
+"komp": "DEM / PMN / PPS / PSDB / PTB",
+"leg": 827,
+"nom": 12022,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "80000000007",
+"komp": "PMDB / PRP / PSB / PT / PT do B / PTC / PTN",
+"leg": 228,
+"nom": 1354,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "80000000007",
+"komp": "PMDB / PRP / PSB / PT / PT do B / PTC / PTN",
+"leg": 11260,
+"nom": 385137,
+"pers": [
+161856,
+99312,
+65797,
+25374
+],
+"s": 2,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "80000000004",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PSC / PV",
+"leg": 4954,
+"nom": 48336,
+"pers": [
+28858
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "80000000007",
+"komp": "PMDB / PRP / PSB / PT / PT do B / PTC / PTN",
+"leg": 2552,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "80000000014",
+"komp": "DEM / PMN / PPS / PSDB / PTB",
+"leg": 16516,
+"nom": 90349,
+"pers": [
+80728
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "80000000012",
+"komp": "PSOL",
+"leg": 3630,
+"nom": 6350,
+"pers": [
+3405,
+1770,
+1175
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "80000000004",
+"komp": "PC do B / PDT / PHS / PP / PR / PRB / PSC / PV",
+"leg": 570,
+"nom": 3647,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "80000000007",
+"komp": "PMDB / PRP / PSB / PT / PT do B / PTC / PTN",
+"leg": 477,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 57194,
+"vagas": 10,
+"vo": 2083045
+},
+"GO": {
+"blanke": 224110,
+"el": 4058912,
+"gyldige": 2740551,
+"partier": {
+"10": {
+"fed": "",
+"ko": "90000000003",
+"komp": "DEM / PMN / PPS / PRB / PSDB / PT do B / PTB",
+"leg": 3128,
+"nom": 50941,
+"pers": [
+48510
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "90000000011",
+"komp": "PDT / PP / PR / PRP / PSB / PSC / PSDC / PTN / PV",
+"leg": 12166,
+"nom": 258134,
+"pers": [
+97424,
+89230,
+41783,
+25185
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "90000000011",
+"komp": "PDT / PP / PR / PRP / PSB / PSC / PSDC / PTN / PV",
+"leg": 10839,
+"nom": 190711,
+"pers": [
+152553,
+38158
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "90000000017",
+"komp": "PC do B / PMDB / PT",
+"leg": 34885,
+"nom": 259476,
+"pers": [
+171382,
+57449,
+9561
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "90000000003",
+"komp": "DEM / PMN / PPS / PRB / PSDB / PT do B / PTB",
+"leg": 6855,
+"nom": 213645,
+"pers": [
+147624,
+54887
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "90000000017",
+"komp": "PC do B / PMDB / PT",
+"leg": 40959,
+"nom": 513579,
+"pers": [
+185934,
+102435,
+94318,
+90719,
+31416
+],
+"s": 4,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "90000000013",
+"komp": "PSOL / PSTU",
+"leg": 1028,
+"nom": 913,
+"pers": [
+913
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "90000000007",
+"komp": "PHS / PRTB / PSL / PTC",
+"leg": 1436,
+"nom": 23630,
+"pers": [
+10540
+],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "90000000011",
+"komp": "PDT / PP / PR / PRP / PSB / PSC / PSDC / PTN / PV",
+"leg": 1568,
+"nom": 36,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "90000000011",
+"komp": "PDT / PP / PR / PRP / PSB / PSC / PSDC / PTN / PV",
+"leg": 1761,
+"nom": 8957,
+"pers": [
+5726
+],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "90000000012",
+"komp": "PCB",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "90000000011",
+"komp": "PDT / PP / PR / PRP / PSB / PSC / PSDC / PTN / PV",
+"leg": 8790,
+"nom": 151172,
+"pers": [
+148687
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "90000000003",
+"komp": "DEM / PMN / PPS / PRB / PSDB / PT do B / PTB",
+"leg": 3465,
+"nom": 1061,
+"pers": [],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "90000000003",
+"komp": "DEM / PMN / PPS / PRB / PSDB / PT do B / PTB",
+"leg": 37439,
+"nom": 341013,
+"pers": [
+167591,
+85773,
+76796
+],
+"s": 3,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "90000000011",
+"komp": "PDT / PP / PR / PRP / PSB / PSC / PSDC / PTN / PV",
+"leg": 209,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "90000000007",
+"komp": "PHS / PRTB / PSL / PTC",
+"leg": 1831,
+"nom": 10149,
+"pers": [
+10149
+],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "90000000007",
+"komp": "PHS / PRTB / PSL / PTC",
+"leg": 1581,
+"nom": 61302,
+"pers": [
+33403
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "90000000003",
+"komp": "DEM / PMN / PPS / PRB / PSDB / PT do B / PTB",
+"leg": 3806,
+"nom": 103231,
+"pers": [
+103231
+],
+"s": 1,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "90000000007",
+"komp": "PHS / PRTB / PSL / PTC",
+"leg": 395,
+"nom": 7826,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "90000000011",
+"komp": "PDT / PP / PR / PRP / PSB / PSC / PSDC / PTN / PV",
+"leg": 1558,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "90000000011",
+"komp": "PDT / PP / PR / PRP / PSB / PSC / PSDC / PTN / PV",
+"leg": 8117,
+"nom": 5960,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "90000000011",
+"komp": "PDT / PP / PR / PRP / PSB / PSC / PSDC / PTN / PV",
+"leg": 2332,
+"nom": 1855,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "90000000003",
+"komp": "DEM / PMN / PPS / PRB / PSDB / PT do B / PTB",
+"leg": 55642,
+"nom": 499819,
+"pers": [
+135968,
+98427,
+91924,
+51237,
+40448,
+32261
+],
+"s": 3,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "90000000013",
+"komp": "PSOL / PSTU",
+"leg": 4714,
+"nom": 1495,
+"pers": [
+873,
+622
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "90000000017",
+"komp": "PC do B / PMDB / PT",
+"leg": 1367,
+"nom": 35646,
+"pers": [
+35646
+],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "90000000003",
+"komp": "DEM / PMN / PPS / PRB / PSDB / PT do B / PTB",
+"leg": 1821,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 117283,
+"vagas": 17,
+"vo": 3329636
+},
+"MA": {
+"blanke": 159978,
+"el": 4320748,
+"gyldige": 2752288,
+"partier": {
+"10": {
+"fed": "",
+"ko": "100000000007",
+"komp": "DEM / PMDB / PP / PR / PRB / PSC / PT / PTB / PV",
+"leg": 5254,
+"nom": 128263,
+"pers": [
+126896
+],
+"s": 1,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "100000000007",
+"komp": "DEM / PMDB / PP / PR / PRB / PSC / PT / PTB / PV",
+"leg": 11267,
+"nom": 113404,
+"pers": [
+106646
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "100000000002",
+"komp": "PDT / PSDB / PTC",
+"leg": 21608,
+"nom": 139263,
+"pers": [
+47130,
+36891
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "100000000007",
+"komp": "DEM / PMDB / PP / PR / PRB / PSC / PT / PTB / PV",
+"leg": 23829,
+"nom": 191492,
+"pers": [
+81101,
+42929
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "100000000007",
+"komp": "DEM / PMDB / PP / PR / PRB / PSC / PT / PTB / PV",
+"leg": 6504,
+"nom": 119164,
+"pers": [
+113503
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "100000000007",
+"komp": "DEM / PMDB / PP / PR / PRB / PSC / PT / PTB / PV",
+"leg": 97626,
+"nom": 687315,
+"pers": [
+134665,
+125915,
+89704,
+89658,
+86399,
+53547,
+48794,
+48139
+],
+"s": 5,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "100000000001",
+"komp": "PSTU",
+"leg": 2880,
+"nom": 3884,
+"pers": [
+3884
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "100000000013",
+"komp": "PHS / PMN / PRP / PRTB / PSL / PT do B",
+"leg": 1912,
+"nom": 70329,
+"pers": [
+23632,
+16252
+],
+"s": 0,
+"sg": "PSL"
+},
+"20": {
+"fed": "",
+"ko": "100000000007",
+"komp": "DEM / PMDB / PP / PR / PRB / PSC / PT / PTB / PV",
+"leg": 3141,
+"nom": 52633,
+"pers": [
+51414
+],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "100000000021",
+"komp": "PCB",
+"leg": 2705,
+"nom": 3832,
+"pers": [
+3832
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "100000000007",
+"komp": "DEM / PMDB / PP / PR / PRB / PSC / PT / PTB / PV",
+"leg": 3597,
+"nom": 151290,
+"pers": [
+76629,
+68602
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "100000000015",
+"komp": "PC do B / PPS / PSB",
+"leg": 3943,
+"nom": 70347,
+"pers": [
+35338
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "100000000007",
+"komp": "DEM / PMDB / PP / PR / PRB / PSC / PT / PTB / PV",
+"leg": 12318,
+"nom": 102802,
+"pers": [
+95129
+],
+"s": 1,
+"sg": "DEM"
+},
+"28": {
+"fed": "",
+"ko": "100000000013",
+"komp": "PHS / PMN / PRP / PRTB / PSL / PT do B",
+"leg": 614,
+"nom": 6563,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "100000000013",
+"komp": "PHS / PMN / PRP / PRTB / PSL / PT do B",
+"leg": 1255,
+"nom": 13461,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "100000000013",
+"komp": "PHS / PMN / PRP / PRTB / PSL / PT do B",
+"leg": 2089,
+"nom": 3726,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "100000000002",
+"komp": "PDT / PSDB / PTC",
+"leg": 1864,
+"nom": 111762,
+"pers": [
+104015
+],
+"s": 1,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "100000000015",
+"komp": "PC do B / PPS / PSB",
+"leg": 16616,
+"nom": 138235,
+"pers": [
+62631,
+24675,
+16240
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "100000000007",
+"komp": "DEM / PMDB / PP / PR / PRB / PSC / PT / PTB / PV",
+"leg": 12306,
+"nom": 208515,
+"pers": [
+134313,
+42430
+],
+"s": 1,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "100000000013",
+"komp": "PHS / PMN / PRP / PRTB / PSL / PT do B",
+"leg": 3616,
+"nom": 1715,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "100000000002",
+"komp": "PDT / PSDB / PTC",
+"leg": 40763,
+"nom": 293760,
+"pers": [
+80259,
+77733,
+58413,
+46620,
+23993
+],
+"s": 3,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "100000000006",
+"komp": "PSOL",
+"leg": 1485,
+"nom": 3975,
+"pers": [
+1807,
+1292,
+489
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "100000000015",
+"komp": "PC do B / PPS / PSB",
+"leg": 11045,
+"nom": 51507,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "100000000013",
+"komp": "PHS / PMN / PRP / PRTB / PSL / PT do B",
+"leg": 2827,
+"nom": 85051,
+"pers": [
+30036,
+26329
+],
+"s": 1,
+"sg": "PT do B"
+}
+},
+"ugyldige": 81770,
+"vagas": 18,
+"vo": 3285100
+},
+"MG": {
+"blanke": 889536,
+"el": 14513934,
+"gyldige": 9516362,
+"partier": {
+"10": {
+"fed": "",
+"ko": "130000000028",
+"komp": "PC do B / PMDB / PRB / PT",
+"leg": 5480,
+"nom": 95633,
+"pers": [
+92282
+],
+"s": 1,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "130000000011",
+"komp": "DEM / PP / PPS / PR / PSDB",
+"leg": 21268,
+"nom": 776002,
+"pers": [
+179649,
+146061,
+124551,
+105413,
+102573,
+58443,
+35860
+],
+"s": 5,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "130000000030",
+"komp": "PDT",
+"leg": 27447,
+"nom": 458961,
+"pers": [
+110570,
+72967,
+65109,
+58544,
+55153
+],
+"s": 2,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "130000000028",
+"komp": "PC do B / PMDB / PRB / PT",
+"leg": 207137,
+"nom": 1612521,
+"pers": [
+234397,
+192657,
+176241,
+165644,
+137120,
+113388,
+111651,
+85891,
+79388,
+69688,
+41011
+],
+"s": 8,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "130000000018",
+"komp": "PSB / PTB",
+"leg": 13572,
+"nom": 283815,
+"pers": [
+208058,
+29566
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "130000000028",
+"komp": "PC do B / PMDB / PRB / PT",
+"leg": 44502,
+"nom": 1021637,
+"pers": [
+141737,
+137680,
+117722,
+101639,
+93035,
+90907,
+90097,
+62998,
+50169,
+47689,
+45282
+],
+"s": 7,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "130000000013",
+"komp": "PSTU",
+"leg": 4850,
+"nom": 3732,
+"pers": [
+1995,
+1737
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "130000000003",
+"komp": "PMN / PSDC / PSL",
+"leg": 8536,
+"nom": 179877,
+"pers": [
+40093,
+26798,
+25019
+],
+"s": 1,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "130000000012",
+"komp": "PRP / PRTB / PT do B / PTN",
+"leg": 3165,
+"nom": 29939,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "130000000009",
+"komp": "PSC",
+"leg": 3031,
+"nom": 220242,
+"pers": [
+100811,
+57268,
+29142,
+9276
+],
+"s": 1,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "130000000026",
+"komp": "PCB",
+"leg": 4916,
+"nom": 1716,
+"pers": [
+1163,
+553
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "130000000011",
+"komp": "DEM / PP / PPS / PR / PSDB",
+"leg": 17511,
+"nom": 850691,
+"pers": [
+180117,
+119029,
+117230,
+109045,
+106192,
+90073,
+81129,
+45576
+],
+"s": 7,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "130000000011",
+"komp": "DEM / PP / PPS / PR / PSDB",
+"leg": 52592,
+"nom": 393036,
+"pers": [
+199418,
+87826,
+65491,
+22849
+],
+"s": 2,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "130000000011",
+"komp": "DEM / PP / PPS / PR / PSDB",
+"leg": 23986,
+"nom": 723826,
+"pers": [
+243884,
+100325,
+94077,
+79265,
+73782,
+73194,
+52970
+],
+"s": 3,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "130000000003",
+"komp": "PMN / PSDC / PSL",
+"leg": 1101,
+"nom": 33577,
+"pers": [
+21635
+],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "130000000012",
+"komp": "PRP / PRTB / PT do B / PTN",
+"leg": 2830,
+"nom": 49012,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"29": {
+"fed": "",
+"ko": "130000000041",
+"komp": "PCO",
+"leg": 1478,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCO"
+},
+"31": {
+"fed": "",
+"ko": "130000000008",
+"komp": "PHS / PTC",
+"leg": 8225,
+"nom": 148894,
+"pers": [
+51824
+],
+"s": 1,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "130000000003",
+"komp": "PMN / PSDC / PSL",
+"leg": 4475,
+"nom": 179336,
+"pers": [
+86192
+],
+"s": 1,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "130000000008",
+"komp": "PHS / PTC",
+"leg": 5029,
+"nom": 183047,
+"pers": [
+49074,
+33371,
+28008
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "130000000018",
+"komp": "PSB / PTB",
+"leg": 5847,
+"nom": 169738,
+"pers": [
+70945,
+32500,
+21895
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "130000000006",
+"komp": "PV",
+"leg": 60338,
+"nom": 391611,
+"pers": [
+96309,
+88344,
+58984,
+45651,
+22201
+],
+"s": 2,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "130000000012",
+"komp": "PRP / PRTB / PT do B / PTN",
+"leg": 8956,
+"nom": 4563,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "130000000011",
+"komp": "DEM / PP / PPS / PR / PSDB",
+"leg": 326888,
+"nom": 1279994,
+"pers": [
+271306,
+161892,
+143113,
+128304,
+123649,
+120769,
+105422,
+101090,
+74082,
+37985
+],
+"s": 8,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "130000000022",
+"komp": "PSOL",
+"leg": 11691,
+"nom": 24597,
+"pers": [
+6959,
+2945,
+2893
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "130000000028",
+"komp": "PC do B / PMDB / PRB / PT",
+"leg": 18996,
+"nom": 179727,
+"pers": [
+105977,
+54494
+],
+"s": 1,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "130000000012",
+"komp": "PRP / PRTB / PT do B / PTN",
+"leg": 3126,
+"nom": 220638,
+"pers": [
+58677,
+29213,
+26223,
+25973
+],
+"s": 1,
+"sg": "PT do B"
+}
+},
+"ugyldige": 535571,
+"vagas": 53,
+"vo": 11838442
+},
+"MS": {
+"blanke": 69547,
+"el": 1700912,
+"gyldige": 1181492,
+"partier": {
+"10": {
+"fed": "",
+"ko": "120000000002",
+"komp": "DEM / PMDB / PMN / PR / PRB / PSB / PSDB",
+"leg": 765,
+"nom": 23117,
+"pers": [
+18629
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "120000000009",
+"komp": "PC do B / PDT / PP / PRP / PSC / PSDC / PSL / PT / PV",
+"leg": 3250,
+"nom": 54093,
+"pers": [
+54093
+],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "120000000009",
+"komp": "PC do B / PDT / PP / PRP / PSC / PSDC / PSL / PT / PV",
+"leg": 9963,
+"nom": 23172,
+"pers": [],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "120000000009",
+"komp": "PC do B / PDT / PP / PRP / PSC / PSDC / PSL / PT / PV",
+"leg": 34377,
+"nom": 262590,
+"pers": [
+116330,
+60039,
+45357,
+19334
+],
+"s": 2,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "120000000003",
+"komp": "PHS / PPS / PRTB / PT do B / PTB / PTC / PTN",
+"leg": 974,
+"nom": 6931,
+"pers": [
+2162
+],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "120000000002",
+"komp": "DEM / PMDB / PMN / PR / PRB / PSB / PSDB",
+"leg": 19487,
+"nom": 330085,
+"pers": [
+82121,
+79299,
+60957,
+49944,
+40954
+],
+"s": 3,
+"sg": "PMDB"
+},
+"17": {
+"fed": "",
+"ko": "120000000009",
+"komp": "PC do B / PDT / PP / PRP / PSC / PSDC / PSL / PT / PV",
+"leg": 556,
+"nom": 1195,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "120000000003",
+"komp": "PHS / PPS / PRTB / PT do B / PTB / PTC / PTN",
+"leg": 152,
+"nom": 375,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "120000000009",
+"komp": "PC do B / PDT / PP / PRP / PSC / PSDC / PSL / PT / PV",
+"leg": 408,
+"nom": 6559,
+"pers": [],
+"s": 0,
+"sg": "PSC"
+},
+"22": {
+"fed": "",
+"ko": "120000000002",
+"komp": "DEM / PMDB / PMN / PR / PRB / PSB / PSDB",
+"leg": 2637,
+"nom": 147343,
+"pers": [
+147343
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "120000000003",
+"komp": "PHS / PPS / PRTB / PT do B / PTB / PTC / PTN",
+"leg": 1029,
+"nom": 11304,
+"pers": [
+6060
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "120000000002",
+"komp": "DEM / PMDB / PMN / PR / PRB / PSB / PSDB",
+"leg": 6918,
+"nom": 96436,
+"pers": [
+78733,
+17016
+],
+"s": 1,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "120000000009",
+"komp": "PC do B / PDT / PP / PRP / PSC / PSDC / PSL / PT / PV",
+"leg": 92,
+"nom": 6555,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "120000000003",
+"komp": "PHS / PPS / PRTB / PT do B / PTB / PTC / PTN",
+"leg": 146,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "120000000003",
+"komp": "PHS / PPS / PRTB / PT do B / PTB / PTC / PTN",
+"leg": 372,
+"nom": 2131,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "120000000002",
+"komp": "DEM / PMDB / PMN / PR / PRB / PSB / PSDB",
+"leg": 759,
+"nom": 9092,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "120000000003",
+"komp": "PHS / PPS / PRTB / PT do B / PTB / PTC / PTN",
+"leg": 251,
+"nom": 276,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "120000000002",
+"komp": "DEM / PMDB / PMN / PR / PRB / PSB / PSDB",
+"leg": 874,
+"nom": 42314,
+"pers": [
+42314
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "120000000009",
+"komp": "PC do B / PDT / PP / PRP / PSC / PSDC / PSL / PT / PV",
+"leg": 3523,
+"nom": 2012,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "120000000009",
+"komp": "PC do B / PDT / PP / PRP / PSC / PSDC / PSL / PT / PV",
+"leg": 453,
+"nom": 1241,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "120000000002",
+"komp": "DEM / PMDB / PMN / PR / PRB / PSB / PSDB",
+"leg": 9644,
+"nom": 145855,
+"pers": [
+122213
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "120000000013",
+"komp": "PSOL",
+"leg": 1672,
+"nom": 3872,
+"pers": [
+1498,
+1406,
+968
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "120000000009",
+"komp": "PC do B / PDT / PP / PRP / PSC / PSDC / PSL / PT / PV",
+"leg": 272,
+"nom": 1102,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "120000000003",
+"komp": "PHS / PPS / PRTB / PT do B / PTB / PTC / PTN",
+"leg": 1169,
+"nom": 3842,
+"pers": [
+2512
+],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 41682,
+"vagas": 8,
+"vo": 1392464
+},
+"MT": {
+"blanke": 88033,
+"el": 2094032,
+"gyldige": 1400535,
+"partier": {
+"10": {
+"fed": "",
+"ko": "110000000029",
+"komp": "PHS / PP / PRB / PRP / PSC / PTC / PTN",
+"leg": 677,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "110000000029",
+"komp": "PHS / PP / PRB / PRP / PSC / PTC / PTN",
+"leg": 6120,
+"nom": 269035,
+"pers": [
+81454,
+66482,
+50480,
+45196
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "110000000026",
+"komp": "PDT / PPS / PSB / PV",
+"leg": 12174,
+"nom": 30489,
+"pers": [
+10792,
+7021
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "110000000027",
+"komp": "PMDB / PR / PT",
+"leg": 14510,
+"nom": 175240,
+"pers": [
+88654,
+78543,
+3121
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "110000000022",
+"komp": "DEM / PMN / PSDB / PT do B / PTB",
+"leg": 1960,
+"nom": 19089,
+"pers": [],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "110000000027",
+"komp": "PMDB / PR / PT",
+"leg": 8614,
+"nom": 145600,
+"pers": [
+90780,
+54387
+],
+"s": 1,
+"sg": "PMDB"
+},
+"19": {
+"fed": "",
+"ko": "110000000029",
+"komp": "PHS / PP / PRB / PRP / PSC / PTC / PTN",
+"leg": 272,
+"nom": 198,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "110000000029",
+"komp": "PHS / PP / PRB / PRP / PSC / PTC / PTN",
+"leg": 769,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSC"
+},
+"22": {
+"fed": "",
+"ko": "110000000027",
+"komp": "PMDB / PR / PT",
+"leg": 26913,
+"nom": 259630,
+"pers": [
+145460,
+112421
+],
+"s": 2,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "110000000026",
+"komp": "PDT / PPS / PSB / PV",
+"leg": 2529,
+"nom": 51281,
+"pers": [
+43466
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "110000000022",
+"komp": "DEM / PMN / PSDB / PT do B / PTB",
+"leg": 4730,
+"nom": 90224,
+"pers": [
+72560,
+12298
+],
+"s": 1,
+"sg": "DEM"
+},
+"31": {
+"fed": "",
+"ko": "110000000029",
+"komp": "PHS / PP / PRB / PRP / PSC / PTC / PTN",
+"leg": 533,
+"nom": 31721,
+"pers": [
+31721
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "110000000022",
+"komp": "DEM / PMN / PSDB / PT do B / PTB",
+"leg": 779,
+"nom": 788,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "110000000029",
+"komp": "PHS / PP / PRB / PRP / PSC / PTC / PTN",
+"leg": 269,
+"nom": 8469,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "110000000026",
+"komp": "PDT / PPS / PSB / PV",
+"leg": 3105,
+"nom": 103386,
+"pers": [
+101907
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "110000000026",
+"komp": "PDT / PPS / PSB / PV",
+"leg": 2114,
+"nom": 6569,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "110000000029",
+"komp": "PHS / PP / PRB / PRP / PSC / PTC / PTN",
+"leg": 985,
+"nom": 1462,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "110000000022",
+"komp": "DEM / PMN / PSDB / PT do B / PTB",
+"leg": 17214,
+"nom": 180251,
+"pers": [
+70958,
+65523,
+42527
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "110000000001",
+"komp": "PSOL",
+"leg": 1346,
+"nom": 1198,
+"pers": [
+1198
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "110000000030",
+"komp": "PC do B",
+"leg": 520,
+"nom": 23750,
+"pers": [
+23718,
+32
+],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "110000000022",
+"komp": "DEM / PMN / PSDB / PT do B / PTB",
+"leg": 148,
+"nom": 2155,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 60363,
+"vagas": 8,
+"vo": 1655212
+},
+"PA": {
+"blanke": 149386,
+"el": 4763456,
+"gyldige": 3141460,
+"partier": {
+"10": {
+"fed": "",
+"ko": "140000000020",
+"komp": "PC do B / PDT / PRB / PSB / PV",
+"leg": 2930,
+"nom": 67425,
+"pers": [
+63172
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "140000000006",
+"komp": "PHS / PP / PR / PSC / PT / PT do B / PTB / PTC",
+"leg": 11453,
+"nom": 81251,
+"pers": [
+81251
+],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "140000000020",
+"komp": "PC do B / PDT / PRB / PSB / PV",
+"leg": 10699,
+"nom": 136969,
+"pers": [
+93461
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "140000000006",
+"komp": "PHS / PP / PR / PSC / PT / PT do B / PTB / PTC",
+"leg": 78129,
+"nom": 651965,
+"pers": [
+169504,
+126055,
+120881,
+119544,
+103640
+],
+"s": 4,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "140000000006",
+"komp": "PHS / PP / PR / PSC / PT / PT do B / PTB / PTC",
+"leg": 7609,
+"nom": 165901,
+"pers": [
+112212,
+19768,
+13631,
+11288
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "140000000007",
+"komp": "PMDB",
+"leg": 43754,
+"nom": 791410,
+"pers": [
+236514,
+209635,
+172068,
+87681,
+36828,
+20478,
+13587,
+12836
+],
+"s": 4,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "140000000003",
+"komp": "PSTU",
+"leg": 2592,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSTU"
+},
+"19": {
+"fed": "",
+"ko": "140000000022",
+"komp": "PTN",
+"leg": 405,
+"nom": 2067,
+"pers": [
+2067
+],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "140000000006",
+"komp": "PHS / PP / PR / PSC / PT / PT do B / PTB / PTC",
+"leg": 2913,
+"nom": 159352,
+"pers": [
+147615
+],
+"s": 1,
+"sg": "PSC"
+},
+"22": {
+"fed": "",
+"ko": "140000000006",
+"komp": "PHS / PP / PR / PSC / PT / PT do B / PTB / PTC",
+"leg": 8741,
+"nom": 143095,
+"pers": [
+142116
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "140000000011",
+"komp": "DEM / PMN / PPS / PRP / PRTB / PSDB / PSDC",
+"leg": 3722,
+"nom": 207098,
+"pers": [
+201171
+],
+"s": 1,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "140000000011",
+"komp": "DEM / PMN / PPS / PRP / PRTB / PSDB / PSDC",
+"leg": 4604,
+"nom": 130564,
+"pers": [
+119548
+],
+"s": 1,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "140000000011",
+"komp": "DEM / PMN / PPS / PRP / PRTB / PSDB / PSDC",
+"leg": 317,
+"nom": 5507,
+"pers": [
+5507
+],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "140000000011",
+"komp": "DEM / PMN / PPS / PRP / PRTB / PSDB / PSDC",
+"leg": 639,
+"nom": 2099,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "140000000006",
+"komp": "PHS / PP / PR / PSC / PT / PT do B / PTB / PTC",
+"leg": 1974,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "140000000011",
+"komp": "DEM / PMN / PPS / PRP / PRTB / PSDB / PSDC",
+"leg": 1231,
+"nom": 2740,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "140000000006",
+"komp": "PHS / PP / PR / PSC / PT / PT do B / PTB / PTC",
+"leg": 535,
+"nom": 414,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "140000000020",
+"komp": "PC do B / PDT / PRB / PSB / PV",
+"leg": 4433,
+"nom": 65493,
+"pers": [
+64984
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "140000000020",
+"komp": "PC do B / PDT / PRB / PSB / PV",
+"leg": 6763,
+"nom": 25410,
+"pers": [
+24944
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "140000000011",
+"komp": "DEM / PMN / PPS / PRP / PRTB / PSDB / PSDC",
+"leg": 2340,
+"nom": 12915,
+"pers": [
+11482
+],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "140000000011",
+"komp": "DEM / PMN / PPS / PRP / PRTB / PSDB / PSDC",
+"leg": 71929,
+"nom": 437305,
+"pers": [
+154265,
+140893,
+68547,
+36795,
+25166
+],
+"s": 3,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "140000000004",
+"komp": "PSOL",
+"leg": 10547,
+"nom": 24491,
+"pers": [
+8231,
+3283,
+1871
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "140000000020",
+"komp": "PC do B / PDT / PRB / PSB / PV",
+"leg": 2495,
+"nom": 22961,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "140000000006",
+"komp": "PHS / PP / PR / PSC / PT / PT do B / PTB / PTC",
+"leg": 441,
+"nom": 5028,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 182631,
+"vagas": 17,
+"vo": 3754672
+},
+"PB": {
+"blanke": 186929,
+"el": 2738313,
+"gyldige": 1763869,
+"partier": {
+"10": {
+"fed": "",
+"ko": "150000000005",
+"komp": "PC do B / PHS / PR / PRB / PSL / PT / PT do B",
+"leg": 1906,
+"nom": 21503,
+"pers": [
+16301
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "150000000021",
+"komp": "PMDB / PMN / PP / PSC / PTB",
+"leg": 5752,
+"nom": 87572,
+"pers": [
+87572
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "150000000041",
+"komp": "DEM / PDT / PPS / PRP / PSB / PSDB / PTC / PTN / PV",
+"leg": 10296,
+"nom": 123373,
+"pers": [
+87134,
+20612
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "150000000005",
+"komp": "PC do B / PHS / PR / PRB / PSL / PT / PT do B",
+"leg": 15110,
+"nom": 174384,
+"pers": [
+95555,
+66741
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "150000000021",
+"komp": "PMDB / PMN / PP / PSC / PTB",
+"leg": 3132,
+"nom": 60660,
+"pers": [
+60660
+],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "150000000021",
+"komp": "PMDB / PMN / PP / PSC / PTB",
+"leg": 51264,
+"nom": 611260,
+"pers": [
+108041,
+105822,
+94984,
+86150,
+79412,
+54201,
+41053,
+23076
+],
+"s": 5,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "150000000003",
+"komp": "PSTU",
+"leg": 588,
+"nom": 1850,
+"pers": [
+1850
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "150000000005",
+"komp": "PC do B / PHS / PR / PRB / PSL / PT / PT do B",
+"leg": 2503,
+"nom": 1165,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "150000000041",
+"komp": "DEM / PDT / PPS / PRP / PSB / PSDB / PTC / PTN / PV",
+"leg": 1591,
+"nom": 1896,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "150000000021",
+"komp": "PMDB / PMN / PP / PSC / PTB",
+"leg": 4587,
+"nom": 74423,
+"pers": [
+73743
+],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "150000000001",
+"komp": "PCB",
+"leg": 1758,
+"nom": 994,
+"pers": [
+994
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "150000000005",
+"komp": "PC do B / PHS / PR / PRB / PSL / PT / PT do B",
+"leg": 2988,
+"nom": 128381,
+"pers": [
+113167,
+14677
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "150000000041",
+"komp": "DEM / PDT / PPS / PRP / PSB / PSDB / PTC / PTN / PV",
+"leg": 2947,
+"nom": 7433,
+"pers": [],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "150000000041",
+"komp": "DEM / PDT / PPS / PRP / PSB / PSDB / PTC / PTN / PV",
+"leg": 13547,
+"nom": 155515,
+"pers": [
+87014,
+68147
+],
+"s": 1,
+"sg": "DEM"
+},
+"28": {
+"fed": "",
+"ko": "150000000081",
+"komp": "PRTB",
+"leg": 334,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"29": {
+"fed": "",
+"ko": "150000000002",
+"komp": "PCO",
+"leg": 202,
+"nom": 680,
+"pers": [
+445,
+235
+],
+"s": 0,
+"sg": "PCO"
+},
+"31": {
+"fed": "",
+"ko": "150000000005",
+"komp": "PC do B / PHS / PR / PRB / PSL / PT / PT do B",
+"leg": 614,
+"nom": 3597,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "150000000021",
+"komp": "PMDB / PMN / PP / PSC / PTB",
+"leg": 560,
+"nom": 4452,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "150000000041",
+"komp": "DEM / PDT / PPS / PRP / PSB / PSDB / PTC / PTN / PV",
+"leg": 808,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "150000000041",
+"komp": "DEM / PDT / PPS / PRP / PSB / PSDB / PTC / PTN / PV",
+"leg": 10177,
+"nom": 70505,
+"pers": [
+33941,
+16888
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "150000000041",
+"komp": "DEM / PDT / PPS / PRP / PSB / PSDB / PTC / PTN / PV",
+"leg": 2328,
+"nom": 1358,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "150000000041",
+"komp": "DEM / PDT / PPS / PRP / PSB / PSDB / PTC / PTN / PV",
+"leg": 2085,
+"nom": 2915,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "150000000041",
+"komp": "DEM / PDT / PPS / PRP / PSB / PSDB / PTC / PTN / PV",
+"leg": 50390,
+"nom": 220323,
+"pers": [
+108644,
+95293
+],
+"s": 2,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "150000000004",
+"komp": "PSOL",
+"leg": 1690,
+"nom": 3865,
+"pers": [
+1725,
+594,
+488
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "150000000005",
+"komp": "PC do B / PHS / PR / PRB / PSL / PT / PT do B",
+"leg": 787,
+"nom": 4676,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "150000000005",
+"komp": "PC do B / PHS / PR / PRB / PSL / PT / PT do B",
+"leg": 924,
+"nom": 1089,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 92595,
+"vagas": 12,
+"vo": 2232261
+},
+"PE": {
+"blanke": 429748,
+"el": 6256213,
+"gyldige": 4055390,
+"partier": {
+"10": {
+"fed": "",
+"ko": "170000000025",
+"komp": "PC do B / PDT / PP / PR / PRB / PSB / PSC / PT / PTB",
+"leg": 5632,
+"nom": 71661,
+"pers": [
+39173,
+32488
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "170000000025",
+"komp": "PC do B / PDT / PP / PR / PRB / PSB / PSC / PT / PTB",
+"leg": 10429,
+"nom": 385970,
+"pers": [
+330520,
+55450
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "170000000025",
+"komp": "PC do B / PDT / PP / PR / PRB / PSB / PSC / PT / PTB",
+"leg": 14613,
+"nom": 159578,
+"pers": [
+113885,
+41728
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "170000000025",
+"komp": "PC do B / PDT / PP / PR / PRB / PSB / PSC / PT / PTB",
+"leg": 98819,
+"nom": 580762,
+"pers": [
+264250,
+126812,
+80657,
+58121,
+34316,
+13473
+],
+"s": 4,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "170000000025",
+"komp": "PC do B / PDT / PP / PR / PRB / PSB / PSC / PT / PTB",
+"leg": 52322,
+"nom": 301218,
+"pers": [
+78984,
+66671,
+60643,
+46267,
+18316
+],
+"s": 4,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "170000000005",
+"komp": "DEM / PMDB / PMN / PPS / PSDB",
+"leg": 8945,
+"nom": 153630,
+"pers": [
+90106,
+56845
+],
+"s": 1,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "170000000018",
+"komp": "PSTU",
+"leg": 1256,
+"nom": 1826,
+"pers": [
+1826
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "170000000010",
+"komp": "PHS / PRP / PSDC / PSL / PT do B",
+"leg": 2140,
+"nom": 32934,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "170000000022",
+"komp": "PRTB / PTN",
+"leg": 1349,
+"nom": 5549,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "170000000025",
+"komp": "PC do B / PDT / PP / PR / PRB / PSB / PSC / PT / PTB",
+"leg": 4972,
+"nom": 72363,
+"pers": [
+72363
+],
+"s": 1,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "170000000023",
+"komp": "PCB",
+"leg": 1781,
+"nom": 1651,
+"pers": [
+1651
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "170000000025",
+"komp": "PC do B / PDT / PP / PR / PRB / PSB / PSC / PT / PTB",
+"leg": 16767,
+"nom": 268280,
+"pers": [
+198407,
+48435,
+21438
+],
+"s": 2,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "170000000005",
+"komp": "DEM / PMDB / PMN / PPS / PSDB",
+"leg": 8850,
+"nom": 3982,
+"pers": [],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "170000000005",
+"komp": "DEM / PMDB / PMN / PPS / PSDB",
+"leg": 21709,
+"nom": 312672,
+"pers": [
+142699,
+70096,
+63055,
+35147
+],
+"s": 2,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "170000000010",
+"komp": "PHS / PRP / PSDC / PSL / PT do B",
+"leg": 700,
+"nom": 23814,
+"pers": [
+17027
+],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "170000000022",
+"komp": "PRTB / PTN",
+"leg": 1070,
+"nom": 50296,
+"pers": [
+20894,
+10240,
+6820
+],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "170000000010",
+"komp": "PHS / PRP / PSDC / PSL / PT do B",
+"leg": 4150,
+"nom": 68653,
+"pers": [
+21150,
+19739
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "170000000005",
+"komp": "DEM / PMDB / PMN / PPS / PSDB",
+"leg": 2836,
+"nom": 16040,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "170000000020",
+"komp": "PTC",
+"leg": 2854,
+"nom": 22126,
+"pers": [
+5857,
+2517,
+1453
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "170000000025",
+"komp": "PC do B / PDT / PP / PR / PRB / PSB / PSC / PT / PTB",
+"leg": 62230,
+"nom": 1030556,
+"pers": [
+387581,
+185870,
+166493,
+120871,
+118999,
+37968
+],
+"s": 5,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "170000000024",
+"komp": "PV",
+"leg": 14284,
+"nom": 28972,
+"pers": [
+10181,
+3913,
+2799
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "170000000010",
+"komp": "PHS / PRP / PSDC / PSL / PT do B",
+"leg": 5604,
+"nom": 9620,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "170000000005",
+"komp": "DEM / PMDB / PMN / PPS / PSDB",
+"leg": 42025,
+"nom": 318682,
+"pers": [
+167117,
+121383,
+30182
+],
+"s": 2,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "170000000017",
+"komp": "PSOL",
+"leg": 3267,
+"nom": 4864,
+"pers": [
+1443,
+932,
+796
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "170000000025",
+"komp": "PC do B / PDT / PP / PR / PRB / PSB / PSC / PT / PTB",
+"leg": 5238,
+"nom": 129037,
+"pers": [
+105253,
+23784
+],
+"s": 1,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "170000000010",
+"komp": "PHS / PRP / PSDC / PSL / PT do B",
+"leg": 968,
+"nom": 654,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 161988,
+"vagas": 25,
+"vo": 5041936
+},
+"PI": {
+"blanke": 79891,
+"el": 2261862,
+"gyldige": 1504109,
+"partier": {
+"10": {
+"fed": "",
+"ko": "180000000013",
+"komp": "PC do B / PMDB / PR / PRB / PRP / PSB / PT / PTN",
+"leg": 1282,
+"nom": 1168,
+"pers": [],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "180000000007",
+"komp": "PDT / PHS / PP / PRTB / PT do B / PTB / PTC",
+"leg": 18064,
+"nom": 93613,
+"pers": [
+91352
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "180000000007",
+"komp": "PDT / PHS / PP / PRTB / PT do B / PTB / PTC",
+"leg": 9279,
+"nom": 9567,
+"pers": [
+8744
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "180000000013",
+"komp": "PC do B / PMDB / PR / PRB / PRP / PSB / PT / PTN",
+"leg": 40455,
+"nom": 260052,
+"pers": [
+99332,
+69287,
+44985,
+41918
+],
+"s": 2,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "180000000007",
+"komp": "PDT / PHS / PP / PRTB / PT do B / PTB / PTC",
+"leg": 12148,
+"nom": 164966,
+"pers": [
+90261,
+57779,
+8082
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "180000000013",
+"komp": "PC do B / PMDB / PR / PRB / PRP / PSB / PT / PTN",
+"leg": 8785,
+"nom": 341069,
+"pers": [
+171697,
+141504,
+23546
+],
+"s": 2,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "180000000014",
+"komp": "PSTU",
+"leg": 645,
+"nom": 1530,
+"pers": [
+1530
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "180000000015",
+"komp": "PSL",
+"leg": 761,
+"nom": 1772,
+"pers": [
+475,
+313,
+305
+],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "180000000013",
+"komp": "PC do B / PMDB / PR / PRB / PRP / PSB / PT / PTN",
+"leg": 314,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "180000000003",
+"komp": "DEM / PPS / PSC / PSDB",
+"leg": 5111,
+"nom": 2968,
+"pers": [],
+"s": 0,
+"sg": "PSC"
+},
+"22": {
+"fed": "",
+"ko": "180000000013",
+"komp": "PC do B / PMDB / PR / PRB / PRP / PSB / PT / PTN",
+"leg": 2269,
+"nom": 2633,
+"pers": [],
+"s": 0,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "180000000003",
+"komp": "DEM / PPS / PSC / PSDB",
+"leg": 2209,
+"nom": 1788,
+"pers": [],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "180000000003",
+"komp": "DEM / PPS / PSC / PSDB",
+"leg": 16306,
+"nom": 318727,
+"pers": [
+112731,
+109328,
+89940
+],
+"s": 2,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "180000000012",
+"komp": "PSDC",
+"leg": 158,
+"nom": 3314,
+"pers": [
+1048,
+1003,
+489
+],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "180000000007",
+"komp": "PDT / PHS / PP / PRTB / PT do B / PTB / PTC",
+"leg": 679,
+"nom": 1952,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "180000000007",
+"komp": "PDT / PHS / PP / PRTB / PT do B / PTB / PTC",
+"leg": 1000,
+"nom": 708,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "180000000011",
+"komp": "PMN",
+"leg": 1131,
+"nom": 739,
+"pers": [
+629,
+110
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "180000000007",
+"komp": "PDT / PHS / PP / PRTB / PT do B / PTB / PTC",
+"leg": 682,
+"nom": 3902,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "180000000013",
+"komp": "PC do B / PMDB / PR / PRB / PRP / PSB / PT / PTN",
+"leg": 12610,
+"nom": 152222,
+"pers": [
+120528,
+16554,
+11237
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "180000000005",
+"komp": "PV",
+"leg": 3686,
+"nom": 1316,
+"pers": [
+721,
+595
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "180000000013",
+"komp": "PC do B / PMDB / PR / PRB / PRP / PSB / PT / PTN",
+"leg": 2461,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "180000000003",
+"komp": "DEM / PPS / PSC / PSDB",
+"leg": 17967,
+"nom": 38966,
+"pers": [
+21540,
+14311
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "180000000016",
+"komp": "PSOL",
+"leg": 659,
+"nom": 1900,
+"pers": [
+1061,
+326,
+200
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "180000000013",
+"komp": "PC do B / PMDB / PR / PRB / PRP / PSB / PT / PTN",
+"leg": 4415,
+"nom": 96043,
+"pers": [
+95985
+],
+"s": 1,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "180000000007",
+"komp": "PDT / PHS / PP / PRTB / PT do B / PTB / PTC",
+"leg": 820,
+"nom": 3194,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 65428,
+"vagas": 10,
+"vo": 1813324
+},
+"PR": {
+"blanke": 411429,
+"el": 7597999,
+"gyldige": 5274071,
+"partier": {
+"10": {
+"fed": "",
+"ko": "160000000010",
+"komp": "DEM / PP / PPS / PRB / PSDB",
+"leg": 1997,
+"nom": 69176,
+"pers": [
+61428
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "160000000010",
+"komp": "DEM / PP / PPS / PRB / PSDB",
+"leg": 26882,
+"nom": 390536,
+"pers": [
+147910,
+114648,
+107820
+],
+"s": 3,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "160000000021",
+"komp": "PC do B / PDT / PMDB / PR / PT",
+"leg": 32133,
+"nom": 135245,
+"pers": [
+69215
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "160000000021",
+"komp": "PC do B / PDT / PMDB / PR / PT",
+"leg": 87950,
+"nom": 612237,
+"pers": [
+151769,
+109565,
+108886,
+94745,
+93509
+],
+"s": 5,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "160000000008",
+"komp": "PRP / PSL / PTB / PTN",
+"leg": 6227,
+"nom": 236282,
+"pers": [
+149693,
+28626,
+18173
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "160000000021",
+"komp": "PC do B / PDT / PMDB / PR / PT",
+"leg": 57606,
+"nom": 929782,
+"pers": [
+154910,
+126092,
+121700,
+121285,
+101579,
+95147,
+84523,
+82518
+],
+"s": 6,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "160000000003",
+"komp": "PSTU",
+"leg": 2255,
+"nom": 4837,
+"pers": [
+4837
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "160000000008",
+"komp": "PRP / PSL / PTB / PTN",
+"leg": 1819,
+"nom": 4068,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "160000000008",
+"komp": "PRP / PSL / PTB / PTN",
+"leg": 856,
+"nom": 372,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "160000000015",
+"komp": "PSC",
+"leg": 7193,
+"nom": 708591,
+"pers": [
+358924,
+109895,
+63289,
+61309,
+40454,
+33119,
+15275,
+7011
+],
+"s": 4,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "160000000016",
+"komp": "PCB",
+"leg": 2530,
+"nom": 529,
+"pers": [
+529
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "160000000021",
+"komp": "PC do B / PDT / PMDB / PR / PT",
+"leg": 9006,
+"nom": 228247,
+"pers": [
+119892,
+54450,
+53134
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "160000000010",
+"komp": "DEM / PP / PPS / PRB / PSDB",
+"leg": 9923,
+"nom": 346514,
+"pers": [
+123178,
+95840,
+87586
+],
+"s": 3,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "160000000010",
+"komp": "DEM / PP / PPS / PRB / PSDB",
+"leg": 9842,
+"nom": 328974,
+"pers": [
+102232,
+79704,
+77610,
+33900,
+31376
+],
+"s": 2,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "160000000013",
+"komp": "PHS / PMN / PSDC / PTC",
+"leg": 620,
+"nom": 16112,
+"pers": [
+16112
+],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "160000000019",
+"komp": "PRTB",
+"leg": 1054,
+"nom": 2304,
+"pers": [
+888,
+824,
+459
+],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "160000000013",
+"komp": "PHS / PMN / PSDC / PTC",
+"leg": 1891,
+"nom": 70114,
+"pers": [
+60807
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "160000000013",
+"komp": "PHS / PMN / PSDC / PTC",
+"leg": 1246,
+"nom": 32240,
+"pers": [
+19311
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "160000000013",
+"komp": "PHS / PMN / PSDC / PTC",
+"leg": 953,
+"nom": 16918,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "160000000001",
+"komp": "PSB",
+"leg": 4309,
+"nom": 239166,
+"pers": [
+38649,
+37013,
+24432,
+21210
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "160000000005",
+"komp": "PV",
+"leg": 44720,
+"nom": 238495,
+"pers": [
+47674,
+47510,
+29681,
+20992
+],
+"s": 1,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "160000000008",
+"komp": "PRP / PSL / PTB / PTN",
+"leg": 2019,
+"nom": 18233,
+"pers": [
+16524
+],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "160000000010",
+"komp": "DEM / PP / PPS / PRB / PSDB",
+"leg": 121552,
+"nom": 559798,
+"pers": [
+130522,
+116165,
+102345,
+70088,
+63775
+],
+"s": 3,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "160000000012",
+"komp": "PSOL",
+"leg": 6886,
+"nom": 6347,
+"pers": [
+1946,
+811,
+681
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "160000000021",
+"komp": "PC do B / PDT / PMDB / PR / PT",
+"leg": 1563,
+"nom": 75782,
+"pers": [
+44560,
+31222
+],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "160000000022",
+"komp": "PT do B",
+"leg": 518,
+"nom": 3172,
+"pers": [
+925,
+818,
+593
+],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 218573,
+"vagas": 30,
+"vo": 6347623
+},
+"RJ": {
+"blanke": 722753,
+"el": 11584083,
+"gyldige": 7454543,
+"partier": {
+"10": {
+"fed": "",
+"ko": "190000000061",
+"komp": "PRB",
+"leg": 33859,
+"nom": 239578,
+"pers": [
+157580,
+17594,
+13770,
+10396
+],
+"s": 1,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "190000000021",
+"komp": "PMDB / PP / PSC",
+"leg": 9602,
+"nom": 386498,
+"pers": [
+120646,
+85358,
+77800
+],
+"s": 3,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "190000000014",
+"komp": "PDT",
+"leg": 20577,
+"nom": 452625,
+"pers": [
+80862,
+65826,
+63119,
+55654,
+51979,
+20681,
+18217
+],
+"s": 3,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "190000000010",
+"komp": "PT",
+"leg": 143685,
+"nom": 660365,
+"pers": [
+129515,
+85660,
+71036,
+52123,
+51933,
+47815,
+43738,
+42327,
+39948
+],
+"s": 5,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "190000000028",
+"komp": "PHS / PSDC / PTB / PTC / PTN",
+"leg": 6011,
+"nom": 137670,
+"pers": [
+51203,
+29354
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "190000000021",
+"komp": "PMDB / PP / PSC",
+"leg": 94937,
+"nom": 1314652,
+"pers": [
+165630,
+150616,
+138811,
+105406,
+74312,
+72824,
+72822,
+72589,
+72352,
+70022,
+52443,
+51896,
+49584,
+31202
+],
+"s": 8,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "190000000012",
+"komp": "PSTU",
+"leg": 6849,
+"nom": 6496,
+"pers": [
+2619,
+2567,
+945
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "190000000022",
+"komp": "PRP / PRTB / PSL",
+"leg": 2224,
+"nom": 57150,
+"pers": [
+25366
+],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "190000000028",
+"komp": "PHS / PSDC / PTB / PTC / PTN",
+"leg": 2627,
+"nom": 43837,
+"pers": [
+26907
+],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "190000000021",
+"komp": "PMDB / PP / PSC",
+"leg": 7226,
+"nom": 289802,
+"pers": [
+98280,
+98164,
+66532
+],
+"s": 2,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "190000000020",
+"komp": "PCB",
+"leg": 4685,
+"nom": 1715,
+"pers": [
+1715
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "190000000036",
+"komp": "PR",
+"leg": 13735,
+"nom": 1188629,
+"pers": [
+694862,
+57018,
+51011,
+44355,
+41480,
+33856,
+29248,
+22619,
+19989,
+18125,
+15975,
+15223,
+9384
+],
+"s": 8,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "190000000017",
+"komp": "DEM / PPS / PSDB",
+"leg": 9729,
+"nom": 147579,
+"pers": [
+84006
+],
+"s": 1,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "190000000017",
+"komp": "DEM / PPS / PSDB",
+"leg": 26379,
+"nom": 393184,
+"pers": [
+99457,
+86162,
+48793,
+48006,
+35800
+],
+"s": 2,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "190000000028",
+"komp": "PHS / PSDC / PTB / PTC / PTN",
+"leg": 2909,
+"nom": 55593,
+"pers": [
+29685
+],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "190000000022",
+"komp": "PRP / PRTB / PSL",
+"leg": 3131,
+"nom": 117344,
+"pers": [
+29009,
+24038,
+13240
+],
+"s": 1,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "190000000028",
+"komp": "PHS / PSDC / PTB / PTC / PTN",
+"leg": 2362,
+"nom": 77965,
+"pers": [
+44236
+],
+"s": 1,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "190000000013",
+"komp": "PMN / PSB",
+"leg": 2187,
+"nom": 84104,
+"pers": [
+42808
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "190000000028",
+"komp": "PHS / PSDC / PTB / PTC / PTN",
+"leg": 2063,
+"nom": 30422,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "190000000013",
+"komp": "PMN / PSB",
+"leg": 4608,
+"nom": 479040,
+"pers": [
+146859,
+142714,
+57549,
+27286,
+23612,
+16204
+],
+"s": 3,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "190000000064",
+"komp": "PV",
+"leg": 66637,
+"nom": 275024,
+"pers": [
+95412,
+73185,
+19157,
+13200,
+13172
+],
+"s": 2,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "190000000022",
+"komp": "PRP / PRTB / PSL",
+"leg": 3197,
+"nom": 24343,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "190000000017",
+"komp": "DEM / PPS / PSDB",
+"leg": 44000,
+"nom": 276012,
+"pers": [
+84452,
+82832,
+61973
+],
+"s": 2,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "190000000029",
+"komp": "PSOL",
+"leg": 26024,
+"nom": 294220,
+"pers": [
+240724,
+13018,
+9333,
+6125,
+4385
+],
+"s": 2,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "190000000023",
+"komp": "PC do B",
+"leg": 4278,
+"nom": 274513,
+"pers": [
+146260,
+44476,
+22418,
+11965
+],
+"s": 1,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "190000000034",
+"komp": "PT do B",
+"leg": 11886,
+"nom": 146183,
+"pers": [
+29176,
+22508,
+12658
+],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 839783,
+"vagas": 46,
+"vo": 9572486
+},
+"RN": {
+"blanke": 140330,
+"el": 2245135,
+"gyldige": 1510778,
+"partier": {
+"10": {
+"fed": "",
+"ko": "200000000016",
+"komp": "PHS / PP / PRB / PSDC",
+"leg": 1080,
+"nom": 762,
+"pers": [
+762
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "200000000016",
+"komp": "PHS / PP / PRB / PSDC",
+"leg": 4123,
+"nom": 555,
+"pers": [],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "200000000017",
+"komp": "PC do B / PDT / PRP",
+"leg": 6594,
+"nom": 1575,
+"pers": [],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "200000000013",
+"komp": "PPS / PSB / PT / PTB",
+"leg": 14821,
+"nom": 234579,
+"pers": [
+220355,
+11161
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "200000000013",
+"komp": "PPS / PSB / PT / PTB",
+"leg": 2220,
+"nom": 1158,
+"pers": [],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "200000000006",
+"komp": "PMDB / PR / PV",
+"leg": 25395,
+"nom": 198318,
+"pers": [
+191110,
+4104,
+1656
+],
+"s": 1,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "200000000015",
+"komp": "PSTU",
+"leg": 693,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "200000000009",
+"komp": "DEM / PMN / PSC / PSDB / PSL / PTN",
+"leg": 205,
+"nom": 413,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "200000000009",
+"komp": "DEM / PMN / PSC / PSDB / PSL / PTN",
+"leg": 296,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "200000000009",
+"komp": "DEM / PMN / PSC / PSDB / PSL / PTN",
+"leg": 324,
+"nom": 211,
+"pers": [],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "200000000021",
+"komp": "PCB",
+"leg": 1091,
+"nom": 2414,
+"pers": [
+1377,
+1037
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "200000000006",
+"komp": "PMDB / PR / PV",
+"leg": 6356,
+"nom": 217854,
+"pers": [
+217854
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "200000000013",
+"komp": "PPS / PSB / PT / PTB",
+"leg": 2041,
+"nom": 48999,
+"pers": [
+48999
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "200000000009",
+"komp": "DEM / PMN / PSC / PSDB / PSL / PTN",
+"leg": 27441,
+"nom": 247121,
+"pers": [
+137494,
+109627
+],
+"s": 2,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "200000000016",
+"komp": "PHS / PP / PRB / PSDC",
+"leg": 824,
+"nom": 1657,
+"pers": [
+903
+],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "200000000008",
+"komp": "PRTB",
+"leg": 2031,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "200000000016",
+"komp": "PHS / PP / PRB / PSDC",
+"leg": 1389,
+"nom": 2814,
+"pers": [
+2109
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "200000000009",
+"komp": "DEM / PMN / PSC / PSDB / PSL / PTN",
+"leg": 5494,
+"nom": 156688,
+"pers": [
+156688
+],
+"s": 1,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "200000000001",
+"komp": "PTC",
+"leg": 535,
+"nom": 1203,
+"pers": [
+517,
+407,
+279
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "200000000013",
+"komp": "PPS / PSB / PT / PTB",
+"leg": 19241,
+"nom": 167409,
+"pers": [
+92746,
+72654
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "200000000006",
+"komp": "PMDB / PR / PV",
+"leg": 4337,
+"nom": 94804,
+"pers": [
+55086,
+32341,
+4067
+],
+"s": 1,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "200000000017",
+"komp": "PC do B / PDT / PRP",
+"leg": 1816,
+"nom": 1009,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "200000000009",
+"komp": "DEM / PMN / PSC / PSDB / PSL / PTN",
+"leg": 11393,
+"nom": 110765,
+"pers": [
+105422,
+2382,
+2309,
+652
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "200000000003",
+"komp": "PSOL",
+"leg": 1243,
+"nom": 5342,
+"pers": [
+2775,
+1402,
+766
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "200000000017",
+"komp": "PC do B / PDT / PRP",
+"leg": 1614,
+"nom": 15128,
+"pers": [
+7544,
+3904,
+2523
+],
+"s": 0,
+"sg": "PC do B"
+}
+},
+"ugyldige": 83976,
+"vagas": 8,
+"vo": 1877681
+},
+"RO": {
+"blanke": 36806,
+"el": 1078348,
+"gyldige": 704887,
+"partier": {
+"10": {
+"fed": "",
+"ko": "220000000007",
+"komp": "PR / PRB / PSC / PSDB / PT do B / PTC",
+"leg": 637,
+"nom": 2991,
+"pers": [],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 11537,
+"nom": 105181,
+"pers": [
+49596,
+25287,
+20427
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "220000000002",
+"komp": "DEM / PC do B / PDT / PMDB / PRTB",
+"leg": 2339,
+"nom": 25993,
+"pers": [
+15026
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "220000000011",
+"komp": "PSB / PT",
+"leg": 9791,
+"nom": 108606,
+"pers": [
+31128,
+27942,
+13855,
+9456
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 2776,
+"nom": 72497,
+"pers": [
+52017,
+18094
+],
+"s": 1,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "220000000002",
+"komp": "DEM / PC do B / PDT / PMDB / PRTB",
+"leg": 12773,
+"nom": 169781,
+"pers": [
+100589,
+43627,
+8593,
+7141,
+5576
+],
+"s": 2,
+"sg": "PMDB"
+},
+"17": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 319,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 790,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "220000000007",
+"komp": "PR / PRB / PSC / PSDB / PT do B / PTC",
+"leg": 3035,
+"nom": 6940,
+"pers": [],
+"s": 0,
+"sg": "PSC"
+},
+"22": {
+"fed": "",
+"ko": "220000000007",
+"komp": "PR / PRB / PSC / PSDB / PT do B / PTC",
+"leg": 946,
+"nom": 21095,
+"pers": [
+13480,
+7615
+],
+"s": 0,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 2311,
+"nom": 40709,
+"pers": [
+35869
+],
+"s": 1,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "220000000002",
+"komp": "DEM / PC do B / PDT / PMDB / PRTB",
+"leg": 681,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 848,
+"nom": 8136,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "220000000002",
+"komp": "DEM / PC do B / PDT / PMDB / PRTB",
+"leg": 72,
+"nom": 2325,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 863,
+"nom": 3712,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 603,
+"nom": 2191,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "220000000007",
+"komp": "PR / PRB / PSC / PSDB / PT do B / PTC",
+"leg": 119,
+"nom": 9138,
+"pers": [
+9138
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "220000000011",
+"komp": "PSB / PT",
+"leg": 1086,
+"nom": 64792,
+"pers": [
+64792
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 1715,
+"nom": 36076,
+"pers": [
+34990
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "220000000018",
+"komp": "PHS / PMN / PP / PPS / PRP / PSDC / PSL / PTB / PTN / PV",
+"leg": 1437,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "220000000007",
+"komp": "PR / PRB / PSC / PSDB / PT do B / PTC",
+"leg": 5019,
+"nom": 14675,
+"pers": [],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "220000000003",
+"komp": "PSOL",
+"leg": 701,
+"nom": 1850,
+"pers": [
+746,
+738,
+271
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "220000000002",
+"komp": "DEM / PC do B / PDT / PMDB / PRTB",
+"leg": 510,
+"nom": 5416,
+"pers": [
+3541
+],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "220000000007",
+"komp": "PR / PRB / PSC / PSDB / PT do B / PTC",
+"leg": 163,
+"nom": 2783,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 43587,
+"vagas": 8,
+"vo": 846351
+},
+"RR": {
+"blanke": 4175,
+"el": 271596,
+"gyldige": 210533,
+"partier": {
+"10": {
+"fed": "",
+"ko": "230000000031",
+"komp": "PC do B / PDT / PMN / PRB / PRP / PRTB / PSDC / PSL / PV",
+"leg": 620,
+"nom": 21200,
+"pers": [
+16550,
+2733
+],
+"s": 1,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "230000000025",
+"komp": "PHS / PP / PSB / PSC / PT / PTB / PTC",
+"leg": 717,
+"nom": 15075,
+"pers": [
+8357
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "230000000031",
+"komp": "PC do B / PDT / PMN / PRB / PRP / PRTB / PSDC / PSL / PV",
+"leg": 992,
+"nom": 2329,
+"pers": [],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "230000000025",
+"komp": "PHS / PP / PSB / PSC / PT / PTB / PTC",
+"leg": 1546,
+"nom": 6573,
+"pers": [
+6503
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "230000000025",
+"komp": "PHS / PP / PSB / PSC / PT / PTB / PTC",
+"leg": 179,
+"nom": 6509,
+"pers": [],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "230000000009",
+"komp": "DEM / PMDB / PPS / PR / PSDB / PTN",
+"leg": 2222,
+"nom": 51409,
+"pers": [
+29804,
+15383,
+5611
+],
+"s": 2,
+"sg": "PMDB"
+},
+"17": {
+"fed": "",
+"ko": "230000000031",
+"komp": "PC do B / PDT / PMN / PRB / PRP / PRTB / PSDC / PSL / PV",
+"leg": 275,
+"nom": 8213,
+"pers": [
+5204
+],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "230000000009",
+"komp": "DEM / PMDB / PPS / PR / PSDB / PTN",
+"leg": 89,
+"nom": 568,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "230000000025",
+"komp": "PHS / PP / PSB / PSC / PT / PTB / PTC",
+"leg": 228,
+"nom": 8140,
+"pers": [
+7701
+],
+"s": 0,
+"sg": "PSC"
+},
+"22": {
+"fed": "",
+"ko": "230000000009",
+"komp": "DEM / PMDB / PPS / PR / PSDB / PTN",
+"leg": 617,
+"nom": 18806,
+"pers": [
+12170,
+6625
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "230000000009",
+"komp": "DEM / PMDB / PPS / PR / PSDB / PTN",
+"leg": 284,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "230000000009",
+"komp": "DEM / PMDB / PPS / PR / PSDB / PTN",
+"leg": 405,
+"nom": 26498,
+"pers": [
+19145,
+7116
+],
+"s": 1,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "230000000031",
+"komp": "PC do B / PDT / PMN / PRB / PRP / PRTB / PSDC / PSL / PV",
+"leg": 56,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "230000000031",
+"komp": "PC do B / PDT / PMN / PRB / PRP / PRTB / PSDC / PSL / PV",
+"leg": 208,
+"nom": 4053,
+"pers": [
+2617
+],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "230000000010",
+"komp": "PHS",
+"leg": 303,
+"nom": 918,
+"pers": [
+425,
+266,
+139
+],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "230000000031",
+"komp": "PC do B / PDT / PMN / PRB / PRP / PRTB / PSDC / PSL / PV",
+"leg": 78,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "230000000025",
+"komp": "PHS / PP / PSB / PSC / PT / PTB / PTC",
+"leg": 50,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "230000000025",
+"komp": "PHS / PP / PSB / PSC / PT / PTB / PTC",
+"leg": 180,
+"nom": 8128,
+"pers": [
+8128
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "230000000031",
+"komp": "PC do B / PDT / PMN / PRB / PRP / PRTB / PSDC / PSL / PV",
+"leg": 339,
+"nom": 2463,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "230000000031",
+"komp": "PC do B / PDT / PMN / PRB / PRP / PRTB / PSDC / PSL / PV",
+"leg": 217,
+"nom": 6031,
+"pers": [
+5903
+],
+"s": 1,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "230000000009",
+"komp": "DEM / PMDB / PPS / PR / PSDB / PTN",
+"leg": 2406,
+"nom": 22391,
+"pers": [
+10111,
+9994
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "230000000015",
+"komp": "PSOL",
+"leg": 70,
+"nom": 579,
+"pers": [
+579
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "230000000031",
+"komp": "PC do B / PDT / PMN / PRB / PRP / PRTB / PSDC / PSL / PV",
+"leg": 82,
+"nom": 650,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+}
+},
+"ugyldige": 6745,
+"vagas": 8,
+"vo": 233616
+},
+"RS": {
+"blanke": 524822,
+"el": 8107550,
+"gyldige": 5715284,
+"partier": {
+"10": {
+"fed": "",
+"ko": "210000000031",
+"komp": "PHS / PP / PPS / PRB / PSC / PSDB / PSL / PT do B",
+"leg": 4477,
+"nom": 64732,
+"pers": [
+64732
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "210000000031",
+"komp": "PHS / PP / PPS / PRB / PSC / PSDB / PSL / PT do B",
+"leg": 49541,
+"nom": 769811,
+"pers": [
+180403,
+125051,
+110788,
+104175,
+98419,
+85094
+],
+"s": 6,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "210000000020",
+"komp": "PDT / PTN",
+"leg": 22114,
+"nom": 496807,
+"pers": [
+111373,
+92116,
+76818,
+71607,
+43525,
+36411,
+18586
+],
+"s": 3,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "210000000014",
+"komp": "PT",
+"leg": 167102,
+"nom": 1366521,
+"pers": [
+153072,
+143128,
+131510,
+122134,
+120707,
+100553,
+100082,
+90096,
+87103,
+77302,
+73463,
+55356,
+49413
+],
+"s": 8,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "210000000025",
+"komp": "DEM / PTB",
+"leg": 15352,
+"nom": 572863,
+"pers": [
+173787,
+97752,
+85832,
+66701,
+59379
+],
+"s": 3,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "210000000017",
+"komp": "PMDB / PSDC",
+"leg": 52600,
+"nom": 724721,
+"pers": [
+130669,
+112214,
+109775,
+81071,
+80185,
+54081,
+35658,
+31685
+],
+"s": 4,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "210000000032",
+"komp": "PSTU",
+"leg": 2878,
+"nom": 5701,
+"pers": [
+2940,
+2014,
+747
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "210000000031",
+"komp": "PHS / PP / PPS / PRB / PSC / PSDB / PSL / PT do B",
+"leg": 1178,
+"nom": 381,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "210000000020",
+"komp": "PDT / PTN",
+"leg": 648,
+"nom": 98,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "210000000031",
+"komp": "PHS / PP / PPS / PRB / PSC / PSDB / PSL / PT do B",
+"leg": 1614,
+"nom": 65881,
+"pers": [
+48791
+],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "210000000034",
+"komp": "PCB",
+"leg": 1343,
+"nom": 614,
+"pers": [
+614
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "210000000003",
+"komp": "PC do B / PR / PSB",
+"leg": 2016,
+"nom": 17559,
+"pers": [],
+"s": 0,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "210000000031",
+"komp": "PHS / PP / PPS / PRB / PSC / PSDB / PSL / PT do B",
+"leg": 3698,
+"nom": 35311,
+"pers": [],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "210000000025",
+"komp": "DEM / PTB",
+"leg": 4098,
+"nom": 214729,
+"pers": [
+84696,
+48317,
+48294
+],
+"s": 1,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "210000000017",
+"komp": "PMDB / PSDC",
+"leg": 341,
+"nom": 668,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"31": {
+"fed": "",
+"ko": "210000000031",
+"komp": "PHS / PP / PPS / PRB / PSC / PSDB / PSL / PT do B",
+"leg": 1376,
+"nom": 648,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "210000000007",
+"komp": "PMN",
+"leg": 1268,
+"nom": 2739,
+"pers": [
+559,
+472,
+415
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "210000000021",
+"komp": "PTC",
+"leg": 816,
+"nom": 1790,
+"pers": [
+459,
+451,
+400
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "210000000003",
+"komp": "PC do B / PR / PSB",
+"leg": 3870,
+"nom": 340465,
+"pers": [
+200476,
+41401,
+28236,
+17802,
+14941,
+8570
+],
+"s": 3,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "210000000030",
+"komp": "PV",
+"leg": 42503,
+"nom": 34229,
+"pers": [
+3383,
+3154,
+2747
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "210000000062",
+"komp": "PRP",
+"leg": 2493,
+"nom": 7319,
+"pers": [
+7319
+],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "210000000031",
+"komp": "PHS / PP / PPS / PRB / PSC / PSDB / PSL / PT do B",
+"leg": 50226,
+"nom": 267792,
+"pers": [
+92394,
+77561,
+46448,
+33634
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "210000000001",
+"komp": "PSOL",
+"leg": 7491,
+"nom": 172087,
+"pers": [
+129501,
+21436,
+3191
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "210000000003",
+"komp": "PC do B / PR / PSB",
+"leg": 10653,
+"nom": 550991,
+"pers": [
+482590,
+47141,
+11531
+],
+"s": 2,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "210000000031",
+"komp": "PHS / PP / PPS / PRB / PSC / PSDB / PSL / PT do B",
+"leg": 355,
+"nom": 827,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 212745,
+"vagas": 31,
+"vo": 6902902
+},
+"SC": {
+"blanke": 282998,
+"el": 4536718,
+"gyldige": 3222372,
+"partier": {
+"10": {
+"fed": "",
+"ko": "240000000029",
+"komp": "PC do B / PHS / PR / PRB / PRTB / PSB / PSDC / PT",
+"leg": 2224,
+"nom": 35556,
+"pers": [
+35556
+],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "240000000004",
+"komp": "PDT / PP / PT do B",
+"leg": 25919,
+"nom": 451867,
+"pers": [
+166524,
+133181,
+103965,
+34631
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "240000000004",
+"komp": "PDT / PP / PT do B",
+"leg": 6553,
+"nom": 90915,
+"pers": [
+39076
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "240000000029",
+"komp": "PC do B / PHS / PR / PRB / PRTB / PSB / PSDC / PT",
+"leg": 55770,
+"nom": 556307,
+"pers": [
+117618,
+114985,
+84210,
+65545,
+46062,
+30442
+],
+"s": 4,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "240000000001",
+"komp": "PTB",
+"leg": 2091,
+"nom": 63885,
+"pers": [
+8520,
+6585,
+6085
+],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "240000000022",
+"komp": "DEM / PMDB / PPS / PRP / PSC / PSDB / PSL / PTC",
+"leg": 51071,
+"nom": 816460,
+"pers": [
+186733,
+110170,
+99613,
+93455,
+87219,
+86725,
+68921
+],
+"s": 5,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "240000000006",
+"komp": "PSTU",
+"leg": 1720,
+"nom": 2498,
+"pers": [
+1674,
+647,
+177
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "240000000022",
+"komp": "DEM / PMDB / PPS / PRP / PSC / PSDB / PSL / PTC",
+"leg": 606,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"20": {
+"fed": "",
+"ko": "240000000022",
+"komp": "DEM / PMDB / PPS / PRP / PSC / PSDB / PSL / PTC",
+"leg": 630,
+"nom": 13044,
+"pers": [],
+"s": 0,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "240000000008",
+"komp": "PCB",
+"leg": 790,
+"nom": 379,
+"pers": [
+379
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "240000000029",
+"komp": "PC do B / PHS / PR / PRB / PRTB / PSB / PSDC / PT",
+"leg": 5128,
+"nom": 43207,
+"pers": [
+43207
+],
+"s": 0,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "240000000022",
+"komp": "DEM / PMDB / PPS / PRP / PSC / PSDB / PSL / PTC",
+"leg": 3783,
+"nom": 83112,
+"pers": [
+81026
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "240000000022",
+"komp": "DEM / PMDB / PPS / PRP / PSC / PSDB / PSL / PTC",
+"leg": 20509,
+"nom": 570101,
+"pers": [
+143976,
+134558,
+90691,
+59672,
+57386
+],
+"s": 3,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "240000000029",
+"komp": "PC do B / PHS / PR / PRB / PRTB / PSB / PSDC / PT",
+"leg": 465,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "240000000029",
+"komp": "PC do B / PHS / PR / PRB / PRTB / PSB / PSDC / PT",
+"leg": 368,
+"nom": 631,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "240000000029",
+"komp": "PC do B / PHS / PR / PRB / PRTB / PSB / PSDC / PT",
+"leg": 484,
+"nom": 1086,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "240000000009",
+"komp": "PMN",
+"leg": 582,
+"nom": 1331,
+"pers": [
+764,
+567
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "240000000022",
+"komp": "DEM / PMDB / PPS / PRP / PSC / PSDB / PSL / PTC",
+"leg": 328,
+"nom": 2275,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "240000000029",
+"komp": "PC do B / PHS / PR / PRB / PRTB / PSB / PSDC / PT",
+"leg": 1659,
+"nom": 20429,
+"pers": [],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "240000000031",
+"komp": "PV",
+"leg": 21427,
+"nom": 23488,
+"pers": [
+5997,
+3522,
+2406
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "240000000022",
+"komp": "DEM / PMDB / PPS / PRP / PSC / PSDB / PSL / PTC",
+"leg": 1054,
+"nom": 2659,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "240000000022",
+"komp": "DEM / PMDB / PPS / PRP / PSC / PSDB / PSL / PTC",
+"leg": 37941,
+"nom": 385038,
+"pers": [
+119757,
+100839,
+59060
+],
+"s": 2,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "240000000007",
+"komp": "PSOL",
+"leg": 3560,
+"nom": 3190,
+"pers": [
+1675,
+1127,
+388
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "240000000029",
+"komp": "PC do B / PHS / PR / PRB / PRTB / PSB / PSDC / PT",
+"leg": 3782,
+"nom": 54914,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "240000000004",
+"komp": "PDT / PP / PT do B",
+"leg": 260,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 145990,
+"vagas": 16,
+"vo": 3900064
+},
+"SE": {
+"blanke": 91302,
+"el": 1425334,
+"gyldige": 928179,
+"partier": {
+"10": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 1897,
+"nom": 61598,
+"pers": [
+61598
+],
+"s": 1,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "260000000022",
+"komp": "DEM / PHS / PMN / PP / PPS / PTN",
+"leg": 1876,
+"nom": 4635,
+"pers": [],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 4934,
+"nom": 62386,
+"pers": [
+55150,
+5587
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 15322,
+"nom": 221538,
+"pers": [
+116417,
+58782,
+46339
+],
+"s": 2,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "260000000009",
+"komp": "PRP / PT do B / PTB",
+"leg": 699,
+"nom": 3365,
+"pers": [
+3365
+],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 3626,
+"nom": 136318,
+"pers": [
+75082,
+56208
+],
+"s": 1,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "260000000003",
+"komp": "PSTU",
+"leg": 703,
+"nom": 4078,
+"pers": [
+4078
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 1452,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "260000000022",
+"komp": "DEM / PHS / PMN / PP / PPS / PTN",
+"leg": 184,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 14584,
+"nom": 95136,
+"pers": [
+83641,
+11495
+],
+"s": 1,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "260000000008",
+"komp": "PCB",
+"leg": 794,
+"nom": 1475,
+"pers": [
+1009,
+466
+],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 1939,
+"nom": 79514,
+"pers": [
+79514
+],
+"s": 1,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "260000000022",
+"komp": "DEM / PHS / PMN / PP / PPS / PTN",
+"leg": 2473,
+"nom": 23608,
+"pers": [
+13304,
+7571
+],
+"s": 0,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "260000000022",
+"komp": "DEM / PHS / PMN / PP / PPS / PTN",
+"leg": 14050,
+"nom": 110591,
+"pers": [
+89641,
+6872
+],
+"s": 1,
+"sg": "DEM"
+},
+"28": {
+"fed": "",
+"ko": "260000000004",
+"komp": "PRTB",
+"leg": 684,
+"nom": 994,
+"pers": [
+553,
+441
+],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "260000000022",
+"komp": "DEM / PHS / PMN / PP / PPS / PTN",
+"leg": 539,
+"nom": 1102,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "260000000022",
+"komp": "DEM / PHS / PMN / PP / PPS / PTN",
+"leg": 456,
+"nom": 2625,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 1097,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 12139,
+"nom": 95680,
+"pers": [
+95680
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "260000000010",
+"komp": "PSDB / PV",
+"leg": 3098,
+"nom": 12743,
+"pers": [
+5366,
+2728,
+1218
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "260000000009",
+"komp": "PRP / PT do B / PTB",
+"leg": 1160,
+"nom": 609,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "260000000010",
+"komp": "PSDB / PV",
+"leg": 13836,
+"nom": 1199,
+"pers": [],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "260000000001",
+"komp": "PSOL",
+"leg": 858,
+"nom": 847,
+"pers": [
+847
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "260000000013",
+"komp": "PC do B / PDT / PMDB / PR / PRB / PSB / PSC / PSL / PT / PTC",
+"leg": 741,
+"nom": 5322,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "260000000009",
+"komp": "PRP / PT do B / PTB",
+"leg": 1169,
+"nom": 2816,
+"pers": [
+1816,
+1000
+],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 65078,
+"vagas": 8,
+"vo": 1184869
+},
+"SP": {
+"blanke": 1843840,
+"el": 30289723,
+"gyldige": 19370010,
+"partier": {
+"10": {
+"fed": "",
+"ko": "250000000033",
+"komp": "PC do B / PR / PRB / PT / PT do B",
+"leg": 7051,
+"nom": 274320,
+"pers": [
+162667,
+95971
+],
+"s": 2,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "250000000046",
+"komp": "PP",
+"leg": 42428,
+"nom": 1362615,
+"pers": [
+497203,
+160813,
+78317,
+65397,
+62225,
+56277,
+52740,
+46165
+],
+"s": 4,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "250000000024",
+"komp": "PDT",
+"leg": 30677,
+"nom": 852431,
+"pers": [
+267208,
+70486,
+42743,
+40238,
+40031,
+39241,
+37568
+],
+"s": 3,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "250000000033",
+"komp": "PC do B / PR / PRB / PT / PT do B",
+"leg": 909448,
+"nom": 3325251,
+"pers": [
+255497,
+250467,
+216403,
+207465,
+160242,
+149525,
+144529,
+141068,
+140525,
+139691,
+134479,
+134190,
+131685,
+127952,
+110207,
+93314,
+92362,
+76191,
+73517,
+64938,
+63796,
+56108,
+42577,
+36899
+],
+"s": 15,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "250000000058",
+"komp": "PTB",
+"leg": 41012,
+"nom": 635314,
+"pers": [
+192336,
+117634,
+46154,
+29265,
+25849
+],
+"s": 2,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "250000000001",
+"komp": "PMDB",
+"leg": 31592,
+"nom": 429061,
+"pers": [
+100195,
+87615,
+81483,
+40302
+],
+"s": 1,
+"sg": "PMDB"
+},
+"16": {
+"fed": "",
+"ko": "250000000049",
+"komp": "PSTU",
+"leg": 12405,
+"nom": 10631,
+"pers": [
+6709,
+2920,
+586
+],
+"s": 0,
+"sg": "PSTU"
+},
+"17": {
+"fed": "",
+"ko": "250000000054",
+"komp": "PSB / PSL",
+"leg": 6035,
+"nom": 48651,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "250000000045",
+"komp": "PTN",
+"leg": 3591,
+"nom": 50383,
+"pers": [
+9964,
+4983,
+2951
+],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "250000000035",
+"komp": "PHS / PSC",
+"leg": 6445,
+"nom": 621944,
+"pers": [
+211855,
+98842,
+80172,
+40321,
+34469
+],
+"s": 2,
+"sg": "PSC"
+},
+"21": {
+"fed": "",
+"ko": "250000000060",
+"komp": "PCB",
+"leg": 7773,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCB"
+},
+"22": {
+"fed": "",
+"ko": "250000000033",
+"komp": "PC do B / PR / PRB / PT / PT do B",
+"leg": 31455,
+"nom": 1896647,
+"pers": [
+1353820,
+174826,
+161083,
+131654
+],
+"s": 4,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "250000000022",
+"komp": "DEM / PPS / PSDB",
+"leg": 19591,
+"nom": 706208,
+"pers": [
+140641,
+139636,
+121471
+],
+"s": 3,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "250000000022",
+"komp": "DEM / PPS / PSDB",
+"leg": 27267,
+"nom": 1484912,
+"pers": [
+226073,
+164650,
+124608,
+113156,
+112950,
+112852,
+107464,
+104400
+],
+"s": 6,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "250000000052",
+"komp": "PRP / PRTB / PSDC",
+"leg": 1499,
+"nom": 10155,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "250000000052",
+"komp": "PRP / PRTB / PSDC",
+"leg": 1980,
+"nom": 4127,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"29": {
+"fed": "",
+"ko": "250000000057",
+"komp": "PCO",
+"leg": 3363,
+"nom": 745,
+"pers": [
+745
+],
+"s": 0,
+"sg": "PCO"
+},
+"31": {
+"fed": "",
+"ko": "250000000035",
+"komp": "PHS / PSC",
+"leg": 3044,
+"nom": 40709,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "250000000050",
+"komp": "PMN",
+"leg": 4146,
+"nom": 136102,
+"pers": [
+25888,
+23984,
+17978
+],
+"s": 0,
+"sg": "PMN"
+},
+"36": {
+"fed": "",
+"ko": "250000000056",
+"komp": "PTC",
+"leg": 3508,
+"nom": 122496,
+"pers": [
+38118,
+9071,
+8585
+],
+"s": 0,
+"sg": "PTC"
+},
+"40": {
+"fed": "",
+"ko": "250000000054",
+"komp": "PSB / PSL",
+"leg": 23109,
+"nom": 2080105,
+"pers": [
+560022,
+214114,
+213024,
+172005,
+162144,
+116317,
+71637,
+63255,
+62399,
+55571,
+49216,
+45862
+],
+"s": 7,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "250000000053",
+"komp": "PV",
+"leg": 438831,
+"nom": 1277761,
+"pers": [
+98702,
+87347,
+78301,
+70611,
+60180,
+59209,
+55700,
+47923,
+45533
+],
+"s": 5,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "250000000052",
+"komp": "PRP / PRTB / PSDC",
+"leg": 6057,
+"nom": 56782,
+"pers": [
+32712,
+7729,
+3629
+],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "250000000022",
+"komp": "DEM / PPS / PSDB",
+"leg": 847239,
+"nom": 3322357,
+"pers": [
+270661,
+218789,
+184403,
+170957,
+170777,
+160138,
+145585,
+139727,
+134884,
+129620,
+124737,
+113823,
+113333,
+111531,
+107035,
+105085,
+104433,
+103373,
+96897,
+95089,
+93243
+],
+"s": 13,
+"sg": "PSDB"
+},
+"50": {
+"fed": "",
+"ko": "250000000051",
+"komp": "PSOL",
+"leg": 60644,
+"nom": 258503,
+"pers": [
+189014,
+6737,
+5787,
+5288
+],
+"s": 1,
+"sg": "PSOL"
+},
+"65": {
+"fed": "",
+"ko": "250000000033",
+"komp": "PC do B / PR / PRB / PT / PT do B",
+"leg": 101267,
+"nom": 344820,
+"pers": [
+132109,
+94906,
+60156
+],
+"s": 2,
+"sg": "PC do B"
+},
+"70": {
+"fed": "",
+"ko": "250000000033",
+"komp": "PC do B / PR / PRB / PT / PT do B",
+"leg": 2167,
+"nom": 16980,
+"pers": [],
+"s": 0,
+"sg": "PT do B"
+}
+},
+"ugyldige": 1422793,
+"vagas": 70,
+"vo": 25310267
+},
+"TO": {
+"blanke": 23886,
+"el": 947906,
+"gyldige": 663478,
+"partier": {
+"10": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 541,
+"nom": 7828,
+"pers": [],
+"s": 0,
+"sg": "PRB"
+},
+"11": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 3002,
+"nom": 41888,
+"pers": [
+41888
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 3635,
+"nom": 47542,
+"pers": [
+47542
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 9599,
+"nom": 50731,
+"pers": [
+25231
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 1240,
+"nom": 4953,
+"pers": [],
+"s": 0,
+"sg": "PTB"
+},
+"15": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 13578,
+"nom": 147001,
+"pers": [
+69372,
+33464,
+28227,
+15938
+],
+"s": 1,
+"sg": "PMDB"
+},
+"17": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 373,
+"nom": 265,
+"pers": [],
+"s": 0,
+"sg": "PSL"
+},
+"19": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 89,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PTN"
+},
+"20": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 529,
+"nom": 10806,
+"pers": [],
+"s": 0,
+"sg": "PSC"
+},
+"22": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 13300,
+"nom": 125005,
+"pers": [
+35980,
+32497,
+29283,
+26108
+],
+"s": 0,
+"sg": "PR"
+},
+"23": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 2483,
+"nom": 50460,
+"pers": [
+39827
+],
+"s": 1,
+"sg": "PPS"
+},
+"25": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 3314,
+"nom": 78836,
+"pers": [
+39301,
+38233
+],
+"s": 2,
+"sg": "DEM"
+},
+"27": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 101,
+"nom": 638,
+"pers": [],
+"s": 0,
+"sg": "PSDC"
+},
+"28": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 303,
+"nom": 2555,
+"pers": [],
+"s": 0,
+"sg": "PRTB"
+},
+"31": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 236,
+"nom": 977,
+"pers": [],
+"s": 0,
+"sg": "PHS"
+},
+"33": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 342,
+"nom": 1025,
+"pers": [],
+"s": 0,
+"sg": "PMN"
+},
+"40": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 1226,
+"nom": 39658,
+"pers": [
+39658
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 998,
+"nom": 304,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 903,
+"nom": 2825,
+"pers": [],
+"s": 0,
+"sg": "PRP"
+},
+"45": {
+"fed": "",
+"ko": "270000000007",
+"komp": "DEM / PMN / PR / PRB / PRTB / PSC / PSDB / PTB / PTN / PV",
+"leg": 8408,
+"nom": 49709,
+"pers": [
+49455
+],
+"s": 1,
+"sg": "PSDB"
+},
+"65": {
+"fed": "",
+"ko": "270000000001",
+"komp": "PC do B / PDT / PHS / PMDB / PP / PPS / PRP / PSB / PSDC / PSL / PT",
+"leg": 371,
+"nom": 472,
+"pers": [],
+"s": 0,
+"sg": "PC do B"
+}
+},
+"ugyldige": 20709,
+"vagas": 8,
+"vo": 772644
+}
+},
+"president": {
+"1": {
+"AC": {
+"13": 82733,
+"16": 115,
+"21": 61,
+"27": 338,
+"28": 171,
+"29": 17,
+"43": 81102,
+"45": 180252,
+"50": 1032
+},
+"AL": {
+"13": 709844,
+"16": 887,
+"21": 857,
+"27": 835,
+"28": 1825,
+"29": 123,
+"43": 160380,
+"45": 508232,
+"50": 11096
+},
+"AM": {
+"13": 991128,
+"16": 1035,
+"21": 506,
+"27": 1357,
+"28": 687,
+"29": 68,
+"43": 392170,
+"45": 129190,
+"50": 9033
+},
+"AP": {
+"13": 161443,
+"16": 689,
+"21": 282,
+"27": 451,
+"28": 412,
+"29": 28,
+"43": 101243,
+"45": 72774,
+"50": 3418
+},
+"BA": {
+"13": 4188099,
+"16": 3658,
+"21": 3016,
+"27": 3415,
+"28": 2644,
+"29": 639,
+"43": 1052674,
+"45": 1403153,
+"50": 30603
+},
+"CE": {
+"13": 2783451,
+"16": 3287,
+"21": 1632,
+"27": 3792,
+"28": 1736,
+"29": 298,
+"43": 686770,
+"45": 686891,
+"50": 30654
+},
+"DF": {
+"13": 462441,
+"16": 1033,
+"21": 430,
+"27": 2218,
+"28": 1123,
+"29": 365,
+"43": 611362,
+"45": 354070,
+"50": 24017
+},
+"ES": {
+"13": 717417,
+"16": 917,
+"21": 473,
+"27": 2354,
+"28": 1343,
+"29": 315,
+"43": 505734,
+"45": 682590,
+"50": 14748
+},
+"GO": {
+"13": 1301985,
+"16": 1659,
+"21": 1418,
+"27": 2632,
+"28": 1894,
+"29": 271,
+"43": 529694,
+"45": 1217203,
+"50": 26037
+},
+"MA": {
+"13": 2079650,
+"16": 3183,
+"21": 1468,
+"27": 2089,
+"28": 1077,
+"29": 151,
+"43": 400048,
+"45": 444145,
+"50": 11968
+},
+"MG": {
+"13": 5067399,
+"16": 9196,
+"21": 3921,
+"27": 9706,
+"28": 6342,
+"29": 1868,
+"43": 2291502,
+"45": 3317872,
+"50": 77782
+},
+"MS": {
+"13": 518877,
+"16": 715,
+"21": 390,
+"27": 805,
+"28": 688,
+"29": 108,
+"43": 219812,
+"45": 551296,
+"50": 9158
+},
+"MT": {
+"13": 659771,
+"16": 555,
+"21": 475,
+"27": 912,
+"28": 510,
+"29": 118,
+"43": 184339,
+"45": 678614,
+"50": 11299
+},
+"PA": {
+"13": 1699799,
+"16": 4489,
+"21": 736,
+"27": 1870,
+"28": 1163,
+"29": 180,
+"43": 474841,
+"45": 1336887,
+"50": 26619
+},
+"PB": {
+"13": 1031185,
+"16": 1023,
+"21": 1052,
+"27": 1490,
+"28": 717,
+"29": 280,
+"43": 341916,
+"45": 551053,
+"50": 9270
+},
+"PE": {
+"13": 2748751,
+"16": 2540,
+"21": 1474,
+"27": 2648,
+"28": 1814,
+"29": 266,
+"43": 903655,
+"45": 773374,
+"50": 17410
+},
+"PI": {
+"13": 1088205,
+"16": 1225,
+"21": 705,
+"27": 1222,
+"28": 606,
+"29": 131,
+"43": 185107,
+"45": 339445,
+"50": 5395
+},
+"PR": {
+"13": 2311239,
+"16": 3929,
+"21": 2302,
+"27": 4638,
+"28": 3914,
+"29": 461,
+"43": 944402,
+"45": 2607664,
+"50": 56452
+},
+"RJ": {
+"13": 3739632,
+"16": 14654,
+"21": 5158,
+"27": 18058,
+"28": 7053,
+"29": 1442,
+"43": 2693130,
+"45": 1925166,
+"50": 140782
+},
+"RN": {
+"13": 846416,
+"16": 1407,
+"21": 836,
+"27": 1595,
+"28": 697,
+"29": 200,
+"43": 313360,
+"45": 460107,
+"50": 10545
+},
+"RO": {
+"13": 321712,
+"16": 448,
+"21": 285,
+"27": 1198,
+"28": 509,
+"29": 96,
+"43": 100317,
+"45": 358435,
+"50": 6664
+},
+"RR": {
+"13": 63927,
+"16": 147,
+"21": 48,
+"27": 423,
+"28": 261,
+"29": 47,
+"43": 41784,
+"45": 113601,
+"50": 2383
+},
+"RS": {
+"13": 3007263,
+"16": 4821,
+"21": 1893,
+"27": 5444,
+"28": 3497,
+"29": 778,
+"43": 725580,
+"45": 2600389,
+"50": 56096
+},
+"SC": {
+"13": 1402566,
+"16": 3248,
+"21": 1132,
+"27": 3414,
+"28": 2431,
+"29": 550,
+"43": 507017,
+"45": 1658161,
+"50": 44610
+},
+"SE": {
+"13": 506802,
+"16": 1296,
+"21": 736,
+"27": 867,
+"28": 731,
+"29": 135,
+"43": 141033,
+"45": 404584,
+"50": 7070
+},
+"SP": {
+"13": 8740949,
+"16": 17584,
+"21": 7324,
+"27": 14684,
+"28": 13573,
+"29": 3134,
+"43": 4865828,
+"45": 9524050,
+"50": 239173
+},
+"TO": {
+"13": 362383,
+"16": 257,
+"21": 248,
+"27": 496,
+"28": 315,
+"29": 66,
+"43": 146151,
+"45": 198979,
+"50": 1969
+},
+"VT": {
+"13": 25331,
+"16": 71,
+"21": 25,
+"27": 42,
+"28": 27,
+"29": 3,
+"43": 18186,
+"45": 20173,
+"50": 840
+},
+"ZZ": {
+"13": 31036,
+"16": 541,
+"21": 253,
+"27": 357,
+"28": 200,
+"29": 68,
+"43": 17222,
+"45": 33933,
+"50": 693
+}
+},
+"2": {
+"AC": {
+"13": 96969,
+"45": 222766
+},
+"AL": {
+"13": 737236,
+"45": 637368
+},
+"AM": {
+"13": 1141607,
+"45": 275333
+},
+"AP": {
+"13": 198644,
+"45": 118360
+},
+"BA": {
+"13": 4737079,
+"45": 1948584
+},
+"CE": {
+"13": 3288570,
+"45": 962729
+},
+"DF": {
+"13": 708674,
+"45": 633299
+},
+"ES": {
+"13": 924046,
+"45": 955423
+},
+"GO": {
+"13": 1446178,
+"45": 1490368
+},
+"MA": {
+"13": 2294146,
+"45": 606449
+},
+"MG": {
+"13": 6220125,
+"45": 4422294
+},
+"MS": {
+"13": 555283,
+"45": 682305
+},
+"MT": {
+"13": 729747,
+"45": 762905
+},
+"PA": {
+"13": 1791443,
+"45": 1576154
+},
+"PB": {
+"13": 1229391,
+"45": 767919
+},
+"PE": {
+"13": 3457953,
+"45": 1113235
+},
+"PI": {
+"13": 1112380,
+"45": 477092
+},
+"PR": {
+"13": 2593086,
+"45": 3226216
+},
+"RJ": {
+"13": 4934077,
+"45": 3223891
+},
+"RN": {
+"13": 979772,
+"45": 665726
+},
+"RO": {
+"13": 347138,
+"45": 385735
+},
+"RR": {
+"13": 71280,
+"45": 141896
+},
+"RS": {
+"13": 3117761,
+"45": 3237207
+},
+"SC": {
+"13": 1556226,
+"45": 2030135
+},
+"SE": {
+"13": 568862,
+"45": 493280
+},
+"SP": {
+"13": 10462447,
+"45": 12308483
+},
+"TO": {
+"13": 391279,
+"45": 273306
+},
+"VT": {
+"13": 28018,
+"45": 25017
+},
+"ZZ": {
+"13": 33112,
+"45": 47913
+}
+}
+},
+"presidentsum": {
+"1": {
+"AC": {
+"blanke": 3818,
+"el": 470545,
+"gyldige": 345821,
+"ugyldige": 13931,
+"vo": 363570
+},
+"AL": {
+"blanke": 57821,
+"el": 2033483,
+"gyldige": 1394079,
+"ugyldige": 131944,
+"vo": 1583844
+},
+"AM": {
+"blanke": 21312,
+"el": 2028122,
+"gyldige": 1525174,
+"ugyldige": 75462,
+"vo": 1621948
+},
+"AP": {
+"blanke": 3630,
+"el": 420331,
+"gyldige": 340740,
+"ugyldige": 13422,
+"vo": 357792
+},
+"BA": {
+"blanke": 221801,
+"el": 9544368,
+"gyldige": 6687901,
+"ugyldige": 577033,
+"vo": 7486735
+},
+"CE": {
+"blanke": 140365,
+"el": 5878066,
+"gyldige": 4198511,
+"ugyldige": 360559,
+"vo": 4699435
+},
+"DF": {
+"blanke": 33674,
+"el": 1833942,
+"gyldige": 1457059,
+"ugyldige": 60032,
+"vo": 1550765
+},
+"ES": {
+"blanke": 62569,
+"el": 2521991,
+"gyldige": 1925891,
+"ugyldige": 94585,
+"vo": 2083045
+},
+"GO": {
+"blanke": 84858,
+"el": 4058912,
+"gyldige": 3082793,
+"ugyldige": 161985,
+"vo": 3329636
+},
+"MA": {
+"blanke": 67827,
+"el": 4320748,
+"gyldige": 2943779,
+"ugyldige": 273494,
+"vo": 3285100
+},
+"MG": {
+"blanke": 418468,
+"el": 14513934,
+"gyldige": 10785588,
+"ugyldige": 634386,
+"vo": 11838442
+},
+"MS": {
+"blanke": 26786,
+"el": 1700912,
+"gyldige": 1301849,
+"ugyldige": 63829,
+"vo": 1392464
+},
+"MT": {
+"blanke": 32728,
+"el": 2094032,
+"gyldige": 1536593,
+"ugyldige": 85891,
+"vo": 1655212
+},
+"PA": {
+"blanke": 66727,
+"el": 4763456,
+"gyldige": 3546584,
+"ugyldige": 141361,
+"vo": 3754672
+},
+"PB": {
+"blanke": 80528,
+"el": 2738313,
+"gyldige": 1937986,
+"ugyldige": 213747,
+"vo": 2232261
+},
+"PE": {
+"blanke": 204176,
+"el": 6256213,
+"gyldige": 4451932,
+"ugyldige": 385828,
+"vo": 5041936
+},
+"PI": {
+"blanke": 36380,
+"el": 2261862,
+"gyldige": 1622041,
+"ugyldige": 154903,
+"vo": 1813324
+},
+"PR": {
+"blanke": 163486,
+"el": 7597999,
+"gyldige": 5935001,
+"ugyldige": 249136,
+"vo": 6347623
+},
+"RJ": {
+"blanke": 368193,
+"el": 11584083,
+"gyldige": 8545075,
+"ugyldige": 659218,
+"vo": 9572486
+},
+"RN": {
+"blanke": 75552,
+"el": 2245135,
+"gyldige": 1635163,
+"ugyldige": 166966,
+"vo": 1877681
+},
+"RO": {
+"blanke": 16533,
+"el": 1078348,
+"gyldige": 789664,
+"ugyldige": 40154,
+"vo": 846351
+},
+"RR": {
+"blanke": 2725,
+"el": 271596,
+"gyldige": 222621,
+"ugyldige": 8270,
+"vo": 233616
+},
+"RS": {
+"blanke": 266304,
+"el": 8107550,
+"gyldige": 6405761,
+"ugyldige": 230837,
+"vo": 6902902
+},
+"SC": {
+"blanke": 110605,
+"el": 4536718,
+"gyldige": 3623129,
+"ugyldige": 166330,
+"vo": 3900064
+},
+"SE": {
+"blanke": 43054,
+"el": 1425334,
+"gyldige": 1063254,
+"ugyldige": 78561,
+"vo": 1184869
+},
+"SP": {
+"blanke": 856433,
+"el": 30289723,
+"gyldige": 23426299,
+"ugyldige": 1027535,
+"vo": 25310267
+},
+"TO": {
+"blanke": 9951,
+"el": 947906,
+"gyldige": 710864,
+"ugyldige": 51829,
+"vo": 772644
+},
+"VT": {
+"blanke": 443,
+"el": 80419,
+"gyldige": 64698,
+"ugyldige": 945,
+"vo": 66086
+},
+"ZZ": {
+"blanke": 2593,
+"el": 200392,
+"gyldige": 84303,
+"ugyldige": 2081,
+"vo": 88977
+}
+},
+"2": {
+"AC": {
+"blanke": 3563,
+"el": 470560,
+"gyldige": 319735,
+"ugyldige": 12585,
+"vo": 335883
+},
+"AL": {
+"blanke": 32120,
+"el": 2033518,
+"gyldige": 1374604,
+"ugyldige": 89922,
+"vo": 1496646
+},
+"AM": {
+"blanke": 30369,
+"el": 2028239,
+"gyldige": 1416940,
+"ugyldige": 37204,
+"vo": 1484513
+},
+"AP": {
+"blanke": 4443,
+"el": 420349,
+"gyldige": 317004,
+"ugyldige": 17106,
+"vo": 338553
+},
+"BA": {
+"blanke": 146826,
+"el": 9544691,
+"gyldige": 6685663,
+"ugyldige": 342716,
+"vo": 7175205
+},
+"CE": {
+"blanke": 91042,
+"el": 5878192,
+"gyldige": 4251299,
+"ugyldige": 177247,
+"vo": 4519588
+},
+"DF": {
+"blanke": 45821,
+"el": 1834135,
+"gyldige": 1341973,
+"ugyldige": 92195,
+"vo": 1479989
+},
+"ES": {
+"blanke": 52573,
+"el": 2522072,
+"gyldige": 1879469,
+"ugyldige": 62285,
+"vo": 1994327
+},
+"GO": {
+"blanke": 61595,
+"el": 4059028,
+"gyldige": 2936546,
+"ugyldige": 159963,
+"vo": 3158104
+},
+"MA": {
+"blanke": 41114,
+"el": 4320922,
+"gyldige": 2900595,
+"ugyldige": 103364,
+"vo": 3045073
+},
+"MG": {
+"blanke": 297028,
+"el": 14514385,
+"gyldige": 10642419,
+"ugyldige": 529422,
+"vo": 11469141
+},
+"MS": {
+"blanke": 19080,
+"el": 1700979,
+"gyldige": 1237588,
+"ugyldige": 33765,
+"vo": 1290433
+},
+"MT": {
+"blanke": 20082,
+"el": 2094105,
+"gyldige": 1492652,
+"ugyldige": 35725,
+"vo": 1548459
+},
+"PA": {
+"blanke": 40412,
+"el": 4763592,
+"gyldige": 3367597,
+"ugyldige": 79571,
+"vo": 3487580
+},
+"PB": {
+"blanke": 53447,
+"el": 2738389,
+"gyldige": 1997310,
+"ugyldige": 166383,
+"vo": 2217140
+},
+"PE": {
+"blanke": 133692,
+"el": 6256384,
+"gyldige": 4571188,
+"ugyldige": 177561,
+"vo": 4882441
+},
+"PI": {
+"blanke": 26645,
+"el": 2261931,
+"gyldige": 1589472,
+"ugyldige": 128569,
+"vo": 1744686
+},
+"PR": {
+"blanke": 112620,
+"el": 7598134,
+"gyldige": 5819302,
+"ugyldige": 174761,
+"vo": 6106683
+},
+"RJ": {
+"blanke": 313497,
+"el": 11584435,
+"gyldige": 8157968,
+"ugyldige": 676712,
+"vo": 9148177
+},
+"RN": {
+"blanke": 40639,
+"el": 2245194,
+"gyldige": 1645498,
+"ugyldige": 75128,
+"vo": 1761265
+},
+"RO": {
+"blanke": 12997,
+"el": 1078402,
+"gyldige": 732873,
+"ugyldige": 56082,
+"vo": 801952
+},
+"RR": {
+"blanke": 2507,
+"el": 271603,
+"gyldige": 213176,
+"ugyldige": 5996,
+"vo": 221679
+},
+"RS": {
+"blanke": 148409,
+"el": 8107785,
+"gyldige": 6354968,
+"ugyldige": 168223,
+"vo": 6671600
+},
+"SC": {
+"blanke": 67252,
+"el": 4536829,
+"gyldige": 3586361,
+"ugyldige": 116970,
+"vo": 3770583
+},
+"SE": {
+"blanke": 23787,
+"el": 1425359,
+"gyldige": 1062142,
+"ugyldige": 44462,
+"vo": 1130391
+},
+"SP": {
+"blanke": 618538,
+"el": 30290443,
+"gyldige": 22770930,
+"ugyldige": 1099361,
+"vo": 24488829
+},
+"TO": {
+"blanke": 9455,
+"el": 947928,
+"gyldige": 664585,
+"ugyldige": 22523,
+"vo": 696563
+},
+"VT": {
+"blanke": 731,
+"el": 76458,
+"gyldige": 53035,
+"ugyldige": 1374,
+"vo": 55140
+},
+"ZZ": {
+"blanke": 2313,
+"el": 200392,
+"gyldige": 81025,
+"ugyldige": 2253,
+"vo": 85591
+}
+}
+},
+"sigla": {
+"13": "PT",
+"16": "PSTU",
+"21": "PCB",
+"27": "PSDC",
+"28": "PRTB",
+"29": "PCO",
+"43": "PV",
+"45": "PSDB",
+"50": "PSOL"
+}
+}

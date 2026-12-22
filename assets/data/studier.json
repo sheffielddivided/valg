@@ -323,6 +323,42 @@
         "Presidentvalg",
         "Militærkupp"
       ]
+    },
+    {
+      "id": "152",
+      "navn": "Chile",
+      "url": "land/chile/",
+      "periode": "1925–2025",
+      "ingress": "Diktaturet etterlot en valgordning med to seter i hver krets. Den ga to blokker nesten alle setene i sju valg. Studien beskriver regimene, presidentvalgene siden 1925 og hva som skjedde da Chile fikk forholdsvalg i 2017.",
+      "tags": [
+        "Tomannskretser",
+        "Presidentvalg",
+        "Militærkupp"
+      ]
+    },
+    {
+      "id": "076",
+      "navn": "Brasil",
+      "url": "land/brasil/",
+      "periode": "1945–2026",
+      "ingress": "Opptil 30 partier i samme kammer, åpne lister og delstater med fra 8 til 70 seter. Studien beskriver kuppene og militærdiktaturet, presidentvalgene siden 1945 og hva koalisjonene betydde for setene i Deputertkammeret.",
+      "tags": [
+        "Åpne lister",
+        "Presidentvalg",
+        "Militærdiktatur"
+      ]
+    },
+    {
+      "id": "170",
+      "navn": "Colombia",
+      "url": "land/colombia/",
+      "periode": "1914–2026",
+      "ingress": "To partier delte makten i mer enn et halvt århundre, en periode etter skriftlig avtale. Studien beskriver La Violencia og Den nasjonale fronten, presidentvalgene siden 1914 og hvordan reformen i 2003 endret valgene til Representantenes hus.",
+      "tags": [
+        "Forholdsvalg i kretser",
+        "Presidentvalg",
+        "Maktdeling"
+      ]
     }
   ]
 }

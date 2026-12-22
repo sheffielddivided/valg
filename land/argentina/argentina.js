@@ -1,8 +1,8 @@
-// Argentina-studien: valgene til Deputertkammeret 1983–2025. Motoren ligger i assets/js/listevalg.js, regimehistorien og presidentvalgene i historie.js.
+// Argentina-studien: valgene til Deputertkammeret 1983–2025. Motoren ligger i assets/js/listevalg.js, regimehistorien og presidentvalgene i assets/js/regimehistorie.js.
 import { startListevalg } from "../../assets/js/listevalg.js";
 import { simulate } from "./valgsystem.js";
-import { startHistorie } from "./historie.js";
-import { militaeraar } from "./perioder.js";
+import { startHistorie } from "../../assets/js/regimehistorie.js";
+import { PERIODER, KUPP, VILKAAR, militaeraar } from "./perioder.js";
 
 const EKSTRA = {
   1983: "Hele kammeret ble valgt på nytt etter diktaturet.",
@@ -52,4 +52,12 @@ startListevalg({
     ];
   },
 });
-startHistorie().catch((err) => { console.error(err); document.getElementById("regime-chart").innerHTML = '<p class="muted">Klarte ikke å laste dataene.</p>'; });
+startHistorie({
+  PERIODER, KUPP, VILKAAR,
+  fra: 1910,
+  valg: "2023",
+  blank: { fra: 1914, maks: 28, baand: { fra: "1955-09-23", til: "1973-03-11", tekst: "Peronismen forbudt", kort: "Perón forbudt" } },
+  // To dissidentperonister vant provinser i 2003 og trenger hver sin farge.
+  kfarge: (e, c) => (e.id === "2003" && c.k === "rodriguez-saa" ? "#2f8f8b" : null),
+  mangler: (e) => (e.date < "1951" ? { tip: "Nasjonalterritorium uten stemmerett i nasjonale valg", tegn: "uten stemmerett" } : { tip: "Stemte sammen med Buenos Aires by", tegn: "stemte med hovedstaden" }),
+}).catch((err) => { console.error(err); document.getElementById("regime-chart").innerHTML = '<p class="muted">Klarte ikke å laste dataene.</p>'; });

@@ -12,3 +12,5 @@ table.kupp td, table.kupp th { text-align: left; vertical-align: top; white-spac
 #pres-note { margin: 10px 0 14px; max-width: 80ch; }
 #runde-seg { margin-bottom: 12px; }
 @media (max-width: 760px) { .regime-card { grid-template-columns: 1fr; gap: 8px; } }
+
+.pres-map.tomt { aspect-ratio: auto; padding: 24px 0; text-align: center; }

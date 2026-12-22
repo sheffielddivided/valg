@@ -32,6 +32,8 @@
     "tsjekkia": "node bygg_lau_omrader_kart.mjs tsjekkia",
     "hellas": "node bygg_lau_omrader_kart.mjs hellas",
     "argentina": "node bygg_argentina_kart.mjs",
+    "brasil-colombia": "node bygg_brasil_colombia_kart.mjs",
+    "chile": "node bygg_chile_kart.mjs",
     "soramerika": "node bygg_soramerika_kart.mjs"
   },
   "dependencies": {

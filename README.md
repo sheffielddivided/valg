@@ -20,6 +20,9 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/tsjekkia/` | Parlamentsvalg 1990–2025: stemmer og seter for alle lister i 11 valg, tre valgordninger (to skrutinier 1990–1998, d'Hondt i 14 regioner 2002–2017, Imperiali og restmandater fra 2021), sperregrenser for koalisjoner, distriktskart 2002–2025 og simulator (alle valg gjenskapt). |
 | `land/hellas/` | Parlamentsvalg 1974–2023: stemmer og seter for alle lister i 20 valg, forsterket forholdsvalg og bonusseter (40, 50 og glidende 20–50), de to valgene i 2023, kart over valgkretsene i 13 valg, kretsdata 1996–2019 og simulator (setene fra 2007 gjenskapt). |
 | `land/argentina/` | Regimehistorien 1853–2025 med de seks kuppene og de ikke-demokratiske periodene, presidentvalgene 1916–2023 per provins, og valgene til Deputertkammeret 1983–2025: stemmer og seter for alle lister i 24 kretser, kart og simulator (setene gjenskapt i 526 av 527 provinsvalg). |
+| `land/chile/` | Regimehistorien 1833–2025 med kuppene og diktaturet, presidentvalgene 1925–2025 per provins og region, og valgene til Deputertkammeret 1989–2025: de 60 tomannskretsene, reformen i 2015, partiene innenfor paktene, kart over 60 og 28 kretser og simulator (setene gjenskapt i alle 504 kretsvalg). |
+| `land/brasil/` | Regimehistorien 1889–2025 med fem kupp, presidentvalgene 1945–2026 per delstat, og valgene til Deputertkammeret 1998–2026: alle partier i 27 delstater, åpne lister, koalisjoner og føderasjoner, kart og simulator (setene gjenskapt i 215 av 216 delstatsvalg). |
+| `land/colombia/` | Regimehistorien 1886–2025 med La Violencia, militærstyret og Den nasjonale fronten, presidentvalgene 1914–2026 per departement, og valgene til Representantenes hus 2002–2026: alle lister i 34 kretser, reformen i 2003, kart og simulator (setene gjenskapt i 236 av 237 kretsvalg). |
 | `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
 | `land/australia/` | Valg til Representantenes hus 1949–2025: preferansevalg i enmannskretser, førstepreferanser og seter for alle 30 valg, topartipreferert stemme og de fem valgene der taperen dannet regjering, stemmeplikt og valgdeltakelse, kretser avgjort på preferanser og vunnet bakfra, preferanseflyt og hele opptellingen per krets 2004–2025, kretskart 2004–2025, Senatet (STV) mot huset og simulator (flertallsvalg, forholdstall per delstat og i hele landet). |
 | `land/new-zealand/` | Valg til Representantenes hus 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og MMP fra 1996, stemmer og seter for alle 30 valg, hver valgkrets med vinner og flertall, sperregrensen og hale-regelen (ett kretssete), overheng, splittede stemmer, Māori-kretsene, kretskart 2008–2023 og simulator (MMP på FPP-valgene og omvendt). |
@@ -309,6 +312,28 @@ node tests/argentina.test.mjs
 ```
 
 Testen sjekker setesummene, at d'Hondt med 3 % av manntallet gjenskaper setene for alle lister i hver provins (unntatt Buenos Aires-provinsen 1993, der kildens seter ikke stemmer med stemmene), presidentresultatene mot provinssummene, at regimeperiodene henger sammen uten hull, og at kartet dekker alle kretsene.
+
+## Data for Chile, Brasil og Colombia
+
+Studiene følger mønsteret fra Argentina. Regimehistorien og presidentvalgene tegnes av `assets/js/regimehistorie.js`, som de fire studiene deler, og valgene til underhuset av `assets/js/listevalg.js`. Tekstene om regimeperiodene ligger i `land/<land>/perioder.js` og bygger i hovedsak på Wikipedias artikler; inndelingen i tre typer er studiens egen. V-Dems demokratiindekser hentes fra Our World in Data (CC BY).
+
+- **Chile:** kammervalgene 1989–2021 er spanske Wikipedias tabeller per krets (CC BY-SA, etter Servel), og 2025 er Servels egne filer. Kretsgrensene er fra Sebastián Riffos kart over Kongressen, provinsene fra geoBoundaries (ODbL). Kartet er delt i nord, midten og sør, med Santiago forstørret.
+- **Brasil:** valgdomstolen TSEs åpne data. Filene er på flere gigabyte, så `trekk_ut.py` lager små utdrag i `data/brasil/raw/uttrekk/`, som er lagt inn i depotet. Kammervalget i 1994 mangler fordi TSE bare har personstemmene. Presidentvalgene før 1994 og i 1998 er fra engelske Wikipedia.
+- **Colombia:** Registradurías databaser (Access og dBase) for 2002–2018, med utdrag i `data/colombia/raw/uttrekk/`, og spanske Wikipedia for 2022 og 2026. Bare de territoriale setene er med. Fire setetall i databasene er rettet (`RETT` i `bygg_data.py`, begrunnet på siden).
+
+Med utdragene i depotet kan dataene for Brasil bygges uten `--tse`, og for Colombia uten `--rnec`, som laster ned de store originalfilene.
+
+```bash
+python3 scripts/chile/hent_data.py && python3 scripts/chile/bygg_data.py
+python3 scripts/brasil/hent_data.py && python3 scripts/brasil/bygg_data.py
+python3 scripts/colombia/hent_data.py && python3 scripts/colombia/bygg_data.py
+python3 scripts/kart/hent_naturalearth.py
+python3 scripts/chile/kart_kretser.py
+cd scripts/kart && npm run chile && npm run brasil-colombia && cd ../..
+node tests/chile.test.mjs; node tests/brasil.test.mjs; node tests/colombia.test.mjs
+```
+
+Testene sjekker setesummene, at reglene i `valgsystem.js` gjenskaper setene per liste i hver krets (unntatt Espírito Santo 2006 i Brasil og Antioquia 2022 i Colombia), presidentresultatene mot summen av områdene, at regimeperiodene henger sammen uten hull, og at kartene dekker alle kretsene.
 
 ## Data for Irland
 

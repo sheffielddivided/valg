@@ -2,7 +2,8 @@
 // Kjør: node tests/argentina.test.mjs
 import { readFileSync } from "node:fs";
 import { simulate, byRoll } from "../land/argentina/valgsystem.js";
-import { PERIODER, KUPP, TYPER, VILKAAR, militaeraar } from "../land/argentina/perioder.js";
+import { TYPER } from "../assets/js/regimehistorie.js";
+import { PERIODER, KUPP, VILKAAR, militaeraar } from "../land/argentina/perioder.js";
 
 const les = (f) => JSON.parse(readFileSync(new URL(`../land/argentina/data/${f}`, import.meta.url)));
 const D = les("argentina.json");

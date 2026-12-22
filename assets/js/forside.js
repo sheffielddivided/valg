@@ -29,7 +29,7 @@ const REGION = {
   // Øst-Asia (innfelt)
   "392": "Japan", "410": "Sør-Korea", "158": "Taiwan",
   // Sør-Amerika (innfelt)
-  "032": "Argentina",
+  "032": "Argentina", "076": "Brasil", "152": "Chile", "170": "Colombia",
 };
 
 const tip = tooltip();
@@ -88,7 +88,7 @@ function renderMap(world, studier, oseania, ostasia, soramerika) {
     const gs = svg.append("g").attr("class", "inset");
     gs.append("rect").attr("x", box[0][0]).attr("y", box[0][1]).attr("width", box[1][0] - box[0][0]).attr("height", box[1][1] - box[0][1]).attr("rx", 6).attr("class", "inset-frame");
     gs.append("text").attr("class", "inset-label").attr("x", box[0][0] + 8).attr("y", box[0][1] + 14).text("Sør-Amerika");
-    drawCountries(gs, feats, pS, byId, { "032": [6, 10, "start"] });
+    drawCountries(gs, feats, pS, byId, { "032": [6, 10, "start"], 170: [-18, 0, "start"] });
   }
   // Oseania i et innfelt i Atlanterhavet mellom Karibia og Afrika.
   if (oseania) {

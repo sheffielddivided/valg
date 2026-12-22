@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colombia · Regimer, president- og kongressvalg</title>
+  <meta name="description" content="Colombia: La Violencia, militærstyret og Den nasjonale fronten, presidentvalgene 1914–2026, valgene til Representantenes hus 2002–2026, kart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <link rel="stylesheet" href="../../assets/css/regime.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#regimer" class="hide-sm">Regimer</a>
+        <a href="#president" class="hide-sm">President</a>
+        <a href="#valget" class="hide-sm">Kongressen</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kretser" class="hide-sm">Departementer</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Colombia · President 1914–2026 og Representantenes hus 2002–2026 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Få kupp, mye vold</h1>
+        <p class="lead muted">Colombia har holdt presidentvalg i de fleste tiår siden 1914 og hatt militærstyre i bare fem år. Likevel har konkurransen lenge vært begrenset: av borgerkrig, boikott, en avtale mellom de to store partiene om å dele makten, og drap på kandidater. Studien beskriver først regimene, deretter de 28 presidentvalgene, og til slutt hvordan valgordningen for Representantenes hus har virket før og etter reformen i 2003.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>To partier delte staten</h3>
+            <p>De liberale og de konservative vant alle presidentvalg fra 1914 til 1998. Fra 1958 til 1974 byttet de på presidentvervet etter avtale, og setene i Kongressen ble delt likt uansett hva velgerne stemte. Avtalen var et svar på La Violencia, som kostet minst 200 000 mennesker livet.</p>
+          </div>
+          <div>
+            <h3>Fem år med militærstyre</h3>
+            <p>General Rojas Pinilla tok makten i 1953 og ble selv avsatt av en junta i 1957. Men også sivile presidenter styrte uten kongress. I november 1949 stengte Ospina Pérez Kongressen, og samme måned ble Laureano Gómez valgt uten motkandidat.</p>
+          </div>
+          <div>
+            <h3>Reformen samlet listene</h3>
+            <p>I 2002 stilte 594 lister i 33 kretser, og et parti kunne ha så mange det ville. Et sete til hver liten liste lønte seg mer enn felles liste. Fra 2006 har hvert parti én liste, og setene fordeles med d'Hondt over en sperregrense. Antall partier med sete falt fra 38 til 20, og til 13 i 2010. I 2026 var det 32, fordi partiene stiller i ulike koalisjoner.</p>
+          </div>
+          <div>
+            <h3>Under halvparten stemmer</h3>
+            <p>Stemmegivning er frivillig. Deltakelsen i valgene til huset har gått fra 41 prosent i 2006 til 51 i 2026. I første runde av presidentvalget i 1994 stemte 34 prosent. Mange stemmer blankt eller ugyldig: i 2010 gjaldt det nesten hver fjerde stemme til huset.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="regimer" aria-labelledby="regimer-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Regimehistorien 1886–2025</div>
+        <h2 id="regimer-tittel">De ikke-demokratiske periodene</h2>
+        <p class="narrow muted">Fargene viser hvordan makten ble vunnet. Ved militærstyre ble den tatt ved kupp. I de gule periodene ble det holdt valg, men svindel, stengt kongress eller avtaler om å dele makten ga ikke partiene like vilkår. I de grønne konkurrerte de store partiene om makten. Inndelingen er studiens egen. Linjen er V-Dem-instituttets indeks for valgdemokrati, der 1 er best. Klikk på en periode for å lese om den.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>To kupp på 1950-tallet</h3><p class="small muted">Stiplede linjer markerer kuppene i 1953 og 1957.</p></figcaption>
+            <div class="seg" role="group" aria-label="Tidsrom" data-seg="tidsrom">
+              <button type="button" data-v="1910" aria-pressed="true">Fra 1910</button>
+              <button type="button" data-v="1886" aria-pressed="false">Fra 1886</button>
+            </div>
+          </div>
+          <div id="regime-chart" class="chart"></div>
+          <div class="legend-row small" id="regime-legend"></div>
+        </figure>
+        <figure class="card fig">
+          <figcaption><h3>Hva kuppene gjorde med folkevalgte organer</h3><p class="small muted">Kongressen var stengt alt før det første kuppet. Det andre kuppet åpnet veien tilbake til sivilt styre, men med en avtale som delte makten mellom to partier i 16 år.</p></figcaption>
+          <div class="table-wrap" id="kupp-table"></div>
+        </figure>
+        <h3>Periode for periode</h3>
+        <div class="regime-cards" id="regime-cards"></div>
+        <figure class="card fig">
+          <figcaption><h3>Blanke og ugyldige stemmer 1918–2026</h3><p class="small muted">Andel av alle avgitte stemmer. I 1962 ble stemmene til Alfonso López Michelsen og Rojas Pinilla annullert, og de er regnet med her. I Colombia teller blanke stemmer som gyldige: får de flertall, må valget holdes på nytt med andre kandidater. I valgene til huset er andelen høy, blant annet fordi stemmesedlene lenge var vanskelige å fylle ut. For noen valg oppgir ikke kilden tallene.</p></figcaption>
+          <div id="blank-chart" class="chart"></div>
+          <div class="legend-row small" id="blank-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="president" aria-labelledby="president-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Presidentvalgene 1914–2026</div>
+        <h2 id="president-tittel">Fra avtalte vinnere til jevne andre runder</h2>
+        <p class="narrow muted">Presidenten ble valgt direkte første gang i 1914. Til 1990 vant den som fikk flest stemmer. Siden 1994 kreves mer enn halvparten av stemmene, ellers møtes de to største i en ny runde. Bare Álvaro Uribe har vunnet i første runde, i 2002 og 2006. Fire av valgene ble holdt uten reell motkandidat. Merkelappen viser om vilkårene var like for partiene. Kildene har tall per departement fra 1970.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg presidentvalg" data-picker="president"></div>
+        <p class="small" id="pres-note"></p>
+        <div class="seg" role="group" aria-label="Runde" data-seg="runde" id="runde-seg" hidden>
+          <button type="button" data-v="1" aria-pressed="true">Første runde</button>
+          <button type="button" data-v="2" aria-pressed="false">Andre runde</button>
+        </div>
+        <div class="kpis kpis-4" id="pres-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Kandidatene</h3><p class="small muted">Andel av de gyldige stemmene.</p></figcaption>
+            <div id="pres-bars"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Største kandidat i hvert departement</h3><p class="small muted">Sterkere farge betyr høyere andel. Sirklene er Bogotá og øya San Andrés. Stemmer fra utlandet er ikke med i kartet.</p></figcaption>
+            <div class="pres-map" id="pres-map" style="aspect-ratio: 3 / 4; max-width: 380px"></div>
+            <div class="legend-row small" id="pres-map-legend"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Representantenes hus 2002–2026</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2026</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Setene</h3><p class="small muted">Til venstre: de territoriale setene, som velges i departementene, Bogotá og av velgere i utlandet. Særskilte seter er ikke med. Til høyre: de samme setene fordelt som om hele landet var én krets, med Hare og største brøk og uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til fordelingen med landet som én krets.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 2002–2026</div>
+        <h2 id="tid-tittel">De gamle partiene holder stand</h2>
+        <p class="narrow muted">De liberale var størst i 2002, 2006, 2014, 2018 og 2022, men gikk fra 54 til 24 seter. Partido de la U ble dannet av tilhengere av Uribe og var størst i 2010. Uribe brøt senere med partiet og stiftet Centro Democrático. Venstresiden samlet seg i Pacto Histórico, som gikk fra 4 seter i 2018 til 32 i 2022 og ble størst i 2026 med 42. Skjevheten har vært moderat, med en Gallagher-indeks mellom 2,9 og 5,6. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene. Partier som stilte i koalisjon med ett stort parti, er ført under det. Koalisjoner mellom to store partier er ført som andre. I 2002 omfatter andre et stort antall bevegelser rundt enkeltpersoner. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">De 34 valgkretsene</div>
+        <h2 id="krets-tittel">Mange kretser med to seter</h2>
+        <p class="narrow muted">De 32 departementene, Bogotá og velgerne i utlandet er valgkretser. Hvert departement har minst to seter. Tolv kretser hadde to i 2026, og de har 15 prosent av setene og 6 prosent av velgerne. For å få sete må en liste ha minst halvparten av kvotienten, som er de gyldige stemmene delt på setene. I kretser med to seter er kravet 30 prosent. Der får ofte to ulike lister hvert sitt sete.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <p class="small muted" id="dist-tier-note"></p>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Stemmer uten uttelling, <span class="dist-year">2026</span></h3><p class="small muted">Hvert punkt er en valgkrets: antall seter (vannrett) og andelen av stemmene som gikk til lister uten sete i kretsen (loddrett). Den grå kurven er den omtrentlige terskelen, 75 % / (seter + 1).</p></figcaption>
+            <div id="dist-scatter"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Registrerte velgere per sete, <span class="dist-year">2026</span></h3><p class="small muted">Den stiplede linjen er snittet. For 2018 og 2022 mangler manntallet per krets, og stolpene viser gyldige stemmer. Velgerne i utlandet er mange på papiret, men få av dem stemmer.</p></figcaption>
+            <div id="dist-perseat"></div>
+          </figure>
+        </div>
+        <div class="region-grid" id="dist-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Departementene 2002–2026</div>
+        <h2 id="kart-tittel">Fra liberalt kart til venstre i sørvest og sentrum</h2>
+        <p class="narrow muted">I 2002 var de liberale største gruppe i 27 av 33 kretser. I 2026 delte sju grupper kartet. Pacto Histórico var størst i ti kretser, blant dem Bogotá, Valle del Cauca, Cauca og Nariño. Centro Democrático er sterkest i Antioquia, Uribes hjemsted. I mange mindre departementer avgjør lokale ledere hvilket parti som blir størst. Sirklene er Bogotá og San Andrés.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Største gruppe</button>
+            <button type="button" data-v="share" aria-pressed="false">Gruppens andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            <button type="button" data-v="lost" aria-pressed="false">Uten uttelling</button>
+          </div>
+          <label class="kom-search">Finn departement
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="lv-map" style="aspect-ratio: 3 / 4; max-width: 460px; margin: 0 auto"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg et departement</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Reformen, sperregrensen og metoden</h2>
+        <p class="narrow muted">«Reglene i valget» er kvote og største rest mellom enkeltlister i 2002 og d'Hondt med sperregrense fra 2006. De gir de faktiske setene i 236 av 237 kretsvalg. «Reglene fra 2006 på alle år» slår sammen partienes lister i 2002. Da ville de liberale ha fått 73 seter i stedet for 54. Du kan også bytte metode og grense, eller se på landet som én krets. Beregningen er mekanisk: med andre regler ville partiene ha stilt lister på andre måter.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Reglene i valget</option>
+                <option value="ny">Reglene fra 2006 på alle år</option>
+                <option value="district">Departementene, valgt metode og grense</option>
+                <option value="national">Hele landet som én krets</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="dhondt">d'Hondt</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="hare">Hare (største brøk)</option>
+              </select>
+            </label>
+            <label>Sperregrense (av stemmene): <output id="sim-thr-out">0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til reglene i valget</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 2002–2026</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og de faktiske reglene (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Representantenes hus 2002–2018:</strong> resultatfilene til den colombianske valgmyndigheten, Registraduría Nacional. Setene for 2018 og hele 2022 og 2026 er fra spanske Wikipedia (CC BY-SA), som viser til de offisielle protokollene.</li>
+          <li><strong>Bare de territoriale setene er med,</strong> 161 til 163 per valg. Setene for urfolk, afrocolombianere, konfliktområdene, FARCs etterfølgerparti og den tapende visepresidentkandidaten fordeles etter egne regler.</li>
+          <li><strong>Presidentvalgene 1914–2026:</strong> engelske og spanske Wikipedia, og Registradurías filer fra 2002.</li>
+          <li><strong>Demokratiindeksen:</strong> V-Dem (Electoral Democracy Index), hentet fra Our World in Data (CC BY).</li>
+          <li><strong>Kart:</strong> Natural Earth (fritt i offentlig eie). Bogotá er også tegnet som en sirkel, og San Andrés, som ligger ved kysten av Nicaragua, bare som en sirkel.</li>
+        </ul>
+        <h3>Regimehistorien</h3>
+        <ul>
+          <li>Framstillingen bygger i hovedsak på engelske og spanske Wikipedias artikler om periodene, kuppene og avtalene, sammenholdt med stemmetallene. Tallene for Unión Patriótica er fra overgangsdomstolen JEP, som oppga 5733 drepte og forsvunne i 2022 og 5729 i 2025.</li>
+          <li>Inndelingen i tre typer er studiens egen og mer grovkornet enn V-Dems. Den er særlig omstridt for årene 1930–1946, da makten skiftet i valg, men de konservative boikottet to av dem, og for 1974–1991, da valgene var åpne, men kandidater ble drept.</li>
+          <li>Stengningen av Kongressen i 1949 og Marroquíns kupp i 1900 står i periodetekstene, men ikke i tabellen over kupp.</li>
+        </ul>
+        <h3>Rettelser og skjønn</h3>
+        <ul>
+          <li>I 2014 mangler databasen setene til partiet MIRA i Bogotá, Valle del Cauca og utlandet. I 2006 har den ett sete for mye i Santander. Begge deler er rettet til det reglene gir.</li>
+          <li>I Antioquia i 2022 har kilden fem seter til Centro Democrático og to til Pacto Histórico, mens stemmene gir fire og tre. Setet ble bestridt i retten. Kildens tall er beholdt.</li>
+          <li>Deltakelsen er regnet med alle stemmer til huset, også i de særskilte kretsene. Andelene er regnet av stemmene på partier, uten blanke.</li>
+          <li>I presidentvalget i 1970 har kilden samme stemmetall for Betancur i Risaralda og Tolima, og summen av departementene er 12 prosent høyere enn landstallet for denne kandidaten. I 1974, 1978, 1982 og 1990 er Bogotá regnet med i Cundinamarca, og tall for flere av de små departementene mangler. For noen kandidater i 1990 og 1998 er departementene til sammen 3 til 4 prosent lavere enn landstallet. For Echeverri (1974), Molina (1982) og Bedoya (1998) mangler tall per departement.</li>
+          <li>For 2018 og 2026 oppgir valgfilene blanke, ugyldige og umerkede sedler samlet. De blanke er hentet fra Wikipedia.</li>
+        </ul>
+        <h3>Valgordningen for Representantenes hus</h3>
+        <ul>
+          <li><strong>Til 2002:</strong> kvote og største rest mellom enkeltlister. Partiene kunne stille mange lister i samme krets og vinne restseter med få stemmer.</li>
+          <li><strong>Fra 2006:</strong> én liste per parti og d'Hondt («cifra repartidora») mellom lister med minst 50 prosent av kvotienten. I kretser med to seter er grensen 30 prosent, og der brukes kvotient og største rest.</li>
+          <li><strong>Listene</strong> kan være åpne eller lukkede. Partiet velger selv.</li>
+          <li><strong>Seter:</strong> to per departement og flere etter folketall. Fredsavtalen ga 16 ekstra seter til konfliktområdene i 2022 og 2026.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/colombia.test.mjs</code> kontrollerer setesummene, kjente resultater, at reglene i <code>valgsystem.js</code> gjenskaper setene for alle lister i hver krets, presidenttallene mot departementssummene, at periodene henger sammen uten hull, og at kartet dekker alle departementene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Registraduría Nacional del Estado Civil, Wikipedia (CC BY-SA), V-Dem gjennom Our World in Data (CC BY), Natural Earth.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="colombia.js"></script>
+</body>
+</html>

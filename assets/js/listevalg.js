@@ -14,6 +14,7 @@ import { widthOf, svgIn, roundedBar, ttRow, swatchHtml, hemicycle, lineChart, bi
  *   disproAnnotations, turnoutDomain, mapAspect, regionLabel (navn på områdene i kartet), regionPlural,
  *   umbrella? (grupper som samler mange lister; der vises listenavnet i kretskortene), noMajority? (bare en del av kammeret er på valg),
  *   cardLeft?, nameLeft? (bredden på navnekolonnen i kretskortene og stolpediagrammet for kretsene),
+ *   mapObject(år)? (navnet på kartobjektet når kretsene har endret seg, ellers «k»),
  *   distNote(e, rows)? (tekst over valgkretsene), mapShares? (kartdataene er andeler, ikke stemmetall), simReset? {method, threshold}
  * }
  */
@@ -236,8 +237,11 @@ export function startListevalg(cfg) {
       const placed = [];
       for (const r of [...rows].filter((q) => label.has(q.c)).sort((p, q) => yy(Math.min(yMax, p.lost)) - yy(Math.min(yMax, q.lost)))) {
         const px = x(r.n); let py = yy(Math.min(yMax, r.lost));
-        for (const o of placed) if (Math.abs(o.x - px) < 90 && py - o.y < 12) py = o.y + 12;
-        placed.push({ x: px, y: py, r });
+        // Navnet står til høyre for punktet, eller til venstre nær høyre kant. Bredden er anslått.
+        const br = 8 + cname(y, r.c).length * 5.8;
+        const [a, b] = px > w - 110 ? [px - br, px] : [px, px + br];
+        for (const o of placed) if ((Math.abs(o.x - px) < 90 || (a < o.b && b > o.a)) && py - o.y < 12) py = o.y + 12;
+        placed.push({ x: px, y: py, a, b, r });
       }
       svg.append("g").selectAll("text").data(placed).join("text").attr("class", "label").style("font-size", "10.5px")
         .attr("x", (o) => (o.x > w - 110 ? o.x - 8 : o.x + 8)).attr("text-anchor", (o) => (o.x > w - 110 ? "end" : "start")).attr("y", (o) => o.y + 4).text((o) => cname(y, o.r.c));
@@ -309,32 +313,39 @@ export function startListevalg(cfg) {
     const [lo, hi] = cfg.mapTurnout;
     return d.el ? d3.interpolateViridis(Math.max(0, Math.min(1, ((d.vo / d.el) * 100 - lo) / (hi - lo)))) : neutral();
   }
+  const mapObj = () => cfg.mapObject?.(+state.mapYear) ?? "k";
   function buildMap() {
     const host = document.getElementById("lv-map");
     host.innerHTML = "";
     const rect = host.getBoundingClientRect();
     const width = Math.round(rect.width) || 400;
     const height = Math.round(rect.height) || 400;
-    const fc = topojson.feature(topo, topo.objects.k);
+    const obj = topo.objects[mapObj()];
+    const fc = topojson.feature(topo, obj);
     const proj = d3.geoMercator().fitExtent([[8, 8], [width - 8, height - 8]], fc);
     const path = d3.geoPath(proj);
     const svg = d3.select(host).append("svg").attr("viewBox", `0 0 ${width} ${height}`).attr("role", "img").attr("aria-label", cfg.mapLabel);
     const g = svg.append("g");
     const layer = g.append("g");
     const mesh = g.append("path").attr("class", "distrikt");
+    for (const [lon, lat, t] of topo.tekster ?? []) {
+      const [tx, ty] = proj([lon, lat]);
+      g.append("text").attr("class", "label muted").attr("x", tx).attr("y", ty).attr("text-anchor", "middle").style("font-size", "10.5px").style("pointer-events", "none").text(t);
+    }
     const zoom = d3.zoom().scaleExtent([1, 12]).translateExtent([[0, 0], [width, height]]).on("zoom", (ev) => g.attr("transform", ev.transform));
     svg.call(zoom);
-    mp = { svg, g, layer, mesh, zoom, width, height, path, scaleMax: 30, areas: fc.features };
+    mp = { svg, g, layer, mesh, zoom, width, height, path, scaleMax: 30, areas: fc.features, obj, navn: mapObj() };
     drawMap();
   }
   function drawMap() {
     if (!mp) return;
+    if (mp.navn !== mapObj()) { state.map.sel = null; return buildMap(); }
     const y = state.mapYear;
     // Valgkretsene det året: områdene slås sammen etter kretsnummeret.
-    const geoms = topo.objects.k.geometries.filter((gm) => O[y][gm.id]);
+    const geoms = mp.obj.geometries.filter((gm) => O[y][gm.id]);
     const byCircle = d3.group(geoms, (gm) => O[y][gm.id].d);
     mp.circles = [...byCircle].map(([d, gs]) => ({ type: "Feature", id: d, properties: { n: cname(y, d) }, geometry: topojson.merge(topo, gs) }));
-    mp.mesh.attr("d", mp.path(topojson.mesh(topo, topo.objects.k, (a, b) => a !== b && circleOf(a.id) !== circleOf(b.id))));
+    mp.mesh.attr("d", mp.path(topojson.mesh(topo, mp.obj, (a, b) => a !== b && circleOf(a.id) !== circleOf(b.id))));
     const feats = isLost() ? mp.circles : mp.areas;
     mp.paths = mp.layer.selectAll("path.kommune").data(feats, (f) => `${isLost() ? "c" : "k"}${f.id}`).join("path").attr("class", "kommune")
       .attr("d", mp.path)
@@ -377,7 +388,7 @@ export function startListevalg(cfg) {
       lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${neutral()},${color(state.map.party)})"></div><div class="grad-labels"><span>0 %</span><span>${mp.scaleMax} % eller mer</span></div>`;
     } else if (state.map.metric === "turnout") {
       const [lo, hi] = cfg.mapTurnout;
-      lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${d3.interpolateViridis(0)},${d3.interpolateViridis(0.5)},${d3.interpolateViridis(1)})"></div><div class="grad-labels"><span>${lo} %</span><span>${(lo + hi) / 2} %</span><span>${hi} %</span></div>`;
+      lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${d3.interpolateViridis(0)},${d3.interpolateViridis(0.5)},${d3.interpolateViridis(1)})"></div><div class="grad-labels"><span>${lo} %</span><span>${(lo + hi) / 2} %</span><span>${hi} %</span></div>${Object.values(O[state.mapYear]).some((d) => d.el) ? "" : '<p class="small muted">Kilden har ikke manntall per krets for dette året.</p>'}`;
     } else {
       lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${neutral()},${cssVar("--warn")})"></div><div class="grad-labels"><span>0 %</span><span>30 % av stemmene uten uttelling</span></div>`;
     }
@@ -451,9 +462,11 @@ export function startListevalg(cfg) {
   function renderSim() {
     const y = sim.year.value;
     const actual = sim.system.value === "actual";
-    sim.method.disabled = actual;
-    sim.thr.disabled = actual;
-    sim.thrOut.textContent = actual ? "som i valget" : +sim.thr.value === 0 ? "ingen" : `${fmt.dec1(+sim.thr.value)} %`;
+    // Ordninger som følger årets regler, bruker ikke valgt metode og grense.
+    const fast = actual || (cfg.fixedSystems ?? []).includes(sim.system.value);
+    sim.method.disabled = fast;
+    sim.thr.disabled = fast;
+    sim.thrOut.textContent = fast ? "som i valget" : +sim.thr.value === 0 ? "ingen" : `${fmt.dec1(+sim.thr.value)} %`;
     const a = A.get(y);
     const rules = simRules();
     const res = toGroups(y, cfg.simulate(a.e, D.byDistrict[y], rules));

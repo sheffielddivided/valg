@@ -1,0 +1,9765 @@
+{
+"kammer": {
+"AC": {
+"blanke": 11808,
+"el": 613316,
+"gyldige": 462485,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "10001800115",
+"komp": "REPUBLICANOS",
+"leg": 1155,
+"nom": 67366,
+"pers": [
+24854,
+18386,
+9416,
+6026
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "10001800659",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 3153,
+"nom": 89075,
+"pers": [
+39587,
+23810,
+20902,
+4776
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "10001801153",
+"komp": "PDT",
+"leg": 1982,
+"nom": 1038,
+"pers": [
+696,
+261,
+81
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "10001800375",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1507,
+"nom": 23499,
+"pers": [
+9579,
+9501
+],
+"s": 0,
+"sg": "PT"
+},
+"15": {
+"fed": "#NULO",
+"ko": "10001800109",
+"komp": "MDB",
+"leg": 768,
+"nom": 83091,
+"pers": [
+26263,
+22775,
+20499,
+8027
+],
+"s": 1,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "10001800784",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 71,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "10001801304",
+"komp": "PODE",
+"leg": 130,
+"nom": 479,
+"pers": [
+266,
+100,
+63
+],
+"s": 0,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "10001800757",
+"komp": "PL",
+"leg": 2214,
+"nom": 57025,
+"pers": [
+13732,
+13440,
+6631,
+6597
+],
+"s": 1,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "10001800755",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 110,
+"nom": 760,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "10001801216",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 102,
+"nom": 382,
+"pers": [
+236
+],
+"s": 0,
+"sg": "PRD"
+},
+"30": {
+"fed": "#NULO",
+"ko": "10001800157",
+"komp": "NOVO",
+"leg": 306,
+"nom": 1376,
+"pers": [
+383,
+355,
+352
+],
+"s": 0,
+"sg": "NOVO"
+},
+"35": {
+"fed": "#NULO",
+"ko": "10001801215",
+"komp": "DEMOCRATA",
+"leg": 10,
+"nom": 5,
+"pers": [
+4,
+1
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "10001801134",
+"komp": "PSB",
+"leg": 74,
+"nom": 282,
+"pers": [
+227,
+55
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "10001800375",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 105,
+"nom": 4958,
+"pers": [
+4688
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "10001800659",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 1314,
+"nom": 80368,
+"pers": [
+33203,
+33155,
+13142,
+564
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "10001800755",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 359,
+"nom": 20390,
+"pers": [
+10218,
+3850,
+2421
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "10001800784",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 63,
+"nom": 294,
+"pers": [
+104,
+95,
+67
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "10001800375",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 355,
+"nom": 16086,
+"pers": [
+15800
+],
+"s": 1,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "10001800255",
+"komp": "AVANTE",
+"leg": 68,
+"nom": 614,
+"pers": [
+450,
+148,
+10
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "10001801216",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 317,
+"nom": 1234,
+"pers": [
+296,
+261
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+}
+},
+"ugyldige": 7551,
+"vagas": 8,
+"vo": 487971
+},
+"AL": {
+"blanke": 76452,
+"el": 2439190,
+"gyldige": 1798341,
+"partier": {
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "20001800951",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 12351,
+"nom": 502180,
+"pers": [
+172628,
+165649,
+101172,
+39568,
+19635
+],
+"s": 3,
+"sg": "PP"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "20001800497",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 7209,
+"nom": 85896,
+"pers": [
+63813,
+8937,
+4863
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "20001800422",
+"komp": "MISSÃO",
+"leg": 1020,
+"nom": 5610,
+"pers": [
+2491,
+1207,
+948
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "20001800806",
+"komp": "MDB",
+"leg": 16383,
+"nom": 307588,
+"pers": [
+117115,
+112261,
+24885,
+18595,
+12962
+],
+"s": 2,
+"sg": "MDB"
+},
+"22": {
+"fed": "#NULO",
+"ko": "20001801063",
+"komp": "PL",
+"leg": 2467,
+"nom": 30585,
+"pers": [
+11525,
+4433,
+3688
+],
+"s": 0,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "20001801432",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 319,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "20001801280",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 341,
+"nom": 951,
+"pers": [
+451
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "20001801273",
+"komp": "DC",
+"leg": 36,
+"nom": 2504,
+"pers": [
+1072,
+340,
+307
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "20001800111",
+"komp": "NOVO",
+"leg": 87,
+"nom": 2887,
+"pers": [
+1197,
+553,
+499
+],
+"s": 0,
+"sg": "NOVO"
+},
+"35": {
+"fed": "#NULO",
+"ko": "20001801430",
+"komp": "DEMOCRATA",
+"leg": 137,
+"nom": 346,
+"pers": [
+223,
+62,
+36
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "20001800497",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 507,
+"nom": 1192,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "20001800951",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 2187,
+"nom": 176101,
+"pers": [
+100705,
+67631,
+7765
+],
+"s": 1,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "20001801432",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 6577,
+"nom": 181176,
+"pers": [
+63061,
+55668,
+34871,
+6909
+],
+"s": 1,
+"sg": "PSDB"
+},
+"55": {
+"fed": "#NULO",
+"ko": "20001800527",
+"komp": "PSD",
+"leg": 3457,
+"nom": 440116,
+"pers": [
+155915,
+71825,
+52204,
+48070,
+28875
+],
+"s": 2,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "20001800497",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 169,
+"nom": 2931,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "20001801328",
+"komp": "AVANTE",
+"leg": 101,
+"nom": 1476,
+"pers": [
+1227,
+191,
+58
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "20001801280",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 247,
+"nom": 2023,
+"pers": [
+572,
+489
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "20001800420",
+"komp": "UP",
+"leg": 102,
+"nom": 1082,
+"pers": [
+802,
+280
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 60860,
+"vagas": 9,
+"vo": 1935820
+},
+"AM": {
+"blanke": 68407,
+"el": 2796053,
+"gyldige": 2119252,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "40001800156",
+"komp": "REPUBLICANOS",
+"leg": 2755,
+"nom": 269082,
+"pers": [
+119480,
+93592,
+28526,
+10254
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "40001800582",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 2771,
+"nom": 67433,
+"pers": [
+62903
+],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "40001801033",
+"komp": "PDT",
+"leg": 2804,
+"nom": 4735,
+"pers": [
+1469,
+1283,
+600
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "40001800779",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 6747,
+"nom": 81204,
+"pers": [
+36740,
+21675,
+12115
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "40001800404",
+"komp": "MISSÃO",
+"leg": 693,
+"nom": 4416,
+"pers": [
+1864,
+537,
+432
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "40001800090",
+"komp": "MDB",
+"leg": 9062,
+"nom": 391195,
+"pers": [
+137148,
+91726,
+74111,
+43891,
+22753
+],
+"s": 2,
+"sg": "MDB"
+},
+"16": {
+"fed": "#NULO",
+"ko": "40001800272",
+"komp": "PSTU",
+"leg": 201,
+"nom": 329,
+"pers": [
+185,
+144
+],
+"s": 0,
+"sg": "PSTU"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "40001801146",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 230,
+"nom": 3077,
+"pers": [
+2310
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "40001800571",
+"komp": "PODE",
+"leg": 2370,
+"nom": 5379,
+"pers": [
+922,
+886,
+884
+],
+"s": 0,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "40001800526",
+"komp": "PL",
+"leg": 8300,
+"nom": 378582,
+"pers": [
+212948,
+59271,
+38634,
+31116,
+25614
+],
+"s": 2,
+"sg": "PL"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "40001801036",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 684,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "40001800277",
+"komp": "DC",
+"leg": 56,
+"nom": 2975,
+"pers": [
+1654,
+250,
+234
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "40001800266",
+"komp": "NOVO",
+"leg": 167,
+"nom": 1714,
+"pers": [
+571,
+464,
+247
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "40001801040",
+"komp": "MOBILIZA",
+"leg": 212,
+"nom": 392,
+"pers": [
+281,
+111
+],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "40001800573",
+"komp": "PSB",
+"leg": 312,
+"nom": 11711,
+"pers": [
+2902,
+2756,
+2687
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "40001800779",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 118,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "40001800582",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 6998,
+"nom": 310195,
+"pers": [
+122197,
+85461,
+53376,
+22047
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "40001801146",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 869,
+"nom": 9166,
+"pers": [
+5976,
+1527
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "40001800128",
+"komp": "PSD",
+"leg": 5954,
+"nom": 371900,
+"pers": [
+138498,
+118182,
+38283,
+28306
+],
+"s": 1,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "40001800779",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 171,
+"nom": 7450,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "40001800263",
+"komp": "AVANTE",
+"leg": 3422,
+"nom": 134120,
+"pers": [
+58348,
+21742,
+15869
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "40001801036",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 456,
+"nom": 8845,
+"pers": [
+3116,
+2445,
+2350
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+}
+},
+"ugyldige": 44379,
+"vagas": 8,
+"vo": 2232271
+},
+"AP": {
+"blanke": 8049,
+"el": 576359,
+"gyldige": 459680,
+"partier": {
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "30001800256",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 485,
+"nom": 21614,
+"pers": [
+10981,
+10633
+],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "30001800132",
+"komp": "PDT",
+"leg": 1743,
+"nom": 82933,
+"pers": [
+26453,
+19382,
+14031,
+10208,
+8112
+],
+"s": 2,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "30001800150",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1483,
+"nom": 23294,
+"pers": [
+16242
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "30001801039",
+"komp": "MISSÃO",
+"leg": 209,
+"nom": 817,
+"pers": [
+359,
+241,
+99
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "30001801032",
+"komp": "MDB",
+"leg": 889,
+"nom": 27033,
+"pers": [
+9746,
+6380,
+4809
+],
+"s": 0,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "30001800110",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 684,
+"nom": 381,
+"pers": [
+267
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "30001799982",
+"komp": "PODE",
+"leg": 1267,
+"nom": 80211,
+"pers": [
+15358,
+14973,
+14255,
+10785
+],
+"s": 1,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "30001800320",
+"komp": "PL",
+"leg": 1023,
+"nom": 55826,
+"pers": [
+19625,
+13576,
+6198,
+6071
+],
+"s": 1,
+"sg": "PL"
+},
+"27": {
+"fed": "#NULO",
+"ko": "30001801231",
+"komp": "DC",
+"leg": 13,
+"nom": 392,
+"pers": [
+308,
+32,
+22
+],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "30001801354",
+"komp": "PCO",
+"leg": 26,
+"nom": 26,
+"pers": [
+18,
+8
+],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "30001799948",
+"komp": "NOVO",
+"leg": 115,
+"nom": 445,
+"pers": [
+284,
+62,
+40
+],
+"s": 0,
+"sg": "NOVO"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "30001800150",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 464,
+"nom": 22808,
+"pers": [
+15998,
+6810
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "30001800256",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 2224,
+"nom": 101120,
+"pers": [
+34587,
+25501,
+20796,
+8818,
+6316
+],
+"s": 3,
+"sg": "UNIÃO"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "30001800110",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 84,
+"nom": 1795,
+"pers": [
+1454,
+230
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "30001799960",
+"komp": "PSD",
+"leg": 892,
+"nom": 7608,
+"pers": [
+2694,
+1109,
+865
+],
+"s": 0,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "30001800150",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 129,
+"nom": 21647,
+"pers": [
+17913
+],
+"s": 1,
+"sg": "PCDOB"
+}
+},
+"ugyldige": 7274,
+"vagas": 8,
+"vo": 476019
+},
+"BA": {
+"blanke": 405559,
+"el": 11304314,
+"gyldige": 8281816,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "50001800092",
+"komp": "REPUBLICANOS",
+"leg": 10689,
+"nom": 660015,
+"pers": [
+144890,
+103794,
+97458,
+80879,
+70959,
+37355,
+18081
+],
+"s": 3,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "50001800230",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 15011,
+"nom": 406431,
+"pers": [
+167394,
+110384,
+80304
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "50001800089",
+"komp": "PDT",
+"leg": 23818,
+"nom": 177163,
+"pers": [
+60159,
+21306,
+18314,
+11062
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "50001800439",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 109626,
+"nom": 1361897,
+"pers": [
+192080,
+163055,
+152049,
+148941,
+138163,
+108870,
+108200,
+104550,
+96378,
+54793,
+36236,
+13362
+],
+"s": 7,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "50001800444",
+"komp": "MISSÃO",
+"leg": 4585,
+"nom": 30341,
+"pers": [
+22870,
+2379,
+842
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "50001800226",
+"komp": "MDB",
+"leg": 5943,
+"nom": 360022,
+"pers": [
+147981,
+115292,
+38136,
+13500
+],
+"s": 1,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "50001800215",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 1042,
+"nom": 9672,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "50001800229",
+"komp": "PODE",
+"leg": 994,
+"nom": 3422,
+"pers": [
+536,
+434,
+391
+],
+"s": 0,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "50001800134",
+"komp": "PL",
+"leg": 22526,
+"nom": 744702,
+"pers": [
+162370,
+156108,
+107232,
+105110,
+91368,
+75852,
+8521,
+6573
+],
+"s": 4,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "50001800096",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 2520,
+"nom": 3273,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "50001800183",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 2044,
+"nom": 4242,
+"pers": [
+820
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "50001800728",
+"komp": "DC",
+"leg": 277,
+"nom": 846,
+"pers": [
+369,
+150,
+146
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "50001800343",
+"komp": "NOVO",
+"leg": 1139,
+"nom": 19534,
+"pers": [
+3160,
+2226,
+1944
+],
+"s": 0,
+"sg": "NOVO"
+},
+"36": {
+"fed": "#NULO",
+"ko": "50001800965",
+"komp": "AGIR",
+"leg": 1063,
+"nom": 326,
+"pers": [
+156,
+142,
+28
+],
+"s": 0,
+"sg": "AGIR"
+},
+"40": {
+"fed": "#NULO",
+"ko": "50001800358",
+"komp": "PSB",
+"leg": 3426,
+"nom": 338991,
+"pers": [
+101536,
+89705,
+89338,
+34275
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "50001800439",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 6049,
+"nom": 119963,
+"pers": [
+102703
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "50001800230",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 19292,
+"nom": 1063890,
+"pers": [
+134235,
+122667,
+111025,
+108893,
+105797,
+104969,
+103336,
+79165,
+65830,
+47991
+],
+"s": 6,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "50001800096",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 5888,
+"nom": 481594,
+"pers": [
+141762,
+119865,
+57947,
+44640,
+21547
+],
+"s": 2,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "50001800215",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 3829,
+"nom": 72628,
+"pers": [
+20054,
+19649,
+6985
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "50001800095",
+"komp": "PSD",
+"leg": 22709,
+"nom": 1167727,
+"pers": [
+205815,
+192492,
+155060,
+148775,
+102907,
+87945,
+82187,
+55695,
+33569,
+22040,
+21941
+],
+"s": 6,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "50001800439",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 10285,
+"nom": 352306,
+"pers": [
+123359,
+114552,
+114395
+],
+"s": 3,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "50001800166",
+"komp": "AVANTE",
+"leg": 5631,
+"nom": 610465,
+"pers": [
+248147,
+197240,
+65558,
+58916,
+5438,
+3377,
+3286
+],
+"s": 3,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "50001800183",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 1760,
+"nom": 10471,
+"pers": [
+3904,
+1276
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "50001800743",
+"komp": "UP",
+"leg": 400,
+"nom": 1349,
+"pers": [
+848,
+501
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 358729,
+"vagas": 39,
+"vo": 9046179
+},
+"CE": {
+"blanke": 236392,
+"el": 6991044,
+"gyldige": 5521642,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "60001800656",
+"komp": "REPUBLICANOS",
+"leg": 5682,
+"nom": 197007,
+"pers": [
+109025,
+61194,
+11440,
+9523
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "60001800213",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 10031,
+"nom": 225991,
+"pers": [
+119862,
+105259
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "60001800223",
+"komp": "PDT",
+"leg": 15475,
+"nom": 154806,
+"pers": [
+94034,
+23474,
+12361
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "60001800501",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 41240,
+"nom": 557189,
+"pers": [
+129248,
+115424,
+93321,
+73034,
+70817
+],
+"s": 3,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "60001800519",
+"komp": "MISSÃO",
+"leg": 2935,
+"nom": 16106,
+"pers": [
+10226,
+3348,
+981
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "60001800566",
+"komp": "MDB",
+"leg": 5944,
+"nom": 401874,
+"pers": [
+261291,
+98831,
+10667,
+6479,
+5054
+],
+"s": 2,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "60001800433",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 5924,
+"nom": 12776,
+"pers": [
+8801
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "60001801217",
+"komp": "PODE",
+"leg": 864,
+"nom": 19947,
+"pers": [
+8279,
+3303,
+1892
+],
+"s": 0,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "60001800335",
+"komp": "PL",
+"leg": 16163,
+"nom": 1089187,
+"pers": [
+684372,
+123990,
+64870,
+56068,
+47409,
+23185,
+20678,
+20353
+],
+"s": 4,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "60001800570",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1768,
+"nom": 80144,
+"pers": [
+43784,
+35366
+],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "60001800102",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 3307,
+"nom": 289670,
+"pers": [
+235848,
+22699
+],
+"s": 1,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "60001801068",
+"komp": "DC",
+"leg": 173,
+"nom": 503,
+"pers": [
+361,
+96,
+25
+],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "60001801356",
+"komp": "PCO",
+"leg": 317,
+"nom": 248,
+"pers": [
+97,
+80,
+71
+],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "60001800432",
+"komp": "NOVO",
+"leg": 502,
+"nom": 6033,
+"pers": [
+1944,
+1637,
+446
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "60001800337",
+"komp": "MOBILIZA",
+"leg": 1542,
+"nom": 1171,
+"pers": [
+779,
+203,
+81
+],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "60001800308",
+"komp": "PSB",
+"leg": 22896,
+"nom": 846343,
+"pers": [
+265585,
+165876,
+127140,
+125161,
+106170,
+40405,
+6513,
+3785
+],
+"s": 4,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "60001800501",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 2459,
+"nom": 84401,
+"pers": [
+83027
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "60001800213",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 7834,
+"nom": 397645,
+"pers": [
+141205,
+90150,
+51026,
+48160,
+28469
+],
+"s": 1,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "60001800570",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 8517,
+"nom": 78992,
+"pers": [
+35782
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "60001800433",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 3141,
+"nom": 169607,
+"pers": [
+116905,
+31100
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "60001800341",
+"komp": "PSD",
+"leg": 5717,
+"nom": 562185,
+"pers": [
+180434,
+122963,
+122415,
+108924,
+5536,
+4256,
+3539
+],
+"s": 3,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "60001800501",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 644,
+"nom": 29333,
+"pers": [
+28901
+],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "60001801315",
+"komp": "AVANTE",
+"leg": 554,
+"nom": 1163,
+"pers": [
+409,
+266,
+237
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "60001800102",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 2085,
+"nom": 129539,
+"pers": [
+57192,
+30368,
+23269
+],
+"s": 1,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "60001800160",
+"komp": "UP",
+"leg": 239,
+"nom": 3829,
+"pers": [
+3011,
+524,
+294
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 147488,
+"vagas": 22,
+"vo": 5905522
+},
+"DF": {
+"blanke": 99027,
+"el": 2243988,
+"gyldige": 1659057,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "70001800398",
+"komp": "REPUBLICANOS",
+"leg": 3230,
+"nom": 190452,
+"pers": [
+90092,
+48594,
+24428,
+17120
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "70001800397",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 3226,
+"nom": 35821,
+"pers": [
+17157
+],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "70001800824",
+"komp": "PDT",
+"leg": 3108,
+"nom": 12296,
+"pers": [
+3882,
+3251,
+1897
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "70001800456",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 15199,
+"nom": 177003,
+"pers": [
+43542,
+36117,
+34253,
+24563
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "70001800774",
+"komp": "MISSÃO",
+"leg": 1589,
+"nom": 18597,
+"pers": [
+8263,
+5365,
+2520
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "70001800410",
+"komp": "MDB",
+"leg": 2795,
+"nom": 211428,
+"pers": [
+119427,
+36998,
+13626,
+12445
+],
+"s": 1,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "70001800142",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 452,
+"nom": 828,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "70001800568",
+"komp": "PODE",
+"leg": 1221,
+"nom": 21141,
+"pers": [
+6418,
+4598,
+3428
+],
+"s": 0,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "70001801074",
+"komp": "PL",
+"leg": 12815,
+"nom": 436068,
+"pers": [
+118579,
+90418,
+88056,
+67218,
+27211,
+15830,
+12648
+],
+"s": 3,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "70001801174",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 415,
+"nom": 1187,
+"pers": [
+1156
+],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "70001800373",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 239,
+"nom": 6157,
+"pers": [
+3080,
+2754
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "70001800650",
+"komp": "DC",
+"leg": 355,
+"nom": 3995,
+"pers": [
+2280,
+510,
+283
+],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "70001801428",
+"komp": "PCO",
+"leg": 69,
+"nom": 319,
+"pers": [
+125,
+102,
+92
+],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "70001800084",
+"komp": "NOVO",
+"leg": 1638,
+"nom": 24224,
+"pers": [
+11850,
+4572,
+1818
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "70001800674",
+"komp": "MOBILIZA",
+"leg": 786,
+"nom": 3216,
+"pers": [
+853,
+524,
+377
+],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"35": {
+"fed": "#NULO",
+"ko": "70001800804",
+"komp": "DEMOCRATA",
+"leg": 375,
+"nom": 3355,
+"pers": [
+1326,
+514,
+454
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"36": {
+"fed": "#NULO",
+"ko": "70001800529",
+"komp": "AGIR",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "AGIR"
+},
+"40": {
+"fed": "#NULO",
+"ko": "70001800615",
+"komp": "PSB",
+"leg": 1225,
+"nom": 69025,
+"pers": [
+33546,
+21713,
+7488
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "70001800456",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 293,
+"nom": 44432,
+"pers": [
+43179
+],
+"s": 1,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "70001800397",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 995,
+"nom": 65737,
+"pers": [
+29074,
+18449
+],
+"s": 0,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "70001801174",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 611,
+"nom": 6352,
+"pers": [
+3056,
+1210
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "70001800142",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 2871,
+"nom": 235286,
+"pers": [
+224224,
+4336,
+2556,
+1794
+],
+"s": 1,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "70001800340",
+"komp": "PSD",
+"leg": 1554,
+"nom": 22773,
+"pers": [
+7174,
+7048,
+2042
+],
+"s": 0,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "70001800456",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 228,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "70001800717",
+"komp": "AVANTE",
+"leg": 701,
+"nom": 8539,
+"pers": [
+2559,
+1367,
+1293
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "70001800373",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 156,
+"nom": 3834,
+"pers": [
+1250
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "70001800352",
+"komp": "UP",
+"leg": 105,
+"nom": 741,
+"pers": [
+525,
+216
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 46953,
+"vagas": 8,
+"vo": 1817921
+},
+"ES": {
+"blanke": 133292,
+"el": 2987584,
+"gyldige": 2134985,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "80001800603",
+"komp": "REPUBLICANOS",
+"leg": 4454,
+"nom": 181734,
+"pers": [
+60085,
+53726,
+22331,
+17808
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "80001800605",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 5626,
+"nom": 177214,
+"pers": [
+107466,
+36839,
+24321
+],
+"s": 1,
+"sg": "PP"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "80001800985",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 16699,
+"nom": 281732,
+"pers": [
+142187,
+77242,
+52367,
+3965
+],
+"s": 2,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "80001800532",
+"komp": "MISSÃO",
+"leg": 1380,
+"nom": 13757,
+"pers": [
+3919,
+3671,
+1524
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "80001800980",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 553,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "80001800252",
+"komp": "PODE",
+"leg": 3940,
+"nom": 253851,
+"pers": [
+107660,
+81162,
+18068,
+11772
+],
+"s": 1,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "80001801021",
+"komp": "PL",
+"leg": 11416,
+"nom": 527677,
+"pers": [
+419735,
+43973,
+15934,
+12039,
+11921
+],
+"s": 2,
+"sg": "PL"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "80001801136",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 351,
+"nom": 2775,
+"pers": [
+1681,
+702
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "80001801210",
+"komp": "DC",
+"leg": 502,
+"nom": 1055,
+"pers": [
+335,
+252,
+170
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "80001800054",
+"komp": "NOVO",
+"leg": 654,
+"nom": 8310,
+"pers": [
+2272,
+1334,
+1136
+],
+"s": 0,
+"sg": "NOVO"
+},
+"35": {
+"fed": "#NULO",
+"ko": "80001801009",
+"komp": "DEMOCRATA",
+"leg": 239,
+"nom": 340,
+"pers": [
+184,
+156
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "80001800539",
+"komp": "PSB",
+"leg": 6721,
+"nom": 288175,
+"pers": [
+69398,
+68915,
+49840,
+35705
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "80001800985",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 191,
+"nom": 361,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "80001800605",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 3672,
+"nom": 273863,
+"pers": [
+110675,
+82365,
+66236,
+10651
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "80001800980",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 1576,
+"nom": 29710,
+"pers": [
+18141,
+5957,
+3640
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "80001801250",
+"komp": "PSD",
+"leg": 1233,
+"nom": 11040,
+"pers": [
+4006,
+3010,
+1630
+],
+"s": 0,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "80001800985",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 276,
+"nom": 16680,
+"pers": [
+16545
+],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "80001800325",
+"komp": "AVANTE",
+"leg": 393,
+"nom": 4630,
+"pers": [
+1627,
+994,
+433
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "80001801136",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 148,
+"nom": 1223,
+"pers": [
+487
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "80001800543",
+"komp": "UP",
+"leg": 63,
+"nom": 771,
+"pers": [
+573,
+198
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 80335,
+"vagas": 10,
+"vo": 2348612
+},
+"GO": {
+"blanke": 225997,
+"el": 5074870,
+"gyldige": 3607744,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "90001800933",
+"komp": "REPUBLICANOS",
+"leg": 2342,
+"nom": 216217,
+"pers": [
+88888,
+69417,
+45032,
+2431
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "90001800670",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 4382,
+"nom": 203576,
+"pers": [
+123011,
+68229
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "90001801096",
+"komp": "PDT",
+"leg": 4595,
+"nom": 9560,
+"pers": [
+2354,
+1354,
+748
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "90001800449",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 26741,
+"nom": 346074,
+"pers": [
+177103,
+101902,
+29058,
+14218,
+7354
+],
+"s": 2,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "90001800577",
+"komp": "MISSÃO",
+"leg": 1933,
+"nom": 19752,
+"pers": [
+10822,
+3744,
+1053
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "90001800669",
+"komp": "MDB",
+"leg": 14906,
+"nom": 370116,
+"pers": [
+143497,
+105256,
+72442,
+15444,
+6267
+],
+"s": 2,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "90001800639",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 1058,
+"nom": 627,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "90001800314",
+"komp": "PODE",
+"leg": 3911,
+"nom": 185211,
+"pers": [
+98652,
+26249,
+26087,
+23222
+],
+"s": 1,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "90001800623",
+"komp": "PL",
+"leg": 22606,
+"nom": 619989,
+"pers": [
+152380,
+131983,
+104378,
+43643,
+37580,
+26887,
+25137,
+23087
+],
+"s": 4,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "90001800854",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 2107,
+"nom": 3190,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "90001800707",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 5596,
+"nom": 141702,
+"pers": [
+109025
+],
+"s": 1,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "90001801203",
+"komp": "DC",
+"leg": 146,
+"nom": 2833,
+"pers": [
+876,
+561,
+553
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "90001800534",
+"komp": "NOVO",
+"leg": 1535,
+"nom": 118069,
+"pers": [
+88457,
+14525,
+3128
+],
+"s": 0,
+"sg": "NOVO"
+},
+"40": {
+"fed": "#NULO",
+"ko": "90001800856",
+"komp": "PSB",
+"leg": 1789,
+"nom": 158249,
+"pers": [
+123311,
+4564,
+3838
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "90001800449",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 272,
+"nom": 372,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "90001800670",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 11725,
+"nom": 471667,
+"pers": [
+207899,
+115504,
+78332,
+22582,
+11966,
+10282
+],
+"s": 3,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "90001800854",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 5296,
+"nom": 119593,
+"pers": [
+61685,
+15011,
+14977
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "90001800639",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 2631,
+"nom": 5714,
+"pers": [
+2145,
+1194,
+834
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "90001800641",
+"komp": "PSD",
+"leg": 7028,
+"nom": 376665,
+"pers": [
+126679,
+116842,
+54954,
+49808,
+21075
+],
+"s": 2,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "90001800449",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 457,
+"nom": 5139,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "90001800707",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 2454,
+"nom": 108718,
+"pers": [
+46999,
+22397,
+17857
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "90001801212",
+"komp": "UP",
+"leg": 112,
+"nom": 1089,
+"pers": [
+864,
+225
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 131592,
+"vagas": 17,
+"vo": 3966488
+},
+"MA": {
+"blanke": 129047,
+"el": 5180851,
+"gyldige": 3970967,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "100001800204",
+"komp": "REPUBLICANOS",
+"leg": 5628,
+"nom": 204978,
+"pers": [
+83152,
+65626,
+14985,
+7834
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "100001800631",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 10211,
+"nom": 161500,
+"pers": [
+137642,
+14775,
+9083
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "100001800205",
+"komp": "PDT",
+"leg": 14107,
+"nom": 202799,
+"pers": [
+127715,
+17763,
+11731,
+9175
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "100001800805",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 15441,
+"nom": 228640,
+"pers": [
+92916,
+44747,
+41840,
+24033
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "100001800304",
+"komp": "MISSÃO",
+"leg": 2409,
+"nom": 4813,
+"pers": [
+1894,
+1467,
+771
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "100001800279",
+"komp": "MDB",
+"leg": 25594,
+"nom": 882505,
+"pers": [
+179351,
+166880,
+137136,
+115172,
+107410,
+85515,
+66873,
+9878,
+4342
+],
+"s": 5,
+"sg": "MDB"
+},
+"16": {
+"fed": "#NULO",
+"ko": "100001800437",
+"komp": "PSTU",
+"leg": 567,
+"nom": 1059,
+"pers": [
+797,
+262
+],
+"s": 0,
+"sg": "PSTU"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "100001800883",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 323,
+"nom": 1845,
+"pers": [
+721
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "100001800300",
+"komp": "PODE",
+"leg": 1719,
+"nom": 140058,
+"pers": [
+78476,
+8949,
+6161
+],
+"s": 0,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "100001800297",
+"komp": "PL",
+"leg": 10440,
+"nom": 685351,
+"pers": [
+160361,
+141764,
+113228,
+82827,
+40760,
+40532,
+33433,
+20439
+],
+"s": 4,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "100001800928",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1256,
+"nom": 13456,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "100001800620",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 3434,
+"nom": 169016,
+"pers": [
+99698,
+39675,
+8058
+],
+"s": 1,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "100001801414",
+"komp": "DC",
+"leg": 93,
+"nom": 841,
+"pers": [
+561,
+183,
+90
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "100001800909",
+"komp": "NOVO",
+"leg": 1513,
+"nom": 12828,
+"pers": [
+3148,
+2035,
+1631
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "100001801200",
+"komp": "MOBILIZA",
+"leg": 1132,
+"nom": 872,
+"pers": [
+592,
+83,
+82
+],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "100001800647",
+"komp": "PSB",
+"leg": 1697,
+"nom": 166934,
+"pers": [
+74414,
+30401,
+15547
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "100001800805",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 467,
+"nom": 918,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "100001800631",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 3609,
+"nom": 339836,
+"pers": [
+188853,
+87663,
+8643,
+8262
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "100001800928",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 3518,
+"nom": 169160,
+"pers": [
+124794,
+23490,
+4835,
+4105
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "100001800883",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 632,
+"nom": 7871,
+"pers": [
+2828,
+2505
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "100001800715",
+"komp": "PSD",
+"leg": 6474,
+"nom": 156920,
+"pers": [
+96269,
+26330,
+11547
+],
+"s": 0,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "100001800805",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1335,
+"nom": 56432,
+"pers": [
+54953
+],
+"s": 1,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "100001801111",
+"komp": "AVANTE",
+"leg": 1011,
+"nom": 169184,
+"pers": [
+140961,
+6031,
+5112
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "100001800620",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 1232,
+"nom": 78675,
+"pers": [
+68970
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "100001801012",
+"komp": "UP",
+"leg": 62,
+"nom": 572,
+"pers": [
+361,
+211
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 57362,
+"vagas": 18,
+"vo": 4158395
+},
+"MG": {
+"blanke": 699059,
+"el": 16361188,
+"gyldige": 11423142,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "130001800293",
+"komp": "REPUBLICANOS",
+"leg": 13359,
+"nom": 522648,
+"pers": [
+126248,
+113379,
+96046,
+92285,
+18051,
+11538,
+10941
+],
+"s": 3,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "130001800586",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 18742,
+"nom": 461050,
+"pers": [
+151981,
+90827,
+81676,
+64597
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "130001800431",
+"komp": "PDT",
+"leg": 19202,
+"nom": 128081,
+"pers": [
+75782,
+7049,
+4693
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "130001800273",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 126626,
+"nom": 2046251,
+"pers": [
+524219,
+215192,
+185912,
+144496,
+130253,
+126974,
+118567,
+110124,
+108193,
+98750,
+86923,
+78841,
+32357,
+16671,
+11762,
+10150
+],
+"s": 12,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "130001800714",
+"komp": "MISSÃO",
+"leg": 8398,
+"nom": 58863,
+"pers": [
+33881,
+5308,
+2431
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "130001800960",
+"komp": "MDB",
+"leg": 4311,
+"nom": 179431,
+"pers": [
+93759,
+13089,
+11663,
+10956
+],
+"s": 1,
+"sg": "MDB"
+},
+"16": {
+"fed": "#NULO",
+"ko": "130001800864",
+"komp": "PSTU",
+"leg": 1057,
+"nom": 1182,
+"pers": [
+703,
+248,
+231
+],
+"s": 0,
+"sg": "PSTU"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "130001800381",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 2444,
+"nom": 121087,
+"pers": [
+78780,
+35859
+],
+"s": 1,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "130001800962",
+"komp": "PODE",
+"leg": 1760,
+"nom": 240407,
+"pers": [
+70921,
+32823,
+22714,
+19392
+],
+"s": 1,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "130001800557",
+"komp": "PL",
+"leg": 52945,
+"nom": 4560169,
+"pers": [
+3119318,
+145006,
+94812,
+81650,
+80567,
+70572,
+67371,
+66395,
+61773,
+60625,
+57878,
+57063,
+56958,
+43908,
+42718,
+39275,
+37534,
+37162,
+35958,
+33762,
+25090,
+24369,
+22941,
+19034,
+18295,
+17548,
+16122,
+14086,
+12779,
+12680,
+10989
+],
+"s": 21,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "130001800492",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 5379,
+"nom": 2402,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "130001800136",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 4919,
+"nom": 196600,
+"pers": [
+100082,
+22842
+],
+"s": 1,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "130001801102",
+"komp": "DC",
+"leg": 485,
+"nom": 1736,
+"pers": [
+338,
+311,
+239
+],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "130001801291",
+"komp": "PCO",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "130001800197",
+"komp": "NOVO",
+"leg": 5706,
+"nom": 66164,
+"pers": [
+16072,
+6494,
+5091
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "130001801306",
+"komp": "MOBILIZA",
+"leg": 1948,
+"nom": 5441,
+"pers": [
+1229,
+1118,
+447
+],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "130001800697",
+"komp": "PSB",
+"leg": 3217,
+"nom": 252792,
+"pers": [
+46479,
+45638,
+41840,
+25867
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "130001800273",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 5032,
+"nom": 199108,
+"pers": [
+108182,
+42991,
+26193
+],
+"s": 1,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "130001800586",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 6224,
+"nom": 690020,
+"pers": [
+105371,
+104010,
+86131,
+84879,
+71865,
+71177,
+70814
+],
+"s": 4,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "130001800492",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 8171,
+"nom": 202891,
+"pers": [
+68795,
+45921,
+31554,
+12771
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "130001800381",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 13405,
+"nom": 297765,
+"pers": [
+229535,
+35119,
+13263
+],
+"s": 1,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "130001800777",
+"komp": "PSD",
+"leg": 19434,
+"nom": 512879,
+"pers": [
+129366,
+109445,
+100410,
+87645,
+28135
+],
+"s": 2,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "130001800273",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 2791,
+"nom": 22500,
+"pers": [
+22223
+],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "130001800695",
+"komp": "AVANTE",
+"leg": 2881,
+"nom": 220191,
+"pers": [
+86740,
+24896,
+16674,
+11017
+],
+"s": 1,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "130001800136",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 2027,
+"nom": 99676,
+"pers": [
+43943,
+41970
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "130001800957",
+"komp": "UP",
+"leg": 618,
+"nom": 2727,
+"pers": [
+1436,
+1057,
+234
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 457890,
+"vagas": 53,
+"vo": 12627167
+},
+"MS": {
+"blanke": 81203,
+"el": 2021869,
+"gyldige": 1420762,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "120001800356",
+"komp": "REPUBLICANOS",
+"leg": 2295,
+"nom": 254390,
+"pers": [
+77485,
+76956,
+49585,
+17490,
+13248
+],
+"s": 2,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "120001800440",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 3223,
+"nom": 113108,
+"pers": [
+56217,
+34679,
+10263
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "120001801020",
+"komp": "PDT",
+"leg": 2383,
+"nom": 5329,
+"pers": [
+1327,
+1165,
+974
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "120001800362",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 18610,
+"nom": 195687,
+"pers": [
+154157,
+18045,
+11024
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "120001800768",
+"komp": "MISSÃO",
+"leg": 977,
+"nom": 9045,
+"pers": [
+2382,
+2318,
+1382
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "120001800411",
+"komp": "MDB",
+"leg": 1028,
+"nom": 12080,
+"pers": [
+3812,
+1825,
+1380
+],
+"s": 0,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "120001800099",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 449,
+"nom": 531,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "120001800253",
+"komp": "PL",
+"leg": 13688,
+"nom": 446652,
+"pers": [
+140129,
+120199,
+103303,
+44865,
+16400,
+8054,
+7790
+],
+"s": 3,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "120001800268",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 506,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "120001801252",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 270,
+"nom": 3130,
+"pers": [
+1475,
+451,
+409
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "120001801284",
+"komp": "DC",
+"leg": 59,
+"nom": 1574,
+"pers": [
+314,
+304,
+261
+],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "120001801260",
+"komp": "PCO",
+"leg": 39,
+"nom": 213,
+"pers": [
+81,
+75,
+57
+],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "120001800660",
+"komp": "NOVO",
+"leg": 547,
+"nom": 10850,
+"pers": [
+2930,
+2076,
+1196
+],
+"s": 0,
+"sg": "NOVO"
+},
+"36": {
+"fed": "#NULO",
+"ko": "120001800228",
+"komp": "AGIR",
+"leg": 125,
+"nom": 216,
+"pers": [
+93,
+53,
+53
+],
+"s": 0,
+"sg": "AGIR"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "120001800362",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 500,
+"nom": 32511,
+"pers": [
+31382
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "120001800440",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 23442,
+"nom": 156123,
+"pers": [
+124409,
+31714
+],
+"s": 1,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "120001800268",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 4241,
+"nom": 93756,
+"pers": [
+45083,
+17388,
+13192
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "120001800099",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 779,
+"nom": 3260,
+"pers": [
+908,
+749,
+480
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "120001800362",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 63,
+"nom": 2006,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "120001801128",
+"komp": "AVANTE",
+"leg": 452,
+"nom": 6434,
+"pers": [
+2069,
+1184,
+820
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "120001801252",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 191,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+}
+},
+"ugyldige": 37044,
+"vagas": 8,
+"vo": 1539009
+},
+"MT": {
+"blanke": 93665,
+"el": 2634992,
+"gyldige": 1901719,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "110001800995",
+"komp": "REPUBLICANOS",
+"leg": 6247,
+"nom": 218896,
+"pers": [
+83728,
+35030,
+31102,
+30914
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "110001801141",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 2490,
+"nom": 76201,
+"pers": [
+61904,
+12454
+],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "110001800903",
+"komp": "PDT",
+"leg": 3145,
+"nom": 4925,
+"pers": [
+2464,
+753,
+596
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "110001800622",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 11304,
+"nom": 179581,
+"pers": [
+140351,
+13969
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "110001800683",
+"komp": "MISSÃO",
+"leg": 831,
+"nom": 8730,
+"pers": [
+5359,
+1788,
+614
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "110001800987",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 372,
+"nom": 859,
+"pers": [
+381
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "110001800473",
+"komp": "PODE",
+"leg": 5604,
+"nom": 237728,
+"pers": [
+47195,
+40641,
+33561,
+31383
+],
+"s": 1,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "110001800379",
+"komp": "PL",
+"leg": 11743,
+"nom": 519652,
+"pers": [
+205064,
+128697,
+72375,
+35845,
+30237,
+13634,
+12880
+],
+"s": 3,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "110001800545",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 641,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "110001800902",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 375,
+"nom": 7665,
+"pers": [
+5306
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "110001801238",
+"komp": "DC",
+"leg": 45,
+"nom": 1368,
+"pers": [
+859,
+334,
+69
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "110001800680",
+"komp": "NOVO",
+"leg": 1413,
+"nom": 51484,
+"pers": [
+17531,
+16720,
+5783
+],
+"s": 0,
+"sg": "NOVO"
+},
+"35": {
+"fed": "#NULO",
+"ko": "110001800906",
+"komp": "DEMOCRATA",
+"leg": 138,
+"nom": 1235,
+"pers": [
+517,
+319,
+244
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"36": {
+"fed": "#NULO",
+"ko": "110001801223",
+"komp": "AGIR",
+"leg": 150,
+"nom": 1941,
+"pers": [
+1408,
+183,
+174
+],
+"s": 0,
+"sg": "AGIR"
+},
+"40": {
+"fed": "#NULO",
+"ko": "110001801166",
+"komp": "PSB",
+"leg": 758,
+"nom": 1648,
+"pers": [
+806,
+495,
+222
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "110001800622",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 374,
+"nom": 31027,
+"pers": [
+18058,
+12969
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "110001801141",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 6180,
+"nom": 279449,
+"pers": [
+139777,
+102120,
+27966
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "110001800545",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1926,
+"nom": 16039,
+"pers": [
+8450,
+3288,
+2749
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "110001800987",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 561,
+"nom": 1743,
+"pers": [
+669,
+609
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "110001800884",
+"komp": "PSD",
+"leg": 3727,
+"nom": 172545,
+"pers": [
+57887,
+50951,
+21790
+],
+"s": 0,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "110001800622",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 237,
+"nom": 12763,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "110001801042",
+"komp": "AVANTE",
+"leg": 327,
+"nom": 14986,
+"pers": [
+4720,
+2085,
+1941
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "110001800902",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 95,
+"nom": 2571,
+"pers": [
+1209,
+1132
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+}
+},
+"ugyldige": 51445,
+"vagas": 8,
+"vo": 2049718
+},
+"PA": {
+"blanke": 148260,
+"el": 6258162,
+"gyldige": 4832237,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "140001800334",
+"komp": "REPUBLICANOS",
+"leg": 2546,
+"nom": 161166,
+"pers": [
+58541,
+41711,
+20141
+],
+"s": 0,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "140001800525",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 8217,
+"nom": 163078,
+"pers": [
+136774,
+15121
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "140001800395",
+"komp": "PDT",
+"leg": 9272,
+"nom": 48148,
+"pers": [
+21990,
+4368,
+4204
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "140001800932",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 25345,
+"nom": 445351,
+"pers": [
+192372,
+90181,
+84120,
+29624,
+16889
+],
+"s": 2,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "140001799962",
+"komp": "MISSÃO",
+"leg": 1611,
+"nom": 9830,
+"pers": [
+3791,
+1392,
+1198
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "140001800524",
+"komp": "MDB",
+"leg": 32120,
+"nom": 1353768,
+"pers": [
+326617,
+201601,
+170557,
+114699,
+109670,
+107124,
+103742,
+88147,
+76351,
+54426,
+834
+],
+"s": 6,
+"sg": "MDB"
+},
+"16": {
+"fed": "#NULO",
+"ko": "140001800818",
+"komp": "PSTU",
+"leg": 671,
+"nom": 2182,
+"pers": [
+1558,
+391,
+233
+],
+"s": 0,
+"sg": "PSTU"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "140001800971",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 640,
+"nom": 1172,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "140001800871",
+"komp": "PODE",
+"leg": 8147,
+"nom": 533539,
+"pers": [
+272856,
+63285,
+48354,
+37628,
+26765
+],
+"s": 2,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "140001800833",
+"komp": "PL",
+"leg": 14640,
+"nom": 742381,
+"pers": [
+414927,
+146307,
+89973,
+42402,
+16674,
+11211,
+5465
+],
+"s": 3,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "140001801087",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 862,
+"nom": 1033,
+"pers": [
+590,
+260
+],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "140001801296",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 978,
+"nom": 2005,
+"pers": [],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "140001799999",
+"komp": "DC",
+"leg": 117,
+"nom": 2755,
+"pers": [
+811,
+616,
+513
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "140001801214",
+"komp": "NOVO",
+"leg": 556,
+"nom": 60058,
+"pers": [
+44675,
+6206,
+2190
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "140001801453",
+"komp": "MOBILIZA",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "140001800495",
+"komp": "PSB",
+"leg": 2434,
+"nom": 369500,
+"pers": [
+155473,
+52072,
+21702,
+20603
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "140001800932",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1791,
+"nom": 966,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "140001800525",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 5584,
+"nom": 223863,
+"pers": [
+98847,
+75946
+],
+"s": 0,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "140001801087",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1429,
+"nom": 403,
+"pers": [
+318
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "140001800971",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 2499,
+"nom": 91445,
+"pers": [
+78136,
+4178,
+2165
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "140001800347",
+"komp": "PSD",
+"leg": 4835,
+"nom": 439569,
+"pers": [
+213645,
+65059,
+38735,
+28870,
+28283
+],
+"s": 2,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "140001800932",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 567,
+"nom": 14889,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "140001800993",
+"komp": "AVANTE",
+"leg": 1876,
+"nom": 5989,
+"pers": [
+1636,
+1381,
+745
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "140001801296",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 572,
+"nom": 30027,
+"pers": [
+11745,
+5765,
+5134
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "140001801083",
+"komp": "UP",
+"leg": 125,
+"nom": 1686,
+"pers": [
+1252,
+434
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 81040,
+"vagas": 17,
+"vo": 5062750
+},
+"PB": {
+"blanke": 154973,
+"el": 3241966,
+"gyldige": 2399949,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "150001800749",
+"komp": "REPUBLICANOS",
+"leg": 8429,
+"nom": 528678,
+"pers": [
+149302,
+124339,
+112050,
+45380,
+24114,
+23589,
+15029
+],
+"s": 3,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "150001801015",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 11877,
+"nom": 331020,
+"pers": [
+180720,
+50922,
+25543,
+21140,
+17306,
+12726
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "150001801302",
+"komp": "PDT",
+"leg": 6934,
+"nom": 13668,
+"pers": [
+3210,
+2729,
+2475
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "150001800747",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 11808,
+"nom": 263120,
+"pers": [
+163277,
+62212,
+26634,
+5358
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "150001800288",
+"komp": "MISSÃO",
+"leg": 1747,
+"nom": 7099,
+"pers": [
+2473,
+1937,
+1444
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "150001801085",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 436,
+"nom": 3810,
+"pers": [
+2122
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "150001800170",
+"komp": "PODE",
+"leg": 2954,
+"nom": 261346,
+"pers": [
+102885,
+96445,
+25558,
+10830
+],
+"s": 1,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "150001800392",
+"komp": "PL",
+"leg": 9094,
+"nom": 383137,
+"pers": [
+267142,
+57454,
+14039,
+9969,
+9942
+],
+"s": 2,
+"sg": "PL"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "150001801107",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 561,
+"nom": 1789,
+"pers": [
+902
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "150001801355",
+"komp": "DC",
+"leg": 78,
+"nom": 458,
+"pers": [
+343,
+95,
+8
+],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "150001801334",
+"komp": "PCO",
+"leg": 135,
+"nom": 144,
+"pers": [
+82,
+62
+],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "150001800938",
+"komp": "NOVO",
+"leg": 407,
+"nom": 7660,
+"pers": [
+2270,
+1358,
+1288
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "150001800939",
+"komp": "MOBILIZA",
+"leg": 319,
+"nom": 1368,
+"pers": [
+310,
+292,
+280
+],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"35": {
+"fed": "#NULO",
+"ko": "150001800436",
+"komp": "DEMOCRATA",
+"leg": 112,
+"nom": 1392,
+"pers": [
+332,
+281,
+238
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "150001800734",
+"komp": "PSB",
+"leg": 4568,
+"nom": 128506,
+"pers": [
+79931,
+18556,
+11410
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "150001800747",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1744,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "150001801015",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 2825,
+"nom": 75593,
+"pers": [
+74632
+],
+"s": 1,
+"sg": "UNIÃO"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "150001801085",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 646,
+"nom": 6769,
+"pers": [
+4149,
+1209
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "150001800729",
+"komp": "PSD",
+"leg": 2413,
+"nom": 210087,
+"pers": [
+84419,
+62981,
+30524,
+11523
+],
+"s": 1,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "150001800747",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 2024,
+"nom": 100336,
+"pers": [
+96918
+],
+"s": 1,
+"sg": "PCDOB"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "150001801107",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 277,
+"nom": 3212,
+"pers": [
+1155,
+734
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "150001800750",
+"komp": "UP",
+"leg": 140,
+"nom": 1229,
+"pers": [
+766,
+463
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 118771,
+"vagas": 12,
+"vo": 2677904
+},
+"PE": {
+"blanke": 387863,
+"el": 7216989,
+"gyldige": 5264503,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "170001800101",
+"komp": "REPUBLICANOS",
+"leg": 5228,
+"nom": 420732,
+"pers": [
+170859,
+94737,
+32926,
+26363,
+19017
+],
+"s": 2,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "170001800700",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 11202,
+"nom": 415304,
+"pers": [
+147913,
+110608,
+71471,
+31777,
+17558
+],
+"s": 2,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "170001801122",
+"komp": "PDT",
+"leg": 19485,
+"nom": 15132,
+"pers": [
+6139,
+1471,
+1346
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "170001800138",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 41963,
+"nom": 470408,
+"pers": [
+144101,
+133118,
+85039,
+54242,
+22697
+],
+"s": 3,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "170001800522",
+"komp": "MISSÃO",
+"leg": 2500,
+"nom": 24445,
+"pers": [
+15616,
+1381,
+1130
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "170001800296",
+"komp": "MDB",
+"leg": 3921,
+"nom": 191557,
+"pers": [
+103758,
+18224,
+12961,
+11681
+],
+"s": 1,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "170001801151",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 583,
+"nom": 3061,
+"pers": [
+1554
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "170001800202",
+"komp": "PODE",
+"leg": 5049,
+"nom": 548751,
+"pers": [
+183124,
+156754,
+59951,
+31084,
+18945,
+18740,
+14346
+],
+"s": 3,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "170001800450",
+"komp": "PL",
+"leg": 14597,
+"nom": 358582,
+"pers": [
+185429,
+88354,
+55542,
+6296,
+5173
+],
+"s": 2,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "170001801323",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1290,
+"nom": 515,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "170001800476",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 1120,
+"nom": 17534,
+"pers": [
+15394
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "170001801407",
+"komp": "DC",
+"leg": 97,
+"nom": 955,
+"pers": [
+346,
+203,
+194
+],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "170001801318",
+"komp": "PCO",
+"leg": 270,
+"nom": 63,
+"pers": [
+63
+],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "170001799972",
+"komp": "NOVO",
+"leg": 2285,
+"nom": 200742,
+"pers": [
+113482,
+33643,
+29335,
+4012
+],
+"s": 1,
+"sg": "NOVO"
+},
+"40": {
+"fed": "#NULO",
+"ko": "170001800511",
+"komp": "PSB",
+"leg": 15840,
+"nom": 840706,
+"pers": [
+261555,
+148971,
+114860,
+102396,
+71964,
+35162,
+31119,
+17524
+],
+"s": 4,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "170001800138",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 5664,
+"nom": 100450,
+"pers": [
+92229
+],
+"s": 1,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "170001800700",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 5714,
+"nom": 433253,
+"pers": [
+183089,
+124147,
+102595
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "170001801323",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 2017,
+"nom": 62553,
+"pers": [
+36503,
+6455,
+4232
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "170001801151",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 2600,
+"nom": 258495,
+"pers": [
+249077,
+2593,
+1856
+],
+"s": 1,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "170001800512",
+"komp": "PSD",
+"leg": 16838,
+"nom": 433230,
+"pers": [
+113844,
+98569,
+62260,
+59976,
+14448
+],
+"s": 2,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "170001800138",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 2355,
+"nom": 96213,
+"pers": [
+74296,
+19680
+],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "170001800413",
+"komp": "AVANTE",
+"leg": 1995,
+"nom": 189467,
+"pers": [
+97152,
+23802,
+7558,
+7198
+],
+"s": 1,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "170001800476",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 617,
+"nom": 18136,
+"pers": [
+4151,
+3910
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "170001800302",
+"komp": "UP",
+"leg": 207,
+"nom": 782,
+"pers": [
+458,
+324
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 252518,
+"vagas": 25,
+"vo": 5905236
+},
+"PI": {
+"blanke": 71640,
+"el": 2703064,
+"gyldige": 2109063,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "180001800653",
+"komp": "REPUBLICANOS",
+"leg": 1786,
+"nom": 203871,
+"pers": [
+123893,
+33222,
+14114,
+12222
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "180001800447",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 10565,
+"nom": 243980,
+"pers": [
+101799,
+85351,
+30518
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "180001800338",
+"komp": "PDT",
+"leg": 10543,
+"nom": 6590,
+"pers": [
+1637,
+1475,
+943
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "180001800114",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 28069,
+"nom": 562871,
+"pers": [
+132210,
+124515,
+97584,
+78499,
+70386,
+36544,
+10003
+],
+"s": 3,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "180001800955",
+"komp": "MISSÃO",
+"leg": 1060,
+"nom": 3535,
+"pers": [
+1945,
+501,
+331
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "180001800287",
+"komp": "MDB",
+"leg": 9477,
+"nom": 350765,
+"pers": [
+168080,
+98097,
+21858,
+18564,
+14493
+],
+"s": 2,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "180001801154",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 307,
+"nom": 426,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "180001800576",
+"komp": "PODE",
+"leg": 121,
+"nom": 1585,
+"pers": [
+512,
+511,
+366
+],
+"s": 0,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "180001800977",
+"komp": "PL",
+"leg": 3000,
+"nom": 41895,
+"pers": [
+21560,
+10656,
+3396
+],
+"s": 0,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "180001800925",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 501,
+"nom": 695,
+"pers": [
+498
+],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"27": {
+"fed": "#NULO",
+"ko": "180001801056",
+"komp": "DC",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "180001801445",
+"komp": "PCO",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "180001800162",
+"komp": "NOVO",
+"leg": 156,
+"nom": 1671,
+"pers": [
+297,
+295,
+276
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "180001800498",
+"komp": "MOBILIZA",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"35": {
+"fed": "#NULO",
+"ko": "180001800482",
+"komp": "DEMOCRATA",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "180001800114",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 4101,
+"nom": 191176,
+"pers": [
+184763
+],
+"s": 1,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "180001800447",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 945,
+"nom": 58470,
+"pers": [
+50343
+],
+"s": 0,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "180001800925",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 874,
+"nom": 2020,
+"pers": [
+717,
+537
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "180001801154",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 669,
+"nom": 6129,
+"pers": [
+2240,
+2193,
+434
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "180001800155",
+"komp": "PSD",
+"leg": 8779,
+"nom": 349099,
+"pers": [
+234254,
+82543,
+7611,
+6079,
+5369
+],
+"s": 2,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "180001800114",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1232,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "180001801239",
+"komp": "AVANTE",
+"leg": 192,
+"nom": 1162,
+"pers": [
+406,
+362,
+129
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "180001801237",
+"komp": "UP",
+"leg": 62,
+"nom": 684,
+"pers": [
+445,
+239
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 53054,
+"vagas": 10,
+"vo": 2239386
+},
+"PR": {
+"blanke": 392163,
+"el": 8600624,
+"gyldige": 6217229,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "160001800503",
+"komp": "REPUBLICANOS",
+"leg": 7482,
+"nom": 362546,
+"pers": [
+109874,
+54935,
+43322,
+37305,
+37100
+],
+"s": 2,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "160001800133",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 8166,
+"nom": 592820,
+"pers": [
+94050,
+88157,
+85951,
+83906,
+61262,
+59451
+],
+"s": 4,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "160001800597",
+"komp": "PDT",
+"leg": 11150,
+"nom": 130784,
+"pers": [
+79921,
+17987,
+9190
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "160001800290",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 52468,
+"nom": 882094,
+"pers": [
+184691,
+160650,
+115227,
+101823,
+77671,
+57105,
+44863,
+43547,
+34619,
+21457
+],
+"s": 5,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "160001801167",
+"komp": "MISSÃO",
+"leg": 4940,
+"nom": 70644,
+"pers": [
+37118,
+13352,
+4460
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "160001800504",
+"komp": "MDB",
+"leg": 4138,
+"nom": 240502,
+"pers": [
+69791,
+56794,
+22940,
+22785
+],
+"s": 1,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "160001800898",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 532,
+"nom": 1796,
+"pers": [
+1153
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "160001800846",
+"komp": "PODE",
+"leg": 2519,
+"nom": 342448,
+"pers": [
+106907,
+86070,
+38283,
+29916,
+20013
+],
+"s": 2,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "160001800890",
+"komp": "PL",
+"leg": 44018,
+"nom": 893395,
+"pers": [
+242643,
+146417,
+72166,
+53207,
+51663,
+45113,
+44135,
+43097,
+25408
+],
+"s": 5,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "160001801050",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1388,
+"nom": 13910,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "160001801410",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 1487,
+"nom": 3399,
+"pers": [
+1446
+],
+"s": 0,
+"sg": "PRD"
+},
+"29": {
+"fed": "#NULO",
+"ko": "160001801326",
+"komp": "PCO",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "160001800599",
+"komp": "NOVO",
+"leg": 13394,
+"nom": 927737,
+"pers": [
+425399,
+269832,
+65706,
+44029,
+39702,
+29437,
+13434,
+7108
+],
+"s": 4,
+"sg": "NOVO"
+},
+"35": {
+"fed": "#NULO",
+"ko": "160001801429",
+"komp": "DEMOCRATA",
+"leg": 475,
+"nom": 1073,
+"pers": [
+520,
+335,
+94
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "160001800094",
+"komp": "PSB",
+"leg": 817,
+"nom": 125719,
+"pers": [
+60932,
+12921,
+12865
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "160001800290",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1647,
+"nom": 125383,
+"pers": [
+118691
+],
+"s": 1,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "160001800133",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 4341,
+"nom": 469007,
+"pers": [
+113690,
+88601,
+80485,
+52776,
+46072
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "160001801050",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 2347,
+"nom": 116040,
+"pers": [
+58946,
+19870,
+14302
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "160001800898",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 4730,
+"nom": 8359,
+"pers": [
+3378,
+1742
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "160001800600",
+"komp": "PSD",
+"leg": 15601,
+"nom": 708533,
+"pers": [
+177032,
+99070,
+90185,
+63480,
+63347,
+62686,
+41461,
+30653
+],
+"s": 4,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "160001800290",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 531,
+"nom": 3259,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "160001801410",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 489,
+"nom": 12704,
+"pers": [
+6898,
+1856
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "160001801144",
+"komp": "UP",
+"leg": 291,
+"nom": 2126,
+"pers": [
+1728,
+398
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 187771,
+"vagas": 30,
+"vo": 6829615
+},
+"RJ": {
+"blanke": 518397,
+"el": 12842517,
+"gyldige": 8745126,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "190001800635",
+"komp": "REPUBLICANOS",
+"leg": 5612,
+"nom": 291765,
+"pers": [
+70331,
+64975,
+53345,
+25758
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "190001800542",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 9929,
+"nom": 677231,
+"pers": [
+213904,
+133626,
+84516,
+72658,
+52761,
+48998,
+30876
+],
+"s": 5,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "190001800464",
+"komp": "PDT",
+"leg": 9882,
+"nom": 219001,
+"pers": [
+69438,
+56876,
+35628,
+14513
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "190001800694",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 67522,
+"nom": 1000787,
+"pers": [
+181768,
+172969,
+149726,
+82902,
+68798,
+67350,
+59551,
+46688,
+45520
+],
+"s": 6,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "190001800643",
+"komp": "MISSÃO",
+"leg": 7228,
+"nom": 67868,
+"pers": [
+49934,
+7087,
+2231
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "190001800416",
+"komp": "MDB",
+"leg": 5758,
+"nom": 309837,
+"pers": [
+145876,
+39382,
+36716,
+25066
+],
+"s": 1,
+"sg": "MDB"
+},
+"16": {
+"fed": "#NULO",
+"ko": "190001800490",
+"komp": "PSTU",
+"leg": 811,
+"nom": 1256,
+"pers": [
+666,
+590
+],
+"s": 0,
+"sg": "PSTU"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "190001800281",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 1988,
+"nom": 17220,
+"pers": [
+16963
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "190001800671",
+"komp": "PODE",
+"leg": 1940,
+"nom": 109226,
+"pers": [
+75270,
+10647,
+4919
+],
+"s": 0,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "190001800131",
+"komp": "PL",
+"leg": 92148,
+"nom": 2288081,
+"pers": [
+175161,
+170290,
+146148,
+141443,
+117648,
+116984,
+103880,
+102026,
+91074,
+81966,
+81960,
+81797,
+80310,
+67700,
+67298,
+67194,
+65496,
+56048,
+50115,
+48709,
+38742,
+38036,
+35234
+],
+"s": 15,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "190001801058",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 3204,
+"nom": 8143,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "190001800212",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 4556,
+"nom": 61946,
+"pers": [
+33109
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "190001800679",
+"komp": "DC",
+"leg": 595,
+"nom": 47843,
+"pers": [
+5284,
+4953,
+4423
+],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "190001801321",
+"komp": "PCO",
+"leg": 285,
+"nom": 382,
+"pers": [
+165,
+77,
+69
+],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "190001800200",
+"komp": "NOVO",
+"leg": 4434,
+"nom": 167608,
+"pers": [
+79249,
+17007,
+11965,
+7856
+],
+"s": 1,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "190001800826",
+"komp": "MOBILIZA",
+"leg": 974,
+"nom": 13587,
+"pers": [
+2367,
+1948,
+1198
+],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"35": {
+"fed": "#NULO",
+"ko": "190001801176",
+"komp": "DEMOCRATA",
+"leg": 622,
+"nom": 13035,
+"pers": [
+4848,
+828,
+734
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "190001800391",
+"komp": "PSB",
+"leg": 1967,
+"nom": 122206,
+"pers": [
+24979,
+24576,
+11911
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "190001800694",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1984,
+"nom": 94928,
+"pers": [
+56757,
+37535
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "190001800542",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 6019,
+"nom": 374437,
+"pers": [
+155836,
+48049,
+30700,
+28808
+],
+"s": 1,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "190001801058",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 4456,
+"nom": 717550,
+"pers": [
+177887,
+64440,
+58739,
+46780,
+37590,
+35725,
+23228,
+22239
+],
+"s": 4,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "190001800281",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 18182,
+"nom": 618928,
+"pers": [
+191371,
+122500,
+86314,
+77584,
+69407,
+40233,
+14624
+],
+"s": 4,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "190001800423",
+"komp": "PSD",
+"leg": 17743,
+"nom": 668403,
+"pers": [
+107849,
+93504,
+75148,
+67989,
+57557,
+48955,
+38963,
+36214
+],
+"s": 4,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "190001800694",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 2861,
+"nom": 192960,
+"pers": [
+103219,
+74409
+],
+"s": 2,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "190001800292",
+"komp": "AVANTE",
+"leg": 2953,
+"nom": 156819,
+"pers": [
+32149,
+19487,
+18211
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "190001800212",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 2506,
+"nom": 224272,
+"pers": [
+134557,
+20474,
+16235
+],
+"s": 1,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "190001800457",
+"komp": "UP",
+"leg": 540,
+"nom": 3108,
+"pers": [
+1584,
+1524
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 469970,
+"vagas": 46,
+"vo": 9845867
+},
+"RN": {
+"blanke": 105390,
+"el": 2656207,
+"gyldige": 1967700,
+"partier": {
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "200001800236",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 6922,
+"nom": 256508,
+"pers": [
+123040,
+123008,
+7144
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "200001800838",
+"komp": "PDT",
+"leg": 6632,
+"nom": 15974,
+"pers": [
+5764,
+2618,
+2200
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "200001800194",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 17128,
+"nom": 381606,
+"pers": [
+215509,
+75091,
+51402,
+27676,
+11928
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "200001800869",
+"komp": "MISSÃO",
+"leg": 871,
+"nom": 7144,
+"pers": [
+2040,
+1419,
+1309
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "200001800842",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 387,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "200001800195",
+"komp": "PL",
+"leg": 11835,
+"nom": 760545,
+"pers": [
+185248,
+154073,
+133258,
+100795,
+84156,
+67632,
+19500
+],
+"s": 3,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "200001800428",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1326,
+"nom": 484,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "200001800839",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 441,
+"nom": 2361,
+"pers": [
+800,
+713
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "200001801241",
+"komp": "DC",
+"leg": 52,
+"nom": 507,
+"pers": [
+297,
+115,
+95
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "200001800247",
+"komp": "NOVO",
+"leg": 203,
+"nom": 5355,
+"pers": [
+1296,
+1002,
+923
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "200001801018",
+"komp": "MOBILIZA",
+"leg": 453,
+"nom": 859,
+"pers": [
+229,
+200,
+128
+],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "200001800835",
+"komp": "PSB",
+"leg": 625,
+"nom": 2493,
+"pers": [
+1417,
+252,
+235
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "200001800194",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 4920,
+"nom": 223578,
+"pers": [
+130835,
+92743
+],
+"s": 2,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "200001800236",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 4274,
+"nom": 220183,
+"pers": [
+171396,
+40922
+],
+"s": 1,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "200001800428",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 3441,
+"nom": 6504,
+"pers": [
+4275,
+1839,
+390
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "200001800842",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 627,
+"nom": 631,
+"pers": [
+346,
+95,
+87
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "200001800194",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 219,
+"nom": 8339,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "200001801204",
+"komp": "AVANTE",
+"leg": 173,
+"nom": 7624,
+"pers": [
+2101,
+2055,
+1083
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "200001800839",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 232,
+"nom": 5248,
+"pers": [
+4567
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "200001800919",
+"komp": "UP",
+"leg": 61,
+"nom": 935,
+"pers": [
+616,
+319
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 94624,
+"vagas": 8,
+"vo": 2167714
+},
+"RO": {
+"blanke": 35350,
+"el": 1265008,
+"gyldige": 932939,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "220001800875",
+"komp": "REPUBLICANOS",
+"leg": 1568,
+"nom": 67974,
+"pers": [
+20296,
+13152,
+8154
+],
+"s": 0,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "220001800689",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 1920,
+"nom": 22549,
+"pers": [
+12708
+],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "220001800648",
+"komp": "PDT",
+"leg": 1497,
+"nom": 10617,
+"pers": [
+3008,
+2855,
+1478
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "220001800382",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 4850,
+"nom": 68479,
+"pers": [
+21771,
+16237,
+15440
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "220001800594",
+"komp": "MISSÃO",
+"leg": 410,
+"nom": 3853,
+"pers": [
+2280,
+804,
+769
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "220001800561",
+"komp": "MDB",
+"leg": 462,
+"nom": 15502,
+"pers": [
+6654,
+2601,
+1734
+],
+"s": 0,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "220001801341",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 92,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "220001800222",
+"komp": "PODE",
+"leg": 1335,
+"nom": 148885,
+"pers": [
+37005,
+35398,
+25462,
+16137,
+11180
+],
+"s": 2,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "220001800329",
+"komp": "PL",
+"leg": 9179,
+"nom": 292585,
+"pers": [
+158421,
+51487,
+37984,
+19394,
+10183,
+7720,
+5719
+],
+"s": 3,
+"sg": "PL"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "220001800877",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 2349,
+"nom": 28934,
+"pers": [
+9909,
+5801
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "220001801156",
+"komp": "DC",
+"leg": 32,
+"nom": 1008,
+"pers": [
+345,
+246,
+116
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "220001800220",
+"komp": "NOVO",
+"leg": 609,
+"nom": 8104,
+"pers": [
+2140,
+1492,
+1454
+],
+"s": 0,
+"sg": "NOVO"
+},
+"33": {
+"fed": "#NULO",
+"ko": "220001801314",
+"komp": "MOBILIZA",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "MOBILIZA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "220001801159",
+"komp": "PSB",
+"leg": 207,
+"nom": 1463,
+"pers": [
+431,
+277,
+197
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "220001800382",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 126,
+"nom": 689,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "220001800689",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 1160,
+"nom": 119574,
+"pers": [
+43143,
+36242,
+15002,
+10020
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "220001801341",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 257,
+"nom": 1420,
+"pers": [
+408,
+391,
+306
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "220001800469",
+"komp": "PSD",
+"leg": 2067,
+"nom": 98395,
+"pers": [
+42528,
+20048,
+11700,
+8844
+],
+"s": 1,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "220001800382",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 56,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "220001800389",
+"komp": "AVANTE",
+"leg": 597,
+"nom": 5415,
+"pers": [
+2492,
+1013,
+492
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "220001800877",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 148,
+"nom": 8572,
+"pers": [
+5884
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+}
+},
+"ugyldige": 19266,
+"vagas": 8,
+"vo": 990313
+},
+"RR": {
+"blanke": 7649,
+"el": 400603,
+"gyldige": 318821,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "230001801002",
+"komp": "REPUBLICANOS",
+"leg": 1153,
+"nom": 88918,
+"pers": [
+22027,
+20184,
+15713,
+13241,
+11056,
+2919,
+2581
+],
+"s": 3,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "230001801014",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 660,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "230001801232",
+"komp": "PDT",
+"leg": 502,
+"nom": 6332,
+"pers": [
+1581,
+1298,
+1155
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "230001801029",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 551,
+"nom": 15788,
+"pers": [
+9998,
+3997,
+740
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "230001800339",
+"komp": "MISSÃO",
+"leg": 120,
+"nom": 720,
+"pers": [
+388,
+294,
+38
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "230001801276",
+"komp": "MDB",
+"leg": 482,
+"nom": 4831,
+"pers": [
+2207,
+862,
+735
+],
+"s": 0,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "230001800998",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 29,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "230001800324",
+"komp": "PODE",
+"leg": 583,
+"nom": 51019,
+"pers": [
+19962,
+16111,
+6275,
+3085,
+1869
+],
+"s": 2,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "230001800209",
+"komp": "PL",
+"leg": 2259,
+"nom": 47164,
+"pers": [
+16673,
+11485,
+8015,
+4098
+],
+"s": 1,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "230001801030",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 44,
+"nom": 2141,
+"pers": [
+1897
+],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "230001801130",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 43,
+"nom": 95,
+"pers": [
+87
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "230001800173",
+"komp": "DC",
+"leg": 32,
+"nom": 61,
+"pers": [
+46,
+15
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "230001801028",
+"komp": "NOVO",
+"leg": 104,
+"nom": 2041,
+"pers": [
+1071,
+418,
+297
+],
+"s": 0,
+"sg": "NOVO"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "230001801029",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 57,
+"nom": 213,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "230001801014",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 1048,
+"nom": 68895,
+"pers": [
+15796,
+14972,
+14714,
+12125,
+10195
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "230001801030",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 376,
+"nom": 20331,
+"pers": [
+8682,
+7428
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "230001800998",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 41,
+"nom": 298,
+"pers": [
+88,
+64,
+43
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "230001801029",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 11,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "230001801132",
+"komp": "AVANTE",
+"leg": 72,
+"nom": 1459,
+"pers": [
+1240,
+120,
+99
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "230001801130",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 36,
+"nom": 312,
+"pers": [
+225,
+87
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+}
+},
+"ugyldige": 5489,
+"vagas": 8,
+"vo": 331959
+},
+"RS": {
+"blanke": 438835,
+"el": 8516465,
+"gyldige": 6102644,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "210001800333",
+"komp": "REPUBLICANOS",
+"leg": 3322,
+"nom": 403256,
+"pers": [
+94428,
+82245,
+52034,
+49845,
+34137
+],
+"s": 2,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "210001800344",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 13528,
+"nom": 696588,
+"pers": [
+152762,
+151433,
+128095,
+123360,
+51437,
+41154,
+20493,
+12191
+],
+"s": 4,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "210001800348",
+"komp": "PDT",
+"leg": 13225,
+"nom": 260314,
+"pers": [
+83934,
+81960,
+17241,
+9051
+],
+"s": 1,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "210001800199",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 53332,
+"nom": 877927,
+"pers": [
+173788,
+111196,
+100893,
+99566,
+93419,
+89434,
+79335,
+31073,
+15318
+],
+"s": 5,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "210001800703",
+"komp": "MISSÃO",
+"leg": 4856,
+"nom": 71454,
+"pers": [
+48835,
+9043,
+2107
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "210001800651",
+"komp": "MDB",
+"leg": 9935,
+"nom": 461814,
+"pers": [
+217208,
+77933,
+40406,
+29642,
+19478,
+11497,
+9178
+],
+"s": 3,
+"sg": "MDB"
+},
+"16": {
+"fed": "#NULO",
+"ko": "210001800412",
+"komp": "PSTU",
+"leg": 661,
+"nom": 708,
+"pers": [
+401,
+307
+],
+"s": 0,
+"sg": "PSTU"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "210001800119",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 1455,
+"nom": 4325,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "210001800122",
+"komp": "PODE",
+"leg": 3464,
+"nom": 425114,
+"pers": [
+223643,
+44929,
+40395,
+16264,
+12149
+],
+"s": 2,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "210001800201",
+"komp": "PL",
+"leg": 38981,
+"nom": 1273934,
+"pers": [
+379834,
+234171,
+116647,
+103292,
+94625,
+93067,
+74207,
+73974,
+22907,
+20679,
+12810,
+5552,
+5272
+],
+"s": 8,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "210001800483",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1604,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "210001801229",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 935,
+"nom": 1455,
+"pers": [
+710
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "210001801065",
+"komp": "DC",
+"leg": 272,
+"nom": 4124,
+"pers": [
+537,
+490,
+466
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "210001800104",
+"komp": "NOVO",
+"leg": 7183,
+"nom": 263259,
+"pers": [
+85167,
+68542,
+26844,
+18063
+],
+"s": 1,
+"sg": "NOVO"
+},
+"35": {
+"fed": "#NULO",
+"ko": "210001801060",
+"komp": "DEMOCRATA",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"36": {
+"fed": "#NULO",
+"ko": "210001801413",
+"komp": "AGIR",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "AGIR"
+},
+"40": {
+"fed": "#NULO",
+"ko": "210001800217",
+"komp": "PSB",
+"leg": 999,
+"nom": 51542,
+"pers": [
+21622,
+5071,
+4612
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "210001800199",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 357,
+"nom": 15877,
+"pers": [
+14989
+],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "210001800344",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 3688,
+"nom": 61145,
+"pers": [
+60127
+],
+"s": 1,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "210001800483",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 2293,
+"nom": 134263,
+"pers": [
+71541,
+9303,
+7686
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "210001800119",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 7120,
+"nom": 355911,
+"pers": [
+280262,
+31879,
+12272,
+5887
+],
+"s": 1,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "210001800400",
+"komp": "PSD",
+"leg": 6284,
+"nom": 418863,
+"pers": [
+105079,
+99817,
+69046,
+68832,
+26894
+],
+"s": 2,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "210001800199",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1283,
+"nom": 114660,
+"pers": [
+114315
+],
+"s": 1,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "210001800752",
+"komp": "AVANTE",
+"leg": 917,
+"nom": 24483,
+"pers": [
+14978,
+3881,
+3143
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "210001801229",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 247,
+"nom": 3686,
+"pers": [
+1092,
+812
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "210001800145",
+"komp": "UP",
+"leg": 263,
+"nom": 1738,
+"pers": [
+771,
+491,
+476
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 149807,
+"vagas": 31,
+"vo": 6697424
+},
+"SC": {
+"blanke": 251824,
+"el": 5719541,
+"gyldige": 4231498,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "240001800350",
+"komp": "REPUBLICANOS",
+"leg": 5003,
+"nom": 335568,
+"pers": [
+74603,
+56545,
+56298,
+43449
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "240001800590",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 7790,
+"nom": 184084,
+"pers": [
+93005,
+35291,
+35124
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "240001800190",
+"komp": "PDT",
+"leg": 6153,
+"nom": 10410,
+"pers": [
+2247,
+1963,
+1711
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "240001800191",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 28778,
+"nom": 545852,
+"pers": [
+201377,
+164389,
+76477,
+33438,
+19294,
+14847
+],
+"s": 2,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "240001800740",
+"komp": "MISSÃO",
+"leg": 3184,
+"nom": 46045,
+"pers": [
+28807,
+6103,
+2549
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "240001800480",
+"komp": "MDB",
+"leg": 7917,
+"nom": 376479,
+"pers": [
+125010,
+99751,
+44370,
+25053
+],
+"s": 1,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "240001800407",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 745,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "240001800376",
+"komp": "PODE",
+"leg": 2778,
+"nom": 215900,
+"pers": [
+92598,
+34213,
+21709,
+17869
+],
+"s": 1,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "240001800417",
+"komp": "PL",
+"leg": 36796,
+"nom": 1502338,
+"pers": [
+560223,
+131555,
+128333,
+96253,
+89830,
+78698,
+76458,
+74644,
+64361,
+48273,
+41858,
+38752
+],
+"s": 7,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "240001800461",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1323,
+"nom": 2649,
+"pers": [
+1374,
+994,
+281
+],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "240001801185",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 807,
+"nom": 10719,
+"pers": [
+7916,
+650,
+616
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "240001800693",
+"komp": "DC",
+"leg": 107,
+"nom": 4605,
+"pers": [
+973,
+730,
+421
+],
+"s": 0,
+"sg": "DC"
+},
+"29": {
+"fed": "#NULO",
+"ko": "240001801439",
+"komp": "PCO",
+"leg": 137,
+"nom": 368,
+"pers": [
+205,
+163
+],
+"s": 0,
+"sg": "PCO"
+},
+"30": {
+"fed": "#NULO",
+"ko": "240001800184",
+"komp": "NOVO",
+"leg": 3444,
+"nom": 299508,
+"pers": [
+117197,
+52770,
+42981,
+29036
+],
+"s": 1,
+"sg": "NOVO"
+},
+"40": {
+"fed": "#NULO",
+"ko": "240001800692",
+"komp": "PSB",
+"leg": 1338,
+"nom": 1677,
+"pers": [
+1281,
+396
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "240001800191",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 131,
+"nom": 1372,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "240001800590",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 3067,
+"nom": 131703,
+"pers": [
+80382
+],
+"s": 0,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "240001800461",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 2138,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "240001800407",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 3972,
+"nom": 37448,
+"pers": [
+14491,
+3148,
+3022
+],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "240001800920",
+"komp": "PSD",
+"leg": 4672,
+"nom": 278290,
+"pers": [
+114391,
+54545,
+49392,
+16367
+],
+"s": 1,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "240001800191",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 849,
+"nom": 114976,
+"pers": [
+114792
+],
+"s": 1,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "240001801186",
+"komp": "AVANTE",
+"leg": 565,
+"nom": 5390,
+"pers": [
+724,
+723,
+594
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "240001801185",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 186,
+"nom": 622,
+"pers": [],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "240001800459",
+"komp": "UP",
+"leg": 223,
+"nom": 3392,
+"pers": [
+2791,
+601
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 122577,
+"vagas": 16,
+"vo": 4634550
+},
+"SE": {
+"blanke": 74513,
+"el": 1737460,
+"gyldige": 1283700,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "260001800147",
+"komp": "REPUBLICANOS",
+"leg": 3810,
+"nom": 199106,
+"pers": [
+66696,
+57541,
+24201,
+15482
+],
+"s": 1,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "260001800857",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 2943,
+"nom": 111827,
+"pers": [
+58289,
+40040,
+8488,
+4777
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "260001801120",
+"komp": "PDT",
+"leg": 3078,
+"nom": 4305,
+"pers": [
+1004,
+913,
+912
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "260001800862",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 9265,
+"nom": 158938,
+"pers": [
+88900,
+59143,
+4229,
+3585
+],
+"s": 1,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "260001800552",
+"komp": "MISSÃO",
+"leg": 510,
+"nom": 5328,
+"pers": [
+3750,
+400,
+267
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "260001800254",
+"komp": "MDB",
+"leg": 2202,
+"nom": 7202,
+"pers": [
+1945,
+1196,
+1030
+],
+"s": 0,
+"sg": "MDB"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "260001800859",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "260001801081",
+"komp": "PODE",
+"leg": 417,
+"nom": 1789,
+"pers": [
+532,
+446,
+321
+],
+"s": 0,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "260001801023",
+"komp": "PL",
+"leg": 3335,
+"nom": 89678,
+"pers": [
+44684,
+31955,
+3362
+],
+"s": 0,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "260001801268",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 236,
+"nom": 1822,
+"pers": [
+1696
+],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"27": {
+"fed": "#NULO",
+"ko": "260001801298",
+"komp": "DC",
+"leg": 38,
+"nom": 486,
+"pers": [
+183,
+154,
+71
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "260001800149",
+"komp": "NOVO",
+"leg": 87,
+"nom": 1531,
+"pers": [
+327,
+327,
+298
+],
+"s": 0,
+"sg": "NOVO"
+},
+"40": {
+"fed": "#NULO",
+"ko": "260001800551",
+"komp": "PSB",
+"leg": 2024,
+"nom": 191297,
+"pers": [
+105865,
+32241,
+23179,
+10968
+],
+"s": 1,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "260001800862",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 1108,
+"nom": 2763,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "260001800857",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 5119,
+"nom": 195203,
+"pers": [
+115903,
+66342,
+9775
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "260001801268",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 454,
+"nom": 1073,
+"pers": [
+357,
+310
+],
+"s": 0,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "260001800859",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 0,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "260001800608",
+"komp": "PSD",
+"leg": 5562,
+"nom": 251612,
+"pers": [
+81533,
+71592,
+58225,
+14286,
+13980
+],
+"s": 2,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "260001800862",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 108,
+"nom": 989,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "260001799967",
+"komp": "AVANTE",
+"leg": 838,
+"nom": 17115,
+"pers": [
+4279,
+3676,
+2280
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "260001800979",
+"komp": "UP",
+"leg": 34,
+"nom": 468,
+"pers": [
+401,
+67
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 65428,
+"vagas": 8,
+"vo": 1436609
+},
+"SP": {
+"blanke": 1561578,
+"el": 34081699,
+"gyldige": 23674285,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "250001800317",
+"komp": "REPUBLICANOS",
+"leg": 27804,
+"nom": 1473799,
+"pers": [
+196681,
+182328,
+138827,
+118566,
+94770,
+91690,
+81445,
+71621,
+71534,
+68093,
+55707
+],
+"s": 6,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "250001800107",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 36924,
+"nom": 1045570,
+"pers": [
+333401,
+269996,
+104513,
+46804
+],
+"s": 3,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "250001800917",
+"komp": "PDT",
+"leg": 19928,
+"nom": 128372,
+"pers": [
+24486,
+15382,
+10646
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "250001800310",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 264980,
+"nom": 2467871,
+"pers": [
+233733,
+160264,
+152984,
+137240,
+124121,
+117608,
+115341,
+114560,
+113158,
+111904,
+109548,
+106443,
+106062,
+90224,
+89939,
+82334,
+78450
+],
+"s": 11,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "250001800820",
+"komp": "MISSÃO",
+"leg": 16133,
+"nom": 640258,
+"pers": [
+520071,
+51768,
+41423,
+5169
+],
+"s": 1,
+"sg": "MISSÃO"
+},
+"15": {
+"fed": "#NULO",
+"ko": "250001800175",
+"komp": "MDB",
+"leg": 14138,
+"nom": 1173591,
+"pers": [
+239124,
+130951,
+130915,
+106225,
+102086,
+75251,
+50968,
+35952
+],
+"s": 4,
+"sg": "MDB"
+},
+"16": {
+"fed": "#NULO",
+"ko": "250001800756",
+"komp": "PSTU",
+"leg": 2150,
+"nom": 5862,
+"pers": [
+4043,
+812,
+436
+],
+"s": 0,
+"sg": "PSTU"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "250001800460",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 29057,
+"nom": 29600,
+"pers": [
+21423
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "250001800759",
+"komp": "PODE",
+"leg": 8780,
+"nom": 1904268,
+"pers": [
+303271,
+246741,
+217952,
+199100,
+162957,
+106901,
+67111,
+66494,
+64221,
+61366,
+52909
+],
+"s": 6,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "250001800219",
+"komp": "PL",
+"leg": 151324,
+"nom": 6278173,
+"pers": [
+3038438,
+379312,
+261325,
+213752,
+187743,
+161971,
+153745,
+129004,
+122119,
+112854,
+106471,
+99388,
+96333,
+92286,
+91403,
+90363,
+66860,
+66673,
+63398,
+60596,
+58518,
+52030,
+45953,
+42758,
+34660,
+31558,
+28941,
+25356
+],
+"s": 19,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "250001801077",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 8082,
+"nom": 120457,
+"pers": [
+102716
+],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "250001800126",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 3805,
+"nom": 197375,
+"pers": [
+54443,
+24914
+],
+"s": 1,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "250001801337",
+"komp": "DC",
+"leg": 665,
+"nom": 26840,
+"pers": [
+6874,
+2374,
+1431
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "250001799988",
+"komp": "NOVO",
+"leg": 11165,
+"nom": 585331,
+"pers": [
+230866,
+69083,
+48345,
+40404,
+32160
+],
+"s": 2,
+"sg": "NOVO"
+},
+"35": {
+"fed": "#NULO",
+"ko": "250001800952",
+"komp": "DEMOCRATA",
+"leg": 1471,
+"nom": 2652,
+"pers": [
+1053,
+701,
+480
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"36": {
+"fed": "#NULO",
+"ko": "250001801184",
+"komp": "AGIR",
+"leg": 521,
+"nom": 2813,
+"pers": [
+505,
+368,
+339
+],
+"s": 0,
+"sg": "AGIR"
+},
+"40": {
+"fed": "#NULO",
+"ko": "250001800418",
+"komp": "PSB",
+"leg": 23919,
+"nom": 940365,
+"pers": [
+476383,
+97335,
+51078,
+47154,
+45627
+],
+"s": 2,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "250001800310",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 2358,
+"nom": 23473,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "250001800107",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 4277,
+"nom": 723240,
+"pers": [
+87820,
+71631,
+63745,
+52720,
+51825
+],
+"s": 2,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "250001801077",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 6533,
+"nom": 244233,
+"pers": [
+132866,
+22072,
+14994
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "250001800460",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 26299,
+"nom": 2975795,
+"pers": [
+1596472,
+583107,
+275450,
+253778,
+114552,
+54207,
+30119,
+25908,
+8011,
+5923
+],
+"s": 6,
+"sg": "PSOL"
+},
+"55": {
+"fed": "#NULO",
+"ko": "250001800547",
+"komp": "PSD",
+"leg": 10437,
+"nom": 1560406,
+"pers": [
+181820,
+168207,
+98359,
+95096,
+91902,
+89414,
+88462,
+88195,
+80295,
+60938,
+60101
+],
+"s": 6,
+"sg": "PSD"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "250001800310",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 4948,
+"nom": 79912,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"70": {
+"fed": "#NULO",
+"ko": "250001801170",
+"komp": "AVANTE",
+"leg": 5314,
+"nom": 190184,
+"pers": [
+29028,
+26409,
+20007
+],
+"s": 0,
+"sg": "AVANTE"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "250001800126",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 2396,
+"nom": 156961,
+"pers": [
+43196,
+32966
+],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+},
+"80": {
+"fed": "#NULO",
+"ko": "250001800949",
+"komp": "UP",
+"leg": 2472,
+"nom": 11004,
+"pers": [
+3442,
+3322,
+2278
+],
+"s": 0,
+"sg": "UP"
+}
+},
+"ugyldige": 1129756,
+"vagas": 70,
+"vo": 26394256
+},
+"TO": {
+"blanke": 28980,
+"el": 1180433,
+"gyldige": 902567,
+"partier": {
+"10": {
+"fed": "#NULO",
+"ko": "270001800918",
+"komp": "REPUBLICANOS",
+"leg": 3332,
+"nom": 278178,
+"pers": [
+85376,
+67837,
+64601,
+48253,
+5240,
+4098,
+2773
+],
+"s": 3,
+"sg": "REPUBLICANOS"
+},
+"11": {
+"fed": "UNIÃO/PP",
+"ko": "270001800911",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 2127,
+"nom": 105697,
+"pers": [
+99026,
+3477
+],
+"s": 1,
+"sg": "PP"
+},
+"12": {
+"fed": "#NULO",
+"ko": "270001800722",
+"komp": "PDT",
+"leg": 2336,
+"nom": 2133,
+"pers": [
+465,
+343,
+306
+],
+"s": 0,
+"sg": "PDT"
+},
+"13": {
+"fed": "PT/PC do B/PV",
+"ko": "270001800721",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 5414,
+"nom": 49094,
+"pers": [
+22817,
+9270,
+7725
+],
+"s": 0,
+"sg": "PT"
+},
+"14": {
+"fed": "#NULO",
+"ko": "270001800560",
+"komp": "MISSÃO",
+"leg": 457,
+"nom": 1913,
+"pers": [
+995,
+566,
+352
+],
+"s": 0,
+"sg": "MISSÃO"
+},
+"18": {
+"fed": "PSOL/REDE",
+"ko": "270001800452",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 124,
+"nom": 450,
+"pers": [
+286
+],
+"s": 0,
+"sg": "REDE"
+},
+"20": {
+"fed": "#NULO",
+"ko": "270001800915",
+"komp": "PODE",
+"leg": 2129,
+"nom": 91727,
+"pers": [
+61747,
+27910,
+824,
+538
+],
+"s": 1,
+"sg": "PODE"
+},
+"22": {
+"fed": "#NULO",
+"ko": "270001800718",
+"komp": "PL",
+"leg": 3681,
+"nom": 98169,
+"pers": [
+64068,
+16384,
+11332,
+1348
+],
+"s": 1,
+"sg": "PL"
+},
+"23": {
+"fed": "PSDB/CIDADANIA",
+"ko": "270001800559",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 182,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "CIDADANIA"
+},
+"25": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "270001801150",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 1053,
+"nom": 132,
+"pers": [
+132
+],
+"s": 0,
+"sg": "PRD"
+},
+"27": {
+"fed": "#NULO",
+"ko": "270001801257",
+"komp": "DC",
+"leg": 47,
+"nom": 100,
+"pers": [
+41,
+32,
+27
+],
+"s": 0,
+"sg": "DC"
+},
+"30": {
+"fed": "#NULO",
+"ko": "270001801066",
+"komp": "NOVO",
+"leg": 119,
+"nom": 575,
+"pers": [
+392,
+139,
+44
+],
+"s": 0,
+"sg": "NOVO"
+},
+"35": {
+"fed": "#NULO",
+"ko": "270001801105",
+"komp": "DEMOCRATA",
+"leg": 42,
+"nom": 141,
+"pers": [
+75,
+36,
+30
+],
+"s": 0,
+"sg": "DEMOCRATA"
+},
+"40": {
+"fed": "#NULO",
+"ko": "270001800822",
+"komp": "PSB",
+"leg": 161,
+"nom": 954,
+"pers": [
+300,
+233,
+163
+],
+"s": 0,
+"sg": "PSB"
+},
+"43": {
+"fed": "PT/PC do B/PV",
+"ko": "270001800721",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 587,
+"nom": 2166,
+"pers": [],
+"s": 0,
+"sg": "PV"
+},
+"44": {
+"fed": "UNIÃO/PP",
+"ko": "270001800911",
+"komp": "FEDERAÇÃO UNIÃO PROGRESSISTA (UNIÃO / PP)",
+"leg": 3317,
+"nom": 150385,
+"pers": [
+93869,
+28544,
+27352
+],
+"s": 1,
+"sg": "UNIÃO"
+},
+"45": {
+"fed": "PSDB/CIDADANIA",
+"ko": "270001800559",
+"komp": "FEDERAÇÃO PSDB CIDADANIA (PSDB / CIDADANIA)",
+"leg": 1843,
+"nom": 91635,
+"pers": [
+25302,
+23439,
+23140,
+8412
+],
+"s": 1,
+"sg": "PSDB"
+},
+"50": {
+"fed": "PSOL/REDE",
+"ko": "270001800452",
+"komp": "FEDERAÇÃO PSOL REDE (PSOL / REDE)",
+"leg": 217,
+"nom": 954,
+"pers": [
+379,
+209
+],
+"s": 0,
+"sg": "PSOL"
+},
+"65": {
+"fed": "PT/PC do B/PV",
+"ko": "270001800721",
+"komp": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (PT / PC do B / PV)",
+"leg": 378,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "PCDOB"
+},
+"77": {
+"fed": "PRD/SOLIDARIEDADE",
+"ko": "270001801150",
+"komp": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA (PRD / SOLIDARIEDADE)",
+"leg": 618,
+"nom": 0,
+"pers": [],
+"s": 0,
+"sg": "SOLIDARIEDADE"
+}
+},
+"ugyldige": 27981,
+"vagas": 8,
+"vo": 963810
+}
+},
+"president": {
+"1": {
+"AC": {
+"13": 134770,
+"14": 7980,
+"16": 71,
+"21": 140,
+"22": 302807,
+"27": 215,
+"29": 40,
+"30": 573,
+"35": 39,
+"55": 8594,
+"70": 13523,
+"80": 314
+},
+"AL": {
+"13": 995459,
+"14": 26851,
+"16": 431,
+"21": 267,
+"22": 735718,
+"27": 636,
+"29": 110,
+"30": 1168,
+"35": 246,
+"55": 14198,
+"70": 42427,
+"80": 1345
+},
+"AM": {
+"13": 1046996,
+"14": 35411,
+"16": 457,
+"21": 265,
+"22": 976764,
+"27": 929,
+"29": 161,
+"30": 1781,
+"35": 291,
+"55": 28310,
+"70": 77531,
+"80": 1867
+},
+"AP": {
+"13": 212503,
+"14": 11342,
+"16": 132,
+"21": 62,
+"22": 212278,
+"27": 229,
+"29": 53,
+"30": 341,
+"35": 49,
+"55": 8304,
+"70": 19057,
+"80": 508
+},
+"BA": {
+"13": 5664771,
+"14": 117518,
+"16": 1791,
+"21": 1299,
+"22": 2442585,
+"27": 1676,
+"29": 724,
+"30": 6497,
+"35": 625,
+"55": 122705,
+"70": 195451,
+"80": 4649
+},
+"CE": {
+"13": 3555263,
+"14": 107587,
+"16": 1491,
+"21": 783,
+"22": 1756850,
+"27": 1071,
+"29": 498,
+"30": 4310,
+"35": 481,
+"55": 45604,
+"70": 140524,
+"80": 3352
+},
+"DF": {
+"13": 675627,
+"14": 46714,
+"16": 828,
+"21": 334,
+"22": 909616,
+"27": 716,
+"29": 382,
+"30": 4915,
+"35": 324,
+"55": 85076,
+"70": 45979,
+"80": 2297
+},
+"ES": {
+"13": 850028,
+"14": 53236,
+"16": 638,
+"21": 388,
+"22": 1233194,
+"27": 974,
+"29": 245,
+"30": 5873,
+"35": 311,
+"55": 39097,
+"70": 65121,
+"80": 1973
+},
+"GO": {
+"13": 1188880,
+"14": 54105,
+"16": 668,
+"21": 468,
+"22": 2051888,
+"27": 559,
+"29": 260,
+"30": 2672,
+"35": 346,
+"55": 472041,
+"70": 53849,
+"80": 2087
+},
+"MA": {
+"13": 2566301,
+"14": 60387,
+"16": 1459,
+"21": 475,
+"22": 1239040,
+"27": 895,
+"29": 211,
+"30": 4584,
+"35": 307,
+"55": 50155,
+"70": 84830,
+"80": 1795
+},
+"MG": {
+"13": 5188936,
+"14": 247209,
+"16": 4085,
+"21": 2300,
+"22": 5777548,
+"27": 3411,
+"29": 1421,
+"30": 98407,
+"35": 1732,
+"55": 230423,
+"70": 409737,
+"80": 11026
+},
+"MS": {
+"13": 516855,
+"14": 31847,
+"16": 353,
+"21": 332,
+"22": 873351,
+"27": 626,
+"29": 183,
+"30": 2792,
+"35": 209,
+"55": 23291,
+"70": 39148,
+"80": 1291
+},
+"MT": {
+"13": 581681,
+"14": 33170,
+"16": 340,
+"21": 239,
+"22": 1298581,
+"27": 1869,
+"29": 130,
+"30": 2424,
+"35": 172,
+"55": 33079,
+"70": 40019,
+"80": 1584
+},
+"PA": {
+"13": 2427237,
+"14": 84165,
+"16": 1045,
+"21": 674,
+"22": 2163957,
+"27": 1293,
+"29": 308,
+"30": 3064,
+"35": 442,
+"55": 51991,
+"70": 125172,
+"80": 3824
+},
+"PB": {
+"13": 1541127,
+"14": 42247,
+"16": 627,
+"21": 347,
+"22": 831377,
+"27": 604,
+"29": 274,
+"30": 1988,
+"35": 221,
+"55": 19511,
+"70": 73831,
+"80": 1593
+},
+"PE": {
+"13": 3553971,
+"14": 85865,
+"16": 1114,
+"21": 705,
+"22": 1738043,
+"27": 869,
+"29": 410,
+"30": 6060,
+"35": 457,
+"55": 73176,
+"70": 137960,
+"80": 2387
+},
+"PI": {
+"13": 1523710,
+"14": 32274,
+"16": 443,
+"21": 319,
+"22": 517028,
+"27": 504,
+"29": 146,
+"30": 1357,
+"35": 193,
+"55": 21629,
+"70": 47692,
+"80": 1099
+},
+"PR": {
+"13": 2054597,
+"14": 177434,
+"16": 2056,
+"21": 1195,
+"22": 3945345,
+"27": 2445,
+"29": 917,
+"30": 17172,
+"35": 962,
+"55": 171294,
+"70": 205095,
+"80": 6731
+},
+"RJ": {
+"13": 3693021,
+"14": 211843,
+"16": 3999,
+"21": 2854,
+"22": 4966844,
+"27": 4082,
+"29": 1793,
+"30": 21907,
+"35": 1930,
+"55": 199844,
+"70": 247397,
+"80": 14186
+},
+"RN": {
+"13": 1237963,
+"14": 35261,
+"16": 572,
+"21": 315,
+"22": 720493,
+"27": 405,
+"29": 177,
+"30": 1525,
+"35": 185,
+"55": 16407,
+"70": 57367,
+"80": 1228
+},
+"RO": {
+"13": 250667,
+"14": 19187,
+"16": 174,
+"21": 160,
+"22": 652988,
+"27": 356,
+"29": 60,
+"30": 1318,
+"35": 97,
+"55": 16929,
+"70": 25280,
+"80": 843
+},
+"RR": {
+"13": 74420,
+"14": 6623,
+"16": 60,
+"21": 42,
+"22": 231322,
+"27": 168,
+"29": 34,
+"30": 337,
+"35": 41,
+"55": 3639,
+"70": 8579,
+"80": 280
+},
+"RS": {
+"13": 2294759,
+"14": 167558,
+"16": 2146,
+"21": 1031,
+"22": 3573783,
+"27": 2066,
+"29": 1043,
+"30": 18988,
+"35": 923,
+"55": 158821,
+"70": 195296,
+"80": 6632
+},
+"SC": {
+"13": 1127168,
+"14": 132795,
+"16": 1503,
+"21": 828,
+"22": 3000020,
+"27": 1429,
+"29": 643,
+"30": 16718,
+"35": 560,
+"55": 79911,
+"70": 134273,
+"80": 5049
+},
+"SE": {
+"13": 856019,
+"14": 21405,
+"16": 331,
+"21": 204,
+"22": 417839,
+"27": 457,
+"29": 108,
+"30": 1158,
+"35": 138,
+"55": 26651,
+"70": 38895,
+"80": 991
+},
+"SP": {
+"13": 9505413,
+"14": 804310,
+"16": 15815,
+"21": 6129,
+"22": 12922023,
+"27": 10563,
+"29": 4429,
+"30": 94635,
+"35": 5160,
+"55": 579571,
+"70": 892368,
+"80": 42532
+},
+"TO": {
+"13": 404009,
+"14": 12983,
+"16": 101,
+"21": 117,
+"22": 469321,
+"27": 171,
+"29": 65,
+"30": 595,
+"35": 67,
+"55": 20189,
+"70": 22434,
+"80": 395
+},
+"ZZ": {
+"13": 157387,
+"14": 8580,
+"16": 373,
+"21": 421,
+"22": 143900,
+"27": 825,
+"29": 199,
+"30": 3329,
+"35": 373,
+"55": 4708,
+"70": 9734,
+"80": 1053
+}
+},
+"2": {
+"AC": {
+"13": 144513,
+"22": 287715
+},
+"AL": {
+"13": 1152621,
+"22": 744140
+},
+"AM": {
+"13": 1145783,
+"22": 975245
+},
+"AP": {
+"13": 222968,
+"22": 198674
+},
+"BA": {
+"13": 6485258,
+"22": 2608761
+},
+"CE": {
+"13": 4036124,
+"22": 1819478
+},
+"DF": {
+"13": 825224,
+"22": 979542
+},
+"ES": {
+"13": 1001965,
+"22": 1294504
+},
+"GO": {
+"13": 1585555,
+"22": 2345334
+},
+"MA": {
+"13": 2808231,
+"22": 1229971
+},
+"MG": {
+"13": 6351099,
+"22": 6241786
+},
+"MS": {
+"13": 628973,
+"22": 927892
+},
+"MT": {
+"13": 694167,
+"22": 1351099
+},
+"PA": {
+"13": 2690449,
+"22": 2199940
+},
+"PB": {
+"13": 1794059,
+"22": 865210
+},
+"PE": {
+"13": 4117513,
+"22": 1832554
+},
+"PI": {
+"13": 1653989,
+"22": 525859
+},
+"PR": {
+"13": 2566504,
+"22": 4291444
+},
+"RJ": {
+"13": 4565393,
+"22": 5169033
+},
+"RN": {
+"13": 1413596,
+"22": 737409
+},
+"RO": {
+"13": 294446,
+"22": 674382
+},
+"RR": {
+"13": 83505,
+"22": 219675
+},
+"RS": {
+"13": 2824552,
+"22": 3874378
+},
+"SC": {
+"13": 1418314,
+"22": 3220071
+},
+"SE": {
+"13": 989041,
+"22": 433354
+},
+"SP": {
+"13": 12119274,
+"22": 14139178
+},
+"TO": {
+"13": 442962,
+"22": 467916
+},
+"ZZ": {
+"13": 200154,
+"22": 171497
+}
+}
+},
+"presidentsum": {
+"1": {
+"AC": {
+"blanke": 5579,
+"el": 613742,
+"gyldige": 469066,
+"ugyldige": 13685,
+"vo": 488330
+},
+"AL": {
+"blanke": 33712,
+"el": 2442126,
+"gyldige": 1818856,
+"ugyldige": 85860,
+"vo": 1938428
+},
+"AM": {
+"blanke": 24402,
+"el": 2798611,
+"gyldige": 2170763,
+"ugyldige": 39384,
+"vo": 2234549
+},
+"AP": {
+"blanke": 4415,
+"el": 576988,
+"gyldige": 464858,
+"ugyldige": 7289,
+"vo": 476562
+},
+"BA": {
+"blanke": 154936,
+"el": 11312752,
+"gyldige": 8560291,
+"ugyldige": 338374,
+"vo": 9053601
+},
+"CE": {
+"blanke": 103295,
+"el": 6996545,
+"gyldige": 5617814,
+"ugyldige": 189362,
+"vo": 5910471
+},
+"DF": {
+"blanke": 25362,
+"el": 2258320,
+"gyldige": 1772808,
+"ugyldige": 33226,
+"vo": 1831396
+},
+"ES": {
+"blanke": 43211,
+"el": 2991650,
+"gyldige": 2251078,
+"ugyldige": 57993,
+"vo": 2352282
+},
+"GO": {
+"blanke": 45643,
+"el": 5080590,
+"gyldige": 3827823,
+"ugyldige": 98121,
+"vo": 3971587
+},
+"MA": {
+"blanke": 46315,
+"el": 5183115,
+"gyldige": 4010439,
+"ugyldige": 103589,
+"vo": 4160343
+},
+"MG": {
+"blanke": 268302,
+"el": 16372372,
+"gyldige": 11976235,
+"ugyldige": 392737,
+"vo": 12637274
+},
+"MS": {
+"blanke": 21270,
+"el": 2024430,
+"gyldige": 1490278,
+"ugyldige": 29672,
+"vo": 1541220
+},
+"MT": {
+"blanke": 20756,
+"el": 2637801,
+"gyldige": 1993288,
+"ugyldige": 38089,
+"vo": 2052133
+},
+"PA": {
+"blanke": 54203,
+"el": 6262397,
+"gyldige": 4863172,
+"ugyldige": 149129,
+"vo": 5066504
+},
+"PB": {
+"blanke": 52297,
+"el": 3248531,
+"gyldige": 2513747,
+"ugyldige": 117944,
+"vo": 2683988
+},
+"PE": {
+"blanke": 109491,
+"el": 7223450,
+"gyldige": 5601017,
+"ugyldige": 200554,
+"vo": 5911062
+},
+"PI": {
+"blanke": 28329,
+"el": 2704758,
+"gyldige": 2146394,
+"ugyldige": 66160,
+"vo": 2240883
+},
+"PR": {
+"blanke": 122499,
+"el": 8613657,
+"gyldige": 6585243,
+"ugyldige": 133715,
+"vo": 6841457
+},
+"RJ": {
+"blanke": 201979,
+"el": 12857648,
+"gyldige": 9369700,
+"ugyldige": 288123,
+"vo": 9859802
+},
+"RN": {
+"blanke": 33172,
+"el": 2659825,
+"gyldige": 2071898,
+"ugyldige": 65943,
+"vo": 2171013
+},
+"RO": {
+"blanke": 9846,
+"el": 1265893,
+"gyldige": 968059,
+"ugyldige": 13175,
+"vo": 991080
+},
+"RR": {
+"blanke": 2618,
+"el": 401521,
+"gyldige": 325545,
+"ugyldige": 4609,
+"vo": 332772
+},
+"RS": {
+"blanke": 148339,
+"el": 8522545,
+"gyldige": 6423046,
+"ugyldige": 131518,
+"vo": 6702903
+},
+"SC": {
+"blanke": 69007,
+"el": 5734651,
+"gyldige": 4500897,
+"ugyldige": 78255,
+"vo": 4648159
+},
+"SE": {
+"blanke": 24859,
+"el": 1740135,
+"gyldige": 1364196,
+"ugyldige": 50027,
+"vo": 1439082
+},
+"SP": {
+"blanke": 632801,
+"el": 34122892,
+"gyldige": 24882948,
+"ugyldige": 916243,
+"vo": 26431992
+},
+"TO": {
+"blanke": 8344,
+"el": 1182023,
+"gyldige": 930447,
+"ugyldige": 26405,
+"vo": 965196
+},
+"ZZ": {
+"blanke": 5816,
+"el": 916534,
+"gyldige": 330882,
+"ugyldige": 5068,
+"vo": 341766
+}
+},
+"2": {
+"AC": {
+"blanke": 5016,
+"el": 613715,
+"gyldige": 432228,
+"ugyldige": 16410,
+"vo": 453654
+},
+"AL": {
+"blanke": 16983,
+"el": 2442081,
+"gyldige": 1896761,
+"ugyldige": 37888,
+"vo": 1951632
+},
+"AM": {
+"blanke": 18324,
+"el": 2798661,
+"gyldige": 2121028,
+"ugyldige": 52707,
+"vo": 2192059
+},
+"AP": {
+"blanke": 3320,
+"el": 576910,
+"gyldige": 421642,
+"ugyldige": 5013,
+"vo": 429975
+},
+"BA": {
+"blanke": 92721,
+"el": 11312891,
+"gyldige": 9094019,
+"ugyldige": 235307,
+"vo": 9422047
+},
+"CE": {
+"blanke": 56386,
+"el": 6996521,
+"gyldige": 5855602,
+"ugyldige": 112855,
+"vo": 6024843
+},
+"DF": {
+"blanke": 22386,
+"el": 2258995,
+"gyldige": 1804766,
+"ugyldige": 41128,
+"vo": 1868280
+},
+"ES": {
+"blanke": 33080,
+"el": 2991515,
+"gyldige": 2296469,
+"ugyldige": 79665,
+"vo": 2409214
+},
+"GO": {
+"blanke": 43214,
+"el": 5080385,
+"gyldige": 3930889,
+"ugyldige": 73177,
+"vo": 4047280
+},
+"MA": {
+"blanke": 30855,
+"el": 5183049,
+"gyldige": 4038202,
+"ugyldige": 58714,
+"vo": 4127771
+},
+"MG": {
+"blanke": 164141,
+"el": 16372144,
+"gyldige": 12592885,
+"ugyldige": 287177,
+"vo": 13044203
+},
+"MS": {
+"blanke": 14958,
+"el": 2024437,
+"gyldige": 1556865,
+"ugyldige": 22637,
+"vo": 1594460
+},
+"MT": {
+"blanke": 15431,
+"el": 2637879,
+"gyldige": 2045266,
+"ugyldige": 24637,
+"vo": 2085334
+},
+"PA": {
+"blanke": 36501,
+"el": 6262063,
+"gyldige": 4890389,
+"ugyldige": 62683,
+"vo": 4989573
+},
+"PB": {
+"blanke": 25943,
+"el": 3248434,
+"gyldige": 2659269,
+"ugyldige": 58348,
+"vo": 2743560
+},
+"PE": {
+"blanke": 56758,
+"el": 7223227,
+"gyldige": 5950067,
+"ugyldige": 119642,
+"vo": 6126467
+},
+"PI": {
+"blanke": 16137,
+"el": 2704695,
+"gyldige": 2179848,
+"ugyldige": 43845,
+"vo": 2239830
+},
+"PR": {
+"blanke": 82572,
+"el": 8613628,
+"gyldige": 6857948,
+"ugyldige": 118819,
+"vo": 7059339
+},
+"RJ": {
+"blanke": 111682,
+"el": 12857526,
+"gyldige": 9734426,
+"ugyldige": 231341,
+"vo": 10077449
+},
+"RN": {
+"blanke": 19939,
+"el": 2659867,
+"gyldige": 2151005,
+"ugyldige": 61879,
+"vo": 2232823
+},
+"RO": {
+"blanke": 8361,
+"el": 1265926,
+"gyldige": 968828,
+"ugyldige": 11300,
+"vo": 988489
+},
+"RR": {
+"blanke": 2176,
+"el": 401540,
+"gyldige": 303180,
+"ugyldige": 3241,
+"vo": 308597
+},
+"RS": {
+"blanke": 89463,
+"el": 8522318,
+"gyldige": 6698930,
+"ugyldige": 101245,
+"vo": 6889638
+},
+"SC": {
+"blanke": 48674,
+"el": 5734687,
+"gyldige": 4638385,
+"ugyldige": 75244,
+"vo": 4762303
+},
+"SE": {
+"blanke": 13135,
+"el": 1740093,
+"gyldige": 1422395,
+"ugyldige": 31129,
+"vo": 1466659
+},
+"SP": {
+"blanke": 389606,
+"el": 34123591,
+"gyldige": 26258452,
+"ugyldige": 716331,
+"vo": 27364389
+},
+"TO": {
+"blanke": 8059,
+"el": 1182041,
+"gyldige": 910878,
+"ugyldige": 35826,
+"vo": 954763
+},
+"ZZ": {
+"blanke": 4675,
+"el": 916683,
+"gyldige": 371651,
+"ugyldige": 5117,
+"vo": 381443
+}
+}
+},
+"sigla": {
+"13": "PT",
+"14": "MISSÃO",
+"16": "PSTU",
+"21": "PCB",
+"22": "PL",
+"27": "DC",
+"29": "PCO",
+"30": "NOVO",
+"35": "DEMOCRATA",
+"55": "PSD",
+"70": "AVANTE",
+"80": "UP"
+}
+}

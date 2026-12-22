@@ -1,10 +1,5 @@
 // Regimeperiodene i Argentina 1853–2025. Inndelingen er studiens egen, laget etter hvordan makten ble vunnet og om alle fikk stille.
-// type: "militær" (makten tatt ved kupp, ingen nasjonalt valgt regjering), "begrenset" (valg, men med svindel, forbud eller ulike vilkår), "demokrati".
-export const TYPER = {
-  militær: { navn: "Militærstyre", farge: "#b3473a", mork: "#d9695a" },
-  begrenset: { navn: "Valg uten like vilkår", farge: "#d6a24a", mork: "#c9963f" },
-  demokrati: { navn: "Konkurranse om makten", farge: "#5a9a68", mork: "#6bb07a" },
-};
+import { varighet } from "../../assets/js/regimehistorie.js";
 
 export const PERIODER = [
   { id: "faamannsstyret", fra: "1853-05-01", til: "1912-02-10", type: "begrenset", navn: "Fåmannsstyret", ledere: "Blant andre Mitre, Sarmiento, Roca og Sáenz Peña",
@@ -91,8 +86,6 @@ export const KUPP = [
   { dato: "1976-03-24", avsatt: "Isabel Perón (peronist)", leder: "Videla, Viola, Galtieri, Bignone", kongress: "Oppløst", partier: "Forbudt eller satt ut av virksomhet", valg: "1983-10-30" },
 ];
 
-const AAR = 365.25 * 864e5;
-export const varighet = (p) => (new Date(p.til) - new Date(p.fra)) / AAR;
 /** År med militærstyre 1930–1983. */
 export const militaeraar = () => PERIODER.filter((p) => p.type === "militær").reduce((a, p) => a + varighet(p), 0);
 
