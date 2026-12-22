@@ -42,6 +42,3 @@ export const VENDEPUNKT = [
   { dato: "1997-10-04", hva: "Folkeavstemning om valgkommisjon og stemmerettsalder" },
   { dato: "2024-10-30", hva: "BDP taper for første gang" },
 ];
-
-/** Valgene som har kretskart. Kartene for de andre inndelingene er ikke hentet ennå, se README. */
-export const MED_KART = [1974, 1979, 1984, 1989];

@@ -339,8 +339,7 @@ export function startListevalg(cfg) {
     const mesh = g.append("path").attr("class", "distrikt");
     for (const [lon, lat, t] of topo.tekster ?? []) {
       const [tx, ty] = proj([lon, lat]);
-      const tekst = g.append("text").attr("class", "label muted").attr("x", tx).attr("y", ty).attr("text-anchor", "middle").style("font-size", "10.5px").style("pointer-events", "none").text(t);
-      if (topo.fliser) tekst.style("font-size", "14px").style("font-weight", 700).style("fill", "#fff").style("stroke", "rgba(0,0,0,.55)").style("stroke-width", "3px").style("paint-order", "stroke");
+      g.append("text").attr("class", "label muted").attr("x", tx).attr("y", ty).attr("text-anchor", "middle").style("font-size", "10.5px").style("pointer-events", "none").text(t);
     }
     const zoom = d3.zoom().scaleExtent([1, 12]).translateExtent([[0, 0], [width, height]]).on("zoom", (ev) => g.attr("transform", ev.transform));
     svg.call(zoom);

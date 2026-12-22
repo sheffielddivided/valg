@@ -24,4 +24,4 @@ for (const y of [1965, 1974, 1984, 1994, 2004, 2014, 2024]) {
     return multi(id, C[y][id], [...hel, ...del]);
   });
 }
-skriv("botswana", objekter, { andel: 0.35, minAreal: 1e-9, tekster: [[TIL[0] + ((RUTE[2] - RUTE[0]) * SKALA) / 2, TIL[1] + 0.13, "Gaborone og omegn, forstørret"]] });
+skriv("botswana", objekter, { andel: 0.35, minAreal: 1e-9, tekster: [[TIL[0] + ((RUTE[2] - RUTE[0]) * SKALA) / 2, TIL[1] + 0.13, "Gaborone forstørret"]] });

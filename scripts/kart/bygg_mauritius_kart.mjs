@@ -1,22 +1,15 @@
-// Lager land/mauritius/data/kart.json: et skjematisk kart med én like stor rute per valgkrets.
-// Det finnes ingen fritt tilgjengelig fil med kretsgrensene. Rutene er plassert for hånd omtrent der stedene i kretsnavnet ligger, og viser verken grenser eller areal.
-// Kjør: cd scripts/kart && npm run mauritius
+// Lager land/mauritius/data/kart.json med de 21 valgkretsene. Rodrigues er flyttet 560 kilometer vestover, til havet nordøst for hovedøya.
+// Kjør: python3 scripts/mauritius/kretskart.py && cd scripts/kart && npm run mauritius
 import { readFileSync } from "node:fs";
+import clip from "polygon-clipping";
 import { multi, skriv } from "./kartfelles.mjs";
 
-const C = JSON.parse(readFileSync(new URL("../../land/mauritius/data/mauritius.json", import.meta.url))).circles["2024"];
-// Rad for rad fra nord til sør, vest til øst.
-const RUTER = [
-  [0, 0, 5, 6],
-  [0, 3, 4, 7],
-  [1, 2, 8, 9],
-  [20, 19, 18, 10],
-  [15, 16, 17, 11],
-  [14, 13, 12, 0],
-];
-const RODRIGUES = [4.4, 1]; // ligger langt øst for hovedøya
-const SIDE = 0.92;
-const rute = (x, y) => [[[x, -y], [x + SIDE, -y], [x + SIDE, -y - SIDE], [x, -y - SIDE], [x, -y]]];
-const plass = { 21: RODRIGUES };
-RUTER.forEach((rad, y) => rad.forEach((k, x) => { if (k) plass[k] = [x, y]; }));
-skriv("mauritius", { k: Object.entries(plass).map(([k, [x, y]]) => multi(k, C[k], [rute(x, y)])) }, { andel: 1, fliser: true, tekster: Object.entries(plass).map(([k, [x, y]]) => [x + SIDE / 2, -y - SIDE / 2 - 0.06, k]) });
+const les = (f) => JSON.parse(readFileSync(new URL(`../../${f}`, import.meta.url)));
+const C = les("land/mauritius/data/mauritius.json").circles["2024"];
+const K = les("data/mauritius/raw/kart/k.json");
+const TIL = [57.74, -19.985]; // øvre venstre hjørne for Rodrigues
+const alle = K["21"].flat();
+const fra = [Math.min(...alle.map((p) => p[0])), Math.max(...alle.map((p) => p[1]))];
+const bredde = Math.max(...alle.map((p) => p[0])) - fra[0];
+K["21"] = K["21"].map((r) => r.map(([x, y]) => [x - fra[0] + TIL[0], y - fra[1] + TIL[1]]));
+skriv("mauritius", { k: Object.entries(K).map(([id, ringer]) => multi(id, C[id], clip.xor(...ringer.map((r) => [r])))) }, { andel: 0.5, minAreal: 1e-11, tekster: [[TIL[0] + bredde / 2, TIL[1] - 0.128, "Rodrigues, flyttet"]] });

@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 import { simulate } from "../land/botswana/valgsystem.js";
 import { TYPER } from "../assets/js/regimehistorie.js";
-import { MED_KART, PERIODER, VENDEPUNKT } from "../land/botswana/perioder.js";
+import { PERIODER, VENDEPUNKT } from "../land/botswana/perioder.js";
 
 const SETER = { 1965: 31, 1969: 31, 1974: 32, 1979: 32, 1984: 34, 1989: 34, 1994: 40, 1999: 40, 2004: 57, 2009: 57, 2014: 57, 2019: 57, 2024: 61 };
 const KJENT = { 1965: { BDP: 28, BPP: 3 }, 1994: { BDP: 27, BNF: 13 }, 2009: { BDP: 45, BNF: 6, BCP: 4 }, 2014: { BDP: 37, UDC: 17, BCP: 3 }, 2019: { BDP: 38, UDC: 15, BPF: 3, AP: 1 }, 2024: { UDC: 36, BCP: 15, BPF: 5, BDP: 4 } };
@@ -36,11 +36,11 @@ check(VENDEPUNKT.every((v, i) => /^\d{4}-\d\d-\d\d$/.test(v.dato) && (!i || v.da
 check(H.vdem.at(-1)[0] === 2025 && H.vdem.every((d, i) => !i || d[0] === H.vdem[i - 1][0] + 1), "V-Dem uten hull til 2025");
 
 const avvik = [];
-for (const e of D.elections.filter((q) => MED_KART.includes(q.year))) {
+for (const e of D.elections) {
   const obj = K.objects[`k${INNDELING.filter((y) => y <= e.year).at(-1)}`];
   const ids = obj ? obj.geometries.map((g) => g.id).sort().join() : "";
   if (ids !== Object.keys(D.byDistrict[e.id]).sort().join() || ids !== Object.keys(O[e.id]).sort().join()) avvik.push(e.id);
 }
-check(!avvik.length, `Kartet har nøyaktig de samme kretsene som dataene i valgene ${MED_KART.join(", ")}${avvik.length ? ` (avvik: ${avvik})` : ""}`);
+check(!avvik.length, `Kartet har nøyaktig de samme kretsene som dataene i alle valgene${avvik.length ? ` (avvik: ${avvik})` : ""}`);
 console.log(fail ? `\nFEIL: ${fail}` : "\nOK: alle kontroller bestått");
 process.exit(fail ? 1 : 0);

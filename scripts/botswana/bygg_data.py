@@ -67,6 +67,8 @@ def les(y):
         if "annulled" in navn:  # Gaborone South 1984: omvalget teller
             continue
         navn = re.sub(r"\s*\{\{small.*", "", navn).replace("Lentswelatau", "Lentsweletau")
+        if navn == "Mmankgodi":  # samme krets som i 2019, der hele navnet står
+            navn = "Gabane-Mmankgodi"
         if navn in brukt:  # tabellen for 2004 har to Ngwaketse South. Den andre er Kanye South (tabellen for 2009)
             assert y == 2004 and navn == "Ngwaketse South"
             navn = "Kanye South"

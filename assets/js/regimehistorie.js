@@ -1,4 +1,4 @@
-// Regimehistorien og presidentvalgene i studiene av Argentina, Chile, Brasil og Colombia: tidslinje med V-Dems indeks, periodekort, kupptabell,
+// Regimehistorien og presidentvalgene i studiene av Argentina, Chile, Brasil, Colombia, Botswana og Mauritius: tidslinje med V-Dems indeks, periodekort, kupptabell,
 // blanke stemmer og presidentvalg med kart. startHistorie(cfg) tar:
 //   PERIODER, KUPP, VILKAAR (fra land/<land>/perioder.js),
 //   fra (første år i tidslinjen), valg (id på valget som vises først),

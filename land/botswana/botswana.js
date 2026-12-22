@@ -3,7 +3,7 @@ import { startListevalg } from "../../assets/js/listevalg.js";
 import { startHistorie } from "../../assets/js/regimehistorie.js";
 import { flertallskretser } from "../../assets/js/flertall.js";
 import { simulate } from "./valgsystem.js";
-import { MED_KART, PERIODER, VENDEPUNKT } from "./perioder.js";
+import { PERIODER, VENDEPUNKT } from "./perioder.js";
 
 const EKSTRA = {
   1965: "Første valg med allmenn stemmerett.",
@@ -35,7 +35,6 @@ startListevalg({
   mapLocale: "en",
   mapLabel: "Kart over Botswana med valgkretsene",
   mapObject: (y) => `k${KART.filter((k) => k <= y).at(-1)}`,
-  mapYears: MED_KART,
   areaIsDistrict: true,
   visAndre: true,
   regionLabel: "en valgkrets",
