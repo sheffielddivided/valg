@@ -311,6 +311,18 @@
         "Parallelt system",
         "Blå og grønn leir"
       ]
+    },
+    {
+      "id": "032",
+      "navn": "Argentina",
+      "url": "land/argentina/",
+      "periode": "1916–2025",
+      "ingress": "Seks militærkupp på 46 år, og sammenhengende demokrati siden 1983. Studien beskriver de ikke-demokratiske periodene, presidentvalgene fra 1916 og fordelingen av setene i Deputertkammeret, der små provinser har langt flere seter enn velgerne tilsier.",
+      "tags": [
+        "Forholdsvalg i provinser",
+        "Presidentvalg",
+        "Militærkupp"
+      ]
     }
   ]
 }

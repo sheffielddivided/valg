@@ -30,7 +30,9 @@
     "ostasia": "node bygg_ostasia_kart.mjs",
     "polen": "node bygg_lau_omrader_kart.mjs polen",
     "tsjekkia": "node bygg_lau_omrader_kart.mjs tsjekkia",
-    "hellas": "node bygg_lau_omrader_kart.mjs hellas"
+    "hellas": "node bygg_lau_omrader_kart.mjs hellas",
+    "argentina": "node bygg_argentina_kart.mjs",
+    "soramerika": "node bygg_soramerika_kart.mjs"
   },
   "dependencies": {
     "d3-geo": "3.1.1",

@@ -19,6 +19,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/polen/` | Sejm-valg 1991–2023: stemmer og seter for alle lister i 10 valg, d'Hondt i 41 valgkretser med sperregrense på 5 og 8 %, flertallet til PiS i 2015 og de tapte stemmene i 1993, landslistene 1991–1997, powiatkart 2001–2023 og simulator (reglene gjenskapt for 1993–2023). |
 | `land/tsjekkia/` | Parlamentsvalg 1990–2025: stemmer og seter for alle lister i 11 valg, tre valgordninger (to skrutinier 1990–1998, d'Hondt i 14 regioner 2002–2017, Imperiali og restmandater fra 2021), sperregrenser for koalisjoner, distriktskart 2002–2025 og simulator (alle valg gjenskapt). |
 | `land/hellas/` | Parlamentsvalg 1974–2023: stemmer og seter for alle lister i 20 valg, forsterket forholdsvalg og bonusseter (40, 50 og glidende 20–50), de to valgene i 2023, kart over valgkretsene i 13 valg, kretsdata 1996–2019 og simulator (setene fra 2007 gjenskapt). |
+| `land/argentina/` | Regimehistorien 1853–2025 med de seks kuppene og de ikke-demokratiske periodene, presidentvalgene 1916–2023 per provins, og valgene til Deputertkammeret 1983–2025: stemmer og seter for alle lister i 24 kretser, kart og simulator (setene gjenskapt i 526 av 527 provinsvalg). |
 | `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
 | `land/australia/` | Valg til Representantenes hus 1949–2025: preferansevalg i enmannskretser, førstepreferanser og seter for alle 30 valg, topartipreferert stemme og de fem valgene der taperen dannet regjering, stemmeplikt og valgdeltakelse, kretser avgjort på preferanser og vunnet bakfra, preferanseflyt og hele opptellingen per krets 2004–2025, kretskart 2004–2025, Senatet (STV) mot huset og simulator (flertallsvalg, forholdstall per delstat og i hele landet). |
 | `land/new-zealand/` | Valg til Representantenes hus 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og MMP fra 1996, stemmer og seter for alle 30 valg, hver valgkrets med vinner og flertall, sperregrensen og hale-regelen (ett kretssete), overheng, splittede stemmer, Māori-kretsene, kretskart 2008–2023 og simulator (MMP på FPP-valgene og omvendt). |
@@ -293,6 +294,22 @@ node tests/hellas.test.mjs
 
 Testen sjekker at hvert valg har 300 seter, at reglene i `valgsystem.js` gjenskaper setene for alle lister fra 2007 (bonus, Hare og største brøk), kjente setetall, den glidende bonusen fra 2023, at kartet har alle 59 kretsene og at kretstallene henger sammen.
 
+## Data for Argentina
+
+Tjenesten til de argentinske valgmyndighetene (resultados.mininterior.gob.ar) svarte ikke med data, så kildene er Wikipedia (CC BY-SA). `hent_data.py` laster ned wikiteksten med Special:Export: engelske artikler med landstall for valgene 1912–2025 og spanske med tabeller per provins (alle lister, manntall, avgitte og blanke stemmer). V-Dems demokratiindekser hentes fra Our World in Data (CC BY). Kartet er Natural Earth, med byen Buenos Aires tegnet som en sirkel i havet. Teksten om regimeperiodene ligger i `land/argentina/perioder.js` og bygger på Wikipedias artikler om kuppene, periodene og lovene; inndelingen i tre typer er studiens egen.
+
+Tre skrivefeil i kilden er rettet, og to lister i Santa Fe 1999 er slått sammen (`RETTET` og `SLÅTT_SAMMEN` i `bygg_data.py`, begrunnet på siden). Listene grupperes i partier med `REGLER` og `UNNTAK`.
+
+```bash
+python3 scripts/argentina/hent_data.py
+python3 scripts/argentina/bygg_data.py
+python3 scripts/kart/hent_naturalearth.py
+cd scripts/kart && npm run argentina && npm run soramerika && cd ../..
+node tests/argentina.test.mjs
+```
+
+Testen sjekker setesummene, at d'Hondt med 3 % av manntallet gjenskaper setene for alle lister i hver provins (unntatt Buenos Aires-provinsen 1993, der kildens seter ikke stemmer med stemmene), presidentresultatene mot provinssummene, at regimeperiodene henger sammen uten hull, og at kartet dekker alle kretsene.
+
 ## Data for Irland
 
 Resultatene per valgkrets og kandidat 1923–2024 er fra ElectionsIreland.org (Christopher Took og Seán Donnelly): én side per krets og valg med førstepreferanser, parti, status og kjønn. Oversiktssidene for valgene fra 1973 er avkortet, så skriptet finner kretsene ved å følge lenkene mellom resultatsidene. Sidene for Galway i 1927 og 1932 mangler, og sidene for Mayo 1997 og 2002, Meath East 2020 og Cork North-Central 2024 er ufullstendige; de kretsene er hentet fra Wikipedia. Noen partifolk står som uavhengige hos ElectionsIreland (National League 1927, Clann na Talmhan 1943–54, National Labour 1944–48); for valgte kandidater rettes partiet etter Wikipedia-artiklene om hver Dáil. Manntallet mangler hos ElectionsIreland før 1992, så valgdeltakelsen for de valgene er fra infoboksen i Wikipedia-artiklene om valgene. Kretsgrensene er i Irish Transverse Mercator og regnes om til lengde- og breddegrad i kartskriptet. Tellingene med overføringer 2016–2024 er fra Wikipedia-artiklene om valgkretsene (CC BY-SA). Kretsgrensene 2013, 2017 og 2023 er fra Tailte Éireann (CC BY 4.0).
@@ -415,7 +432,7 @@ Felles for de tre landene er motoren `assets/js/blandet.js`, som tegner sidene u
 
 ## Kartet
 
-`assets/geo/verden.json` er et forenklet utsnitt av Natural Earth (world-atlas 50m), `assets/geo/oseania.json` er Australia og New Zealand til innfeltet på forsidekartet, og `assets/geo/ostasia.json` er Japan, Sør-Korea og Taiwan med nabolandene til det andre innfeltet (`npm run ostasia`). Bygg dem på nytt med:
+`assets/geo/verden.json` er et forenklet utsnitt av Natural Earth (world-atlas 50m), `assets/geo/oseania.json` er Australia og New Zealand til innfeltet på forsidekartet, `assets/geo/soramerika.json` er Sør-Amerika (`npm run soramerika`), og `assets/geo/ostasia.json` er Japan, Sør-Korea og Taiwan med nabolandene til det andre innfeltet (`npm run ostasia`). Bygg dem på nytt med:
 
 ```bash
 cd scripts/kart && npm install && npm run bygg

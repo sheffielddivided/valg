@@ -12,6 +12,8 @@ import { widthOf, svgIn, roundedBar, ttRow, swatchHtml, hemicycle, lineChart, bi
  *   pure: regler for høyre halvsirkel, pureLabel,
  *   hero(ctx) → [kpi-html], rulesNote(e, ctx) → tekst, nationalTierNote(e) → tekst,
  *   disproAnnotations, turnoutDomain, mapAspect, regionLabel (navn på områdene i kartet), regionPlural,
+ *   umbrella? (grupper som samler mange lister; der vises listenavnet i kretskortene), noMajority? (bare en del av kammeret er på valg),
+ *   cardLeft?, nameLeft? (bredden på navnekolonnen i kretskortene og stolpediagrammet for kretsene),
  *   distNote(e, rows)? (tekst over valgkretsene), mapShares? (kartdataene er andeler, ikke stemmetall), simReset? {method, threshold}
  * }
  */
@@ -39,7 +41,7 @@ export function startListevalg(cfg) {
   const groupOf = (y) => { const m = A.get(y).group; return (k) => (m[k] && D.parties[m[k]] ? m[k] : "OTH"); };
   const toGroups = (y, o) => { const g = groupOf(y); const out = {}; for (const [k, n] of Object.entries(o)) if (n) out[g(k)] = (out[g(k)] || 0) + n; return out; };
   const listName = (y, k) => { const l = A.get(y).byKey[k]; return l ? l[1] || l[0] : k === "OTH" ? info("OTH").name : k; };
-  const shortList = (y, k) => { const g = groupOf(y)(k); if (g !== "OTH" || k === "OTH") return info(g).short; const n = listName(y, k); return n.length > 14 ? `${n.slice(0, 13)}…` : n; };
+  const shortList = (y, k) => { const g = groupOf(y)(k); if ((g !== "OTH" && !cfg.umbrella?.includes(g)) || k === "OTH") return info(g).short; const n = listName(y, k); return n.length > 14 ? `${n.slice(0, 13)}…` : n; };
   const listVotes = (e) => Object.fromEntries(e.lists.map((l) => [l[0], l[3]]));
   const listSeats = (e) => Object.fromEntries(e.lists.map((l) => [l[0], l[4]]));
 
@@ -107,7 +109,7 @@ export function startListevalg(cfg) {
     const largest = a.top;
     kpiHost("year-kpis", [
       kpi("Gallagher-indeks", fmt.dec1(a.gallagher), a.gallagher < 4 ? "moderat skjevhet" : a.gallagher < 8 ? "høy skjevhet" : "svært høy skjevhet"),
-      kpi(`Største parti (${info(largest).short})`, `${fmt.dec1(pct(a, largest))} → ${fmt.dec1((e.seats[largest] / a.S) * 100)} %`, `${e.seats[largest]} av ${a.S} seter${a.majority ? " · rent flertall" : ""} · ${cfg.pureShort}: ${pure[largest] || 0}`),
+      kpi(`Største parti (${info(largest).short})`, `${fmt.dec1(pct(a, largest))} → ${fmt.dec1((e.seats[largest] / a.S) * 100)} %`, `${e.seats[largest]} av ${a.S} seter${a.majority && !cfg.noMajority ? " · rent flertall" : ""} · ${cfg.pureShort}: ${pure[largest] || 0}`),
       kpi("Stemmer uten sete", `${fmt.dec1(a.lost)} %`, `til lister som ikke fikk sete · ${a.nLists} av ${e.lists.length} lister fikk seter`),
       kpi("Valgdeltakelse", `${fmt.dec1(e.turnout)} %`, `${fmt.int(e.voters)} av ${fmt.int(e.electorate)}`),
     ]);
@@ -247,7 +249,7 @@ export function startListevalg(cfg) {
       const avg = d3.sum(rows, (r) => base(r.d)) / d3.sum(rows, (r) => r.n);
       const w = widthOf(el);
       const rowH = rs.length > 30 ? 15 : 19;
-      const m = { l: 124, r: 58, t: 6, b: 22 };
+      const m = { l: cfg.nameLeft ?? 124, r: 58, t: 6, b: 22 };
       const h = m.t + m.b + rs.length * rowH;
       const svg = svgIn(el, w, h);
       const x = d3.scaleLinear().domain([0, d3.max(rs, (r) => r.perSeat)]).nice().range([m.l, w - m.r]);
@@ -274,7 +276,7 @@ export function startListevalg(cfg) {
       host.appendChild(card);
       const cw = widthOf(card, 240) - 28;
       const rowH = 20;
-      const mm = { l: 74, r: 26 };
+      const mm = { l: cfg.cardLeft ?? 74, r: 26 };
       const s = d3.select(card).append("svg").attr("viewBox", `0 0 ${cw} ${keys.length * rowH + 2}`);
       const xx = d3.scaleLinear().domain([0, 70]).range([mm.l, cw - mm.r]);
       const gg = s.selectAll("g").data(keys).join("g").attr("transform", (_, i) => `translate(0,${i * rowH})`);
@@ -459,7 +461,7 @@ export function startListevalg(cfg) {
     const top = Object.keys(res).sort((p, q) => res[q] - res[p])[0];
     kpiHost("sim-kpis", [
       kpi("Gallagher, simulert", fmt.dec1(simGallagher(y, rules)), `faktisk: ${fmt.dec1(a.gallagher)}`),
-      kpi(`Største parti (${info(top).short})`, `${res[top]} seter`, `${res[top] * 2 > a.S ? "rent flertall" : `flertall krever ${Math.floor(a.S / 2) + 1}`} · faktisk ${act[top] || 0}`),
+      kpi(`Største parti (${info(top).short})`, `${res[top]} seter`, cfg.noMajority ? `av ${a.S} på valg · faktisk ${act[top] || 0}` : `${res[top] * 2 > a.S ? "rent flertall" : `flertall krever ${Math.floor(a.S / 2) + 1}`} · faktisk ${act[top] || 0}`),
       kpi("Partier med seter", Object.values(res).filter((n) => n).length, `faktisk ${Object.values(act).filter((n) => n).length}`),
     ]);
     const keys = order(new Set([...Object.keys(res), ...Object.keys(act), ...Object.keys(a.votes).filter((k) => pct(a, k) >= 1)]));

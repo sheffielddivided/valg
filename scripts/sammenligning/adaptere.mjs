@@ -369,6 +369,16 @@ export const ADAPTERE = {
       valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: medNull(e.votes, e.seats), mandater: e.seats, deltakelse: e.turnout })),
     };
   },
+  "032": () => {
+    const D = load("land/argentina/data/argentina.json");
+    return {
+      system: { type: "PRD", seter: 257, kretser: 24, metode: "d'Hondt", sperregrense: 3, utjevning: "ingen", effektivTerskel: taagepera(128.5, 24), tekst: "Deputertkammeret har 257 seter, og halvparten er på valg annethvert år. Setene fordeles med d'Hondt i 23 provinser og byen Buenos Aires mellom lister med minst 3 % av manntallet i kretsen. Hver krets har minst fem seter, så de minste velger to eller tre om gangen. Målene gjelder setene på valg." },
+      perioder: [{ fra: 1983, til: null, type: "PRD", tekst: "d'Hondt i 24 kretser, halve kammeret annethvert år (hele i 1983)" }],
+      // Provinspartiene er mange små partier i én gruppe, og regnes som samlepost.
+      partier: meta(D.parties), andre: ["OTH", "PROV"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
 };
 
 export { periode };

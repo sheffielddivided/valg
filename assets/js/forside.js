@@ -28,19 +28,22 @@ const REGION = {
   "036": "Australia", "554": "New Zealand",
   // Øst-Asia (innfelt)
   "392": "Japan", "410": "Sør-Korea", "158": "Taiwan",
+  // Sør-Amerika (innfelt)
+  "032": "Argentina",
 };
 
 const tip = tooltip();
 
 async function main() {
-  const [world, { studier }, oseania, ostasia] = await Promise.all([
+  const [world, { studier }, oseania, ostasia, soramerika] = await Promise.all([
     fetch("assets/geo/verden.json").then((r) => r.json()),
     fetch("assets/data/studier.json").then((r) => r.json()),
     fetch("assets/geo/oseania.json").then((r) => r.json()).catch(() => null),
     fetch("assets/geo/ostasia.json").then((r) => r.json()).catch(() => null),
+    fetch("assets/geo/soramerika.json").then((r) => r.json()).catch(() => null),
   ]);
   renderList(studier);
-  renderMap(world, studier, oseania, ostasia);
+  renderMap(world, studier, oseania, ostasia, soramerika);
 }
 
 function renderList(studier) {
@@ -54,7 +57,7 @@ function renderList(studier) {
     </a>`).join("");
 }
 
-function renderMap(world, studier, oseania, ostasia) {
+function renderMap(world, studier, oseania, ostasia, soramerika) {
   const host = document.getElementById("kart");
   host.querySelector(".map-loading")?.remove();
   const byId = new Map(studier.map((s) => [s.id, s]));
@@ -77,6 +80,16 @@ function renderMap(world, studier, oseania, ostasia) {
 
   // Tett i Sentral-Europa: Tsjekkia merkes mot øst, Sveits litt lenger ned enn Frankrike.
   drawCountries(svg.append("g"), countries, projection, byId, { 203: [2, 8, "start"], 756: [-4, 12, "start"] });
+  // Sør-Amerika i et innfelt øst for Karibia.
+  if (soramerika) {
+    const feats = topojson.feature(soramerika, soramerika.objects.land).features;
+    const box = [[340, 330], [447, 468]];
+    const pS = d3.geoMercator().fitExtent([[box[0][0] + 8, box[0][1] + 20], [box[1][0] - 8, box[1][1] - 6]], { type: "FeatureCollection", features: feats });
+    const gs = svg.append("g").attr("class", "inset");
+    gs.append("rect").attr("x", box[0][0]).attr("y", box[0][1]).attr("width", box[1][0] - box[0][0]).attr("height", box[1][1] - box[0][1]).attr("rx", 6).attr("class", "inset-frame");
+    gs.append("text").attr("class", "inset-label").attr("x", box[0][0] + 8).attr("y", box[0][1] + 14).text("Sør-Amerika");
+    drawCountries(gs, feats, pS, byId, { "032": [6, 10, "start"] });
+  }
   // Oseania i et innfelt i Atlanterhavet mellom Karibia og Afrika.
   if (oseania) {
     const feats = topojson.feature(oseania, oseania.objects.land).features;
