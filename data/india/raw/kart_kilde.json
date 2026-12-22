@@ -1,0 +1,10 @@
+{
+  "domain": "parliamentaryconstituencies",
+  "generated": "2026-11-19",
+  "dataset_repo": "therajasekhar/india-public-parliamentary-constituencies",
+  "rows": 543,
+  "artifact": "data/parliamentary_constituencies.parquet",
+  "source_url": "https://github.com/datameet/maps (india_pc_2019)",
+  "provenance": "Source: DataMeet maps (india_pc_2019_simplified.geojson). Geometry included (GeoParquet).",
+  "pipeline": "https://github.com/therajasekhar (see scripts/build.py in each repo)"
+}

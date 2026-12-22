@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>India · Verdens største valg</title>
+  <meta name="description" content="India: fra britisk koloni til verdens største demokratiske valg, valgene til Lok Sabha 1951–2024, 543 valgkretser siden 2004, kart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <link rel="stylesheet" href="../../assets/css/regime.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#regimer" class="hide-sm">Historien</a>
+        <a href="#valget" class="hide-sm">Valgene</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · India · Lok Sabha 1951–2024 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Verdens største valg, og aldri et flertall av stemmene</h1>
+        <p class="lead muted">I 2024 stemte nesten 650 millioner indere, flere enn i noe annet valg. Siden 1951 har ti av 18 valg gitt ett parti rent flertall i Lok Sabha, underhuset i parlamentet. Ingen partier har noen gang fått halvparten av stemmene. Forskjellen skyldes flertallsvalg i enmannskretser og en splittet opposisjon.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Flertall med mindretall</h3>
+            <p>Kongresspartiet fikk 45 prosent av stemmene og tre av fire seter i 1951–52. Rekorden er 48 prosent i 1984, som ga 414 av 541 seter. I 2014 holdt det med 31 prosent for BJP, den laveste andelen som har gitt et parti flertall.</p>
+          </div>
+          <div>
+            <h3>Geografien avgjør</h3>
+            <p>Et parti må være størst et sted. I 2014 stemte 23 millioner på BSP uten at partiet fikk et eneste sete. AIADMK, som bare er stort i Tamil Nadu, fikk 37 seter med færre stemmer. I 1996, 1998 og 1999 fikk Kongresspartiet flest stemmer, men BJP flest seter.</p>
+          </div>
+          <div>
+            <h3>Allianser før valget</h3>
+            <p>Partiene svarer på valgordningen ved å fordele kretsene mellom seg. I 1977 slo fire partier seg sammen og felte Indira Gandhi. I 2024 gjorde alliansen INDIA det samme. BJP mistet flertallet, selv om stemmeandelen bare falt med 0,7 prosentpoeng.</p>
+          </div>
+          <div>
+            <h3>Setene følger folketallet i 1971</h3>
+            <p>Antall seter per delstat har vært frosset siden 1976. Derfor er det 1,4 millioner registrerte velgere bak hvert sete i Kerala og 2,1 millioner i Rajasthan. En endring vil flytte makt fra sør til nord. Et forslag om 850 seter falt i Lok Sabha i april 2026.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="regimer" aria-labelledby="regimer-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Historien 1858–2025</div>
+        <h2 id="regimer-tittel">Fra koloni til massedemokrati</h2>
+        <p class="narrow muted">Fargene viser hvordan landet ble styrt. I den røde perioden var det en koloni uten allmenne valg. I de gule var stemmeretten begrenset, forsamlingen indirekte valgt eller unntakstilstanden innført. I de grønne konkurrerte partiene om makten. Inndelingen er studiens egen. Linjen er V-Dem-instituttets indeks for valgdemokrati, der 1 er best. Klikk på en periode for å lese om den.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>To fall i demokratiet</h3><p class="small muted">Stiplede linjer: selvstendigheten, unntakstilstanden, det første maktskiftet, valget i 1989 og BJPs flertall i 2014.</p></figcaption>
+            <div class="seg" role="group" aria-label="Tidsrom" data-seg="tidsrom">
+              <button type="button" data-v="1945" aria-pressed="true">Fra 1945</button>
+              <button type="button" data-v="1900" aria-pressed="false">Fra 1900</button>
+            </div>
+          </div>
+          <div id="regime-chart" class="chart"></div>
+          <div class="legend-row small" id="regime-legend"></div>
+        </figure>
+        <h3>Periode for periode</h3>
+        <div class="regime-cards" id="regime-cards"></div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Lok Sabha 1951–2024</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Setene</h3><p class="small muted">Til venstre: de valgte setene. Utpekte medlemmer er ikke med. Til høyre: de samme setene fordelt som om hele landet var én krets, med Sainte-Laguë og uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til fordelingen med landet som én krets.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1951–2024</div>
+        <h2 id="tid-tittel">To perioder med store flertall</h2>
+        <p class="narrow muted">Fram til 1984 fikk vinneren ofte 20–30 prosentpoeng større andel av setene enn av stemmene. I koalisjonstiden etter 1989 var utfallet jevnere, fordi partiene var store i hver sin del av landet. Gallagher-indeksen var nede i 5,5 i 2004. I 2014 var den tilbake på 17,8, og i 2024 var den 7,1. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene. BJP er ført sammen med forgjengeren Jana Sangh. «Janata» samler sosialistene, Janata Party, Janata Dal og avleggerne, for eksempel JD(U), RJD og BJD. De har etter hvert stått på hver sin side. I 1977 er Jana Sangh med i Janata. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">De 543 valgkretsene, 2004–2024</div>
+        <h2 id="krets-tittel">Millioner av velgere i hver krets</h2>
+        <p class="narrow muted">Hver krets velger ett medlem, og den som får flest stemmer, vinner. En typisk krets har 1,8 millioner registrerte velgere. I koalisjonstiden var mange valg jevne: i 2009 var den typiske marginen 7 prosentpoeng, og fire av fem vinnere fikk høyst halvparten av stemmene. I 2019 var marginen 15. Tallene per krets finnes her bare fra 2004.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <div class="kpis kpis-4" id="dist-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Hvor jevnt var det? <span class="dist-year">2024</span></h3><p class="small muted">Hver prikk er en valgkrets, farget etter vinneren og plassert etter avstanden til nummer to.</p></figcaption>
+            <div id="dist-margin"></div>
+            <div class="legend-row small" id="dist-margin-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer bak hvert sete, <span class="dist-year">2024</span></h3><p class="small muted">Partiets stemmer delt på antall seter. Partier uten sete har ingen stolpe. Den stiplede linjen er snittet for alle.</p></figcaption>
+            <div id="dist-perseat"></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle kretsene, de jevneste først</summary>
+          <div class="table-wrap" id="dist-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kart 2009–2024</div>
+        <h2 id="kart-tittel">BJP i nord og vest, andre i sør og øst</h2>
+        <p class="narrow muted">BJP er sterkest i de hindispråklige delstatene i nord og i Gujarat. I Tamil Nadu, Kerala, Vest-Bengal og Punjab har partiet møtt mest motstand. I 2024 tapte det mest i Uttar Pradesh, der Samajwadi Party ble størst med 37 av 80 seter. Samme år vant det 20 av 21 seter i Odisha. De største byene er også tegnet forstørret ved siden av landet.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Vinner</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            <button type="button" data-v="lost" aria-pressed="false">Uten uttelling</button>
+          </div>
+          <label class="kom-search">Finn valgkrets
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="lv-map" style="aspect-ratio: 1 / 1; max-width: 720px; margin: 0 auto"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en valgkrets</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Hva om India hadde forholdsvalg?</h2>
+        <p class="narrow muted">«Forholdsvalg i hver delstat» lar delstatene beholde antall seter, men fordeler dem etter stemmene. Ingen partier ville ha fått flertall i noen av de fem valgene siden 2004. BJP ville ha fått 187 seter i 2014, mot 282 i virkeligheten. Uten tall per krets kan de eldre valgene bare regnes med hele landet som én krets.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Reglene i valget</option>
+                <option value="delstat">Forholdsvalg i hver delstat (fra 2004)</option>
+                <option value="national">Hele landet som én krets</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="dhondt">d'Hondt</option>
+                <option value="hare">Hare (største brøk)</option>
+              </select>
+            </label>
+            <label>Sperregrense (av stemmene): <output id="sim-thr-out">0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til reglene i valget</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1951–2024</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og de faktiske reglene (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Landstallene 1951–1999:</strong> engelske Wikipedias artikler om valgene, fra <a href="https://en.wikipedia.org/wiki/1951%E2%80%9352_Indian_general_election">1951–52</a> til <a href="https://en.wikipedia.org/wiki/1999_Indian_general_election">1999</a> (CC BY-SA). De bygger på rapportene til valgkommisjonen, ECI.</li>
+          <li><strong>Tall per krets 2004–2024:</strong> kandidatlistene fra ECI, hentet fra <a href="https://indiadataportal.com/">India Data Portal</a> (Open Data Commons Attribution). Landstallene for disse årene er summen av kretsene.</li>
+          <li><strong>Kart:</strong> kretsgrensene er fra DataMeet (CC BY 2.5 India), i en <a href="https://huggingface.co/datasets/therajasekhar/india-public-parliamentary-constituencies">utgave på Hugging Face</a>. Riksgrensen er tegnet slik India hevder den, også i omstridte områder i Kashmir og i nordøst. Lakshadweep er merket med en sirkel, fordi øyene er for små til å synes.</li>
+          <li><strong>Demokratiindeksen:</strong> V-Dem (Electoral Democracy Index), hentet fra Our World in Data (CC BY).</li>
+        </ul>
+        <h3>Grenser for dataene</h3>
+        <ul>
+          <li>Tall per krets er bare med fra 2004. Kretsene i 2004 fulgte en eldre inndeling, som studien ikke har kart for.</li>
+          <li>Kartet viser grensene fra 2008. I 2024 var kretsene i Assam og i Jammu og Kashmir tegnet på nytt, så de er bare omtrent riktige der. Sju kretser som skiftet navn, er plassert i forgjengeren sin, for eksempel Kaziranga i Kaliabor. Tallene gjelder de nye kretsene.</li>
+        </ul>
+        <h3>Rettelser og skjønn</h3>
+        <ul>
+          <li>I 2009 og 2014 mangler 34 kretser i kandidatlisten, blant dem hele Odisha og Chhattisgarh i 2014. De er hentet fra en annen fil i samme portal. Kandidatene i Nainital og på Andamanene var ført i feil krets i 2009. I 2004 manglet en kandidat i Calcutta North East. Etter rettelsene er stemmene i 2004, 2014, 2019 og 2024 de samme som landstallene, og avviket i 2009 er under 3000.</li>
+          <li>Partier med under 0,1 prosent av stemmene og uten sete er samlet som «Andre partier». I kretser der en uavhengig vant, er de andre uavhengige også ført der.</li>
+          <li>I 1951–52 og 1957 hadde noen kretser to eller tre seter, og velgerne like mange stemmer. Stemmetallet er derfor høyere enn antall velgere.</li>
+          <li>I 1984 og 1991 stemte Punjab, og i 1984 også Assam, senere enn resten av landet. De er regnet med. I 1989 og 1991 mangler delstater som ikke stemte.</li>
+          <li>Shiv Sena ble delt i to i 2022. Begge fløyene har samme farge. De sto på hver sin side i 2024. De to fløyene av Nationalist Congress Party er ført under andre.</li>
+          <li>Simulatoren regner mekanisk. Med forholdsvalg ville partiene ha stilt i flere kretser, og velgerne ville ha stemt annerledes. Uavhengige, NOTA og «Andre partier» får ikke seter.</li>
+        </ul>
+        <h3>Historien</h3>
+        <ul>
+          <li>Framstillingen bygger i hovedsak på Wikipedias artikler om valgene, <a href="https://en.wikipedia.org/wiki/Government_of_India_Act_1935">loven av 1935</a>, <a href="https://en.wikipedia.org/wiki/Constituent_Assembly_of_India">den grunnlovgivende forsamlingen</a> og <a href="https://en.wikipedia.org/wiki/The_Emergency_(India)">unntakstilstanden</a>. Forslaget om flere seter er omtalt av <a href="https://www.barandbench.com/news/law-policy/constitution-amendment-bill-to-expand-lok-sabha-strength-to-850-fails-to-pass-centre-withdraws-delimitation-bills">Bar and Bench</a>.</li>
+          <li>Inndelingen i perioder er studiens egen. Årene etter 2014 er regnet som konkurranse om makten, fordi flere partier stiller og sittende regjeringer taper seter og delstater. V-Dem har siden 2017 kalt landet et valgautokrati. Freedom House kaller det «delvis fritt» (<a href="https://en.wikipedia.org/wiki/Democracy_in_India">oversikt</a>).</li>
+        </ul>
+        <h3>Valgordningen</h3>
+        <ul>
+          <li><strong>Stemmerett:</strong> 21 år til og med valget i 1984, deretter 18.</li>
+          <li><strong>Seter:</strong> 489 i 1951–52 og 543 i dag. Noen kretser er forbeholdt kandidater fra kasteløse (Scheduled Castes) og stammefolk (Scheduled Tribes). Alle velgerne i kretsen stemmer.</li>
+          <li><strong>NOTA:</strong> velgerne har kunnet stemme på «ingen av kandidatene» siden 2014. Stemmene er regnet med i totalen, men påvirker ikke hvem som vinner.</li>
+          <li><strong>Kvinner:</strong> en grunnlovsendring fra 2023 setter av en tredel av setene til kvinner. Den tas i bruk først når kretsene er tegnet på nytt.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/india.test.mjs</code> kontrollerer setesummene, kjente resultater, at flest stemmer gir setet i hver krets, at kretsene summerer til landstallene, at periodene henger sammen uten hull, og at kartet dekker alle kretsene fra 2009.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Election Commission of India gjennom India Data Portal (ODC-BY) og Wikipedia (CC BY-SA), DataMeet (CC BY 2.5 India), V-Dem gjennom Our World in Data (CC BY).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="india.js"></script>
+</body>
+</html>

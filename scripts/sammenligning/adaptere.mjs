@@ -413,6 +413,18 @@ export const ADAPTERE = {
       valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
     };
   },
+  356: () => {
+    const D = load("land/india/data/india.json");
+    return {
+      system: { type: "FPTP", seter: 543, kretser: 543, metode: "Relativt flertall", sperregrense: null, utjevning: "ingen", effektivTerskel: 37.5, tekst: "543 enmannskretser med relativt flertall. Noen kretser er forbeholdt kandidater fra kasteløse og stammefolk, men alle velgerne i kretsen stemmer." },
+      perioder: [
+        { fra: 1952, til: 1957, type: "FPTP", tekst: "Relativt flertall, med to eller tre medlemmer i noen kretser" },
+        { fra: 1962, til: null, type: "FPTP", tekst: "Enmannskretser med relativt flertall" },
+      ],
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
   480: () => {
     const D = load("land/mauritius/data/mauritius.json");
     return {

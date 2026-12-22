@@ -13,7 +13,7 @@ const UTSNITT = [
   { id: "nord-amerika", navn: "Nord-Amerika", ramme: [-165, 12, -55, 82] },
   { id: "sor-amerika", navn: "Sør-Amerika", ramme: [-85, -55, -34, 13] },
   { id: "afrika", navn: "Afrika", ramme: [-20, -36, 60, 38] },
-  { id: "ost-asia", navn: "Øst-Asia", ramme: [112, 20, 147, 46] },
+  { id: "asia", navn: "Asia", ramme: [66, 5, 147, 46] },
   { id: "oseania", navn: "Oseania", ramme: [112, -48, 179, -8] },
 ];
 

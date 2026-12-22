@@ -25,6 +25,7 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/colombia/` | Regimehistorien 1886–2025 med La Violencia, militærstyret og Den nasjonale fronten, presidentvalgene 1914–2026 per departement, og valgene til Representantenes hus 2002–2026: alle lister i 34 kretser, reformen i 2003, kart og simulator (setene gjenskapt i 236 av 237 kretsvalg). |
 | `land/botswana/` | Nasjonalforsamlingen 1965–2024: flertallsvalg i enmannskretser, BDPs tolv seirer på rad og maktskiftet i 2024, historien fra protektoratet, marginer og stemmer per sete i alle kretser i 13 valg, kart for alle valgene og simulator med samlet opposisjon eller forholdsvalg. |
 | `land/mauritius/` | Nasjonalforsamlingen 1967–2024: blokkvalg i kretser med tre seter, alle kandidater i 13 valg fra valgmyndighetens protokoller, setene til «beste tapere» etter reglene i grunnloven, historien fra kronkoloni til republikk, kretskart og simulator. |
+| `land/india/` | Lok Sabha 1951–2024: flertallsvalg og partier uten flertall av stemmene, historien fra kolonitiden via unntakstilstanden til i dag, marginer og stemmer per sete i alle de 543 kretsene i 2004–2024, kart 2009–2024 og simulator med forholdsvalg i hver delstat eller i hele landet. |
 | `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
 | `land/australia/` | Valg til Representantenes hus 1949–2025: preferansevalg i enmannskretser, førstepreferanser og seter for alle 30 valg, topartipreferert stemme og de fem valgene der taperen dannet regjering, stemmeplikt og valgdeltakelse, kretser avgjort på preferanser og vunnet bakfra, preferanseflyt og hele opptellingen per krets 2004–2025, kretskart 2004–2025, Senatet (STV) mot huset og simulator (flertallsvalg, forholdstall per delstat og i hele landet). |
 | `land/new-zealand/` | Valg til Representantenes hus 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og MMP fra 1996, stemmer og seter for alle 30 valg, hver valgkrets med vinner og flertall, sperregrensen og hale-regelen (ett kretssete), overheng, splittede stemmer, Māori-kretsene, kretskart 2008–2023 og simulator (MMP på FPP-valgene og omvendt). |
@@ -349,6 +350,22 @@ python3 scripts/botswana/hent_data.py && python3 scripts/botswana/bygg_data.py &
 python3 scripts/mauritius/hent_data.py && python3 scripts/mauritius/bygg_data.py && python3 scripts/mauritius/kretskart.py
 cd scripts/kart && npm run botswana && npm run mauritius && cd ../..
 node tests/botswana.test.mjs; node tests/mauritius.test.mjs
+```
+
+## Data for India
+
+Siden bruker de samme modulene som Botswana og Mauritius.
+
+- **Landstallene 1951–1999:** engelsk Wikipedia (CC BY-SA), som bygger på rapportene til valgkommisjonen (ECI).
+- **Tall per krets 2004–2024:** kandidatlistene fra ECI gjennom India Data Portal (ODC-BY). I 2009 og 2014 mangler 34 kretser i hovedfila, og de hentes fra portalens eldre kandidatfil. `bygg_data.py` kontrollerer vinnerens stemmer og marginen mot portalens sammendrag, og skriver ut avvikene.
+- **Kart:** kretsgrensene fra DataMeet (CC BY 2.5 India) i en GeoParquet-utgave på Hugging Face. Kretsene kobles på navn innenfor delstaten. Grensene er fra 2008, så Assam og Jammu og Kashmir er bare omtrent riktige i 2024. `w` i `omrader.json` er vinneren i kretsen, fordi flere små partier i samme gruppe kan ha flere stemmer enn vinneren til sammen.
+
+Datasettene er store og ligger ikke i git. `bygg_data.py` krever pyarrow.
+
+```bash
+python3 scripts/india/hent_data.py && python3 scripts/india/bygg_data.py
+cd scripts/kart && npm run india && cd ../..
+node tests/india.test.mjs
 ```
 
 ## Data for Irland

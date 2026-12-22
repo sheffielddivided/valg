@@ -61,3 +61,8 @@ data/botswana/raw/wiki/
 data/mauritius/raw/wiki/
 data/mauritius/raw/kart/
 data/mauritius/raw/oec/
+data/india/raw/wiki/
+data/india/raw/*_20*.csv
+data/india/raw/kandidater.csv
+data/india/raw/kart.parquet
+data/india/raw/kretser.json

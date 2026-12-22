@@ -32,15 +32,17 @@ export const flertallskretser = (cfg) => (ctx) => {
     const x = d3.scaleLinear().domain([0, maks]).range([m.l, w - m.r]);
     const bredde = x(5) - x(0);
     const flest = d3.max(bunker, (b) => b.r.length);
-    const kol = Math.max(1, Math.floor(bredde / 13));
-    const s = Math.min(15, bredde / kol);
+    let kol = Math.max(1, Math.floor(bredde / 13));
+    let s = Math.min(15, bredde / kol);
+    // Med hundrevis av kretser blir prikkene mindre, så figuren ikke blir for høy.
+    while (Math.ceil(flest / kol) * s > 420 && bredde / (kol + 1) >= 4) { kol += 1; s = bredde / kol; }
     const h = m.t + m.b + Math.max(8, Math.ceil(flest / kol)) * s;
     const svg = svgIn(el, w, h);
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(w < 520 ? 5 : 10).tickFormat((d) => (d === maks && maks < 100 ? `${d}+` : d)));
     svg.append("text").attr("class", "label").attr("x", w - m.r).attr("y", h - 4).attr("text-anchor", "end").text(cfg.marginHead);
     for (const b of bunker) {
       svg.append("g").selectAll("circle").data(b.r).join("circle")
-        .attr("cx", (_, i) => x(b.a) + bredde / 2 + ((i % kol) - (Math.min(kol, b.r.length) - 1) / 2) * s).attr("cy", (_, i) => h - m.b - s / 2 - 1 - Math.floor(i / kol) * s).attr("r", s / 2 - 1)
+        .attr("cx", (_, i) => x(b.a) + bredde / 2 + ((i % kol) - (Math.min(kol, b.r.length) - 1) / 2) * s).attr("cy", (_, i) => h - m.b - s / 2 - 1 - Math.floor(i / kol) * s).attr("r", s / 2 - Math.min(1, s / 12))
         .attr("fill", (r) => color(g(r.w)))
         .on("pointerenter pointermove", (ev, r) => vis(ev, r)).on("pointerleave", () => tip.hide());
     }
@@ -68,7 +70,7 @@ export const flertallskretser = (cfg) => (ctx) => {
     const svg = svgIn(el, w, h);
     const snitt = T / rows.reduce((a, r) => a + r.n, 0);
     const x = d3.scaleLinear().domain([0, Math.max(snitt, d3.max(rs, (r) => (r.s ? r.p : 0)))]).nice().range([m.l, w - m.r]);
-    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(4).tickFormat((d) => (d >= 1000 ? `${fmt.int(d / 1000)}k` : d))).call((q) => q.select(".domain").remove());
+    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(w < 420 ? 2 : 4).tickFormat((d) => (d >= 1e6 ? `${String(d / 1e6).replace(".", ",")} mill.` : d >= 1000 ? `${fmt.int(d / 1000)}k` : d))).call((q) => q.select(".domain").remove());
     svg.append("line").attr("x1", x(snitt)).attr("x2", x(snitt)).attr("y1", m.t).attr("y2", h - m.b).attr("stroke", cssVar("--text-3")).attr("stroke-dasharray", "4 3");
     const gg = svg.append("g").selectAll("g").data(rs).join("g").attr("transform", (_, i) => `translate(0,${m.t + i * rowH})`);
     gg.append("text").attr("class", "label").attr("x", m.l - 8).attr("y", 18).attr("text-anchor", "end").text((r) => info(r.k).short);

@@ -34,7 +34,8 @@
     "brasil-colombia": "node bygg_brasil_colombia_kart.mjs",
     "chile": "node bygg_chile_kart.mjs",
     "botswana": "node bygg_botswana_kart.mjs",
-    "mauritius": "node bygg_mauritius_kart.mjs"
+    "mauritius": "node bygg_mauritius_kart.mjs",
+    "india": "node bygg_india_kart.mjs"
   },
   "dependencies": {
     "d3-geo": "3.1.1",

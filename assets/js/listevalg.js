@@ -305,6 +305,8 @@ export function startListevalg(cfg) {
   let mp = null;
   const od = (id) => O[state.mapYear][id];
   const topParty = (v) => Object.entries(v).filter(([k]) => k !== "OTH" || cfg.visAndre).sort((a, b) => b[1] - a[1])[0]?.[0];
+  // w: vinneren i kretsen, for land der flere partier er samlet i en gruppe som kan ha flere stemmer til sammen enn vinneren.
+  const winnerOf = (d) => d.w ?? topParty(d.v);
   const isLost = () => state.map.metric === "lost";
   const circleOf = (id) => od(id)?.d;
   function mapFill(f) {
@@ -315,7 +317,7 @@ export function startListevalg(cfg) {
     const d = od(f.id);
     if (!d) return neutral();
     const tot = sum(d.v);
-    if (state.map.metric === "winner") return color(topParty(d.v) ?? "OTH");
+    if (state.map.metric === "winner") return color(winnerOf(d) ?? "OTH");
     if (d.wo) return neutral();
     if (state.map.metric === "share") return d3.interpolateRgb(neutral(), color(state.map.party))(Math.min(1, (((d.v[state.map.party] || 0) / tot) * 100) / mp.scaleMax));
     const [lo, hi] = cfg.mapTurnout;
@@ -387,6 +389,11 @@ export function startListevalg(cfg) {
     if (!d) return tip.show(`<div class="tt-title">${escapeHtml(f.properties.n)}</div>Ingen data dette året`, ev);
     const tot = sum(d.v);
     if (d.wo) return tip.show(`<div class="tt-title">${escapeHtml(f.properties.n)} · ${escapeHtml(lab(y))}</div>${swatch(Object.keys(d.v)[0])}${escapeHtml(info(Object.keys(d.v)[0]).short)} valgt uten motkandidat`, ev);
+    if (d.w) {
+      const T = sum(D.byDistrict[y][f.id].v);
+      const lister = Object.entries(D.byDistrict[y][f.id].v).filter(([k]) => k !== "ANDRE").sort((p, q) => q[1] - p[1]).slice(0, 3);
+      return tip.show(`<div class="tt-title">${escapeHtml(f.properties.n)} · ${escapeHtml(lab(y))}</div>${lister.map(([k, n]) => ttRow(`${swatch(groupOf(y)(k))}${escapeHtml(shortList(y, k))}`, fmt.pct((n / T) * 100))).join("")}${state.map.metric === "share" ? ttRow(`${swatch(state.map.party)}${info(state.map.party).short} i alt`, fmt.pct(((d.v[state.map.party] || 0) / tot) * 100)) : ""}${turnoutOf(d) != null ? ttRow("Valgdeltakelse", fmt.pct(turnoutOf(d))) : ""}`, ev);
+    }
     const [a, b] = Object.entries(d.v).filter(([k], _, l) => k !== "OTH" || topParty(d.v) === "OTH" || l.length === 1).sort((p, q) => q[1] - p[1]);
     tip.show(`<div class="tt-title">${escapeHtml(f.properties.n)} · ${escapeHtml(lab(y))}</div>${cfg.areaIsDistrict ? "" : `<div class="muted small">Valgkrets ${escapeHtml(cname(y, d.d))}</div>`}${ttRow(`${swatch(a[0])}${info(a[0]).short}`, fmt.pct((a[1] / tot) * 100))}${b ? ttRow(`${swatch(b[0])}${info(b[0]).short}`, fmt.pct((b[1] / tot) * 100)) : ""}${state.map.metric === "share" ? ttRow(`${swatch(state.map.party)}${info(state.map.party).short}`, fmt.pct(((d.v[state.map.party] || 0) / tot) * 100)) : ""}${turnoutOf(d) != null ? ttRow("Valgdeltakelse", fmt.pct(turnoutOf(d))) : ""}`, ev);
   }
@@ -394,7 +401,7 @@ export function startListevalg(cfg) {
     const lg = document.getElementById("map-legend");
     if (state.map.metric === "winner") {
       const counts = {};
-      for (const d of Object.values(O[state.mapYear])) { const t = topParty(d.v); counts[t] = (counts[t] || 0) + 1; }
+      for (const d of Object.values(O[state.mapYear])) { const t = winnerOf(d); counts[t] = (counts[t] || 0) + 1; }
       lg.innerHTML = `<div class="legend-row">${order(Object.keys(counts)).map((k) => `<span>${swatch(k)}${info(k).short} (${counts[k]})</span>`).join("")}</div>`;
     } else if (state.map.metric === "share") {
       lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${neutral()},${color(state.map.party)})"></div><div class="grad-labels"><span>0 %</span><span>${mp.scaleMax} % eller mer</span></div>`;
@@ -473,7 +480,12 @@ export function startListevalg(cfg) {
     if (rules.system === "actual") return A.get(y).gallagher;
     return gallagher(listVotes(e), cfg.simulate(e, D.byDistrict[y], rules));
   };
+  // cfg.simKretser: ordninger som trenger tall per krets. Da kan bare valgene som har det, velges.
+  const simYears = () => ((cfg.simKretser ?? []).includes(sim.system.value) ? DIST_YEARS : years());
   function renderSim() {
+    const aar = simYears();
+    for (const o of sim.year.options) o.disabled = !aar.includes(o.value);
+    if (!aar.includes(sim.year.value)) sim.year.value = aar.at(-1);
     const y = sim.year.value;
     const actual = sim.system.value === "actual";
     // Ordninger som følger årets regler, bruker ikke valgt metode og grense.
@@ -497,7 +509,7 @@ export function startListevalg(cfg) {
       xs: years(), xLabel: lab, tip, height: 260, yFormat: (x) => fmt.dec1(x), yDomain: [0, null],
       series: [
         { name: "Faktisk", color: cssVar("--text-3"), dashed: true, values: years().map((yy) => ({ x: yy, y: A.get(yy).gallagher })) },
-        { name: "Valgte regler", color: cssVar("--accent"), values: years().map((yy) => ({ x: yy, y: simGallagher(yy, rules) })) },
+        { name: "Valgte regler", color: cssVar("--accent"), values: aar.map((yy) => ({ x: yy, y: simGallagher(yy, rules) })) },
       ],
     });
   }
