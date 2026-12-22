@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mauritius · Valg med trøstepremie</title>
+  <meta name="description" content="Mauritius: fra kronkoloni til republikk, valgene til nasjonalforsamlingen 1967–2024, setene til beste tapere, kart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <link rel="stylesheet" href="../../assets/css/regime.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#regimer" class="hide-sm">Historien</a>
+        <a href="#valget" class="hide-sm">Valgene</a>
+        <a href="#beste-taper" class="hide-sm">Beste taper</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Mauritius · Nasjonalforsamlingen 1967–2024 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Den som taper best, får også plass</h1>
+        <p class="lead muted">Mauritius har skiftet regjering ved valg seks ganger siden 1982. Hver velger har tre stemmer, og den største alliansen kan ta alle setene på hovedøya med seks av ti stemmer. For at ingen folkegruppe skal stå uten plass, får inntil åtte av taperne sete likevel.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Jordskred er normalt</h3>
+            <p>Tre kandidater velges i hver krets, og de fleste stemmer på hele laget til en allianse. Dermed tar den største ofte alle tre. I 1982, 1995 og 2024 vant én allianse alle de 60 setene på hovedøya. I 2024 skjedde det med 61 prosent av stemmene.</p>
+          </div>
+          <div>
+            <h3>Flertall uten flertall</h3>
+            <p>I 2019 fikk Alliance Morisien 38 prosent av stemmene og 42 av 70 seter, fordi motstanderne stilte i to blokker. I 1976 ble MMM størst, men de to andre gikk sammen og beholdt makten.</p>
+          </div>
+          <div>
+            <h3>Beste taper</h3>
+            <p>Kandidatene oppgir en av fire folkegrupper. Etter valget får de underrepresenterte opptil åtte ekstra seter. Ordningen har gitt muslimer og kreoler flere plasser, men bygger på en folketelling fra 1972. FNs menneskerettighetskomité kom i 2012 til at kravet om å oppgi gruppe krenker retten til å stille til valg.</p>
+          </div>
+          <div>
+            <h3>Alliansene avgjør</h3>
+            <p>Arbeiderpartiet, MSM og MMM har samarbeidet i nesten alle kombinasjoner. Hvem som går sammen før valget, betyr ofte mer enn endringer blant velgerne. MMM var på vinnersiden i 1991, 1995, 2000 og 2024, hver gang med en av de to andre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="regimer" aria-labelledby="regimer-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Historien 1886–2025</div>
+        <h2 id="regimer-tittel">Fra kronkoloni til republikk</h2>
+        <p class="narrow muted">Fargene viser hvordan landet ble styrt. I den røde perioden var det en koloni der bare eiendomsbesittere stemte. I de gule var stemmeretten begrenset eller valget utsatt. I de grønne konkurrerte partiene om makten. Inndelingen er studiens egen. Linjen er V-Dem-instituttets indeks for valgdemokrati, der 1 er best. Klikk på en periode for å lese om den.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Et fall og en rask gjenreising</h3><p class="small muted">Stiplede linjer: selvstendigheten, det første maktskiftet, republikken og valget i 2024.</p></figcaption>
+            <div class="seg" role="group" aria-label="Tidsrom" data-seg="tidsrom">
+              <button type="button" data-v="1945" aria-pressed="true">Fra 1945</button>
+              <button type="button" data-v="1900" aria-pressed="false">Fra 1900</button>
+            </div>
+          </div>
+          <div id="regime-chart" class="chart"></div>
+          <div class="legend-row small" id="regime-legend"></div>
+        </figure>
+        <h3>Periode for periode</h3>
+        <div class="regime-cards" id="regime-cards"></div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Nasjonalforsamlingen 1967–2024</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Setene</h3><p class="small muted">Til venstre: de 62 setene fra kretsene og setene til beste tapere. Til høyre: like mange seter fordelt som om hele landet var én krets, med Sainte-Laguë og uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til fordelingen med landet som én krets.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="beste-taper" aria-labelledby="bl-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Best Loser System</div>
+        <h2 id="bl-tittel">Åtte seter til dem som tapte</h2>
+        <p class="narrow muted">Grunnloven deler befolkningen i fire: hinduer, muslimer, sino-mauritiere og «den allmenne befolkningen», som er alle andre, i hovedsak kreoler og etterkommere av franskmenn. Etter valget får gruppene som har for få seter, opptil åtte ekstra. De går til kandidatene som var nærmest å bli valgt. De fire første setene deles ut uansett parti. De neste skal bevare styrkeforholdet mellom partiene. Folketallet er fra 1972, den siste tellingen som spurte om gruppe.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="bl"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Gruppenes andel av setene, <span class="bl-year">2024</span></h3><p class="small muted">Andelen av befolkningen i 1972, av de 62 valgte og av alle med beste tapere. Antall seter i parentes.</p></figcaption>
+            <div id="samfunn-chart"></div>
+            <div class="legend-row small" id="samfunn-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Beste tapere i <span class="bl-year">2024</span></h3><p class="small muted">Andelen er av velgerne i kretsen. Hver velger har tre stemmer, på Rodrigues to.</p></figcaption>
+            <div class="table-wrap" id="tapere-table"></div>
+          </figure>
+        </div>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Kandidatene krets for krets, <span class="bl-year">2024</span></h3></figcaption>
+            <label class="small">Valgkrets <select id="kand-krets"></select></label>
+          </div>
+          <div id="kand-chart"></div>
+          <p class="small muted" id="kand-note"></p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1967–2024</div>
+        <h2 id="tid-tittel">Skjevheten svinger med alliansene</h2>
+        <p class="narrow muted">Når to av de tre store partiene går sammen, blir resultatet svært skjevt. Gallagher-indeksen var 30,0 i 1991, det høyeste her. I 1967 og 2005 var kampen jevn, og indeksen var 6 og 10,5. Siden 1967 har deltakelsen falt fra 89 til 79 prosent. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene. En allianse er ført under partiet som ledet den, så fargene forteller hvem som ledet, ikke hvor sterkt hvert parti var. I 2014 og 2024 er MMM regnet med i PTr. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">De 21 valgkretsene</div>
+        <h2 id="krets-tittel">Tre seter til samme lag</h2>
+        <p class="narrow muted">Hovedøya har hatt de samme 20 kretsene siden 1967, og Rodrigues er den siste. Marginen er avstanden mellom den siste som ble valgt og den første som ikke ble det. I 1976 var den typiske marginen 1,6 prosentpoeng, i 1995 var den 36. Kretsene velger like mange, men er ikke like store. I 2024 var det dobbelt så mange stemmesedler i La Caverne and Phoenix som i Port Louis South and Port Louis Central.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <div class="kpis kpis-4" id="dist-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Hvor jevnt var det? <span class="dist-year">2024</span></h3><p class="small muted">Hver prikk er en valgkrets, farget etter listen som tok flest seter. Marginer over 60 poeng er samlet lengst til høyre.</p></figcaption>
+            <div id="dist-margin"></div>
+            <div class="legend-row small" id="dist-margin-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer bak hvert sete, <span class="dist-year">2024</span></h3><p class="small muted">Listens stemmer delt på setene fra kretsene. Hver velger har tre stemmer. Lister uten sete har ingen stolpe. Den stiplede linjen er snittet for alle.</p></figcaption>
+            <div id="dist-perseat"></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle kretsene, de jevneste først</summary>
+          <div class="table-wrap" id="dist-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene 1967–2024</div>
+        <h2 id="kart-tittel">By og land, øst og vest</h2>
+        <p class="narrow muted">MMM har stått sterkest i byene i vest, fra Port Louis til Beau Bassin. MSM og Arbeiderpartiet konkurrerer om landsbygda i nord og øst. Rodrigues, som ligger 560 kilometer lenger øst, har egne partier. Kartet er skjematisk, med én rute per krets, omtrent der kretsen ligger. Tallene er kretsnumrene.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Vinner</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="lost" aria-pressed="false">Uten uttelling</button>
+          </div>
+          <label class="kom-search">Finn valgkrets
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="lv-map" style="aspect-ratio: 1 / 1; max-width: 460px; margin: 0 auto"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en valgkrets</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Hva om setene fulgte stemmene?</h2>
+        <p class="narrow muted">«Uten beste tapere» viser bare de 62 setene fra kretsene. «Kretsene, forholdsvalg» fordeler setene i hver krets etter listenes stemmer. Da ville Alliance du Changement ha fått 47 seter fra kretsene i 2024 i stedet for 60. En lignende ordning, med seter fra partilister ved siden av kretsene, har vært foreslått mange ganger siden 2002, men aldri vedtatt. Beregningen er mekanisk: med andre regler ville alliansene ha sett annerledes ut.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Reglene i valget</option>
+                <option value="uten">Uten beste tapere</option>
+                <option value="district">Kretsene, forholdsvalg</option>
+                <option value="national">Hele landet som én krets</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="dhondt">d'Hondt</option>
+                <option value="hare">Hare (største brøk)</option>
+              </select>
+            </label>
+            <label>Sperregrense (av stemmene): <output id="sim-thr-out">0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til reglene i valget</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1967–2024</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og de faktiske reglene (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Valgresultatene:</strong> protokollene for hver krets fra valgmyndigheten på Mauritius, <a href="https://electoral.govmu.org/">Office of the Electoral Commissioner</a>, med stemmer, parti og oppgitt gruppe for hver kandidat. Manntall og deltakelse er fra engelske Wikipedia (CC BY-SA).</li>
+          <li><strong>Beste tapere:</strong> Wikipedias oversikter over medlemmene, og valgmyndighetens vedtak for 2024. Reglene er programmert etter <a href="https://www.constituteproject.org/constitution/Mauritius_2016">grunnlovens første vedlegg</a>, og gir de samme fire første setene i alle valg der det finnes en oversikt.</li>
+          <li><strong>Demokratiindeksen:</strong> V-Dem (Electoral Democracy Index), hentet fra Our World in Data (CC BY).</li>
+          <li><strong>Kart:</strong> kartet er skjematisk og laget til denne siden. Vi fant ingen fritt tilgjengelig fil med kretsgrensene. Rutene er plassert for hånd etter stedene i kretsnavnene, og viser verken grenser eller areal.</li>
+        </ul>
+        <h3>Historien</h3>
+        <ul>
+          <li>Framstillingen bygger i hovedsak på Wikipedias artikler om valgene fra <a href="https://en.wikipedia.org/wiki/1948_Mauritian_general_election">1948</a>, om opptøyene i <a href="https://en.wikipedia.org/wiki/1968_Mauritian_riots">1968</a> og <a href="https://en.wikipedia.org/wiki/1999_Mauritian_riots">1999</a>, og på <a href="https://uca.edu/politicalscience/dadm-project/sub-saharan-africa-region/67-mauritius-1968-present">tidslinjen til University of Central Arkansas</a> for unntakstilstanden og republikken. Kildene er uenige om når unntakstilstanden ble opphevet, men den var over før valget i 1976.</li>
+          <li>Inndelingen i perioder er studiens egen. Årene 1959–1968 er regnet som konkurranse om makten, selv om guvernøren fortsatt hadde det siste ordet.</li>
+          <li>FNs menneskerettighetskomité behandlet kravet om å oppgi gruppe i <a href="https://hrlibrary.umn.edu/undocs/1744-2007.html">sak 1744/2007</a>. I 2010 ble 104 kandidater avvist fordi de ikke ville svare. I 2014 var det frivillig å svare, men bare ved det ene valget. Løftet om valgreform etter 2024 er omtalt av <a href="https://constitutionnet.org/news/voices/republic-mauritius-takes-another-look-its-constitution">ConstitutionNet</a>.</li>
+        </ul>
+        <h3>Rettelser og skjønn</h3>
+        <ul>
+          <li><strong>To protokoller mangler</strong> hos valgmyndigheten: krets 16 i 2000 og krets 5 i 2010. Stemmene der er landstallet i Wikipedia minus de 20 andre kretsene, og marginen er ukjent.</li>
+          <li><strong>1987:</strong> navnene på de beste taperne er beregnet med reglene i grunnloven, for ingen oversikt ble funnet. Fordelingen, fem til regjeringsalliansen og tre til opposisjonen, stemmer med <a href="http://archive.ipu.org/parline-e/reports/arc/MAURITIUS_1987_E.PDF">Den interparlamentariske union</a>.</li>
+          <li><strong>1991:</strong> bare fire beste tapere ble utpekt. Kildene sier ikke hvorfor, og reglene i studien ville ha gitt flere. Også i 2010 og 2014 var det færre enn åtte, og beregningen avviker for ett sete i 1967 og to i 2014.</li>
+          <li>Stemmene i protokollene er like landstallene i Wikipedia i ni av de 13 valgene. I 1991 mangler partiet Les Verts, med 0,7 prosent, i Wikipedias tabell. I 1995, 2014 og 2024 er forskjellen under 0,1 prosent. Protokollene er brukt.</li>
+          <li>Alliansene er slått sammen til én liste når partiene ikke stilte mot hverandre. I 1983 og 1987 gjelder det også PMSD, som sto under eget navn.</li>
+          <li>Folketallet i gruppene er fra tellingen i 1972. For 1967 var den ikke holdt, så der er sammenligningen bare en pekepinn.</li>
+        </ul>
+        <h3>Valgordningen</h3>
+        <ul>
+          <li><strong>Kretsene:</strong> 20 med tre seter på hovedøya og én med to på Rodrigues. Velgeren har like mange stemmer som det er seter, og kan dele dem mellom partier. De med flest stemmer er valgt.</li>
+          <li><strong>Beste tapere:</strong> gruppen med flest innbyggere per sete, når ett sete legges til, får det neste. Det går til den i gruppen med høyest prosent blant dem som ikke er valgt. Etter fire seter får det største partiet så mange det trenger for å gjenopprette forspranget.</li>
+          <li><strong>Statsministeren</strong> er lederen med støtte fra flertallet. Presidenten velges av forsamlingen.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/mauritius.test.mjs</code> kontrollerer setesummene, kjente resultater, at kandidatene med flest stemmer er valgt i hver krets, at stemmene per kandidat summerer til listene, at periodene henger sammen uten hull, og at kartet dekker alle kretsene.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Office of the Electoral Commissioner (Mauritius), Wikipedia og Wikimedia Commons (CC BY-SA), geoBoundaries og OpenStreetMap (ODbL), V-Dem gjennom Our World in Data (CC BY).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="mauritius.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-// Felles for kartene over Chile, Brasil og Colombia: omløpsretning, forenkling og skriving.
+// Felles for kartene over Chile, Brasil, Colombia, Botswana og Mauritius: omløpsretning, forenkling og skriving.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { topology } from "topojson-server";
 import { presimplify, simplify, quantile } from "topojson-simplify";
@@ -13,7 +13,7 @@ export const sirkel = (sentrum, radius) => geoCircle().center(sentrum).radius(ra
 export const rettvei = (rings) => rings.map((r, i) => { const stor = geoArea({ type: "Polygon", coordinates: [r] }) > 2 * Math.PI; return (i === 0) === stor ? r.slice().reverse() : r; });
 
 /** andel er hvor mange av punktene som beholdes. tekster: [lengde, bredde, tekst, bare i dette kartet?]. Forenkler hver samling for seg, legger til figurer som ikke skal forenkles, og skriver TopoJSON. objekter: {navn: [Feature]}. */
-export function skriv(land, objekter, { andel = 0.6, ekstra = {}, tekster = [], minAreal = 0 } = {}) {
+export function skriv(land, objekter, { andel = 0.6, ekstra = {}, tekster = [], minAreal = 0, fliser = false } = {}) {
   const fc = (features) => ({ type: "FeatureCollection", features });
   let t = presimplify(topology(Object.fromEntries(Object.entries(objekter).map(([k, f]) => [k, fc(f)]))));
   t = simplify(t, quantile(t, andel));
@@ -27,6 +27,7 @@ export function skriv(land, objekter, { andel = 0.6, ekstra = {}, tekster = [], 
   }
   t = quantize(topology(Object.fromEntries(Object.entries(ut).map(([k, f]) => [k, fc(f)]))), 2e4);
   if (tekster.length) t.tekster = tekster;
+  if (fliser) t.fliser = true; // skjematisk kart, tekstene står oppå flatene
   const fil = new URL(`../../land/${land}/data/kart.json`, import.meta.url);
   mkdirSync(new URL(".", fil), { recursive: true });
   writeFileSync(fil, JSON.stringify(t));

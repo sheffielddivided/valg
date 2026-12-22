@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Botswana · Ett parti ved makten i 58 år</title>
+  <meta name="description" content="Botswana: fra britisk protektorat til maktskiftet i 2024, valgene til nasjonalforsamlingen 1965–2024 krets for krets, kart og simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/felles.css">
+  <link rel="stylesheet" href="../../assets/css/studie.css">
+  <link rel="stylesheet" href="../storbritannia/uk.css">
+  <link rel="stylesheet" href="../../assets/css/regime.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../../">Valg <span>og valgsystemer</span></a>
+      <nav aria-label="Seksjoner">
+        <a href="#regimer" class="hide-sm">Historien</a>
+        <a href="#valget" class="hide-sm">Valgene</a>
+        <a href="#over-tid" class="hide-sm">Over tid</a>
+        <a href="#kretser" class="hide-sm">Valgkretser</a>
+        <a href="#kart" class="hide-sm">Kart</a>
+        <a href="#simulator" class="hide-sm">Simulator</a>
+        <button class="theme-toggle" type="button">Mørk modus</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="narrow">
+        <div class="eyebrow"><a href="../../">Alle studier</a> · Botswana · Nasjonalforsamlingen 1965–2024 · <a href="../../sammenligning/">Sammenlign landene</a></div>
+        <h1>Ett parti ved makten i 58 år</h1>
+        <p class="lead muted">Botswana har holdt valg uten avbrudd siden 1965, og alle partier har kunnet stille. Likevel vant Botswana Democratic Party (BDP) tolv ganger på rad. I 2024 falt partiet fra 38 til 4 seter på én dag. Flertallsvalg i enmannskretser er en viktig del av forklaringen på begge deler.</p>
+      </div>
+      <div class="kpis" id="hero-kpis"></div>
+    </section>
+
+    <section class="wrap answer" aria-labelledby="svar-tittel">
+      <div class="card answer-card">
+        <h2 id="svar-tittel">Kort svar</h2>
+        <div class="answer-grid">
+          <div>
+            <h3>Tolv seirer på rad</h3>
+            <p>BDP vant hvert valg fra 1965 til 2019. Fram til 1989 hadde partiet om lag 65 prosent av stemmene eller mer. Etter det lå det mellom 47 og 57 prosent, men beholdt minst to tredeler av setene i alle valg unntatt 2014, da det fikk 65 prosent.</p>
+          </div>
+          <div>
+            <h3>Splittet opposisjon</h3>
+            <p>I 2014 stemte flertallet på andre enn BDP. Motstanderne var delt mellom UDC og BCP, og BDP fikk 37 av 57 seter. Hadde alle motstanderne i hver krets stemt på den største av dem, ville BDP ha fått 21.</p>
+          </div>
+          <div>
+            <h3>Så snudde det</h3>
+            <p>I 2024 fikk BDP 30,5 prosent av stemmene og var nest størst, men vant bare 4 av 61 kretser. UDC fikk 37,2 prosent og 36 seter. BCP og BPF, som var sterke i hver sin del av landet, fikk til sammen 20 seter med 29 prosent.</p>
+          </div>
+          <div>
+            <h3>Presidenten følger flertallet</h3>
+            <p>Velgerne stemmer ikke på president. Lederen for partiet som får flertall av setene, blir president. En president kan sitte i ti år. Skiftene i 1998, 2008 og 2018 skjedde midt i perioden, ved at visepresidenten tok over.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="regimer" aria-labelledby="regimer-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Historien 1885–2025</div>
+        <h2 id="regimer-tittel">Fra protektorat til maktskifte</h2>
+        <p class="narrow muted">Fargene viser hvordan landet ble styrt. I den røde perioden var det en koloni. I den gule var det lovgivende rådet delvis valgt, men afrikanerne kunne ikke stemme direkte. I de grønne konkurrerte partiene om makten. Inndelingen er studiens egen. Linjen er V-Dem-instituttets indeks for valgdemokrati, der 1 er best. Klikk på en periode for å lese om den.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Demokrati uten maktskifte</h3><p class="small muted">Stiplede linjer: selvstendigheten i 1966, folkeavstemningen i 1997 og valget i 2024.</p></figcaption>
+            <div class="seg" role="group" aria-label="Tidsrom" data-seg="tidsrom">
+              <button type="button" data-v="1950" aria-pressed="true">Fra 1950</button>
+              <button type="button" data-v="1900" aria-pressed="false">Fra 1900</button>
+            </div>
+          </div>
+          <div id="regime-chart" class="chart"></div>
+          <div class="legend-row small" id="regime-legend"></div>
+        </figure>
+        <h3>Periode for periode</h3>
+        <div class="regime-cards" id="regime-cards"></div>
+      </div>
+    </section>
+
+    <section class="section" id="valget" aria-labelledby="valget-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Nasjonalforsamlingen 1965–2024</div>
+        <h2 id="valget-tittel">Stemmer og seter i <span class="year-out">2024</span></h2>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="main"></div>
+        <p class="rules-note small muted" id="rules-note"></p>
+        <div class="kpis kpis-4" id="year-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Setene</h3><p class="small muted">Til venstre: setene fra valgkretsene. Presidenten, noen få indirekte valgte medlemmer og andre med plass i kraft av stillingen er ikke med. Til høyre: de samme setene fordelt som om hele landet var én krets, med Sainte-Laguë og uten sperregrense.</p></figcaption>
+            <div class="hemis" id="hemis"></div>
+            <div class="legend-row small" id="hemi-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer og seter</h3><p class="small muted">Lys stolpe viser stemmeandelen, mørk stolpe seteandelen. Tallet til høyre er seter i forhold til fordelingen med landet som én krets.</p></figcaption>
+            <div id="bars"></div>
+            <div class="legend-row small"><span><i class="key key-votes"></i>Stemmer</span><span><i class="key key-seats"></i>Seter</span></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle listene for valget</summary>
+          <div class="table-wrap" id="year-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="over-tid" aria-labelledby="tid-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Utviklingen 1965–2024</div>
+        <h2 id="tid-tittel">Fra overmakt til jevne valg</h2>
+        <p class="narrow muted">BDPs andel av stemmene falt fra 80 prosent i 1965 til 47 i 2014. Setene falt mye mindre. Det skjeveste valget var likevel det i 2024, da BDP tapte. Gallagher-indeksen var 23,0, omtrent som i 1989. Den gangen fikk BNF 27 prosent av stemmene og 3 av 34 seter. I 2024 gikk halvparten av stemmene til kandidater som ikke vant. Klikk på et punkt for å se valget i detalj.</p>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3 id="dispro-title">Gallagher-indeksen</h3></figcaption>
+            <div class="seg" role="group" aria-label="Mål" data-seg="dispro">
+              <button type="button" data-v="gallagher" aria-pressed="true">Gallagher</button>
+              <button type="button" data-v="lost" aria-pressed="false">Stemmer uten sete</button>
+              <button type="button" data-v="bonus" aria-pressed="false">Bonus til største</button>
+              <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            </div>
+          </div>
+          <p class="small muted" id="dispro-desc"></p>
+          <div id="dispro-chart" class="chart"></div>
+        </figure>
+        <figure class="card fig">
+          <div class="fig-head">
+            <figcaption><h3>Partienes styrke</h3><p class="small muted">Andel av stemmene eller setene. UDC er vist for seg, men BNF er det største partiet i alliansen. Partiene IFP og BAM er ført sammen med forgjengeren BIP. Den stiplede linjen markerer 50 prosent.</p></figcaption>
+            <div class="seg" role="group" aria-label="Vis" data-seg="strength">
+              <button type="button" data-v="votes" aria-pressed="true">Stemmer</button>
+              <button type="button" data-v="seats" aria-pressed="false">Seter</button>
+            </div>
+          </div>
+          <div id="strength-chart" class="chart"></div>
+          <div class="legend-row small" id="strength-legend"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="kretser" aria-labelledby="krets-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Valgkretsene</div>
+        <h2 id="krets-tittel">Fra trygge til usikre seter</h2>
+        <p class="narrow muted">Hver krets velger ett medlem, og den som får flest stemmer, vinner. På 1960- og 70-tallet skilte det typisk 50 prosentpoeng eller mer mellom de to første. I 14 kretsvalg hadde BDP ingen motkandidat, siste gang i 2004, da Ian Khama var alene i Serowe North. Siden 2004 har den typiske marginen vært mellom 11 og 18 poeng, og mange vinnere får under halvparten av stemmene.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="dist"></div>
+        <div class="kpis kpis-4" id="dist-kpis"></div>
+        <div class="grid-2">
+          <figure class="card fig">
+            <figcaption><h3>Hvor jevnt var det? <span class="dist-year">2024</span></h3><p class="small muted">Hver prikk er en valgkrets, farget etter vinneren og plassert etter avstanden til nummer to. Kretser uten motkandidat er ikke med.</p></figcaption>
+            <div id="dist-margin"></div>
+            <div class="legend-row small" id="dist-margin-legend"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3>Stemmer bak hvert sete, <span class="dist-year">2024</span></h3><p class="small muted">Partiets stemmer delt på antall seter. Partier uten sete har ingen stolpe. Den stiplede linjen er snittet for alle.</p></figcaption>
+            <div id="dist-perseat"></div>
+          </figure>
+        </div>
+        <details class="table-details">
+          <summary>Vis alle kretsene, de jevneste først</summary>
+          <div class="table-wrap" id="dist-table"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="kart" aria-labelledby="kart-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Kart 1974–1989</div>
+        <h2 id="kart-tittel">Byene snudde først</h2>
+        <p class="narrow muted">Nordøst og Okavango hadde lenge egne opposisjonspartier. BNF vokste i Gaborone og blant bangwaketse i sør, der lederen hadde vært høvding. Hjemområdet til Khama-familien rundt Serowe var BDPs tryggeste. I 2024 gikk det til BPF, partiet Ian Khama støtter. Grensene er tegnet om seks ganger. Kartet viser bare valgene fra 1974 til 1989, for vi mangler kart over de andre inndelingene. Tallene for alle valg står under Valgkretsene.</p>
+        <div class="year-picker" role="tablist" aria-label="Velg valg" data-picker="map"></div>
+        <div class="kom-controls">
+          <div class="seg" role="group" aria-label="Vis" data-seg="mapmetric">
+            <button type="button" data-v="winner" aria-pressed="true">Vinner</button>
+            <button type="button" data-v="share" aria-pressed="false">Partiets andel</button>
+            <button type="button" data-v="turnout" aria-pressed="false">Valgdeltakelse</button>
+            <button type="button" data-v="lost" aria-pressed="false">Uten uttelling</button>
+          </div>
+          <label class="kom-search">Finn valgkrets
+            <input type="search" id="kom-search" list="kom-list" placeholder="Skriv et navn" autocomplete="off">
+            <datalist id="kom-list"></datalist>
+          </label>
+        </div>
+        <div class="chips" id="map-chips" hidden></div>
+        <div class="kom-layout">
+          <figure class="card fig">
+            <div class="kom-map" id="lv-map" style="aspect-ratio: 20 / 21; max-width: 620px; margin: 0 auto"><div class="map-loading muted small">Laster kart …</div></div>
+            <div id="map-legend" class="small"></div>
+          </figure>
+          <figure class="card fig">
+            <figcaption><h3 id="map-name">Velg en valgkrets</h3><p class="small muted" id="map-sub">Klikk i kartet eller søk.</p></figcaption>
+            <div id="map-bars"></div>
+            <p class="small muted" id="map-note"></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulator" aria-labelledby="sim-tittel">
+      <div class="wrap">
+        <div class="eyebrow">Hva om?</div>
+        <h2 id="sim-tittel">Hva om opposisjonen hadde stått sammen?</h2>
+        <p class="narrow muted">«Samlet opposisjon» gir alle stemmer mot BDP til det største av de andre partiene i hver krets. Det er den største effekten et samarbeid kunne ha hatt, for noen velgere ville ha valgt annerledes. Bare i 2014 ville det ha tatt flertallet fra BDP. Du kan også fordele setene som om landet var én krets. Da ville BDP ha mistet flertallet i 2014, men ikke før.</p>
+        <div class="sim-layout">
+          <form class="card sim-controls" onsubmit="return false">
+            <label>Valg <select id="sim-year"></select></label>
+            <label>Ordning
+              <select id="sim-system">
+                <option value="actual">Reglene i valget</option>
+                <option value="samlet">Samlet opposisjon mot BDP</option>
+                <option value="national">Hele landet som én krets</option>
+              </select>
+            </label>
+            <label>Fordelingsmetode
+              <select id="sim-method">
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="dhondt">d'Hondt</option>
+                <option value="hare">Hare (største brøk)</option>
+              </select>
+            </label>
+            <label>Sperregrense (av stemmene): <output id="sim-thr-out">0 %</output>
+              <input type="range" id="sim-thr" min="0" max="10" step="0.5" value="0">
+            </label>
+            <button type="button" class="btn" id="sim-reset">Tilbakestill til reglene i valget</button>
+          </form>
+          <div class="card fig sim-out">
+            <div class="kpis kpis-3" id="sim-kpis"></div>
+            <div id="sim-table" class="table-wrap"></div>
+          </div>
+        </div>
+        <figure class="card fig">
+          <figcaption><h3>Samme regler brukt på alle valg 1965–2024</h3><p class="small muted">Gallagher-indeksen med de valgte reglene (heltrukket) og de faktiske reglene (stiplet).</p></figcaption>
+          <div id="sim-all-chart" class="chart"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="metode" aria-labelledby="metode-tittel">
+      <div class="wrap narrow">
+        <div class="eyebrow">Metode og kilder</div>
+        <h2 id="metode-tittel">Slik er tallene laget</h2>
+        <h3>Data</h3>
+        <ul>
+          <li><strong>Valgresultatene:</strong> tabellene over kretsene i engelske Wikipedias artikler om de 13 valgene, fra <a href="https://en.wikipedia.org/wiki/1965_Bechuanaland_general_election">1965</a> til <a href="https://en.wikipedia.org/wiki/2024_Botswana_general_election">2024</a> (CC BY-SA). De bygger på rapportene til valgmyndigheten. Nettstedet til valgkommisjonen var ikke tilgjengelig da studien ble laget, så tallene er ikke kontrollert mot originalene.</li>
+          <li><strong>Demokratiindeksen:</strong> V-Dem (Electoral Democracy Index), hentet fra Our World in Data (CC BY).</li>
+          <li><strong>Kart:</strong> kretskart fra <a href="https://commons.wikimedia.org/wiki/File:1984_Botswana_National_Assembly_election_-_Results_by_constituency.svg">Wikimedia Commons</a> (CC BY-SA) for inndelingene i 1974 og 1984, tilpasset landets omriss fra <a href="https://www.geoboundaries.org/">geoBoundaries</a>. Tegningen avviker fra omrisset med typisk en drøy kilometer. Området rundt Gaborone er også tegnet forstørret. Kart for valgene i 1965, 1969 og fra 1994 mangler, fordi filene ikke lot seg laste ned.</li>
+        </ul>
+        <h3>Historien</h3>
+        <ul>
+          <li>Framstillingen bygger i hovedsak på Wikipedias artikler om <a href="https://en.wikipedia.org/wiki/Bechuanaland_Protectorate">protektoratet</a>, <a href="https://en.wikipedia.org/wiki/Seretse_Khama">Seretse Khama</a>, <a href="https://en.wikipedia.org/wiki/1997_Botswana_electoral_reform_referendum">folkeavstemningen i 1997</a> og valgene. Sammensetningen av det lovgivende rådet i 1961 er fra <a href="https://api.parliament.uk/historic-hansard/written-answers/1961/jun/22/legislative-council">Hansard</a>.</li>
+          <li>Inndelingen i perioder er studiens egen. Alle valg fra 1965 er regnet som konkurranse om makten, fordi alle partier kunne stille og ingen utfall er vist å være forfalsket. V-Dem gir likevel landet moderate verdier, med 0,72 i 2006 som det høyeste. Opposisjonen klaget i 2004 på dårligere tilgang til mediene, og en undersøkelse fra Media Institute of Southern Africa fant at BDP fikk over halvparten av valgdekningen.</li>
+        </ul>
+        <h3>Rettelser og skjønn</h3>
+        <ul>
+          <li>Kretser uten motkandidat har ingen stemmer. BDPs andel av stemmene i 1965–1984 er derfor litt lavere enn støtten i hele landet.</li>
+          <li>I Gaborone South i 1984 er resultatet av omvalget brukt. BNF vant det, og BDP får 28 seter. Kilden oppgir selv 29 et sted i teksten.</li>
+          <li>I 1965 stilte to fløyer av BPP i samme krets. Den minste er ført under andre.</li>
+          <li>Simulatoren regner mekanisk. Med en annen ordning ville partiene ha stilt på andre måter, og velgerne ville ha stemt annerledes. «Andre partier» og uavhengige får ikke seter når landet er én krets.</li>
+        </ul>
+        <h3>Valgordningen</h3>
+        <ul>
+          <li><strong>Stemmerett:</strong> 21 år til 1997, deretter 18. Velgerne må registrere seg.</li>
+          <li><strong>Seter:</strong> 31 i 1965 og 1969, 32 fra 1974, 34 fra 1984, 40 fra 1994, 57 fra 2004 og 61 fra 2024.</li>
+          <li><strong>Andre medlemmer:</strong> noen få velges av forsamlingen selv etter forslag fra presidenten, seks i dag. De er ikke med her.</li>
+        </ul>
+        <h3>Kontroll</h3>
+        <p>Testen <code>tests/botswana.test.mjs</code> kontrollerer setesummene, kjente resultater, at flest stemmer gir setet i hver krets, at periodene henger sammen uten hull, og at kartet dekker alle kretsene i valgene fra 1974 til 1989.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Kilder: Wikipedia og Wikimedia Commons (CC BY-SA), geoBoundaries, V-Dem gjennom Our World in Data (CC BY).</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script type="module" src="botswana.js"></script>
+</body>
+</html>

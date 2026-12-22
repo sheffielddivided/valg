@@ -404,6 +404,25 @@ export const ADAPTERE = {
       valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
     };
   },
+  "072": () => {
+    const D = load("land/botswana/data/botswana.json");
+    return {
+      system: { type: "FPTP", seter: 61, kretser: 61, metode: "Relativt flertall", sperregrense: null, utjevning: "ingen", effektivTerskel: 37.5, tekst: "61 enmannskretser med relativt flertall. Noen få medlemmer velges i tillegg av forsamlingen selv og er ikke med." },
+      perioder: [{ fra: 1965, til: null, type: "FPTP", tekst: "Enmannskretser med relativt flertall" }],
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
+  480: () => {
+    const D = load("land/mauritius/data/mauritius.json");
+    return {
+      system: { type: "FPTP", seter: 66, kretser: 21, metode: "Relativt flertall i flermannskretser", sperregrense: null, utjevning: "inntil 8 seter til «beste tapere»", effektivTerskel: 37.5, tekst: "20 kretser med tre seter og Rodrigues med to. Velgeren har én stemme per sete, og de med flest stemmer er valgt. Inntil åtte seter går til beste tapere fra underrepresenterte folkegrupper." },
+      perioder: [{ fra: 1967, til: null, type: "FPTP", tekst: "Blokkvalg i kretser med tre seter, og beste tapere" }],
+      // En allianse er ført under partiet som ledet den.
+      partier: meta(D.parties), andre: ["OTH"],
+      valg: D.elections.map((e) => ({ id: e.id, år: e.year, dato: e.date, seter: e.seatsTotal, stemmer: e.votes, mandater: e.seats, deltakelse: e.turnout })),
+    };
+  },
   170: () => {
     const D = load("land/colombia/data/colombia.json");
     return {

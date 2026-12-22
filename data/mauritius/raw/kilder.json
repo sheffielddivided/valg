@@ -1,0 +1,4 @@
+{
+ "electoral-democracy-index.csv": "https://ourworldindata.org/grapher/electoral-democracy-index.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=line&country=~MUS&time=earliest..latest",
+ "liberal-democracy-index.csv": "https://ourworldindata.org/grapher/liberal-democracy-index.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=line&country=~MUS&time=earliest..latest"
+}

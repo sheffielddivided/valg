@@ -15,6 +15,8 @@ import { widthOf, svgIn, roundedBar, ttRow, swatchHtml, hemicycle, lineChart, bi
  *   umbrella? (grupper som samler mange lister; der vises listenavnet i kretskortene), noMajority? (bare en del av kammeret er på valg),
  *   cardLeft?, nameLeft? (bredden på navnekolonnen i kretskortene og stolpediagrammet for kretsene),
  *   mapObject(år)? (navnet på kartobjektet når kretsene har endret seg, ellers «k»),
+ *   mapYears? (valgene som har kart, når ikke alle har det),
+ *   kretser?(ctx) (egen tegning av valgkretsdelen, se flertall.js), lostMax? (toppen av skalaen for stemmer uten uttelling i kartet), dispro? (egne tekster om målene), natHead? (overskrift for setene utenfor kretsene), areaIsDistrict? (områdene i kartet er valgkretsene), visAndre? (andre kan være størst i kartet),
  *   distNote(e, rows)? (tekst over valgkretsene), mapShares? (kartdataene er andeler, ikke stemmetall), simReset? {method, threshold}
  * }
  */
@@ -38,7 +40,10 @@ export function startListevalg(cfg) {
   const neutral = () => (isDark() ? "#2c2e33" : "#eeece6");
   const cname = (y, c) => D.circles[y]?.[c] ?? c;
   const seatsWord = (n) => `${n} ${n === 1 ? "sete" : "seter"}`;
-  const lostShare = (d) => (sum(Object.fromEntries(Object.entries(d.v).filter(([k]) => !d.s[k]))) / sum(d.v)) * 100;
+  // I kretser uten motkandidat er det ingen stemmer.
+  const lostShare = (d) => !sum(d.v) ? 0 : (sum(Object.fromEntries(Object.entries(d.v).filter(([k]) => !d.s[k]))) / sum(d.v)) * 100;
+  const LOST = cfg.lostMax ?? 30;
+  const turnoutOf = (d) => d.t ?? (d.el ? (d.vo / d.el) * 100 : null);
   const groupOf = (y) => { const m = A.get(y).group; return (k) => (m[k] && D.parties[m[k]] ? m[k] : "OTH"); };
   const toGroups = (y, o) => { const g = groupOf(y); const out = {}; for (const [k, n] of Object.entries(o)) if (n) out[g(k)] = (out[g(k)] || 0) + n; return out; };
   const listName = (y, k) => { const l = A.get(y).byKey[k]; return l ? l[1] || l[0] : k === "OTH" ? info("OTH").name : k; };
@@ -143,7 +148,7 @@ export function startListevalg(cfg) {
       .on("pointerenter pointermove", (ev, r) => tip.show(`<div class="tt-title">${swatch(r.k)}${escapeHtml(info(r.k).name)}</div>${ttRow("Stemmer", fmt.pct(pct(a, r.k)))}${ttRow("Seter", `${r.s} (${fmt.pct((r.s / a.S) * 100)})`)}${ttRow(cfg.pureLabel, r.p)}`, ev))
       .on("pointerleave", () => tip.hide());
     const V = d3.sum(e.lists, (l) => l[3]);
-    const natNote = e.nat ? '<th title="Seter fra landslisten eller andre skrutinium">Herav landsbasis</th>' : "";
+    const natNote = e.nat ? `<th title="Seter fra landslisten eller andre skrutinium">Herav ${cfg.natHead ?? "landsbasis"}</th>` : "";
     document.getElementById("year-table").innerHTML = `<table class="data"><thead><tr><th>Liste</th><th>Gruppe</th><th>Stemmer</th><th>%</th><th>Seter</th>${natNote}</tr></thead><tbody>${e.lists.map((l) => `<tr><td>${escapeHtml(l[1] || l[0])}</td><td>${swatch(l[2])}${escapeHtml(info(l[2]).short)}</td><td>${fmt.int(l[3])}</td><td>${fmt.dec1((l[3] / V) * 100)}</td><td>${l[4]}</td>${e.nat ? `<td>${e.nat[l[0]] || ""}</td>` : ""}</tr>`).join("")}</tbody></table>`;
   }
 
@@ -154,6 +159,7 @@ export function startListevalg(cfg) {
     bonus: { t: "Bonus til største parti", d: "Prosentpoeng flere seter enn stemmer for partiet med flest seter.", get: (a) => a.bonus, f: (v) => `${fmt.signed(Math.round(v * 10) / 10)} pp` },
     turnout: { t: "Valgdeltakelse", d: "Andelen av de registrerte velgerne som stemte.", get: (a) => a.e.turnout, f: (v) => `${Math.round(v)} %`, dom: cfg.turnoutDomain },
   };
+  for (const [k, d] of Object.entries(cfg.dispro ?? {})) DISPRO[k].d = d;
   function renderDispro() {
     const c = DISPRO[state.dispro];
     document.getElementById("dispro-title").textContent = c.t;
@@ -207,6 +213,7 @@ export function startListevalg(cfg) {
   // ---------- valgkretser ----------
   function renderDistricts() {
     const y = state.distYear;
+    if (cfg.kretser) return cfg.kretser({ ...ctx(), y, tip, color, swatch, cname, groupOf, shortList, order, sum, e: A.get(y).e, bd: D.byDistrict[y] });
     const bd = D.byDistrict[y];
     const e = A.get(y).e;
     const g = groupOf(y);
@@ -297,21 +304,23 @@ export function startListevalg(cfg) {
   // ---------- kart ----------
   let mp = null;
   const od = (id) => O[state.mapYear][id];
-  const topParty = (v) => Object.entries(v).filter(([k]) => k !== "OTH").sort((a, b) => b[1] - a[1])[0]?.[0];
+  const topParty = (v) => Object.entries(v).filter(([k]) => k !== "OTH" || cfg.visAndre).sort((a, b) => b[1] - a[1])[0]?.[0];
   const isLost = () => state.map.metric === "lost";
   const circleOf = (id) => od(id)?.d;
   function mapFill(f) {
     if (isLost()) {
       const d = D.byDistrict[state.mapYear][f.id];
-      return d ? d3.interpolateRgb(neutral(), cssVar("--warn"))(Math.min(1, lostShare(d) / 30)) : neutral();
+      return d ? d3.interpolateRgb(neutral(), cssVar("--warn"))(Math.min(1, lostShare(d) / LOST)) : neutral();
     }
     const d = od(f.id);
     if (!d) return neutral();
     const tot = sum(d.v);
-    if (state.map.metric === "winner") return color(topParty(d.v));
+    if (state.map.metric === "winner") return color(topParty(d.v) ?? "OTH");
+    if (d.wo) return neutral();
     if (state.map.metric === "share") return d3.interpolateRgb(neutral(), color(state.map.party))(Math.min(1, (((d.v[state.map.party] || 0) / tot) * 100) / mp.scaleMax));
     const [lo, hi] = cfg.mapTurnout;
-    return d.el ? d3.interpolateViridis(Math.max(0, Math.min(1, ((d.vo / d.el) * 100 - lo) / (hi - lo)))) : neutral();
+    const t = turnoutOf(d);
+    return t != null ? d3.interpolateViridis(Math.max(0, Math.min(1, (t - lo) / (hi - lo)))) : neutral();
   }
   const mapObj = () => cfg.mapObject?.(+state.mapYear) ?? "k";
   function buildMap() {
@@ -330,7 +339,8 @@ export function startListevalg(cfg) {
     const mesh = g.append("path").attr("class", "distrikt");
     for (const [lon, lat, t] of topo.tekster ?? []) {
       const [tx, ty] = proj([lon, lat]);
-      g.append("text").attr("class", "label muted").attr("x", tx).attr("y", ty).attr("text-anchor", "middle").style("font-size", "10.5px").style("pointer-events", "none").text(t);
+      const tekst = g.append("text").attr("class", "label muted").attr("x", tx).attr("y", ty).attr("text-anchor", "middle").style("font-size", "10.5px").style("pointer-events", "none").text(t);
+      if (topo.fliser) tekst.style("font-size", "14px").style("font-weight", 700).style("fill", "#fff").style("stroke", "rgba(0,0,0,.55)").style("stroke-width", "3px").style("paint-order", "stroke");
     }
     const zoom = d3.zoom().scaleExtent([1, 12]).translateExtent([[0, 0], [width, height]]).on("zoom", (ev) => g.attr("transform", ev.transform));
     svg.call(zoom);
@@ -358,7 +368,7 @@ export function startListevalg(cfg) {
   }
   function mapRecolor() {
     if (!mp) return;
-    const vals = Object.values(O[state.mapYear]).map((d) => ((d.v[state.map.party] || 0) / sum(d.v)) * 100).sort(d3.ascending);
+    const vals = Object.values(O[state.mapYear]).filter((d) => !d.wo).map((d) => ((d.v[state.map.party] || 0) / sum(d.v)) * 100).sort(d3.ascending);
     mp.scaleMax = Math.max(10, Math.ceil((d3.quantile(vals, 0.97) || 10) / 5) * 5);
     mp.paths.attr("fill", mapFill).classed("selected", (f) => f.id === state.map.sel);
     mp.paths.filter((f) => f.id === state.map.sel).raise();
@@ -370,13 +380,16 @@ export function startListevalg(cfg) {
     const y = state.mapYear;
     if (isLost()) {
       const d = D.byDistrict[y][f.id];
+      if (!d) return;
+      if (!sum(d.v)) return tip.show(`<div class="tt-title">${escapeHtml(cname(y, f.id))} · ${escapeHtml(lab(y))}</div>Uten motkandidat, ingen stemmer`, ev);
       return tip.show(`<div class="tt-title">${escapeHtml(cname(y, f.id))} · ${escapeHtml(lab(y))}</div>${ttRow("Seter", sum(d.s))}${ttRow("Stemmer uten uttelling", fmt.pct(lostShare(d)))}`, ev);
     }
     const d = od(f.id);
     if (!d) return tip.show(`<div class="tt-title">${escapeHtml(f.properties.n)}</div>Ingen data dette året`, ev);
     const tot = sum(d.v);
-    const [a, b] = Object.entries(d.v).filter(([k]) => k !== "OTH").sort((p, q) => q[1] - p[1]);
-    tip.show(`<div class="tt-title">${escapeHtml(f.properties.n)} · ${escapeHtml(lab(y))}</div><div class="muted small">Valgkrets ${escapeHtml(cname(y, d.d))}</div>${ttRow(`${swatch(a[0])}${info(a[0]).short}`, fmt.pct((a[1] / tot) * 100))}${b ? ttRow(`${swatch(b[0])}${info(b[0]).short}`, fmt.pct((b[1] / tot) * 100)) : ""}${state.map.metric === "share" ? ttRow(`${swatch(state.map.party)}${info(state.map.party).short}`, fmt.pct(((d.v[state.map.party] || 0) / tot) * 100)) : ""}${d.el ? ttRow("Valgdeltakelse", fmt.pct((d.vo / d.el) * 100)) : ""}`, ev);
+    if (d.wo) return tip.show(`<div class="tt-title">${escapeHtml(f.properties.n)} · ${escapeHtml(lab(y))}</div>${swatch(Object.keys(d.v)[0])}${escapeHtml(info(Object.keys(d.v)[0]).short)} valgt uten motkandidat`, ev);
+    const [a, b] = Object.entries(d.v).filter(([k], _, l) => k !== "OTH" || topParty(d.v) === "OTH" || l.length === 1).sort((p, q) => q[1] - p[1]);
+    tip.show(`<div class="tt-title">${escapeHtml(f.properties.n)} · ${escapeHtml(lab(y))}</div>${cfg.areaIsDistrict ? "" : `<div class="muted small">Valgkrets ${escapeHtml(cname(y, d.d))}</div>`}${ttRow(`${swatch(a[0])}${info(a[0]).short}`, fmt.pct((a[1] / tot) * 100))}${b ? ttRow(`${swatch(b[0])}${info(b[0]).short}`, fmt.pct((b[1] / tot) * 100)) : ""}${state.map.metric === "share" ? ttRow(`${swatch(state.map.party)}${info(state.map.party).short}`, fmt.pct(((d.v[state.map.party] || 0) / tot) * 100)) : ""}${turnoutOf(d) != null ? ttRow("Valgdeltakelse", fmt.pct(turnoutOf(d))) : ""}`, ev);
   }
   function mapLegend() {
     const lg = document.getElementById("map-legend");
@@ -388,9 +401,9 @@ export function startListevalg(cfg) {
       lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${neutral()},${color(state.map.party)})"></div><div class="grad-labels"><span>0 %</span><span>${mp.scaleMax} % eller mer</span></div>`;
     } else if (state.map.metric === "turnout") {
       const [lo, hi] = cfg.mapTurnout;
-      lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${d3.interpolateViridis(0)},${d3.interpolateViridis(0.5)},${d3.interpolateViridis(1)})"></div><div class="grad-labels"><span>${lo} %</span><span>${(lo + hi) / 2} %</span><span>${hi} %</span></div>${Object.values(O[state.mapYear]).some((d) => d.el) ? "" : '<p class="small muted">Kilden har ikke manntall per krets for dette året.</p>'}`;
+      lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${d3.interpolateViridis(0)},${d3.interpolateViridis(0.5)},${d3.interpolateViridis(1)})"></div><div class="grad-labels"><span>${lo} %</span><span>${(lo + hi) / 2} %</span><span>${hi} %</span></div>${Object.values(O[state.mapYear]).some((d) => turnoutOf(d) != null) ? "" : '<p class="small muted">Kilden har ikke manntall per krets for dette året.</p>'}`;
     } else {
-      lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${neutral()},${cssVar("--warn")})"></div><div class="grad-labels"><span>0 %</span><span>30 % av stemmene uten uttelling</span></div>`;
+      lg.innerHTML = `<div class="grad" style="background:linear-gradient(90deg,${neutral()},${cssVar("--warn")})"></div><div class="grad-labels"><span>0 %</span><span>${LOST} % av stemmene uten uttelling</span></div>`;
     }
   }
   function mapDetail() {
@@ -402,14 +415,16 @@ export function startListevalg(cfg) {
     const y = state.mapYear;
     const d = id && (isLost() ? D.byDistrict[y][id] : od(id));
     if (!d) { name.textContent = isLost() ? "Velg en valgkrets" : `Velg ${cfg.regionLabel}`; sub.textContent = "Klikk i kartet eller søk."; el.innerHTML = ""; note.textContent = ""; return; }
+    const uten = isLost() ? !sum(d.v) : d.wo;
+    if (uten) { name.textContent = `${cname(y, id)} · ${lab(y)}`; sub.textContent = `${info(isLost() ? groupOf(y)(Object.keys(d.s)[0]) : Object.keys(d.v)[0]).name} fikk setet uten motkandidat.`; el.innerHTML = ""; note.textContent = ""; return; }
     const v = isLost() ? toGroups(y, d.v) : d.v;
     const seats = isLost() ? toGroups(y, d.s) : {};
     const tot = sum(v);
     const feat = mp.areas.find((f) => f.id === id);
     name.textContent = `${isLost() ? cname(y, id) : feat?.properties.n ?? d.n} · ${lab(y)}`;
-    sub.textContent = isLost() ? `${seatsWord(sum(d.s))} · ${fmt.dec1(lostShare(d))} % av stemmene ga ikke sete` : `Valgkrets ${cname(y, d.d)}${cfg.mapShares ? " · andeler av de gyldige stemmene" : ` · ${fmt.int(tot)} stemmer`}${d.el ? ` · valgdeltakelse ${fmt.dec1((d.vo / d.el) * 100)} %` : ""}`;
+    sub.textContent = isLost() ? `${seatsWord(sum(d.s))} · ${fmt.dec1(lostShare(d))} % av stemmene ga ikke sete` : `${cfg.areaIsDistrict ? "" : `Valgkrets ${cname(y, d.d)}`}${cfg.mapShares ? " · andeler av de gyldige stemmene" : `${cfg.areaIsDistrict ? "" : " · "}${fmt.int(tot)} stemmer`}${turnoutOf(d) != null ? ` · valgdeltakelse ${fmt.dec1(turnoutOf(d))} %` : ""}`;
     const nat = A.get(state.mapYear);
-    const keys = order(Object.keys(v)).filter((k) => v[k] / tot >= 0.015 && k !== "OTH");
+    const keys = order(Object.keys(v)).filter((k) => v[k] / tot >= 0.015 && (k !== "OTH" || cfg.visAndre));
     const w = widthOf(el);
     const rowH = 26;
     const m = { l: 84, r: 82 };
@@ -506,7 +521,7 @@ export function startListevalg(cfg) {
       for (const [c, v] of Object.entries(names)) if (n[v] > 1) names[c] = `${v} (${c})`;
     }
     for (const e of D.elections) A.set(e.id, analyze(e));
-    MAP_YEARS = years().filter((y) => O[y]);
+    MAP_YEARS = years().filter((y) => O[y] && (!cfg.mapYears || cfg.mapYears.includes(+y)));
     DIST_YEARS = years().filter((y) => D.byDistrict[y]);
     state.mapYear = MAP_YEARS.includes(state.year) ? state.year : MAP_YEARS.at(-1);
     if (!DIST_YEARS.includes(state.distYear)) state.distYear = DIST_YEARS.at(-1);

@@ -3,6 +3,7 @@
 //   PERIODER, KUPP, VILKAAR (fra land/<land>/perioder.js),
 //   fra (første år i tidslinjen), valg (id på valget som vises først),
 //   blank: {fra, maks, baand?: {fra, til, tekst, kort}, hopp?: {id: navn på typen}},
+//   president: false når landet ikke har presidentvalg (da brukes data/historie.json, med {vdem}), markor? (navn på de stiplede linjene i tidslinjen i stedet for «Kupp»),
 //   kfarge?(e, c) (egen farge på en kandidat), mangler?(e) → {tip, tegn} (områder uten tall), utenKart?(e) → tekst når valget ikke har tall per område,
 //   områder (flertall, til kartets beskrivelse), etikett? (bredden på kandidatnavnene),
 //   typenavn? ({militær: "…"}, eget navn på en periodetype), kupphode? ({avsatt, valg}, egne overskrifter i kupptabellen).
@@ -58,10 +59,10 @@ function tidslinje() {
   svg.append("path").attr("d", d3.line().x((d) => x(d[0] + 0.5)).y((d) => y(d[1]))(v)).attr("fill", "none").attr("stroke", cssVar("--text")).attr("stroke-width", 2).attr("stroke-linejoin", "round");
   const k = svg.append("g");
   for (const { cx, rad, dato: d } of kupp) {
-    k.append("line").attr("x1", cx).attr("x2", cx).attr("y1", m.t - 8 - rad * 14).attr("y2", h - m.b).attr("stroke", farge("militær")).attr("stroke-width", 1.2).attr("stroke-dasharray", "3 2");
+    k.append("line").attr("x1", cx).attr("x2", cx).attr("y1", m.t - 8 - rad * 14).attr("y2", h - m.b).attr("stroke", cfg.markor ? cssVar("--text-2") : farge("militær")).attr("stroke-width", 1.2).attr("stroke-dasharray", "3 2");
     k.append("text").attr("class", "label").attr("x", cx).attr("y", m.t - 12 - rad * 14).attr("text-anchor", "middle").style("font-size", "10.5px").text(d.slice(0, 4));
   }
-  k.append("text").attr("class", "label muted").attr("x", 0).attr("y", m.t - 12).style("font-size", "10.5px").text("Kupp");
+  k.append("text").attr("class", "label muted").attr("x", 0).attr("y", m.t - 12).style("font-size", "10.5px").text(cfg.markor ?? "Kupp");
   const hl = svg.append("line").attr("class", "hover-line").attr("y1", m.t).attr("y2", h - m.b).style("opacity", 0);
   svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", w - m.l - m.r).attr("height", h - m.t - m.b).attr("fill", "transparent").style("cursor", "pointer")
     .on("pointermove", (ev) => {
@@ -82,7 +83,8 @@ function kort() {
   document.getElementById("regime-cards").innerHTML = cfg.PERIODER.map((p) => `<article class="card regime-card" id="p-${p.id}" style="--rf:${farge(p.type)}">
     <header><span class="regime-type">${typenavn(p.type)}</span><h3>${escapeHtml(p.navn)}</h3><p class="small muted">${spenn(p)} · ${fmt.dec1(varighet(p))} år · V-Dem ${fmt.dec2(snitt(p))} i snitt</p><p class="small">${escapeHtml(p.ledere)}</p></header>
     <div>${p.tekst.map((t) => `<p>${escapeHtml(t)}</p>`).join("")}</div></article>`).join("");
-  document.getElementById("kupp-table").innerHTML = `<table class="data kupp"><thead><tr><th>Kupp</th><th>${cfg.kupphode?.avsatt ?? "Avsatt president"}</th><th>Nye ledere</th><th>Kongressen</th><th>Partiene</th><th>${cfg.kupphode?.valg ?? "Til neste presidentvalg"}</th></tr></thead><tbody>${cfg.KUPP.map((k) => `<tr><td>${dato(k.dato)}</td><td>${escapeHtml(k.avsatt)}</td><td>${escapeHtml(k.leder)}</td><td>${escapeHtml(k.kongress)}</td><td>${escapeHtml(k.partier)}</td><td>${tid(k.dato, k.valg)}</td></tr>`).join("")}</tbody></table>`;
+  const kt = document.getElementById("kupp-table");
+  if (kt) kt.innerHTML = `<table class="data kupp"><thead><tr><th>Kupp</th><th>${cfg.kupphode?.avsatt ?? "Avsatt president"}</th><th>Nye ledere</th><th>Kongressen</th><th>Partiene</th><th>${cfg.kupphode?.valg ?? "Til neste presidentvalg"}</th></tr></thead><tbody>${cfg.KUPP.map((k) => `<tr><td>${dato(k.dato)}</td><td>${escapeHtml(k.avsatt)}</td><td>${escapeHtml(k.leder)}</td><td>${escapeHtml(k.kongress)}</td><td>${escapeHtml(k.partier)}</td><td>${tid(k.dato, k.valg)}</td></tr>`).join("")}</tbody></table>`;
 }
 
 // ---------- blanke og ugyldige stemmer ----------
@@ -204,20 +206,31 @@ function presKart(e, to) {
   document.getElementById("pres-map-legend").innerHTML = e.cands.filter((c) => antall[c.k]).sort((a, b) => antall[b.k] - antall[a.k]).map((c) => `<span>${swatchHtml(kfarge(e, c))}${escapeHtml(c.n)} (${antall[c.k]})</span>`).join("") + (mangler ? `<span>${swatchHtml(NOEYTRAL())}${mang.tegn}</span>` : "");
 }
 
-function alt() { tidslinje(); kort(); blanke(); president(); }
+function alt() {
+  tidslinje();
+  kort();
+  if (cfg.president === false) return;
+  blanke();
+  president();
+}
 
 export async function startHistorie(oppsett) {
   tip = tooltip();
   cfg = oppsett;
   state.fra = cfg.fra ?? 1910;
   state.valg = cfg.valg;
-  P = await fetch("data/president.json").then((r) => r.json());
+  P = await fetch(cfg.president === false ? "data/historie.json" : "data/president.json").then((r) => r.json());
+  bindSeg("tidsrom", (v) => { state.fra = +v; tidslinje(); });
+  if (cfg.president === false) return tegn();
   topo = await fetch("data/kart.json").then((r) => r.json()).catch(() => null);
   const host = document.querySelector('[data-picker="president"]');
   host.innerHTML = P.elections.map((e) => `<button type="button" role="tab" data-year="${e.id}">${e.label}</button>`).join("");
   host.addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (b) { state.valg = b.dataset.year; state.runde = 1; president(); } });
-  bindSeg("tidsrom", (v) => { state.fra = +v; tidslinje(); });
   bindSeg("runde", (v) => { state.runde = +v; president(); });
+  tegn();
+}
+
+function tegn() {
   alt();
   let t;
   let sist = window.innerWidth;

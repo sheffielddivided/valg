@@ -359,6 +359,30 @@
         "Presidentvalg",
         "Maktdeling"
       ]
+    },
+    {
+      "id": "072",
+      "navn": "Botswana",
+      "url": "land/botswana/",
+      "periode": "1965–2024",
+      "ingress": "Ett parti vant tolv valg på rad og falt så fra 38 til 4 seter. Studien følger Botswana Democratic Party fra selvstendigheten til maktskiftet i 2024, krets for krets, og viser hva splittelsen i opposisjonen betydde.",
+      "tags": [
+        "Flertallsvalg",
+        "Dominerende parti",
+        "Maktskifte"
+      ]
+    },
+    {
+      "id": "480",
+      "navn": "Mauritius",
+      "url": "land/mauritius/",
+      "periode": "1967–2024",
+      "ingress": "Hver velger har tre stemmer, og én allianse kan ta alle setene på hovedøya. Studien beskriver veien fra kronkoloni til republikk, de skiftende alliansene og setene til «beste tapere», som skal sikre alle folkegruppene plass.",
+      "tags": [
+        "Flertallsvalg i flermannskretser",
+        "Beste taper",
+        "Allianser"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Valg og valgsystemer
 
-Studier av valg og valgsystemer i Europa, Nord-Amerika og Midtøsten, land for land. Hovedspørsmålet er hvor godt mandatfordelingen i nasjonalforsamlingen speiler det velgerne faktisk stemte.
+Studier av valg og valgsystemer i Europa, Amerika, Afrika, Asia og Oseania, land for land. Hovedspørsmålet er hvor godt mandatfordelingen i nasjonalforsamlingen speiler det velgerne faktisk stemte.
 
 Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte med GitHub Pages fra rotmappen.
 
@@ -23,6 +23,8 @@ Nettstedet er statisk (HTML, CSS, JavaScript og D3) og kan publiseres direkte me
 | `land/chile/` | Regimehistorien 1833–2025 med kuppene og diktaturet, presidentvalgene 1925–2025 per provins og region, og valgene til Deputertkammeret 1989–2025: de 60 tomannskretsene, reformen i 2015, partiene innenfor paktene, kart over 60 og 28 kretser og simulator (setene gjenskapt i alle 504 kretsvalg). |
 | `land/brasil/` | Regimehistorien 1889–2025 med fem kupp, presidentvalgene 1945–2026 per delstat, og valgene til Deputertkammeret 1998–2026: alle partier i 27 delstater, åpne lister, koalisjoner og føderasjoner, kart og simulator (setene gjenskapt i 215 av 216 delstatsvalg). |
 | `land/colombia/` | Regimehistorien 1886–2025 med La Violencia, militærstyret og Den nasjonale fronten, presidentvalgene 1914–2026 per departement, og valgene til Representantenes hus 2002–2026: alle lister i 34 kretser, reformen i 2003, kart og simulator (setene gjenskapt i 236 av 237 kretsvalg). |
+| `land/botswana/` | Nasjonalforsamlingen 1965–2024: flertallsvalg i enmannskretser, BDPs tolv seirer på rad og maktskiftet i 2024, historien fra protektoratet, marginer og stemmer per sete i alle kretser i 13 valg, kart for valgene 1974–1989 og simulator med samlet opposisjon eller forholdsvalg. |
+| `land/mauritius/` | Nasjonalforsamlingen 1967–2024: blokkvalg i kretser med tre seter, alle kandidater i 13 valg fra valgmyndighetens protokoller, setene til «beste tapere» etter reglene i grunnloven, historien fra kronkoloni til republikk, skjematisk kretskart og simulator. |
 | `land/irland/` | Dáil-valg 1923–2024: førstepreferanser og seter for alle kandidater i alle 31 valg, overførbar enkeltstemme (STV) i kretser med 3–5 seter, overføringene 2016–2024 (hvor stemmene gikk, og hvilke seter de snudde), uavhengige, kvinner og kandidatkvoten, kretskart 2016–2024 og simulator. |
 | `land/australia/` | Valg til Representantenes hus 1949–2025: preferansevalg i enmannskretser, førstepreferanser og seter for alle 30 valg, topartipreferert stemme og de fem valgene der taperen dannet regjering, stemmeplikt og valgdeltakelse, kretser avgjort på preferanser og vunnet bakfra, preferanseflyt og hele opptellingen per krets 2004–2025, kretskart 2004–2025, Senatet (STV) mot huset og simulator (flertallsvalg, forholdstall per delstat og i hele landet). |
 | `land/new-zealand/` | Valg til Representantenes hus 1935–2023: flertallsvalg i enmannskretser (FPP) til 1993 og MMP fra 1996, stemmer og seter for alle 30 valg, hver valgkrets med vinner og flertall, sperregrensen og hale-regelen (ett kretssete), overheng, splittede stemmer, Māori-kretsene, kretskart 2008–2023 og simulator (MMP på FPP-valgene og omvendt). |
@@ -334,6 +336,20 @@ node tests/chile.test.mjs; node tests/brasil.test.mjs; node tests/colombia.test.
 ```
 
 Testene sjekker setesummene, at reglene i `valgsystem.js` gjenskaper setene per liste i hver krets (unntatt Espírito Santo 2006 i Brasil og Antioquia 2022 i Colombia), presidentresultatene mot summen av områdene, at regimeperiodene henger sammen uten hull, og at kartene dekker alle kretsene.
+
+## Data for Botswana og Mauritius
+
+Valgene tegnes av `assets/js/listevalg.js`, valgkretsdelen av `assets/js/flertall.js` og tidslinjen av `assets/js/regimehistorie.js` (`president: false`, med V-Dems indeks i `data/historie.json`).
+
+- **Botswana:** tabellene per krets i engelske Wikipedia (CC BY-SA). `bygg_data.py` kontrollerer summene mot landstallene. Kretsgrensene er hentet ut av kartene på Wikimedia Commons (`kretskart.py`): tallene i kartet knyttes til tegnforklaringen, og tegningen strekkes til landets omriss fra geoBoundaries. **Bare inndelingene i 1974 og 1984 er på plass.** Commons avviste nedlastingen av de andre (429). Legg svg-filene for 1965, 1994, 2004, 2014 og 2024 i `data/botswana/raw/kart/{år}.svg`, kjør `kretskart.py` og `npm run botswana`, og utvid `MED_KART` i `land/botswana/perioder.js` og tekstene på siden.
+- **Mauritius:** protokollene (PDF) fra Office of the Electoral Commissioner, lest med `pdftotext` i `les_oec.py`. Hver prosent i protokollen kontrolleres mot stemmene. Protokollene for krets 16 i 2000 og krets 5 i 2010 mangler hos valgmyndigheten, og er regnet ut fra landstallene. `beste_tapere()` følger grunnlovens første vedlegg, paragraf 5. Kartet er skjematisk, med rutene plassert for hånd i `bygg_mauritius_kart.mjs`, fordi det ikke finnes en åpen fil med kretsgrensene.
+
+```bash
+python3 scripts/botswana/hent_data.py && python3 scripts/botswana/bygg_data.py && python3 scripts/botswana/kretskart.py
+python3 scripts/mauritius/hent_data.py && python3 scripts/mauritius/bygg_data.py
+cd scripts/kart && npm run botswana && npm run mauritius && cd ../..
+node tests/botswana.test.mjs; node tests/mauritius.test.mjs
+```
 
 ## Data for Irland
 

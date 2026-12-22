@@ -34,6 +34,6 @@ const utenfor = studier.filter((s) => {
   const størst = (g.type === "Polygon" ? [g.arcs] : g.arcs).map((p) => ring(p[0])).sort((a, b) => areal(b) - areal(a))[0];
   return !rammer.some(([v, sør, o, n]) => størst.filter(([x, y]) => x >= v && x <= o && y >= sør && y <= n).length > størst.length * 0.7);
 });
-check(rammer.length === 5 && !utenfor.length, `Alle studiene kommer med i et utsnitt${utenfor.map((s) => ` ${s.navn}`)}`);
+check(rammer.length === 6 && !utenfor.length, `Alle studiene kommer med i et utsnitt${utenfor.map((s) => ` ${s.navn}`)}`);
 console.log(fail ? `\nFEIL: ${fail}` : "\nOK: alle kontroller bestått");
 process.exit(fail ? 1 : 0);
