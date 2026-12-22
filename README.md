@@ -123,7 +123,7 @@ cd scripts/kart && npm run frankrike
 node tests/frankrike.test.mjs
 ```
 
-Testen sjekker setene for 2017, 2022 og 2024 mot de offisielle tallene, antallet valgt i første omgang og FNs resultater i 1986 og 1993. Verdenskartet (`scripts/kart/bygg_kart.mjs`) beholder bare de europeiske og karibiske delene av Frankrike, ellers faller landet utenfor kartutsnittet.
+Testen sjekker setene for 2017, 2022 og 2024 mot de offisielle tallene, antallet valgt i første omgang og FNs resultater i 1986 og 1993.
 
 ## Data for Canada
 
@@ -307,7 +307,7 @@ Tre skrivefeil i kilden er rettet, og to lister i Santa Fe 1999 er slått sammen
 python3 scripts/argentina/hent_data.py
 python3 scripts/argentina/bygg_data.py
 python3 scripts/kart/hent_naturalearth.py
-cd scripts/kart && npm run argentina && npm run soramerika && cd ../..
+cd scripts/kart && npm run argentina && cd ../..
 node tests/argentina.test.mjs
 ```
 
@@ -457,7 +457,7 @@ Felles for de tre landene er motoren `assets/js/blandet.js`, som tegner sidene u
 
 ## Kartet
 
-`assets/geo/verden.json` er et forenklet utsnitt av Natural Earth (world-atlas 50m), `assets/geo/oseania.json` er Australia og New Zealand til innfeltet på forsidekartet, `assets/geo/soramerika.json` er Sør-Amerika (`npm run soramerika`), og `assets/geo/ostasia.json` er Japan, Sør-Korea og Taiwan med nabolandene til det andre innfeltet (`npm run ostasia`). Bygg dem på nytt med:
+Forsiden har et verdenskart i Equal Earth (`d3.geoEqualEarth`), en arealriktig projeksjon. FNs hovedforsamling anbefalte arealriktige verdenskart i september 2026 og trakk fram Equal Earth. Knappene over kartet zoomer til verdensdelene; rammene står i `UTSNITT` i `assets/js/forside.js`. `assets/geo/verden.json` er alle land fra Natural Earth (world-atlas 50m), forenklet og med norske navn. `node tests/forside.test.mjs` sjekker at hver studie finnes på kartet og kommer med i et av utsnittene. Bygg kartet på nytt med:
 
 ```bash
 cd scripts/kart && npm install && npm run bygg

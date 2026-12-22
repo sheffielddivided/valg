@@ -1,7 +1,7 @@
 {
   "name": "valg-kart",
   "private": true,
-  "description": "Bygger assets/geo/verden.json (utsnitt av Natural Earth via world-atlas)",
+  "description": "Bygger assets/geo/verden.json (alle land fra Natural Earth via world-atlas)",
   "type": "module",
   "scripts": {
     "bygg": "node bygg_kart.mjs",
@@ -27,17 +27,16 @@
     "taiwan": "node bygg_asia_kart.mjs taiwan",
     "japan": "node bygg_asia_kart.mjs japan",
     "sor-korea": "node bygg_asia_kart.mjs sor-korea",
-    "ostasia": "node bygg_ostasia_kart.mjs",
     "polen": "node bygg_lau_omrader_kart.mjs polen",
     "tsjekkia": "node bygg_lau_omrader_kart.mjs tsjekkia",
     "hellas": "node bygg_lau_omrader_kart.mjs hellas",
     "argentina": "node bygg_argentina_kart.mjs",
     "brasil-colombia": "node bygg_brasil_colombia_kart.mjs",
-    "chile": "node bygg_chile_kart.mjs",
-    "soramerika": "node bygg_soramerika_kart.mjs"
+    "chile": "node bygg_chile_kart.mjs"
   },
   "dependencies": {
     "d3-geo": "3.1.1",
+    "i18n-iso-countries": "7.14.0",
     "polygon-clipping": "0.15.7",
     "shapefile": "0.6.6",
     "topojson-client": "3.1.0",

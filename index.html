@@ -72,10 +72,11 @@
           <span><i class="key key-region"></i>Ikke studert ennå</span>
         </div>
       </div>
-      <div class="map card" id="kart" role="img" aria-label="Kart over Europa, Nord-Amerika og Midtøsten, med Sør-Amerika, Oseania og Øst-Asia i innfelt. Land med studier er markert og kan klikkes.">
+      <div class="map-seg" id="kart-utsnitt" role="group" aria-label="Velg utsnitt av kartet"></div>
+      <div class="map card" id="kart" role="group" aria-label="Verdenskart. Land med studier er markert og kan klikkes.">
         <div class="map-loading muted small">Laster kart …</div>
       </div>
-      <p class="small muted map-note">Klikk på et markert land for å åpne studien. Du finner også alle studiene i listen under.</p>
+      <p class="small muted map-note">Klikk på et markert land for å åpne studien. Velg en verdensdel for å komme nærmere. Du finner også alle studiene i listen under. Kartet bruker projeksjonen Equal Earth, som viser landenes areal i riktig forhold til hverandre. <a href="https://www.npr.org/2026/09/04/nx-s1-5958611/africa-world-map-un-vote">FNs hovedforsamling</a> anbefalte slike arealriktige verdenskart i september 2026.</p>
     </section>
 
     <section class="wrap" id="studier" aria-labelledby="studier-tittel">
@@ -91,7 +92,7 @@
   </main>
 
   <footer class="site">
-    <div class="wrap">Kartgrunnlag: Natural Earth (via world-atlas). Valgdata oppgis i hver studie.</div>
+    <div class="wrap">Kartgrunnlag: Natural Earth (via world-atlas), som tegner grensene slik de er i praksis. Valgdata oppgis i hver studie.</div>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>

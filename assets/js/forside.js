@@ -1,49 +1,30 @@
-// Forside: klikkbart kart over Europa, Nord-Amerika og Midtøsten, med Oseania og Øst-Asia i innfelt, der land med studier er markert.
+// Forside: klikkbart verdenskart i Equal Earth-projeksjonen, der land med studier er markert.
 import { initTheme, tooltip, escapeHtml } from "./felles.js";
 
 initTheme();
 
-// Land som hører til studieområdet (ISO 3166-1 numerisk, som i world-atlas), med norske navn.
-const REGION = {
-  // Europa
-  "008": "Albania", "020": "Andorra", "040": "Østerrike", "056": "Belgia", "070": "Bosnia-Hercegovina",
-  "100": "Bulgaria", "112": "Hviterussland", "191": "Kroatia", "196": "Kypros", "203": "Tsjekkia",
-  "208": "Danmark", "233": "Estland", "234": "Færøyene", "246": "Finland", "248": "Åland", "250": "Frankrike",
-  "276": "Tyskland", "300": "Hellas", "348": "Ungarn", "352": "Island", "372": "Irland", "380": "Italia",
-  "428": "Latvia", "438": "Liechtenstein", "440": "Litauen", "442": "Luxembourg", "470": "Malta",
-  "492": "Monaco", "498": "Moldova", "499": "Montenegro", "528": "Nederland", "578": "Norge",
-  "616": "Polen", "620": "Portugal", "642": "Romania", "643": "Russland", "674": "San Marino",
-  "688": "Serbia", "703": "Slovakia", "705": "Slovenia", "724": "Spania", "752": "Sverige",
-  "756": "Sveits", "804": "Ukraina", "807": "Nord-Makedonia", "826": "Storbritannia", "336": "Vatikanstaten",
-  "832": "Jersey", "831": "Guernsey", "833": "Man", "Kosovo": "Kosovo",
-  // Nord-Amerika, Mellom-Amerika og Karibia
-  "124": "Canada", "840": "USA", "484": "Mexico", "304": "Grønland", "060": "Bermuda",
-  "666": "Saint-Pierre og Miquelon", "084": "Belize", "188": "Costa Rica", "222": "El Salvador",
-  "320": "Guatemala", "340": "Honduras", "558": "Nicaragua", "591": "Panama", "192": "Cuba",
-  "214": "Den dominikanske republikk", "332": "Haiti", "388": "Jamaica", "044": "Bahamas",
-  "780": "Trinidad og Tobago", "052": "Barbados", "630": "Puerto Rico",
-  // Midtøsten
-  "376": "Israel",
-  // Oseania (innfelt)
-  "036": "Australia", "554": "New Zealand",
-  // Øst-Asia (innfelt)
-  "392": "Japan", "410": "Sør-Korea", "158": "Taiwan",
-  // Sør-Amerika (innfelt)
-  "032": "Argentina", "076": "Brasil", "152": "Chile", "170": "Colombia",
-};
+const WIDTH = 960;
+const HEIGHT = 468;
+
+// Utsnittene som kan velges, som [vest, sør, øst, nord].
+const UTSNITT = [
+  { id: "verden", navn: "Verden" },
+  { id: "europa", navn: "Europa og Israel", ramme: [-12, 30, 38, 70] },
+  { id: "nord-amerika", navn: "Nord-Amerika", ramme: [-165, 12, -55, 82] },
+  { id: "sor-amerika", navn: "Sør-Amerika", ramme: [-85, -55, -34, 13] },
+  { id: "ost-asia", navn: "Øst-Asia", ramme: [112, 20, 147, 46] },
+  { id: "oseania", navn: "Oseania", ramme: [112, -48, 179, -8] },
+];
 
 const tip = tooltip();
 
 async function main() {
-  const [world, { studier }, oseania, ostasia, soramerika] = await Promise.all([
+  const [world, { studier }] = await Promise.all([
     fetch("assets/geo/verden.json").then((r) => r.json()),
     fetch("assets/data/studier.json").then((r) => r.json()),
-    fetch("assets/geo/oseania.json").then((r) => r.json()).catch(() => null),
-    fetch("assets/geo/ostasia.json").then((r) => r.json()).catch(() => null),
-    fetch("assets/geo/soramerika.json").then((r) => r.json()).catch(() => null),
   ]);
   renderList(studier);
-  renderMap(world, studier, oseania, ostasia, soramerika);
+  renderMap(world, studier);
 }
 
 function renderList(studier) {
@@ -57,79 +38,82 @@ function renderList(studier) {
     </a>`).join("");
 }
 
-function renderMap(world, studier, oseania, ostasia, soramerika) {
+function renderMap(world, studier) {
   const host = document.getElementById("kart");
   host.querySelector(".map-loading")?.remove();
   const byId = new Map(studier.map((s) => [s.id, s]));
   const countries = topojson.feature(world, world.objects.land).features;
 
-  const width = 960;
-  const height = 480;
-  // Natural Earth sentrert over Atlanteren; utsnittet går fra Stillehavskysten til Svartehavet.
-  const projection = d3.geoNaturalEarth1().rotate([45, 0]);
-  const frame = { type: "MultiPoint", coordinates: [] };
-  for (let lon = -128; lon <= 44; lon += 4) frame.coordinates.push([lon, 16], [lon, 71]);
-  projection.fitExtent([[10, 10], [width - 10, height - 10]], frame);
+  // Equal Earth er arealriktig: like store flater på kartet er like store i virkeligheten.
+  // Kartet deles ved 169° vest, i Beringstredet, så Russland henger sammen.
+  const projection = d3.geoEqualEarth().rotate([-11, 0]).fitExtent([[2, 2], [WIDTH - 2, HEIGHT - 2]], { type: "Sphere" });
   const path = d3.geoPath(projection);
 
   const svg = d3.select(host).append("svg")
-    .attr("viewBox", `0 0 ${width} ${height}`)
+    .attr("viewBox", `0 0 ${WIDTH} ${HEIGHT}`)
     .attr("preserveAspectRatio", "xMidYMid meet");
+  const g = svg.append("g").attr("class", "map-zoom");
+  g.append("path").attr("class", "sphere").attr("d", path({ type: "Sphere" }));
+  g.append("path").attr("class", "graticule").attr("d", path(d3.geoGraticule10()));
+  drawCountries(g.append("g"), countries, path, byId);
 
-  svg.append("path").attr("class", "graticule").attr("d", path(d3.geoGraticule10()));
+  // Navnene står utenfor gruppen som skaleres, så de har samme størrelse i alle utsnitt.
+  const navn = countries.filter((d) => byId.has(d.id)).map((d) => ({ navn: byId.get(d.id).navn, ...storsteDel(d, path) }))
+    .sort((a, b) => b.areal - a.areal);
+  const labels = svg.append("g").selectAll("text").data(navn).join("text")
+    .attr("class", "study-label").attr("text-anchor", "middle").attr("dy", ".35em").text((d) => d.navn);
 
-  // Tett i Sentral-Europa: Tsjekkia merkes mot øst, Sveits litt lenger ned enn Frankrike.
-  drawCountries(svg.append("g"), countries, projection, byId, { 203: [2, 8, "start"], 756: [-4, 12, "start"] });
-  // Sør-Amerika i et innfelt øst for Karibia.
-  if (soramerika) {
-    const feats = topojson.feature(soramerika, soramerika.objects.land).features;
-    const box = [[340, 330], [447, 468]];
-    const pS = d3.geoMercator().fitExtent([[box[0][0] + 8, box[0][1] + 20], [box[1][0] - 8, box[1][1] - 6]], { type: "FeatureCollection", features: feats });
-    const gs = svg.append("g").attr("class", "inset");
-    gs.append("rect").attr("x", box[0][0]).attr("y", box[0][1]).attr("width", box[1][0] - box[0][0]).attr("height", box[1][1] - box[0][1]).attr("rx", 6).attr("class", "inset-frame");
-    gs.append("text").attr("class", "inset-label").attr("x", box[0][0] + 8).attr("y", box[0][1] + 14).text("Sør-Amerika");
-    drawCountries(gs, feats, pS, byId, { "032": [6, 10, "start"], 170: [-18, 0, "start"] });
+  let valgt = UTSNITT[0];
+  const plasser = () => {
+    const [k, tx, ty] = transform(valgt, projection);
+    // Skriften er 12 piksler på skjermen uansett hvor bredt kartet er.
+    const px = Math.max(WIDTH / (host.clientWidth || WIDTH), HEIGHT / (host.clientHeight || HEIGHT));
+    const brukt = [];
+    labels.style("font-size", `${12 * px}px`).style("stroke-width", `${3 * px}px`).each(function (d) {
+      const [x, y] = [d.x * k + tx, d.y * k + ty];
+      const [b, h] = [this.getComputedTextLength() / 2 + 2 * px, 7 * px];
+      // Et navn vises bare hvis det får plass i kartet og ikke dekker et navn på et større land.
+      const plass = [0, 11, -11, 20].map((dy) => y + dy * px).find((yy) => x - b > 0 && x + b < WIDTH && yy - h > 0 && yy + h < HEIGHT
+        && !brukt.some((o) => Math.abs(o.x - x) < o.b + b && Math.abs(o.y - yy) < o.h + h));
+      if (plass !== undefined) brukt.push({ x, y: plass, b, h });
+      d3.select(this).attr("x", x).attr("y", plass ?? y).attr("visibility", plass === undefined ? "hidden" : null);
+    });
+  };
+
+  const knapper = d3.select("#kart-utsnitt").selectAll("button").data(UTSNITT).join("button")
+    .attr("type", "button").text((d) => d.navn).on("click", (ev, d) => vis(d));
+  function vis(u) {
+    valgt = u;
+    tip.hide();
+    knapper.attr("aria-pressed", (d) => String(d === u));
+    const [k, tx, ty] = transform(u, projection);
+    g.style("transform", `translate(${tx}px, ${ty}px) scale(${k})`);
+    plasser();
   }
-  // Oseania i et innfelt i Atlanterhavet mellom Karibia og Afrika.
-  if (oseania) {
-    const feats = topojson.feature(oseania, oseania.objects.land).features;
-    const box = [[455, 330], [635, 468]];
-    const pO = d3.geoMercator().fitExtent([[box[0][0] + 8, box[0][1] + 20], [box[1][0] - 8, box[1][1] - 8]], { type: "FeatureCollection", features: feats });
-    const gi = svg.append("g").attr("class", "inset");
-    gi.append("rect").attr("x", box[0][0]).attr("y", box[0][1]).attr("width", box[1][0] - box[0][0]).attr("height", box[1][1] - box[0][1]).attr("rx", 6).attr("class", "inset-frame");
-    gi.append("text").attr("class", "inset-label").attr("x", box[0][0] + 8).attr("y", box[0][1] + 14).text("Oseania");
-    drawCountries(gi, feats, pO, byId);
-  }
-  // Øst-Asia i et innfelt ved siden av Oseania. Nabolandene er klippet til utsnittet.
-  if (ostasia) {
-    const feats = topojson.feature(ostasia, ostasia.objects.land).features;
-    const box = [[645, 330], [825, 468]];
-    const focus = { type: "FeatureCollection", features: feats.filter((f) => ["392", "410", "158"].includes(String(f.id))) };
-    const pA = d3.geoMercator().fitExtent([[box[0][0] + 8, box[0][1] + 20], [box[1][0] - 8, box[1][1] - 8]], focus);
-    const ga = svg.append("g").attr("class", "inset");
-    const clip = "ostasia-clip";
-    ga.append("clipPath").attr("id", clip).append("rect").attr("x", box[0][0]).attr("y", box[0][1]).attr("width", box[1][0] - box[0][0]).attr("height", box[1][1] - box[0][1]).attr("rx", 6);
-    ga.append("rect").attr("x", box[0][0]).attr("y", box[0][1]).attr("width", box[1][0] - box[0][0]).attr("height", box[1][1] - box[0][1]).attr("rx", 6).attr("class", "inset-frame");
-    // Korea og Japan ligger tett: Sør-Korea merkes til venstre, Japan og Taiwan til høyre.
-    const place = { 410: [-8, 0, "end"], 392: [10, 14, "start"], 158: [8, 0, "start"] };
-    drawCountries(ga.append("g").attr("clip-path", `url(#${clip})`), feats, pA, byId, place);
-    ga.append("text").attr("class", "inset-label").attr("x", box[0][0] + 8).attr("y", box[0][1] + 14).text("Øst-Asia");
-  }
+  vis(valgt);
+  new ResizeObserver(plasser).observe(host);
+  document.fonts?.ready.then(plasser);
 }
 
-function drawCountries(g, countries, projection, byId, place = {}) {
-  const path = d3.geoPath(projection);
+/** Skala og forskyvning som legger utsnittets ramme midt i kartet: [k, tx, ty]. */
+function transform({ ramme }, projection) {
+  if (!ramme) return [1, 0, 0];
+  const [v, s, o, n] = ramme;
+  const pts = d3.range(0, 1.01, 0.1).flatMap((t) => [[v + (o - v) * t, s], [v + (o - v) * t, n], [v, s + (n - s) * t], [o, s + (n - s) * t]]).map(projection);
+  const [x0, x1] = d3.extent(pts, (p) => p[0]);
+  const [y0, y1] = d3.extent(pts, (p) => p[1]);
+  const k = Math.min(WIDTH / (x1 - x0), HEIGHT / (y1 - y0));
+  return [k, WIDTH / 2 - (k * (x0 + x1)) / 2, HEIGHT / 2 - (k * (y0 + y1)) / 2];
+}
+
+function drawCountries(g, countries, path, byId) {
   g.selectAll("path.country")
     .data(countries)
     .join("path")
     .attr("d", path)
-    .attr("class", (d) => {
-      const id = String(d.id);
-      if (byId.has(id)) return "country study";
-      return REGION[id] ? "country region" : "country context";
-    })
+    .attr("class", (d) => (byId.has(d.id) ? "country study" : "country region"))
     .each(function (d) {
-      const s = byId.get(String(d.id));
+      const s = byId.get(d.id);
       if (!s) return;
       d3.select(this)
         .attr("tabindex", 0)
@@ -139,36 +123,20 @@ function drawCountries(g, countries, projection, byId, place = {}) {
         .on("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); window.location.href = s.url; } });
     })
     .on("pointerenter pointermove", (ev, d) => {
-      const id = String(d.id);
-      const s = byId.get(id);
-      const name = s?.navn ?? REGION[id];
-      if (!name) return tip.hide();
-      tip.show(`<div class="tt-title">${escapeHtml(name)}</div>${s
+      const s = byId.get(d.id);
+      tip.show(`<div class="tt-title">${escapeHtml(s?.navn ?? d.properties.navn)}</div>${s
         ? `<div>${escapeHtml(s.periode)} · klikk for å åpne</div>`
         : '<div class="muted">Ingen studie ennå</div>'}`, ev);
     })
     .on("pointerleave", () => tip.hide());
-
-  // Navnelapp på land med studier.
-  g.selectAll("text.study-label")
-    // Ett navn per land: har landet flere deler (som Australia i oseania.json), brukes den største.
-    .data(countries.filter((d) => byId.has(String(d.id)) && !countries.some((o) => o !== d && String(o.id) === String(d.id) && d3.geoArea(o) > d3.geoArea(d))))
-    .join("text")
-    .attr("class", "study-label")
-    .attr("x", (d) => (place[d.id] ? projection(d3.geoCentroid(d))[0] + place[d.id][0] : labelPoint(d, projection)[0]))
-    .attr("y", (d) => (place[d.id] ? projection(d3.geoCentroid(d))[1] + place[d.id][1] : labelPoint(d, projection)[1]))
-    .attr("text-anchor", (d) => place[d.id]?.[2] ?? "middle")
-    .text((d) => byId.get(String(d.id)).navn);
 }
 
-// Norges geometriske tyngdepunkt havner i sjøen pga. Svalbard; bruk fastlandets største polygon.
-function labelPoint(feature, projection) {
+/** Midtpunktet og arealet til den største delen av landet, så navnet havner på fastlandet og ikke i sjøen. */
+function storsteDel(feature, path) {
   const polys = feature.geometry.type === "MultiPolygon" ? feature.geometry.coordinates : [feature.geometry.coordinates];
-  const largest = polys
-    .map((p) => ({ type: "Polygon", coordinates: p }))
-    .sort((a, b) => d3.geoArea(b) - d3.geoArea(a))[0];
-  const [x, y] = projection(d3.geoCentroid(largest));
-  return [x - 18, y + 4];
+  const [areal, del] = d3.greatest(polys.map((p) => ({ type: "Polygon", coordinates: p })).map((p) => [path.area(p), p]), (d) => d[0]);
+  const [x, y] = path.centroid(del);
+  return { areal, x, y };
 }
 
 main().catch((err) => {

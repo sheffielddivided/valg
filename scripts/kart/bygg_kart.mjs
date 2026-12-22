@@ -1,58 +1,48 @@
-// Lager et lite TopoJSON-utsnitt (Europa, Nord-Amerika og nabolag) fra world-atlas 50m,
-// og assets/geo/oseania.json (Australia og New Zealand) til innfeltet på forsidekartet.
+// Lager assets/geo/verden.json til verdenskartet på forsiden: alle land fra world-atlas 50m (Natural Earth),
+// forenklet og med norske navn.
 // Kjør: cd scripts/kart && npm install && npm run bygg
 import { writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import { feature, quantize } from "topojson-client";
 import { topology } from "topojson-server";
 import { presimplify, simplify, quantile } from "topojson-simplify";
 
+const require = createRequire(import.meta.url);
+const iso = require("i18n-iso-countries");
+iso.registerLocale(require("i18n-iso-countries/langs/no.json"));
+
 const SRC = "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json";
 const world = await (await fetch(SRC)).json();
-const all = feature(world, world.objects.countries).features;
 
-// Grovt vindu rundt Europa og Nord-Amerika. Land utenfor vises ikke.
-// Et land tas med hvis midten av avgrensningsboksen ligger i vinduet (Russland tas alltid med).
-const centerIn = (coords) => {
-  const pts = coords.flat(Infinity);
-  let [x0, y0, x1, y1] = [180, 90, -180, -90];
-  for (let i = 0; i < pts.length; i += 2) {
-    x0 = Math.min(x0, pts[i]); x1 = Math.max(x1, pts[i]);
-    y0 = Math.min(y0, pts[i + 1]); y1 = Math.max(y1, pts[i + 1]);
-  }
-  const [cx, cy] = [(x0 + x1) / 2, (y0 + y1) / 2];
-  return cx < -30 ? cy > 8 && cx > -170 : cy > 27 && cx < 60;
+// Navn der ISO-listen mangler, er lange eller avviker fra vanlig norsk bruk. Områder uten ISO-kode har navnet som id.
+const NAVN = {
+  "840": "USA", "826": "Storbritannia", "410": "Sør-Korea", "408": "Nord-Korea", "158": "Taiwan", "643": "Russland",
+  "498": "Moldova", "807": "Nord-Makedonia", "336": "Vatikanstaten", "833": "Man", "275": "Palestina", "364": "Iran",
+  "760": "Syria", "834": "Tanzania", "862": "Venezuela", "068": "Bolivia", "704": "Vietnam", "418": "Laos", "096": "Brunei",
+  "180": "Den demokratiske republikken Kongo", "178": "Republikken Kongo", "583": "Mikronesiaføderasjonen", "010": "Antarktis",
+  "112": "Belarus", "748": "Eswatini", "384": "Elfenbenskysten", "156": "Kina", "344": "Hongkong", "446": "Macao",
+  "534": "Sint Maarten", "663": "Saint-Martin", "238": "Falklandsøyene", "654": "St. Helena", "732": "Vest-Sahara",
+  "442": "Luxembourg", "104": "Myanmar", "666": "Saint-Pierre og Miquelon",
+  Kosovo: "Kosovo", Somaliland: "Somaliland", "N. Cyprus": "Nord-Kypros", "Siachen Glacier": "Siachenbreen",
+  "Indian Ocean Ter.": "Australske øyer i Indiahavet",
 };
-const inWindow = (f) => f.properties.name === "Russia" || centerIn(f.geometry.coordinates);
-// Land med fjerne oversjøiske områder (Frankrike med Fransk Guyana, Réunion osv.) har midten av
-// avgrensningsboksen utenfor vinduet. For dem beholdes bare delene som ligger i vinduet.
-const trim = (f) => {
-  if (inWindow(f) || f.geometry.type !== "MultiPolygon") return f;
-  // Største del (målt i grader²) må ligge i vinduet, ellers holdes landet utenfor.
-  const size = (poly) => { const p = poly[0]; let a = 0; for (let i = 0, j = p.length - 1; i < p.length; j = i++) a += (p[j][0] - p[i][0]) * (p[j][1] + p[i][1]); return Math.abs(a); };
-  const main = f.geometry.coordinates.reduce((a, b) => (size(b) > size(a) ? b : a));
-  if (!centerIn(main)) return f;
-  return { ...f, geometry: { type: "MultiPolygon", coordinates: f.geometry.coordinates.filter((poly) => centerIn(poly)) } };
-};
-const kept = all.filter((f) => f.geometry && f.properties.name !== "Antarctica").map(trim).filter(inWindow)
-  .map((f) => ({ type: "Feature", id: f.id ?? f.properties.name, properties: { name: f.properties.name }, geometry: f.geometry }));
+const deler = feature(world, world.objects.countries).features.filter((f) => f.geometry).map((f) => {
+  const id = String(f.id ?? f.properties.name);
+  const navn = NAVN[id] ?? iso.getName(id, "no");
+  if (!navn) console.warn(`Mangler norsk navn: ${id} ${f.properties.name}`);
+  return { type: "Feature", id, properties: { navn: navn ?? f.properties.name }, geometry: f.geometry };
+});
 
-// Oseania (Australia og New Zealand) vises i et eget innfelt nede til venstre på forsidekartet.
-// Bare øyene rundt fastlandene: ikke Chathamøyene, de subantarktiske øyene eller oversjøiske områder.
-const near = (poly) => { const [x, y] = poly[0][0]; return x > 110 && x < 180 && y < -9 && y > -48; };
-const oseania = all.filter((f) => ["036", "554"].includes(String(f.id)))
-  .map((f) => ({ type: "Feature", id: f.id, properties: { name: f.properties.name }, geometry: { type: "MultiPolygon", coordinates: (f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates).filter(near) } }));
+// Noen land ligger som flere objekter med samme id (Australia). De slås sammen, så hvert land er ett objekt.
+const poly = (f) => (f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates);
+const land = [...new Set(deler.map((f) => f.id))].map((id) => {
+  const like = deler.filter((f) => f.id === id);
+  return like.length === 1 ? like[0] : { ...like[0], geometry: { type: "MultiPolygon", coordinates: like.flatMap(poly) } };
+});
 
-let topo = topology({ land: { type: "FeatureCollection", features: kept } });
-topo = presimplify(topo);
+let topo = presimplify(topology({ land: { type: "FeatureCollection", features: land } }));
 topo = simplify(topo, quantile(topo, 0.55));
 topo.arcs = topo.arcs.map((arc) => arc.map(([x, y]) => [x, y])); // fjern vektene fra presimplify
-topo = quantize(topo, 1e4);
+topo = quantize(topo, 2e4);
 writeFileSync(new URL("../../assets/geo/verden.json", import.meta.url), JSON.stringify(topo));
-console.log(`Skrev assets/geo/verden.json med ${kept.length} land`);
-
-let topoO = presimplify(topology({ land: { type: "FeatureCollection", features: oseania } }));
-topoO = simplify(topoO, quantile(topoO, 0.55));
-topoO.arcs = topoO.arcs.map((arc) => arc.map(([x, y]) => [x, y]));
-topoO = quantize(topoO, 1e4);
-writeFileSync(new URL("../../assets/geo/oseania.json", import.meta.url), JSON.stringify(topoO));
-console.log("Skrev assets/geo/oseania.json");
+console.log(`Skrev assets/geo/verden.json med ${land.length} land og områder`);

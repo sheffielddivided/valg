@@ -9,8 +9,8 @@ export const PERIODER = [
     ] },
   { id: "konservative", fra: "1910-08-07", til: "1930-08-07", type: "begrenset", navn: "Det konservative hegemoniet", ledere: "Blant andre Concha, Suárez, Ospina og Abadía",
     tekst: [
-      "En grunnlovsreform i 1910 innførte direkte presidentvalg, holdt første gang i 1914, og sikret mindretallet noen plasser i folkevalgte organer. Bare menn som kunne lese og skrive, eller som hadde en viss eiendom eller inntekt, kunne stemme på president.",
-      "De konservative kontrollerte valgapparatet, og biskopene hadde stor innflytelse på hvem partiet stilte med. De liberale hevdet at valget i 1922 ble avgjort med svindel. I 1926 stilte de ikke. I 1930 delte de konservative seg i to, og den liberale Enrique Olaya Herrera vant med 44,9 prosent.",
+      "En grunnlovsreform i 1910 innførte direkte presidentvalg, holdt første gang i 1914, og krevde valgmåter som ga også mindretallspartiene plasser i folkevalgte organer. Bare menn som kunne lese og skrive, eller som hadde en viss eiendom eller inntekt, kunne stemme på president.",
+      "De konservative kontrollerte valgapparatet, og fram til 1926 var det i praksis erkebiskopen av Bogotá, Bernardo Herrera Restrepo, som pekte ut partiets presidentkandidat. De liberale hevdet at valget i 1922 ble avgjort med svindel. I 1926 stilte de ikke. Etterfølgeren klarte ikke å samle partiet. I 1930 delte de konservative seg i to, og den liberale Enrique Olaya Herrera vant med 44,9 prosent.",
     ] },
   { id: "liberale", fra: "1930-08-07", til: "1946-08-07", type: "demokrati", navn: "Den liberale republikken", ledere: "Olaya Herrera, López Pumarejo, Santos og Lleras Camargo",
     tekst: [
