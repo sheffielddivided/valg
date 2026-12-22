@@ -20,7 +20,7 @@ export const PERIODER = [
   { id: "la-violencia", fra: "1946-08-07", til: "1953-06-13", type: "begrenset", navn: "La Violencia og stengt kongress", ledere: "Mariano Ospina Pérez, Laureano Gómez og Roberto Urdaneta",
     tekst: [
       "Volden mellom liberale og konservative tiltok etter regjeringsskiftet. Drapet på den liberale lederen Jorge Eliécer Gaitán 9. april 1948 utløste store opptøyer i Bogotá, El Bogotazo. Minst 200 000 mennesker regnes å ha mistet livet i La Violencia, som varte til ut på 1960-tallet.",
-      "Da det liberale flertallet i Kongressen ville stille Ospina for riksrett i november 1949, stengte presidenten Kongressen og innførte unntakstilstand. De liberale trakk seg fra presidentvalget samme måned, og Laureano Gómez var eneste kandidat.",
+      "Da det liberale flertallet i Kongressen ville stille Ospina for riksrett i november 1949, stengte presidenten Kongressen og innførte unntakstilstand. De liberale trakk seg fra presidentvalget samme måned, og Laureano Gómez var eneste kandidat. De boikottet også kongressvalget i september 1951. Den nye Kongressen var nesten helt konservativ og vedtok å innkalle en grunnlovgivende forsamling.",
     ] },
   { id: "rojas", fra: "1953-06-13", til: "1958-08-07", type: "militær", navn: "Militærstyret", ledere: "General Gustavo Rojas Pinilla, deretter en junta på fem",
     tekst: [
@@ -46,7 +46,7 @@ export const PERIODER = [
 
 /** Kuppene i det 20. århundret: dato, hvem som ble avsatt, og neste valg til president. */
 export const KUPP = [
-  { dato: "1953-06-13", avsatt: "Laureano Gómez (konservativ)", leder: "Rojas Pinilla", kongress: "Stengt siden 1949, erstattet av en utnevnt grunnlovsforsamling", partier: "Ikke forbudt", valg: "1958-05-04" },
+  { dato: "1953-06-13", avsatt: "Laureano Gómez (konservativ)", leder: "Rojas Pinilla", kongress: "Konservativ kongress fra 1951 falt bort. Grunnlovsforsamlingen godkjente Rojas", partier: "Ikke forbudt", valg: "1958-05-04" },
   { dato: "1957-05-10", avsatt: "Gustavo Rojas Pinilla (general)", leder: "Junta på fem offiserer", kongress: "Ny kongress valgt i mars 1958", partier: "De to store i forhandlinger med juntaen", valg: "1958-05-04" },
 ];
 
@@ -55,8 +55,8 @@ export const militaeraar = () => PERIODER.filter((p) => p.type === "militær").r
 
 /** Vilkårene for presidentvalgene: [type, tekst]. */
 export const VILKAAR = {
-  1914: ["begrenset", "Det første direkte presidentvalget. Mange liberale støttet den konservative Concha."],
-  1918: ["begrenset", "Suárez hadde kirkens støtte. Dikteren Guillermo Valencia samlet misfornøyde konservative og liberale."],
+  1914: ["begrenset", "Det første direkte presidentvalget. En del av de liberale, ledet av Rafael Uribe Uribe, støttet den konservative Concha mot Nicolás Esguerra fra Unión Republicana."],
+  1918: ["begrenset", "Suárez hadde kirkens støtte. Dikteren Guillermo Valencia, også konservativ, hadde støtte fra Unión Republicana og kjente liberale. En mindre gruppe liberale stilte med José María Lombana."],
   1922: ["begrenset", "Ospina slo den liberale generalen Benjamín Herrera. De liberale mente at resultatet var forfalsket."],
   1926: ["begrenset", "De liberale stilte ikke, og Abadía var i praksis eneste kandidat."],
   1930: ["demokrati", "To konservative kandidater delte stemmene, og den liberale Olaya Herrera vant. Det var det første partiskiftet på nesten et halvt århundre."],
