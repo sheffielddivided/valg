@@ -45,10 +45,9 @@ KANDIDATER = {
     "Raphael Warnock": ("D", "#5f7ea6"), "Mark Cuban": ("D", "#5e7a87"), "Joe Biden": ("D", "#2f4f7f"),
     "Stephen A. Smith": ("D", "#7a8794"), "Aaron Rodgers": ("I", "#9a9a9a"),
 }
-ETTERNAVN = {"Vance": "JD Vance", "Rubio": "Marco Rubio", "Trump Jr.": "Donald Trump Jr.", "Trump": "Donald Trump",
-             "Harris": "Kamala Harris", "Newsom": "Gavin Newsom", "Ossoff": "Jon Ossoff", "Buttigieg": "Pete Buttigieg",
-             "Shapiro": "Josh Shapiro", "Ocasio-Cortez": "Alexandria Ocasio-Cortez", "Whitmer": "Gretchen Whitmer",
-             "Cuban": "Mark Cuban", "Biden": "Joe Biden", "Smith": "Stephen A. Smith", "Rodgers": "Aaron Rodgers"}
+# Etternavn -> fullt navn for alle i KANDIDATER. Navn på «Jr.» føres opp for hånd.
+ETTERNAVN = {n.split()[-1]: n for n in KANDIDATER if not n.endswith("Jr.")}
+ETTERNAVN |= {"Trump Jr.": "Donald Trump Jr.", "Kennedy Jr.": "Robert F. Kennedy Jr.", "Kennedy": "Robert F. Kennedy Jr."}
 ALIAS = {"J.D. Vance": "JD Vance", "J.B. Pritzker": "JB Pritzker", "Robert F. Kennedy Jr": "Robert F. Kennedy Jr.",
          "Alexandria Ocasio Cortez": "Alexandria Ocasio-Cortez", "AOC": "Alexandria Ocasio-Cortez"}
 NOT_CANDIDATES = {"Other", "Others", "Undecided", "Lead", "", "Margin"}
@@ -257,9 +256,13 @@ def main():
     alle = {n for p in data_opp for n in p["par"]} | {n for ps in (dem, rep) for p in ps for h in p["hyp"] for n in h} \
         | {r["navn"] for k in ("dem", "rep", "vinner") for r in marked[k]["kurser"]} | {p["tredje"] for p in data_opp if p.get("tredje")}
     rep_names = {r["navn"] for r in marked["rep"]["kurser"]} | {n for p in rep for h in p["hyp"] for n in h}
+    # Ukjente navn får partiet fra kolonnen i oppgjørstabellen, ellers fra nominasjonen de er med i.
+    partier = {n: "R" if n in rep_names else "D" for n in alle}
+    for p in data_opp:
+        partier.update(zip(p["par"], "RD"))
     kandidater = {}
     for n in sorted(alle):
-        parti, farge = KANDIDATER.get(n, ("R" if n in rep_names else "D", None))
+        parti, farge = KANDIDATER.get(n, (partier[n], None))
         kandidater[n] = {"parti": parti, "farge": farge or ("#b9786e" if parti == "R" else "#7b93b8")}
     kilder = json.loads((RAW / "kilder.json").read_text())
     data = {
